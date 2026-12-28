@@ -12,10 +12,10 @@ Restent à faire : vues latérale droite, supérieure et inférieure, coupes cor
 | Structure | Mesure | Modèle | Référence | Écart | Source | Décision |
 |---|---|---|---|---|---|---|
 | Manubrium | Longueur médiane | 45,1 mm | 45,13 ± 4,45 (femmes) | 0 mm | vatzia_2025 | Cohérent |
-| Corps du sternum | Longueur médiane | 90,5 mm | 88,18 ± 10,05 (femmes) | +2,3 mm | vatzia_2025 | Cohérent |
-| Côte 4, droite et gauche | Longueur | 281,9 et 293,5 mm | 288,9 ± 12,2 | -7,0 et +4,6 mm | park_2015 | Cohérent |
-| Côte 5, droite et gauche | Longueur | 291,6 et 298,5 mm | 303,2 ± 12,7 | -11,6 et -4,7 mm | park_2015 | Cohérent |
-| Côte 6, droite et gauche | Longueur | 302,6 et 299,3 mm | 309,4 ± 12,3 | -6,8 et -10,1 mm | park_2015 | Cohérent |
+| Corps du sternum | Longueur médiane | 90,4 mm | 88,18 ± 10,05 (femmes) | +2,2 mm | vatzia_2025 | Cohérent |
+| Côte 4, droite et gauche | Longueur | 283,0 et 294,3 mm | 288,9 ± 12,2 | -5,9 et +5,4 mm | park_2015 | Cohérent |
+| Côte 5, droite et gauche | Longueur | 291,8 et 300,2 mm | 303,2 ± 12,7 | -11,4 et -3,0 mm | park_2015 | Cohérent |
+| Côte 6, droite et gauche | Longueur | 300,9 et 299,7 mm | 309,4 ± 12,3 | -8,5 et -9,7 mm | park_2015 | Cohérent |
 | Cartilage 4, droit et gauche | Longueur | 56,4 et 50,6 mm | 52,9 ± 5,2 | +3,5 et -2,3 mm | park_2015 | Cohérent |
 | Cartilage 5, droit et gauche | Longueur | 66,9 et 61,4 mm | 69,2 ± 7,1 | -2,3 et -7,8 mm | park_2015 | À gauche, un peu plus d'un écart type |
 | Cartilage 6, droit et gauche | Longueur | 88,7 et 87,6 mm | 99,1 ± 9,1 | -10,4 et -11,5 mm | park_2015 | Un peu plus d'un écart type ; limite extrapolée |
@@ -30,7 +30,7 @@ Ligne moyenne calculée automatiquement pour les côtes et cartilages. Les défi
 | Côtes 2 à 4 | Extrémité antérieure tronquée | park_2015 | Continuité maintenue par le repérage du réseau | Corrigé |
 | Côtes 7 et 8 droites | Extrémité étiquetée avec la côte voisine | Contact des pièces | Fragments rendus à la bonne côte | Corrigé |
 | Vertèbres voisines | Chevauchement jusqu'à 0,9 mm | Contrôle géométrique | Surface de contact à mi-distance | Corrigé |
-| Côtes, partie antérieure | Petits trous et stries | Examen visuel | Reprise sur les cryosections | Ouvert |
+| Côtes, partie antérieure | Trous et stries, jusqu'à 14 perforations sur une côte | Examen visuel, demande de Martin, comptage des perforations | Seuil local, fermeture et lissage des seules zones trouées ; volume des côtes augmenté de 3 à 22 % | Corrigé, en partie extrapolé ; une perforation reste sur la 8e côte gauche |
 
 ## Divergences arbitrées
 | Donnée | Valeurs en présence | Valeur retenue | Motif |
@@ -42,9 +42,9 @@ Ligne moyenne calculée automatiquement pour les côtes et cartilages. Les défi
 ## Contrôle des maillages et des exports
 
 - 59 pièces, chacune fermée et d'un seul tenant ; côtés droit et gauche et ordre des vertèbres vérifiés (`modele/controle.json`).
-- Chevauchement résiduel entre pièces : 0,2 mm au plus, sur quelques sommets à la jonction des côtes et des cartilages. La tolérance « aucune interpénétration » n'est pas tout à fait tenue.
-- Version allégée : 95 % des points à 0,105 mm ou moins de l'original ; maximum 0,267 mm. La tolérance de 0,25 mm est dépassée ponctuellement sur 3 pièces (`modele/allegement.json`).
-- BLEND, GLB, OBJ, FBX et USD réimportés : 59 objets, dimensions et noms conservés. Les STL ne l'ont pas été.
+- Chevauchement résiduel entre pièces : 0,45 mm au plus, mesuré par une nouvelle méthode sur le squelette entier. La tolérance « aucune interpénétration » n'est pas tenue.
+- Version allégée : 95 % des points à 0,10 mm ou moins de l'original ; maximum 0,253 mm. La tolérance de 0,25 mm est dépassée ponctuellement sur T10 (`modele/allegement.json`).
+- BLEND, GLB, OBJ, FBX, USD et STL réimportés : 59 objets, dimensions conservées.
 
 ## Conclusion
 

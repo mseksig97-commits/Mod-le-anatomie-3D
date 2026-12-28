@@ -1,0 +1,4064 @@
+[
+ {
+  "id": "skeleton_trunci_membrorum",
+  "terme_latin": "Skeleton trunci et membrorum",
+  "terme_francais": "Squelette du tronc et des membres, sans thorax ni crâne",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "columna_vertebralis",
+  "terme_latin": "Columna vertebralis",
+  "terme_francais": "Colonne vertébrale",
+  "ta2_id": 1001,
+  "hors_ta2": null,
+  "parent": "skeleton_trunci_membrorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "vertebrae_cervicales",
+  "terme_latin": "Vertebrae cervicales",
+  "terme_francais": "Vertèbres cervicales",
+  "ta2_id": 1031,
+  "hors_ta2": null,
+  "parent": "columna_vertebralis",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "vertebrae_lumbales",
+  "terme_latin": "Vertebrae lumbales",
+  "terme_francais": "Vertèbres lombales",
+  "ta2_id": 1067,
+  "hors_ta2": null,
+  "parent": "columna_vertebralis",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_membri_superioris",
+  "terme_latin": "Ossa membri superioris",
+  "terme_francais": "Os du membre supérieur",
+  "ta2_id": 1141,
+  "hors_ta2": null,
+  "parent": "skeleton_trunci_membrorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_cinguli_pectoralis",
+  "terme_latin": "Ossa cinguli pectoralis",
+  "terme_francais": "Os de la ceinture du membre supérieur",
+  "ta2_id": 1142,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_carpi",
+  "terme_latin": "Ossa carpi",
+  "terme_francais": "Os du carpe",
+  "ta2_id": 1249,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_metacarpi",
+  "terme_latin": "Ossa metacarpi",
+  "terme_francais": "Os métacarpiens",
+  "ta2_id": 1264,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "phalanges_manus",
+  "terme_latin": "Phalanges manus",
+  "terme_francais": "Phalanges de la main",
+  "ta2_id": 1271,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_sesamoidea_manus",
+  "terme_latin": "Ossa sesamoidea manus",
+  "terme_francais": "Os sésamoïdes de la main",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_membri_inferioris",
+  "terme_latin": "Ossa membri inferioris",
+  "terme_francais": "Os du membre inférieur",
+  "ta2_id": 1305,
+  "hors_ta2": null,
+  "parent": "skeleton_trunci_membrorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_cinguli_pelvici",
+  "terme_latin": "Ossa cinguli pelvici",
+  "terme_francais": "Os de la ceinture pelvienne",
+  "ta2_id": 1306,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_tarsi",
+  "terme_latin": "Ossa tarsi",
+  "terme_francais": "Os du tarse",
+  "ta2_id": null,
+  "hors_ta2": "Terme de la TA2 ; identifiant non relevé",
+  "parent": "ossa_membri_inferioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_metatarsi",
+  "terme_latin": "Ossa metatarsi",
+  "terme_francais": "Os métatarsiens",
+  "ta2_id": 1495,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "phalanges_pedis",
+  "terme_latin": "Phalanges pedis",
+  "terme_francais": "Phalanges du pied",
+  "ta2_id": 1504,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ossa_sesamoidea_pedis",
+  "terme_latin": "Ossa sesamoidea pedis",
+  "terme_francais": "Os sésamoïdes du pied",
+  "ta2_id": 1514,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "femur_sn",
+  "terme_latin": "Os femoris (sn)",
+  "terme_francais": "Fémur, côté gauche",
+  "ta2_id": 1360,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur, femmes",
+    "valeur": 430.6,
+    "unite": "mm",
+    "dispersion": "ET 43.1",
+    "effectif": 2526,
+    "statut": "incertain",
+    "sources": [
+     "simon_2023"
+    ],
+    "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
+    "valeur_modele": 429.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "femur_dx",
+  "terme_latin": "Os femoris (dx)",
+  "terme_francais": "Fémur, côté droit",
+  "ta2_id": 1360,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur, femmes",
+    "valeur": 430.6,
+    "unite": "mm",
+    "dispersion": "ET 43.1",
+    "effectif": 2526,
+    "statut": "incertain",
+    "sources": [
+     "simon_2023"
+    ],
+    "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
+    "valeur_modele": 430.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_lumbalis_1",
+  "terme_latin": "Vertebra lumbalis 1 (L1)",
+  "terme_francais": "Vertèbre lombale L1",
+  "ta2_id": 1068,
+  "hors_ta2": null,
+  "parent": "vertebrae_lumbales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_lumbalis_2",
+  "terme_latin": "Vertebra lumbalis 2 (L2)",
+  "terme_francais": "Vertèbre lombale L2",
+  "ta2_id": 1068,
+  "hors_ta2": null,
+  "parent": "vertebrae_lumbales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_lumbalis_3",
+  "terme_latin": "Vertebra lumbalis 3 (L3)",
+  "terme_francais": "Vertèbre lombale L3",
+  "ta2_id": 1068,
+  "hors_ta2": null,
+  "parent": "vertebrae_lumbales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_lumbalis_4",
+  "terme_latin": "Vertebra lumbalis 4 (L4)",
+  "terme_francais": "Vertèbre lombale L4",
+  "ta2_id": 1068,
+  "hors_ta2": null,
+  "parent": "vertebrae_lumbales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_lumbalis_5",
+  "terme_latin": "Vertebra lumbalis 5 (L5)",
+  "terme_francais": "Vertèbre lombale L5",
+  "ta2_id": 1068,
+  "hors_ta2": null,
+  "parent": "vertebrae_lumbales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_lumbalis_6",
+  "terme_latin": "Vertebra lumbalis 6 (L6)",
+  "terme_francais": "Vertèbre lombale L6",
+  "ta2_id": 1068,
+  "hors_ta2": null,
+  "parent": "vertebrae_lumbales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sacrum",
+  "terme_latin": "Os sacrum",
+  "terme_francais": "Sacrum",
+  "ta2_id": 1071,
+  "hors_ta2": null,
+  "parent": "columna_vertebralis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_coccygis",
+  "terme_latin": "Os coccygis",
+  "terme_francais": "Coccyx",
+  "ta2_id": 1092,
+  "hors_ta2": null,
+  "parent": "columna_vertebralis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; séparé du sacrum par un plan placé à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_coxae_sn",
+  "terme_latin": "Os coxae (sn)",
+  "terme_francais": "Os coxal, côté gauche",
+  "ta2_id": 1307,
+  "hors_ta2": null,
+  "parent": "ossa_cinguli_pelvici",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [
+   {
+    "nom": "hauteur maximale (DCOX), femmes",
+    "valeur": 203.5,
+    "unite": "mm",
+    "dispersion": "ET 9.32",
+    "effectif": 100,
+    "statut": "incertain",
+    "sources": [
+     "collu_2026"
+    ],
+    "justification": "Population turque, scanner.",
+    "valeur_modele": 225.6
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_coxae_dx",
+  "terme_latin": "Os coxae (dx)",
+  "terme_francais": "Os coxal, côté droit",
+  "ta2_id": 1307,
+  "hors_ta2": null,
+  "parent": "ossa_cinguli_pelvici",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [
+   {
+    "nom": "hauteur maximale (DCOX), femmes",
+    "valeur": 203.5,
+    "unite": "mm",
+    "dispersion": "ET 9.32",
+    "effectif": 100,
+    "statut": "incertain",
+    "sources": [
+     "collu_2026"
+    ],
+    "justification": "Population turque, scanner.",
+    "valeur_modele": 224.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "humerus_sn",
+  "terme_latin": "Humerus (sn)",
+  "terme_francais": "Humérus, côté gauche",
+  "ta2_id": 1180,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Partie du coude hors du champ du scanner, non reconstruite"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "humerus_dx",
+  "terme_latin": "Humerus (dx)",
+  "terme_francais": "Humérus, côté droit",
+  "ta2_id": 1180,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Partie du coude hors du champ du scanner, non reconstruite"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_1",
+  "terme_latin": "Atlas (C1)",
+  "terme_francais": "Atlas (C1)",
+  "ta2_id": 1038,
+  "hors_ta2": null,
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_2",
+  "terme_latin": "Axis (C2)",
+  "terme_francais": "Axis (C2)",
+  "ta2_id": 1050,
+  "hors_ta2": null,
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_3",
+  "terme_latin": "Vertebra cervicalis 3 (C3)",
+  "terme_francais": "Vertèbre cervicale C3",
+  "ta2_id": null,
+  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_4",
+  "terme_latin": "Vertebra cervicalis 4 (C4)",
+  "terme_francais": "Vertèbre cervicale C4",
+  "ta2_id": null,
+  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_5",
+  "terme_latin": "Vertebra cervicalis 5 (C5)",
+  "terme_francais": "Vertèbre cervicale C5",
+  "ta2_id": null,
+  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_6",
+  "terme_latin": "Vertebra cervicalis 6 (C6)",
+  "terme_francais": "Vertèbre cervicale C6",
+  "ta2_id": null,
+  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vertebra_cervicalis_7",
+  "terme_latin": "Vertebra prominens (C7)",
+  "terme_francais": "Vertèbre proéminente (C7)",
+  "ta2_id": 1057,
+  "hors_ta2": null,
+  "parent": "vertebrae_cervicales",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "scapula_sn",
+  "terme_latin": "Scapula (sn)",
+  "terme_francais": "Scapula, côté gauche",
+  "ta2_id": 1143,
+  "hors_ta2": null,
+  "parent": "ossa_cinguli_pectoralis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "scapula_dx",
+  "terme_latin": "Scapula (dx)",
+  "terme_francais": "Scapula, côté droit",
+  "ta2_id": 1143,
+  "hors_ta2": null,
+  "parent": "ossa_cinguli_pectoralis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "clavicula_sn",
+  "terme_latin": "Clavicula (sn)",
+  "terme_francais": "Clavicule, côté gauche",
+  "ta2_id": 1168,
+  "hors_ta2": null,
+  "parent": "ossa_cinguli_pectoralis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "clavicula_dx",
+  "terme_latin": "Clavicula (dx)",
+  "terme_francais": "Clavicule, côté droit",
+  "ta2_id": 1168,
+  "hors_ta2": null,
+  "parent": "ossa_cinguli_pectoralis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ulna_sn",
+  "terme_latin": "Ulna (sn)",
+  "terme_francais": "Ulna, côté gauche",
+  "ta2_id": 1230,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Partie du coude hors du champ du scanner, non reconstruite"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "radius_sn",
+  "terme_latin": "Radius (sn)",
+  "terme_francais": "Radius, côté gauche",
+  "ta2_id": 1210,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Partie du coude hors du champ du scanner, non reconstruite"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ulna_dx",
+  "terme_latin": "Ulna (dx)",
+  "terme_francais": "Ulna, côté droit",
+  "ta2_id": 1230,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Partie du coude hors du champ du scanner, non reconstruite"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "radius_dx",
+  "terme_latin": "Radius (dx)",
+  "terme_francais": "Radius, côté droit",
+  "ta2_id": 1210,
+  "hors_ta2": null,
+  "parent": "ossa_membri_superioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Partie du coude hors du champ du scanner, non reconstruite"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "patella_sn",
+  "terme_latin": "Patella (sn)",
+  "terme_francais": "Patella, côté gauche",
+  "ta2_id": 1390,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tibia_sn",
+  "terme_latin": "Tibia (sn)",
+  "terme_francais": "Tibia, côté gauche",
+  "ta2_id": 1397,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur, femmes",
+    "valeur": 350.2,
+    "unite": "mm",
+    "dispersion": "ET 27.8",
+    "effectif": 2526,
+    "statut": "incertain",
+    "sources": [
+     "simon_2023"
+    ],
+    "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
+    "valeur_modele": 346.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fibula_sn",
+  "terme_latin": "Fibula (sn)",
+  "terme_francais": "Fibula, côté gauche",
+  "ta2_id": 1427,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "patella_dx",
+  "terme_latin": "Patella (dx)",
+  "terme_francais": "Patella, côté droit",
+  "ta2_id": 1390,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tibia_dx",
+  "terme_latin": "Tibia (dx)",
+  "terme_francais": "Tibia, côté droit",
+  "ta2_id": 1397,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur, femmes",
+    "valeur": 350.2,
+    "unite": "mm",
+    "dispersion": "ET 27.8",
+    "effectif": 2526,
+    "statut": "incertain",
+    "sources": [
+     "simon_2023"
+    ],
+    "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
+    "valeur_modele": 351.6
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fibula_dx",
+  "terme_latin": "Fibula (dx)",
+  "terme_francais": "Fibula, côté droit",
+  "ta2_id": 1427,
+  "hors_ta2": null,
+  "parent": "ossa_membri_inferioris",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_scaphoideum_sn",
+  "terme_latin": "Os scaphoideum (sn)",
+  "terme_francais": "Os scaphoïde, côté gauche",
+  "ta2_id": 1250,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_lunatum_sn",
+  "terme_latin": "Os lunatum (sn)",
+  "terme_francais": "Os lunatum, côté gauche",
+  "ta2_id": 1252,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_triquetrum_sn",
+  "terme_latin": "Os triquetrum (sn)",
+  "terme_francais": "Os triquétrum, côté gauche",
+  "ta2_id": 1253,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_pisiforme_sn",
+  "terme_latin": "Os pisiforme (sn)",
+  "terme_francais": "Os pisiforme, côté gauche",
+  "ta2_id": 1254,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_trapezium_sn",
+  "terme_latin": "Os trapezium (sn)",
+  "terme_francais": "Os trapèze, côté gauche",
+  "ta2_id": 1255,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_trapezoideum_sn",
+  "terme_latin": "Os trapezoideum (sn)",
+  "terme_francais": "Os trapézoïde, côté gauche",
+  "ta2_id": 1257,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_capitatum_sn",
+  "terme_latin": "Os capitatum (sn)",
+  "terme_francais": "Os capitatum, côté gauche",
+  "ta2_id": 1258,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_hamatum_sn",
+  "terme_latin": "Os hamatum (sn)",
+  "terme_francais": "Os hamatum, côté gauche",
+  "ta2_id": 1259,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_1_sn",
+  "terme_latin": "Os primum metacarpi (sn)",
+  "terme_francais": "Premier métacarpien, côté gauche",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 42.9,
+    "unite": "mm",
+    "dispersion": "ET 3.0",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 46.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_2_sn",
+  "terme_latin": "Os secundum metacarpi (sn)",
+  "terme_francais": "Deuxième métacarpien, côté gauche",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 64.0,
+    "unite": "mm",
+    "dispersion": "ET 4.5",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 69.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_3_sn",
+  "terme_latin": "Os tertium metacarpi (sn)",
+  "terme_francais": "Troisième métacarpien, côté gauche",
+  "ta2_id": 1269,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 62.6,
+    "unite": "mm",
+    "dispersion": "ET 4.4",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 70.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_4_sn",
+  "terme_latin": "Os quartum metacarpi (sn)",
+  "terme_francais": "Quatrième métacarpien, côté gauche",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 53.4,
+    "unite": "mm",
+    "dispersion": "ET 3.6",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 58.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_5_sn",
+  "terme_latin": "Os quintum metacarpi (sn)",
+  "terme_francais": "Cinquième métacarpien, côté gauche",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 49.1,
+    "unite": "mm",
+    "dispersion": "ET 3.4",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 56.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_pollicis_ulnare_sn",
+  "terme_latin": "Os sesamoideum ulnare pollicis (sn)",
+  "terme_francais": "Os sésamoïde ulnaire du pouce, côté gauche",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_indicis_sn",
+  "terme_latin": "Os sesamoideum indicis (sn)",
+  "terme_francais": "Os sésamoïde de l'index, côté gauche",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_1_sn",
+  "terme_latin": "Phalanx proximalis manus, digitus 1 (sn)",
+  "terme_francais": "Phalange proximale du premier doigt, côté gauche",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_1_sn",
+  "terme_latin": "Phalanx distalis manus, digitus 1 (sn)",
+  "terme_francais": "Phalange distale du premier doigt, côté gauche",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_2_sn",
+  "terme_latin": "Phalanx proximalis manus, digitus 2 (sn)",
+  "terme_francais": "Phalange proximale du deuxième doigt, côté gauche",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_2_sn",
+  "terme_latin": "Phalanx media manus, digitus 2 (sn)",
+  "terme_francais": "Phalange moyenne du deuxième doigt, côté gauche",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_2_sn",
+  "terme_latin": "Phalanx distalis manus, digitus 2 (sn)",
+  "terme_francais": "Phalange distale du deuxième doigt, côté gauche",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_3_sn",
+  "terme_latin": "Phalanx proximalis manus, digitus 3 (sn)",
+  "terme_francais": "Phalange proximale du troisième doigt, côté gauche",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_3_sn",
+  "terme_latin": "Phalanx media manus, digitus 3 (sn)",
+  "terme_francais": "Phalange moyenne du troisième doigt, côté gauche",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_3_sn",
+  "terme_latin": "Phalanx distalis manus, digitus 3 (sn)",
+  "terme_francais": "Phalange distale du troisième doigt, côté gauche",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_4_sn",
+  "terme_latin": "Phalanx proximalis manus, digitus 4 (sn)",
+  "terme_francais": "Phalange proximale du quatrième doigt, côté gauche",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_4_sn",
+  "terme_latin": "Phalanx media manus, digitus 4 (sn)",
+  "terme_francais": "Phalange moyenne du quatrième doigt, côté gauche",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_4_sn",
+  "terme_latin": "Phalanx distalis manus, digitus 4 (sn)",
+  "terme_francais": "Phalange distale du quatrième doigt, côté gauche",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_5_sn",
+  "terme_latin": "Phalanx proximalis manus, digitus 5 (sn)",
+  "terme_francais": "Phalange proximale du cinquième doigt, côté gauche",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_5_sn",
+  "terme_latin": "Phalanx media manus, digitus 5 (sn)",
+  "terme_francais": "Phalange moyenne du cinquième doigt, côté gauche",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_5_sn",
+  "terme_latin": "Phalanx distalis manus, digitus 5 (sn)",
+  "terme_francais": "Phalange distale du cinquième doigt, côté gauche",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_scaphoideum_dx",
+  "terme_latin": "Os scaphoideum (dx)",
+  "terme_francais": "Os scaphoïde, côté droit",
+  "ta2_id": 1250,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_lunatum_dx",
+  "terme_latin": "Os lunatum (dx)",
+  "terme_francais": "Os lunatum, côté droit",
+  "ta2_id": 1252,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_triquetrum_dx",
+  "terme_latin": "Os triquetrum (dx)",
+  "terme_francais": "Os triquétrum, côté droit",
+  "ta2_id": 1253,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_pisiforme_dx",
+  "terme_latin": "Os pisiforme (dx)",
+  "terme_francais": "Os pisiforme, côté droit",
+  "ta2_id": 1254,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_trapezium_dx",
+  "terme_latin": "Os trapezium (dx)",
+  "terme_francais": "Os trapèze, côté droit",
+  "ta2_id": 1255,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_trapezoideum_dx",
+  "terme_latin": "Os trapezoideum (dx)",
+  "terme_francais": "Os trapézoïde, côté droit",
+  "ta2_id": 1257,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_capitatum_dx",
+  "terme_latin": "Os capitatum (dx)",
+  "terme_francais": "Os capitatum, côté droit",
+  "ta2_id": 1258,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_hamatum_dx",
+  "terme_latin": "Os hamatum (dx)",
+  "terme_francais": "Os hamatum, côté droit",
+  "ta2_id": 1259,
+  "hors_ta2": null,
+  "parent": "ossa_carpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_1_dx",
+  "terme_latin": "Os primum metacarpi (dx)",
+  "terme_francais": "Premier métacarpien, côté droit",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 42.9,
+    "unite": "mm",
+    "dispersion": "ET 3.0",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 45.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_2_dx",
+  "terme_latin": "Os secundum metacarpi (dx)",
+  "terme_francais": "Deuxième métacarpien, côté droit",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 64.0,
+    "unite": "mm",
+    "dispersion": "ET 4.5",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 69.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_3_dx",
+  "terme_latin": "Os tertium metacarpi (dx)",
+  "terme_francais": "Troisième métacarpien, côté droit",
+  "ta2_id": 1269,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 62.6,
+    "unite": "mm",
+    "dispersion": "ET 4.4",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 67.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_4_dx",
+  "terme_latin": "Os quartum metacarpi (dx)",
+  "terme_francais": "Quatrième métacarpien, côté droit",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 53.4,
+    "unite": "mm",
+    "dispersion": "ET 3.6",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 57.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metacarpi_5_dx",
+  "terme_latin": "Os quintum metacarpi (dx)",
+  "terme_francais": "Cinquième métacarpien, côté droit",
+  "ta2_id": 1265,
+  "hors_ta2": null,
+  "parent": "ossa_metacarpi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur totale, femmes",
+    "valeur": 49.1,
+    "unite": "mm",
+    "dispersion": "ET 3.4",
+    "effectif": 33,
+    "statut": "incertain",
+    "sources": [
+     "rodriguez_2027"
+    ],
+    "justification": "Adultes colombiens, scanner.",
+    "valeur_modele": 56.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_pollicis_ulnare_dx",
+  "terme_latin": "Os sesamoideum ulnare pollicis (dx)",
+  "terme_francais": "Os sésamoïde ulnaire du pouce, côté droit",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_pollicis_radiale_dx",
+  "terme_latin": "Os sesamoideum radiale pollicis (dx)",
+  "terme_francais": "Os sésamoïde radial du pouce, côté droit",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_indicis_dx",
+  "terme_latin": "Os sesamoideum indicis (dx)",
+  "terme_francais": "Os sésamoïde de l'index, côté droit",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_1_dx",
+  "terme_latin": "Phalanx proximalis manus, digitus 1 (dx)",
+  "terme_francais": "Phalange proximale du premier doigt, côté droit",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_1_dx",
+  "terme_latin": "Phalanx distalis manus, digitus 1 (dx)",
+  "terme_francais": "Phalange distale du premier doigt, côté droit",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_2_dx",
+  "terme_latin": "Phalanx proximalis manus, digitus 2 (dx)",
+  "terme_francais": "Phalange proximale du deuxième doigt, côté droit",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_2_dx",
+  "terme_latin": "Phalanx media manus, digitus 2 (dx)",
+  "terme_francais": "Phalange moyenne du deuxième doigt, côté droit",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_2_dx",
+  "terme_latin": "Phalanx distalis manus, digitus 2 (dx)",
+  "terme_francais": "Phalange distale du deuxième doigt, côté droit",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_3_dx",
+  "terme_latin": "Phalanx proximalis manus, digitus 3 (dx)",
+  "terme_francais": "Phalange proximale du troisième doigt, côté droit",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_3_dx",
+  "terme_latin": "Phalanx media manus, digitus 3 (dx)",
+  "terme_francais": "Phalange moyenne du troisième doigt, côté droit",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_3_dx",
+  "terme_latin": "Phalanx distalis manus, digitus 3 (dx)",
+  "terme_francais": "Phalange distale du troisième doigt, côté droit",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_4_dx",
+  "terme_latin": "Phalanx proximalis manus, digitus 4 (dx)",
+  "terme_francais": "Phalange proximale du quatrième doigt, côté droit",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_4_dx",
+  "terme_latin": "Phalanx media manus, digitus 4 (dx)",
+  "terme_francais": "Phalange moyenne du quatrième doigt, côté droit",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_4_dx",
+  "terme_latin": "Phalanx distalis manus, digitus 4 (dx)",
+  "terme_francais": "Phalange distale du quatrième doigt, côté droit",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_manus_5_dx",
+  "terme_latin": "Phalanx proximalis manus, digitus 5 (dx)",
+  "terme_francais": "Phalange proximale du cinquième doigt, côté droit",
+  "ta2_id": 1277,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_manus_5_dx",
+  "terme_latin": "Phalanx media manus, digitus 5 (dx)",
+  "terme_francais": "Phalange moyenne du cinquième doigt, côté droit",
+  "ta2_id": 1278,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_manus_5_dx",
+  "terme_latin": "Phalanx distalis manus, digitus 5 (dx)",
+  "terme_francais": "Phalange distale du cinquième doigt, côté droit",
+  "ta2_id": 1279,
+  "hors_ta2": null,
+  "parent": "phalanges_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "talus_sn",
+  "terme_latin": "Os tali (sn)",
+  "terme_francais": "Talus, côté gauche",
+  "ta2_id": 1448,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "calcaneus_sn",
+  "terme_latin": "Calcaneus (sn)",
+  "terme_francais": "Calcanéus, côté gauche",
+  "ta2_id": 1468,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_naviculare_sn",
+  "terme_latin": "Os naviculare (sn)",
+  "terme_francais": "Os naviculaire, côté gauche",
+  "ta2_id": 1484,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuneiforme_mediale_sn",
+  "terme_latin": "Os cuneiforme mediale (sn)",
+  "terme_francais": "Os cunéiforme médial, côté gauche",
+  "ta2_id": 1486,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuneiforme_intermedium_sn",
+  "terme_latin": "Os cuneiforme intermedium (sn)",
+  "terme_francais": "Os cunéiforme intermédiaire, côté gauche",
+  "ta2_id": 1487,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuneiforme_laterale_sn",
+  "terme_latin": "Os cuneiforme laterale (sn)",
+  "terme_francais": "Os cunéiforme latéral, côté gauche",
+  "ta2_id": 1488,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuboideum_sn",
+  "terme_latin": "Os cuboideum (sn)",
+  "terme_francais": "Os cuboïde, côté gauche",
+  "ta2_id": 1489,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_1_sn",
+  "terme_latin": "Os primum metatarsi (sn)",
+  "terme_francais": "Premier métatarsien, côté gauche",
+  "ta2_id": 1500,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_2_sn",
+  "terme_latin": "Os secundum metatarsi (sn)",
+  "terme_francais": "Deuxième métatarsien, côté gauche",
+  "ta2_id": 1496,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_3_sn",
+  "terme_latin": "Os tertium metatarsi (sn)",
+  "terme_francais": "Troisième métatarsien, côté gauche",
+  "ta2_id": 1496,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_4_sn",
+  "terme_latin": "Os quartum metatarsi (sn)",
+  "terme_francais": "Quatrième métatarsien, côté gauche",
+  "ta2_id": 1496,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_5_sn",
+  "terme_latin": "Os quintum metatarsi (sn)",
+  "terme_francais": "Cinquième métatarsien, côté gauche",
+  "ta2_id": 1502,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_hallucis_mediale_sn",
+  "terme_latin": "Os sesamoideum mediale hallucis (sn)",
+  "terme_francais": "Os sésamoïde médial de l'hallux, côté gauche",
+  "ta2_id": 1514,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_hallucis_laterale_sn",
+  "terme_latin": "Os sesamoideum laterale hallucis (sn)",
+  "terme_francais": "Os sésamoïde latéral de l'hallux, côté gauche",
+  "ta2_id": 1514,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_1_sn",
+  "terme_latin": "Phalanx proximalis pedis, digitus 1 (sn)",
+  "terme_francais": "Phalange proximale du premier orteil, côté gauche",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_1_sn",
+  "terme_latin": "Phalanx distalis pedis, digitus 1 (sn)",
+  "terme_francais": "Phalange distale du premier orteil, côté gauche",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_2_sn",
+  "terme_latin": "Phalanx proximalis pedis, digitus 2 (sn)",
+  "terme_francais": "Phalange proximale du deuxième orteil, côté gauche",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_2_sn",
+  "terme_latin": "Phalanx media pedis, digitus 2 (sn)",
+  "terme_francais": "Phalange moyenne du deuxième orteil, côté gauche",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_2_sn",
+  "terme_latin": "Phalanx distalis pedis, digitus 2 (sn)",
+  "terme_francais": "Phalange distale du deuxième orteil, côté gauche",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_3_sn",
+  "terme_latin": "Phalanx proximalis pedis, digitus 3 (sn)",
+  "terme_francais": "Phalange proximale du troisième orteil, côté gauche",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_3_sn",
+  "terme_latin": "Phalanx media pedis, digitus 3 (sn)",
+  "terme_francais": "Phalange moyenne du troisième orteil, côté gauche",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_3_sn",
+  "terme_latin": "Phalanx distalis pedis, digitus 3 (sn)",
+  "terme_francais": "Phalange distale du troisième orteil, côté gauche",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_4_sn",
+  "terme_latin": "Phalanx proximalis pedis, digitus 4 (sn)",
+  "terme_francais": "Phalange proximale du quatrième orteil, côté gauche",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_4_sn",
+  "terme_latin": "Phalanx media pedis, digitus 4 (sn)",
+  "terme_francais": "Phalange moyenne du quatrième orteil, côté gauche",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_4_sn",
+  "terme_latin": "Phalanx distalis pedis, digitus 4 (sn)",
+  "terme_francais": "Phalange distale du quatrième orteil, côté gauche",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_5_sn",
+  "terme_latin": "Phalanx proximalis pedis, digitus 5 (sn)",
+  "terme_francais": "Phalange proximale du cinquième orteil, côté gauche",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_5_sn",
+  "terme_latin": "Phalanx media pedis, digitus 5 (sn)",
+  "terme_francais": "Phalange moyenne du cinquième orteil, côté gauche",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_5_sn",
+  "terme_latin": "Phalanx distalis pedis, digitus 5 (sn)",
+  "terme_francais": "Phalange distale du cinquième orteil, côté gauche",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "talus_dx",
+  "terme_latin": "Os tali (dx)",
+  "terme_francais": "Talus, côté droit",
+  "ta2_id": 1448,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "calcaneus_dx",
+  "terme_latin": "Calcaneus (dx)",
+  "terme_francais": "Calcanéus, côté droit",
+  "ta2_id": 1468,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_naviculare_dx",
+  "terme_latin": "Os naviculare (dx)",
+  "terme_francais": "Os naviculaire, côté droit",
+  "ta2_id": 1484,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuneiforme_mediale_dx",
+  "terme_latin": "Os cuneiforme mediale (dx)",
+  "terme_francais": "Os cunéiforme médial, côté droit",
+  "ta2_id": 1486,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuneiforme_intermedium_dx",
+  "terme_latin": "Os cuneiforme intermedium (dx)",
+  "terme_francais": "Os cunéiforme intermédiaire, côté droit",
+  "ta2_id": 1487,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuneiforme_laterale_dx",
+  "terme_latin": "Os cuneiforme laterale (dx)",
+  "terme_francais": "Os cunéiforme latéral, côté droit",
+  "ta2_id": 1488,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_cuboideum_dx",
+  "terme_latin": "Os cuboideum (dx)",
+  "terme_francais": "Os cuboïde, côté droit",
+  "ta2_id": 1489,
+  "hors_ta2": null,
+  "parent": "ossa_tarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_1_dx",
+  "terme_latin": "Os primum metatarsi (dx)",
+  "terme_francais": "Premier métatarsien, côté droit",
+  "ta2_id": 1500,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_2_dx",
+  "terme_latin": "Os secundum metatarsi (dx)",
+  "terme_francais": "Deuxième métatarsien, côté droit",
+  "ta2_id": 1496,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_3_dx",
+  "terme_latin": "Os tertium metatarsi (dx)",
+  "terme_francais": "Troisième métatarsien, côté droit",
+  "ta2_id": 1496,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_4_dx",
+  "terme_latin": "Os quartum metatarsi (dx)",
+  "terme_francais": "Quatrième métatarsien, côté droit",
+  "ta2_id": 1496,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_metatarsi_5_dx",
+  "terme_latin": "Os quintum metatarsi (dx)",
+  "terme_francais": "Cinquième métatarsien, côté droit",
+  "ta2_id": 1502,
+  "hors_ta2": null,
+  "parent": "ossa_metatarsi",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_hallucis_mediale_dx",
+  "terme_latin": "Os sesamoideum mediale hallucis (dx)",
+  "terme_francais": "Os sésamoïde médial de l'hallux, côté droit",
+  "ta2_id": 1514,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_hallucis_laterale_dx",
+  "terme_latin": "Os sesamoideum laterale hallucis (dx)",
+  "terme_francais": "Os sésamoïde latéral de l'hallux, côté droit",
+  "ta2_id": 1514,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_1_dx",
+  "terme_latin": "Phalanx proximalis pedis, digitus 1 (dx)",
+  "terme_francais": "Phalange proximale du premier orteil, côté droit",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_1_dx",
+  "terme_latin": "Phalanx distalis pedis, digitus 1 (dx)",
+  "terme_francais": "Phalange distale du premier orteil, côté droit",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_2_dx",
+  "terme_latin": "Phalanx proximalis pedis, digitus 2 (dx)",
+  "terme_francais": "Phalange proximale du deuxième orteil, côté droit",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_2_dx",
+  "terme_latin": "Phalanx media pedis, digitus 2 (dx)",
+  "terme_francais": "Phalange moyenne du deuxième orteil, côté droit",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_2_dx",
+  "terme_latin": "Phalanx distalis pedis, digitus 2 (dx)",
+  "terme_francais": "Phalange distale du deuxième orteil, côté droit",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_3_dx",
+  "terme_latin": "Phalanx proximalis pedis, digitus 3 (dx)",
+  "terme_francais": "Phalange proximale du troisième orteil, côté droit",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_3_dx",
+  "terme_latin": "Phalanx media pedis, digitus 3 (dx)",
+  "terme_francais": "Phalange moyenne du troisième orteil, côté droit",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_3_dx",
+  "terme_latin": "Phalanx distalis pedis, digitus 3 (dx)",
+  "terme_francais": "Phalange distale du troisième orteil, côté droit",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_4_dx",
+  "terme_latin": "Phalanx proximalis pedis, digitus 4 (dx)",
+  "terme_francais": "Phalange proximale du quatrième orteil, côté droit",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_4_dx",
+  "terme_latin": "Phalanx media pedis, digitus 4 (dx)",
+  "terme_francais": "Phalange moyenne du quatrième orteil, côté droit",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_4_dx",
+  "terme_latin": "Phalanx distalis pedis, digitus 4 (dx)",
+  "terme_francais": "Phalange distale du quatrième orteil, côté droit",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_proximalis_pedis_5_dx",
+  "terme_latin": "Phalanx proximalis pedis, digitus 5 (dx)",
+  "terme_francais": "Phalange proximale du cinquième orteil, côté droit",
+  "ta2_id": 1510,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_distalis_pedis_5_dx",
+  "terme_latin": "Phalanx media et distalis digiti minimi pedis, coalitae (dx)",
+  "terme_francais": "Phalanges moyenne et distale du cinquième orteil, soudées, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Fusion anatomique sans terme propre dans la TA2",
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

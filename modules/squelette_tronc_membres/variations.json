@@ -1,0 +1,41 @@
+[
+ {
+  "id": "six_vertebres_lombales",
+  "structures": [
+   "vertebrae_lumbales",
+   "vertebra_lumbalis_6",
+   "os_sacrum"
+  ],
+  "description": "Six vertèbres de type lombal, sans côte, sous douze vertèbres portant des côtes. Présente chez ce sujet.",
+  "frequence": "6,2 % (14 sur 226) ; femmes 3,8 % (3 sur 78)",
+  "population": "226 scanners médicolégaux du rachis entier",
+  "sources": [
+   "nakajima_2013"
+  ]
+ },
+ {
+  "id": "vertebre_transition_lombosacrale",
+  "structures": [
+   "vertebra_lumbalis_6",
+   "os_sacrum"
+  ],
+  "description": "Vertèbre de transition lombosacrale",
+  "frequence": "12,6 %, n = 880",
+  "population": "Patients, une étude",
+  "sources": [
+   "tatara_2021"
+  ]
+ },
+ {
+  "id": "cinquieme_orteil_deux_phalanges",
+  "structures": [
+   "phalanx_media_distalis_pedis_5_dx"
+  ],
+  "description": "Cinquième orteil à deux phalanges, moyenne et distale soudées. Présente à droite chez ce sujet, absente à gauche.",
+  "frequence": "41,39 %, n = 913",
+  "population": "913 adultes",
+  "sources": [
+   "ceynowa_2018"
+  ]
+ }
+]

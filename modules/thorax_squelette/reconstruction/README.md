@@ -26,6 +26,7 @@ TotalSegmentator envoie par défaut des statistiques d'usage : mettre `send_usag
 4. **Surface des os.** Isosurface à 200 UH du scanner d'origine, légèrement lissé (0,6 voxel). Les cavités médullaires sont comblées.
 5. **Sternum.** Coupé selon les interlignes visibles sur la coupe médiane, placés à la main.
 6. **Cartilages.** 1 à 5 : pièces isolées. 6 à 10 : séparés d'après des axes tracés à la main.
-7. **Contacts.** Deux pièces voisines se touchent à mi-distance de leurs voxels.
+7. **Comblement.** Au bout des côtes, la corticale est plus mince que le voxel et n'atteint pas 200 UH : le seuil fixe la perforait. Pour les côtes et le sternum, on prend un seuil local à mi-hauteur entre muscle et corticale (110 à 200 UH), on ferme les trous restants (rayon de 3 ou 4 voxels), puis on lisse ces seules zones. Elles sont marquées « zone_comblee » dans le fichier Blender. La fermeture est extrapolée. Les vertèbres et les cartilages ne sont pas touchés.
+8. **Contacts.** Deux pièces voisines se touchent à mi-distance de leurs voxels.
 
 Fichiers : le `.blend` contient les maillages détaillés en millimètres. Le `.glb` est allégé à 30 % des triangles, en mètres.

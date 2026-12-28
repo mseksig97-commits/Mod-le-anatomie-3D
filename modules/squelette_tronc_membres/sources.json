@@ -1,0 +1,141 @@
+[
+ {
+  "id": "nlm_vhp",
+  "reference": "U.S. National Library of Medicine. The Visible Human Project.",
+  "acces": "https://www.nlm.nih.gov/research/visible/getting_data.html",
+  "doi": "10.5281/zenodo.12690049",
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "corps entier"
+  ],
+  "donnees_exploitables": "Femme : scanner post mortem en coupes jointives de 1 mm, deux séries de la tête aux pieds ; cryosections tous les 0,33 mm",
+  "limites": "Un seul sujet ; coudes coupés par le bord du champ du scanner ; deux séries séparées au milieu des fémurs ; taille du pixel variable selon la hauteur ; lésions du sujet non recherchées",
+  "licence": "Conditions de la NLM (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) : mention « Courtesy of the U.S. National Library of Medicine », aucune approbation de la NLM suggérée, et signaler si les données ne sont pas la version la plus récente",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "wasserthal_2023",
+  "reference": "Wasserthal J, Breit HC, Meyer MT, et al. TotalSegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images. Radiol Artif Intell 2023;5(5):e230024.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546353/",
+  "doi": "10.1148/ryai.230024",
+  "pmid": "37795137",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "méthode de segmentation"
+  ],
+  "donnees_exploitables": "Repérage des vertèbres, du bassin, des ceintures, des humérus et des fémurs (outil, pas source de forme)",
+  "limites": "Travaille à 1,5 mm ; ne connaît que cinq vertèbres lombales, alors que le sujet en a six ; mains, pieds, jambes et avant-bras absents de la tâche total",
+  "licence": "Apache-2.0 pour le code et la tâche total",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "nakajima_2013",
+  "reference": "Nakajima A, Usui A, Hosokai Y, Kawasumi Y, et al. The prevalence of morphological changes in the thoracolumbar spine on whole-spine computed tomographic images. Insights into Imaging, vol. 5, p. 77-83 (en ligne 2013).",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948909/",
+  "doi": "10.1007/s13244-013-0286-0",
+  "pmid": "24052419",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "vertèbres lombales",
+   "sacrum"
+  ],
+  "donnees_exploitables": "Fréquence de la lombalisation et de la sacralisation",
+  "limites": "226 scanners médicolégaux ; petit nombre de cas",
+  "licence": "CC BY",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "tatara_2021",
+  "reference": "Tatara Y, Niimura T, Sekiya T, Mihara H. Changes in Lumbosacral Anatomy and Vertebral Numbering in Patients with Thoracolumbar and/or Lumbosacral Transitional Vertebrae. JBJS Open Access 2021;6.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8280013/",
+  "doi": "10.2106/JBJS.OA.20.00167",
+  "pmid": "34278183",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "vertèbres lombales",
+   "sacrum"
+  ],
+  "donnees_exploitables": "Fréquence des vertèbres de transition lombosacrales",
+  "limites": "Patients, pas population générale",
+  "licence": "Libre accès ; licence exacte non relevée",
+  "reutilisation": "a-verifier",
+  "cohorte": null
+ },
+ {
+  "id": "ceynowa_2018",
+  "reference": "Ceynowa M, Rocławski M, Pankowski R, Mazurek T. The prevalence and ossification pattern of the biphalangeal and triphalangeal lateral toes. Surg Radiol Anat 2018;40:1039-1045.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6132864/",
+  "doi": "10.1007/s00276-018-2027-z",
+  "pmid": "29667031",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "phalanges du pied"
+  ],
+  "donnees_exploitables": "Fréquence des orteils à deux phalanges",
+  "limites": "Une seule population",
+  "licence": "CC BY",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "simon_2023",
+  "reference": "Simon S, Fischer B, Rinner A, Hummer A, et al. Body height estimation from automated length measurements on standing long leg radiographs using artificial intelligence. Sci Rep 2023;13.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10213042/",
+  "doi": "10.1038/s41598-023-34670-2",
+  "pmid": "37231033",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "fémur",
+   "tibia"
+  ],
+  "donnees_exploitables": "Longueurs du fémur et du tibia, femmes n = 2526",
+  "limites": "Radiographies debout ; mesures automatiques",
+  "licence": "CC BY",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "rodriguez_2027",
+  "reference": "Rodríguez-Salazar MA, Rodríguez-Barón EB, Ortiz-Raya Márquez V, Dávalos DA, et al. Computed Tomography–Based Metacarpal Morphometry and Intramedullary Screw Selection in Colombian Adults. J Hand Surg Glob Online 2027;9:426-430.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889451/",
+  "doi": "10.1016/j.jhsg.2026.101243",
+  "pmid": "43219681",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "métacarpiens"
+  ],
+  "donnees_exploitables": "Longueurs totales des métacarpiens 1 à 5, femmes n = 33",
+  "limites": "Petit effectif",
+  "licence": "CC BY-NC-ND",
+  "reutilisation": "non-commercial",
+  "cohorte": null
+ },
+ {
+  "id": "collu_2026",
+  "reference": "Çöllü İ, Bakırcı S. Sex estimation from morphometric measurements of os coxae in computed tomography images and validity and accuracy of “diagnose sexuelle probabiliste V2” software for the Turkish population. Int J Legal Med 2026;140:2419-2426.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13275530/",
+  "doi": "10.1007/s00414-026-03801-5",
+  "pmid": "41981118",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "os coxal"
+  ],
+  "donnees_exploitables": "Hauteur maximale de l'os coxal, femmes n = 100",
+  "limites": "Une seule population",
+  "licence": "CC BY",
+  "reutilisation": "attribution",
+  "cohorte": null
+ }
+]

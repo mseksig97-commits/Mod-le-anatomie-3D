@@ -18,11 +18,13 @@ COULEURS = {"vertebra": (.78, .70, .55), "costa": (.86, .79, .65), "cartilago": 
             "manubrium": (.85, .62, .45), "corpus": (.80, .52, .38), "processus": (.70, .42, .34)}
 
 
-def objet(nom, v, t):
+def objet(nom, v, t, comble):
     m = bpy.data.meshes.new(nom)
     m.from_pydata(v.tolist(), [], t.tolist())
     m.polygons.foreach_set("use_smooth", np.ones(len(t), bool))
     m.materials.append(bpy.data.materials[nom.split("_")[0]])
+    # Traçabilité : sommets issus du comblement et du lissage local, visibles dans Blender.
+    m.attributes.new("zone_comblee", "BOOLEAN", "POINT").data.foreach_set("value", comble)
     m.update()
     o = bpy.data.objects.new(nom, m)
     bpy.context.scene.collection.objects.link(o)
@@ -43,7 +45,7 @@ def ecart(m, reference):
     return np.array([reference.find_nearest(Vector(q))[3] for q in p])
 
 
-def main(travail, structures, sortie):
+def main(travail, structures, sortie, nom="thorax_squelette", couleurs=COULEURS):
     travail, sortie = Path(travail), Path(sortie)
     sortie.mkdir(parents=True, exist_ok=True)
     arbre = {s["id"]: s for s in json.loads(Path(structures).read_text(encoding="utf-8"))}
@@ -56,7 +58,7 @@ def main(travail, structures, sortie):
     scene.unit_settings.system = "METRIC"
     scene.unit_settings.scale_length = 0.001
     scene.unit_settings.length_unit = "MILLIMETERS"
-    for n, c in COULEURS.items():
+    for n, c in couleurs.items():
         mat = bpy.data.materials.new(n)
         mat.diffuse_color = (*c, 1)
         noeud = mat.node_tree.nodes["Principled BSDF"]
@@ -69,7 +71,7 @@ def main(travail, structures, sortie):
         a, b, c = (mz[f"{n}/v"][t[:, i]].astype(float) for i in range(3))
         if np.einsum("ij,ij->i", a, np.cross(b, c)).sum() < 0:
             t = t[:, ::-1]              # normales vers l'extérieur
-        objets[n] = objet(n, mz[f"{n}/v"], t)
+        objets[n] = objet(n, mz[f"{n}/v"], t, mz[f"{n}/comble"])
     for i, s in arbre.items():
         if s.get("groupe"):
             objets[i] = bpy.data.objects.new(i, None)
@@ -82,7 +84,7 @@ def main(travail, structures, sortie):
         o["ta2_id"], o["validation"] = str(s["ta2_id"]), s.get("validation", "")
         o["mention"] = "Courtesy of the U.S. National Library of Medicine"
 
-    base = str(sortie / "thorax_squelette")
+    base = str(sortie / nom)
     bpy.context.preferences.filepaths.save_version = 0
     bpy.ops.wm.save_as_mainfile(filepath=base + ".blend", compress=True)
     bpy.ops.wm.obj_export(filepath=base + ".obj", forward_axis="Y", up_axis="Z", export_materials=True)

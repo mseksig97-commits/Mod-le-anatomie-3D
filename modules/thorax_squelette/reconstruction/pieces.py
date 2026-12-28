@@ -5,6 +5,7 @@ Sorties : pieces.npz (étiquettes à la résolution du scanner) et maillages.npz
 (sommets en mm, repère LPS). Voir README.md pour la méthode et ses limites.
 """
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import nibabel as nib
@@ -17,6 +18,11 @@ from skimage.morphology import ball
 from skimage.segmentation import watershed
 
 SEUIL_OS = 200          # UH, sur l'image légèrement lissée
+AIR = -200              # UH : le comblement n'entre pas dans le poumon
+SEUIL_MINCE = 110       # UH, corticales minces
+MOU = 50                # UH, muscles
+# Rayon de fermeture en voxels. Les vertèbres ne sont pas comblées : creux naturels trop proches.
+FERMETURE = {"costa": 4, "corpus": 3, "manubrium": 3}
 MARGE = 2               # voxels autorisés autour de l'étiquette du réseau
 VERTEBRES = {f"vertebra_thoracica_{n:02d}": 44 - n for n in range(1, 13)}
 COTES = {f"costa_{n:02d}_{c}": base + n for c, base in (("sn", 91), ("dx", 103))
@@ -165,6 +171,71 @@ def piece_osseuse(noyau, permis, lisse):
     return r
 
 
+def corticales_minces(m, lisse, libre, seuil):
+    """Comble les zones dont la corticale, trop mince pour 200 UH, laisse une brèche.
+
+    La corticale est cherchée à un seuil plus bas près de l'os déjà trouvé ; un voxel n'est ajouté
+    que s'il est enfermé sur au moins deux des trois orientations de coupe."""
+    pres = nd.binary_dilation(m, ball(3), iterations=2) & libre
+    parois = nd.binary_closing(m | ((lisse > seuil) & pres), ball(2)) & (pres | m)
+    votes = np.zeros(m.shape, np.uint8)
+    for axe in range(3):
+        for i in range(m.shape[axe]):
+            c = [slice(None)] * 3
+            c[axe] = i
+            votes[tuple(c)] += nd.binary_fill_holes(parois[tuple(c)])
+    plein = m | ((votes >= 2) & pres & (nd.binary_erosion(votes >= 2, ball(1)) | m))
+    return m | nd.binary_opening(plein, ball(2))
+
+
+def seuil_local(lisse):
+    """Seuil à mi-hauteur entre les parties molles et la corticale voisine, plafonné à SEUIL_OS.
+
+    Une corticale plus mince que le voxel n'atteint pas 200 UH : le seuil fixe la perfore."""
+    crete = nd.gaussian_filter(nd.maximum_filter(lisse, footprint=ball(2)), 1.0)
+    return np.clip((crete + MOU) / 2, SEUIL_MINCE, SEUIL_OS)
+
+
+def fermer(m, lisse, libre, rayon):
+    """Fermeture morphologique des trous restants. Une couche mince n'est gardée que si elle est
+    plus dense que les parties molles ; une cavité épaisse est comblée, ce qui est extrapolé."""
+    q = np.pad(m, rayon + 1)
+    ajout = nd.binary_closing(q, ball(rayon))[(slice(rayon + 1, -rayon - 1),) * 3] & ~m
+    ajout &= libre & (lisse > AIR)
+    dense = ajout & (lisse > MOU + 30)
+    e, _ = nd.label(ajout, np.ones((3, 3, 3)))
+    garde = np.bincount(e.ravel(), nd.binary_opening(ajout, ball(1)).ravel()) >= 4
+    garde[0] = False
+    return m | dense | garde[e]
+
+
+def combler(m, lisse, libre, rayon):
+    """Os complété : corticales minces, puis fermeture. Voir README.md, « Comblement »."""
+    pres = nd.binary_dilation(m, ball(2)) & libre
+    n = m | ((lisse > seuil_local(lisse)) & pres)
+    n = corticales_minces(n, lisse, libre, SEUIL_MINCE)
+    return composante_principale(fermer(n, lisse, libre, rayon))
+
+
+def adoucir(m, ajout, champ, autres):
+    """Dans les zones comblées, la surface suit le masque lissé et non les UH ; le
+    raccord est progressif et le reste de la pièce garde sa surface d'origine."""
+    poids = np.clip(2 * nd.gaussian_filter(
+        nd.binary_dilation(ajout, ball(2)).astype(np.float32), 1.0) - 0.3, 0, 1)
+    if not ajout.any():
+        return m, champ, poids
+    doux = 300 * (nd.gaussian_filter(m.astype(np.float32), 1.0) - 0.4)
+    brut = np.where(m, np.maximum(champ, 5), np.minimum(champ, -5)).clip(-100, 100)
+    champ = (1 - poids) * brut + poids * doux
+    return composante_principale(((champ > 0) | nd.binary_erosion(m)) & ~autres), champ, poids
+
+
+def part_comblee(v, poids, depart, pas):
+    """Par sommet : vrai si la surface y vient du comblement."""
+    i = ((v - depart) / pas)[:, ::-1].T
+    return nd.map_coordinates(poids, i, order=1) > 0.5
+
+
 def surface(m, autres, champ, origine, pas):
     """Isosurface du champ, contrainte à passer par le contour du masque. Au contact
     d'une autre pièce, elle passe à mi-distance des deux voxels : pas de chevauchement."""
@@ -209,7 +280,7 @@ def main(dossier):
     proche = np.where(dist <= MARGE, tout[tuple(ind)], 0)
 
     final = np.zeros(lab.shape, np.uint8)
-    noms_finaux, maillages = [], {}
+    noms_finaux = []
     def ajouter(nom, m):
         b = boite(m, 0, m.shape)
         noms_finaux.append(nom)
@@ -221,24 +292,46 @@ def main(dossier):
                  **separer_cartilages(lab == CARTILAGE, lab)}.items():
         ajouter(n, m)
 
+    ajouts = {}
     for k, n in enumerate(noms_finaux, 1):
-        b = boite(final == k, 6, final.shape)
+        rayon = FERMETURE.get(n.split("_")[0])
+        if rayon:
+            b = boite(final == k, 12, final.shape)
+            m = final[b] == k
+            libre = (final[b] == 0) & ~nd.binary_dilation((final[b] > 0) & ~m)
+            plein = combler(m, lisse[b], libre, rayon)
+            final[b][plein] = k
+            c = boite(final == k, 12, final.shape)      # boîte de mailler()
+            grand = np.zeros(final.shape, bool)
+            grand[b] = plein & ~m
+            ajouts[k] = grand[c]
+
+    def mailler(k):
+        n = noms_finaux[k - 1]
+        b = boite(final == k, 12 if k in ajouts else 6, final.shape)
         m = final[b] == k
         autres = (final[b] > 0) & ~m
+        poids = np.zeros(m.shape, np.float32)
         if n.startswith("cartilago") or n == "processus_xiphoideus":
             champ = 200 * (nd.gaussian_filter(m.astype(np.float32), 0.8) - 0.5)
             m = composante_principale(composante_principale(champ > 0) & (m | (final[b] == 0)))
         else:
             champ = lisse[b] - SEUIL_OS
+            if k in ajouts:
+                m, champ, poids = adoucir(m, ajouts[k] & m, champ, autres)
         depart = np.array([s.start for s in b])[::-1] * pas + origine
-        maillages[n] = surface(m, autres, champ, depart, pas)
+        v, t = surface(m, autres, champ, depart, pas)
+        return v, t, part_comblee(v, poids, depart, pas)
+
+    with ThreadPoolExecutor(4) as pool:
+        maillages = dict(zip(noms_finaux, pool.map(mailler, range(1, len(noms_finaux) + 1))))
     np.savez_compressed(d / "pieces.npz", etiquettes=final, noms=np.array(noms_finaux))
-    np.savez_compressed(d / "maillages.npz", **{f"{n}/{q}": a for n, (v, t) in maillages.items()
-                                                for q, a in (("v", v), ("t", t))})
+    np.savez_compressed(d / "maillages.npz", **{f"{n}/{q}": a for n, (v, t, c) in maillages.items()
+                                                for q, a in (("v", v), ("t", t), ("comble", c))})
     print(len(noms_finaux), "pièces")
     for k, n in enumerate(noms_finaux, 1):
         print(n, round((final == k).sum() * float(abs(np.prod(pas))) * 1e-3, 2), "cm3",
-              len(maillages[n][1]), "triangles")
+              len(maillages[n][1]), "triangles,", f"{100 * maillages[n][2].mean():.1f} % comblés")
 
 
 if __name__ == "__main__":
