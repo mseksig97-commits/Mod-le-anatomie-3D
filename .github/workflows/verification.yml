@@ -1,0 +1,14 @@
+name: Vérification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
+      - run: |
+          shopt -s nullglob
+          modules=(modules/*/)
+          if (( ${#modules[@]} )); then python3 outils/verifier_module.py "${modules[@]}"; fi
