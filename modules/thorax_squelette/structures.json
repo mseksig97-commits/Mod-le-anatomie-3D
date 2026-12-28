@@ -45,7 +45,7 @@
           "robinson_2024"
         ],
         "justification": "Ensemble de la cage. Transcription à relire sur le tableau d'origine.",
-        "valeur_modele": null
+        "valeur_modele": 271.9
       },
       {
         "nom": "largeur, hommes",
@@ -138,7 +138,7 @@
           "vatzia_2025"
         ],
         "justification": "Vérifié sur le tableau 1 de l'article.",
-        "valeur_modele": null
+        "valeur_modele": 135.6
       },
       {
         "nom": "longueur totale, hommes",
@@ -164,7 +164,7 @@
           "atesoglu_2018"
         ],
         "justification": "Vérifié sur le résumé PubMed. Écart type de 1,1 dans le résumé, invraisemblable, non repris ; unité supposée en mm.",
-        "valeur_modele": null
+        "valeur_modele": 135.6
       },
       {
         "nom": "longueur totale, hommes",
@@ -242,8 +242,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -454,8 +458,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -467,8 +475,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -679,8 +691,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -692,8 +708,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -904,8 +924,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -917,8 +941,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -1129,8 +1157,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -1142,8 +1174,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -1354,8 +1390,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -1367,8 +1407,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -1579,8 +1623,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -1592,8 +1640,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -1804,8 +1856,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -1817,8 +1873,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -2029,8 +2089,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2042,8 +2106,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -2254,8 +2322,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2267,8 +2339,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -2479,8 +2555,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2492,8 +2572,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -2652,8 +2736,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2665,8 +2753,12 @@
     "parent": "vertebrae_thoracicae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "hauteur antérieure du corps",
@@ -2825,8 +2917,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2838,11 +2934,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2854,11 +2958,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2870,11 +2982,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2886,11 +3006,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2902,11 +3030,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2918,11 +3054,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2934,8 +3078,12 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur de la côte, témoins",
@@ -2948,11 +3096,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 281.9
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2964,8 +3116,12 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur de la côte, témoins",
@@ -2978,11 +3134,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 293.5
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -2994,8 +3154,12 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur de la côte, témoins",
@@ -3008,11 +3172,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 291.6
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3024,8 +3192,12 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur de la côte, témoins",
@@ -3038,11 +3210,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 298.5
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3054,8 +3230,12 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur de la côte, témoins",
@@ -3068,11 +3248,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 302.6
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3084,8 +3268,12 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur de la côte, témoins",
@@ -3098,11 +3286,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 299.3
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3114,11 +3306,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3130,11 +3330,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3146,11 +3354,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3162,11 +3378,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3178,11 +3402,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3194,11 +3426,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3210,11 +3450,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3226,11 +3474,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3242,11 +3498,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3258,11 +3522,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3274,11 +3546,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3290,11 +3570,19 @@
     "parent": "costae",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; tête, col et tubercule ajoutés par suivi de l'os"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3306,11 +3594,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3322,11 +3618,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3338,11 +3642,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3354,11 +3666,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3370,11 +3690,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3386,11 +3714,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3402,8 +3738,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur du cartilage, témoins",
@@ -3416,11 +3756,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 56.4
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3432,8 +3776,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur du cartilage, témoins",
@@ -3446,11 +3794,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 50.6
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3462,8 +3814,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur du cartilage, témoins",
@@ -3476,11 +3832,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 66.9
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3492,8 +3852,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur du cartilage, témoins",
@@ -3506,11 +3870,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 61.4
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3522,8 +3890,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur du cartilage, témoins",
@@ -3536,11 +3908,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 88.7
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3552,8 +3928,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur du cartilage, témoins",
@@ -3566,11 +3946,15 @@
           "park_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 87.6
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3582,11 +3966,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3598,11 +3990,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3614,11 +4014,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3630,11 +4038,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3646,11 +4062,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3662,11 +4086,19 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3678,8 +4110,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur",
@@ -3705,7 +4141,7 @@
           "hwang_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 60.3
       },
       {
         "nom": "largeur maximale",
@@ -3747,8 +4183,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3760,8 +4200,12 @@
     "parent": "cartilagines_costales",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur",
@@ -3787,7 +4231,7 @@
           "hwang_2015"
         ],
         "justification": "Vérifié sur le résumé PubMed. Étude unique.",
-        "valeur_modele": null
+        "valeur_modele": 62.0
       },
       {
         "nom": "largeur maximale",
@@ -3829,8 +4273,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée ; limites entre cartilages 6 à 10 d'après des axes tracés à la main"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -3906,8 +4354,12 @@
     "parent": "sternum",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur, femmes",
@@ -3920,7 +4372,7 @@
           "vatzia_2025"
         ],
         "justification": "Vérifié sur le tableau 1 de l'article.",
-        "valeur_modele": null
+        "valeur_modele": 45.1
       },
       {
         "nom": "longueur, hommes",
@@ -3946,7 +4398,7 @@
           "atesoglu_2018"
         ],
         "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
-        "valeur_modele": null
+        "valeur_modele": 45.1
       },
       {
         "nom": "longueur, hommes",
@@ -4040,8 +4492,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; interligne manubriosternal placé à la main sur la coupe médiane"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -4053,8 +4509,12 @@
     "parent": "sternum",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Cavités médullaires comblées"
+    ],
     "mesures": [
       {
         "nom": "longueur, femmes",
@@ -4067,7 +4527,7 @@
           "vatzia_2025"
         ],
         "justification": "Vérifié sur le tableau 1 de l'article.",
-        "valeur_modele": null
+        "valeur_modele": 90.5
       },
       {
         "nom": "longueur, hommes",
@@ -4093,7 +4553,7 @@
           "atesoglu_2018"
         ],
         "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
-        "valeur_modele": null
+        "valeur_modele": 90.5
       },
       {
         "nom": "longueur, hommes",
@@ -4239,8 +4699,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Isosurface du scanner à 200 UH dans le territoire repéré par TotalSegmentator ; interligne manubriosternal placé à la main sur la coupe médiane"
+    },
+    "validation": "V2",
     "relectures": []
   },
   {
@@ -4252,8 +4716,12 @@
     "parent": "sternum",
     "statut": "incertain",
     "justification": null,
-    "sources": [],
-    "simplifications": [],
+    "sources": [
+      "nlm_vhp"
+    ],
+    "simplifications": [
+      "Forme lissée à partir d'une segmentation à 1,5 mm"
+    ],
     "mesures": [
       {
         "nom": "longueur, femmes",
@@ -4308,8 +4776,12 @@
         "valeur_modele": null
       }
     ],
-    "geometrie": null,
-    "validation": "V0",
+    "geometrie": {
+      "source": "nlm_vhp",
+      "individu": "vh_femme",
+      "methode": "Étiquette du réseau TotalSegmentator, surface lissée"
+    },
+    "validation": "V2",
     "relectures": []
   }
 ]

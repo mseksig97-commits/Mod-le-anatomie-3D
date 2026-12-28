@@ -1,6 +1,6 @@
 # Cahier des charges : cage thoracique osseuse
 
-Ébauche du 28 décembre 2026, non relue. Les tolérances sont des propositions de projet, pas des valeurs publiées.
+Ébauche du 28 décembre 2026, non relue. La reconstruction a commencé avant cette relecture, à la suite de l'accord de Martin sur le sujet. Les tolérances sont des propositions de projet, pas des valeurs publiées.
 
 ## Objet et usage visé
 
@@ -31,7 +31,7 @@ Repères à identifier sur les pièces, avec leur numéro TA2 :
 
 ## Sujet ou population représentés
 
-Modèle **individuel**. Le choix du sujet est en attente. Les données publiées servent à situer le sujet dans une variabilité, jamais à le déformer vers une moyenne.
+Modèle **individuel**. Sujet : femme du Visible Human, choisie par Martin le 28 décembre 2026. Les données publiées servent à situer le sujet dans une variabilité, jamais à le déformer vers une moyenne.
 
 ### Examen préalable du scanner de la femme du Visible Human
 
@@ -66,7 +66,7 @@ Recherche web générale du 28 décembre 2026, complétée par quelques requête
 
 ## Critères d'acceptation
 
-- Les 63 pièces sont présentes, nommées et du bon côté.
+- Les 63 pièces sont présentes, nommées et du bon côté, ou leur absence chez ce sujet est établie.
 - Les mesures du modèle sont prises selon la définition de l'étude à laquelle on les compare.
 - Toute mesure hors de la dispersion publiée est expliquée : particularité du sujet ou erreur.
 - Aucune incertitude bloquante n'est ouverte.
