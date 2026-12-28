@@ -1,6 +1,6 @@
 # Sources générales examinées
 
-Pages consultées le 28 décembre 2026. Ce catalogue couvre les jeux de données utiles à plusieurs régions ; la recherche propre à chaque région se fait à l'étape 1 de son module. Aucun jeu de données n'a encore été téléchargé ni inspecté.
+Pages consultées le 28 décembre 2026. Ce catalogue couvre les jeux de données utiles à plusieurs régions ; la recherche propre à chaque région se fait à l'étape 1 de son module. Seul le scanner de la femme du Visible Human a été inspecté, pour le thorax.
 
 La fiabilité indiquée est une appréciation de projet : **élevée** (acquisition directe et documentée), **moyenne** (dérivée ou segmentée automatiquement), **faible** (part de dessin importante ou provenance mêlée).
 
@@ -23,9 +23,9 @@ La fiabilité indiquée est une appréciation de projet : **élevée** (acquisit
 2. **Accès** : [téléchargement NLM](https://www.nlm.nih.gov/research/visible/getting_data.html), [version DICOM de l'IDC](https://portal.imaging.datacommons.cancer.gov/collections/nlm_visible_human_project).
 3. **Fiabilité** : élevée.
 4. **Structures** : corps entier, un homme et une femme.
-5. **Données exploitables** ([description](https://www.nlm.nih.gov/research/visible/visible_human.html)) : homme, cryosections tous les 1 mm avec pixels de 0,33 mm, scanner tous les 1 mm, IRM tous les 4 mm ; femme, cryosections tous les 0,33 mm.
+5. **Données exploitables** ([description](https://www.nlm.nih.gov/research/visible/visible_human.html)) : homme, cryosections tous les 1 mm avec pixels de 0,33 mm, scanner tous les 1 mm, IRM tous les 4 mm ; femme, cryosections tous les 0,33 mm et scanner tous les 1 mm.
 6. **Limites** : deux individus seulement, donc aucune valeur de référence pour une population ; tissus post mortem et congelés. **Provenance du sujet masculin** : condamné à mort exécuté au Texas en 1993, qui avait signé un don de corps ; la valeur de ce consentement est débattue ([document sur l'éthique du projet](https://www.anatomy.org/common/Uploaded%20files/Education%20Resources/Ethics/Visible%20Human%20Project%20FINAL.pdf)). Tout modèle qui en dérive doit le mentionner.
-7. **Droits** : aucune licence à signer depuis 2019 ; mention « Courtesy of the U.S. National Library of Medicine ». Le texte des conditions de la NLM reste à lire avant le premier import.
+7. **Droits** : aucune licence à signer depuis 2019 ; mention « Courtesy of the U.S. National Library of Medicine ». Les [conditions de la NLM](https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) demandent aussi de ne pas suggérer son approbation et de signaler des données qui ne seraient pas à jour.
 
 ## Human Organ Atlas
 

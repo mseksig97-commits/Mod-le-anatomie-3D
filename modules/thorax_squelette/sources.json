@@ -44,7 +44,7 @@
     "structures_concernees": [
       "sternum"
     ],
-    "donnees_exploitables": "Longueurs, largeurs, épaisseurs et angle sternal, par sexe ; coupes de 1 mm",
+    "donnees_exploitables": "Longueurs, largeurs, épaisseurs et angle sternal, par sexe ; coupes de 1 mm ; fréquence des variantes sternales",
     "limites": "50 hommes et 50 femmes d'un seul hôpital grec, scanners à indication clinique",
     "licence": "CC BY 4.0",
     "reutilisation": "attribution",
@@ -99,7 +99,7 @@
     "limites": "240 scanners du Michigan ; côtes 1 et 12 absentes",
     "licence": "CC BY",
     "reutilisation": "attribution",
-    "cohorte": null
+    "cohorte": "michigan_240"
   },
   {
     "id": "robinson_2024",
@@ -164,9 +164,78 @@
     "structures_concernees": [
       "thorax entier"
     ],
-    "donnees_exploitables": "Homme : cryosections et scanner tous les 1 mm. Femme : cryosections tous les 0,33 mm",
-    "limites": "Un homme et une femme ; sujet masculin condamné à mort et exécuté, consentement débattu ; variations et lésions des sujets non encore recherchées",
-    "licence": "Mention « Courtesy of the U.S. National Library of Medicine » ; conditions complètes à lire",
+    "donnees_exploitables": "Homme : cryosections et scanner tous les 1 mm. Femme : cryosections tous les 0,33 mm ; scanner en coupes jointives de 1 mm",
+    "limites": "Un homme et une femme ; sujet masculin condamné à mort et exécuté, consentement débattu ; variations et lésions des sujets non encore recherchées ; la taille du pixel du scanner change selon la hauteur (femme : 0,49 à 0,94 mm dans la région examinée)",
+    "licence": "Conditions de la NLM (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) : mention « Courtesy of the U.S. National Library of Medicine », aucune approbation de la NLM suggérée, et signaler si les données ne sont pas la version la plus récente",
+    "reutilisation": "attribution",
+    "cohorte": null
+  },
+  {
+    "id": "holcombe_2017",
+    "reference": "Holcombe SA, Wang SC, Grotberg JB. The effect of age and demographics on rib shape. J Anat 2017;231(2):229-247.",
+    "acces": "https://pubmed.ncbi.nlm.nih.gov/28612467/",
+    "doi": "10.1111/joa.12632",
+    "pmid": "28612467",
+    "lecture": "resume",
+    "fiabilite": "elevee",
+    "structures_concernees": [
+      "côtes"
+    ],
+    "donnees_exploitables": "Modèle de forme à six paramètres et d'orientation à trois paramètres, selon l'âge, la taille, le poids et le sexe ; coefficients dans l'article, à relever",
+    "limites": "20 627 côtes de 1 042 adultes ; seul le résumé a été lu",
+    "licence": "Aucune licence libre relevée ; citation des valeurs seulement",
+    "reutilisation": "a-verifier",
+    "cohorte": null
+  },
+  {
+    "id": "holcombe_2024",
+    "reference": "Holcombe SA, Huang Y, Derstine BA. Population trends in human rib cross-sectional shapes. J Anat 2024;244(5):792-802.",
+    "acces": "https://pubmed.ncbi.nlm.nih.gov/38200705/",
+    "doi": "10.1111/joa.13999",
+    "pmid": "38200705",
+    "lecture": "resume",
+    "fiabilite": "elevee",
+    "structures_concernees": [
+      "côtes"
+    ],
+    "donnees_exploitables": "Forme de la section costale et épaisseur corticale selon l'âge, le sexe et la corpulence",
+    "limites": "240 scanners ; même effectif et même équipe que holcombe_2023, comptés comme une seule cohorte par prudence ; seul le résumé a été lu",
+    "licence": "Aucune licence libre relevée ; citation des valeurs seulement",
+    "reutilisation": "a-verifier",
+    "cohorte": "michigan_240"
+  },
+  {
+    "id": "park_2015",
+    "reference": "Park CH, Kim TH, Haam SJ, Lee S. Asymmetric Pectus Excavatum Is Associated with Overgrowth of Ribs Rather Than Cartilage. Thorac Cardiovasc Surg 2015;63(5):427-432.",
+    "acces": "https://pubmed.ncbi.nlm.nih.gov/25387463/",
+    "doi": "10.1055/s-0034-1395394",
+    "pmid": "25387463",
+    "lecture": "resume",
+    "fiabilite": "moyenne",
+    "structures_concernees": [
+      "côtes 4 à 6",
+      "cartilages costaux 4 à 6"
+    ],
+    "donnees_exploitables": "Longueur des côtes et des cartilages 4 à 6 chez 19 témoins sans déformation",
+    "limites": "Petit effectif coréen, sexe des témoins non séparé ; seul le résumé a été lu",
+    "licence": "Aucune licence libre relevée ; citation des valeurs seulement",
+    "reutilisation": "a-verifier",
+    "cohorte": null
+  },
+  {
+    "id": "hwang_2015",
+    "reference": "Hwang SH, Kim JH, Han SH, et al. Anatomy of the tenth costal cartilage for a columella strut in an Asian rhinoplasty. J Craniofac Surg 2015;26(3):927-929.",
+    "acces": "https://pubmed.ncbi.nlm.nih.gov/25933152/",
+    "doi": "10.1097/SCS.0000000000001442",
+    "pmid": "25933152",
+    "lecture": "resume",
+    "fiabilite": "moyenne",
+    "structures_concernees": [
+      "cartilage costal 10"
+    ],
+    "donnees_exploitables": "Longueur, largeur et épaisseur du dixième cartilage",
+    "limites": "16 cartilages de 10 cadavres coréens ; seul le résumé a été lu",
+    "licence": "Aucune licence libre relevée ; citation des valeurs seulement",
     "reutilisation": "a-verifier",
     "cohorte": null
   }
