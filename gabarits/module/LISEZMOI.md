@@ -51,7 +51,7 @@ Donner la même valeur de `cohorte` aux sources qui reposent sur les mêmes suje
   ]
 }
 ```
-`geometrie` vaut `null` tant que la structure n'est pas modélisée. Une structure qui sert seulement de regroupement a `"groupe": true` et ne demande ni statut, ni source, ni géométrie.
+`geometrie` vaut `null` tant que la structure n'est pas modélisée. Une structure qui sert seulement de regroupement a `"groupe": true` et ne demande ni statut, ni source, ni géométrie, mais peut porter des mesures d'ensemble.
 
 ## `variations.json`
 ```json

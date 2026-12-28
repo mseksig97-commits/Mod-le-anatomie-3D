@@ -75,6 +75,11 @@ class TestVerificateur(unittest.TestCase):
         self.incertitudes = [self.incertitude(bloquante=False)]
         self.refuse("valeur sans source")
 
+    def test_mesure_d_un_groupe_controlee(self):
+        self.structures[0]["mesures"] = [{"nom": "l", "valeur": 1, "unite": "mm",
+                                          "statut": "etabli", "sources": ["s1"]}]
+        self.refuse("deux sources indépendantes")
+
     def test_source_incomplete(self):
         self.sources[0]["licence"] = ""
         self.refuse("'licence' vide")

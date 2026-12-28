@@ -186,14 +186,6 @@ class Verificateur:
             self.erreur(ou, "terme latin absent")
         if s.get("ta2_id") is None and not s.get("hors_ta2"):
             self.erreur(ou, "ni identifiant TA2, ni justification hors_ta2")
-        if s.get("groupe") is True:
-            return
-        niveau = s.get("validation")
-        if niveau not in NIVEAUX:
-            self.erreur(ou, "niveau de validation invalide")
-            return
-        rang = NIVEAUX.index(niveau)
-
         for m in s.get("mesures") or []:
             ou_m = f"{ou}, mesure {m.get('nom')!r}"
             sources = self.verifier_preuve(ou_m, m, i)
@@ -204,6 +196,14 @@ class Verificateur:
                     self.erreur(ou_m, "valeur absente : le statut doit être « incertain »")
             elif not sources and m.get("statut") != "extrapole":
                 self.erreur(ou_m, "valeur sans source")
+
+        if s.get("groupe") is True:
+            return
+        niveau = s.get("validation")
+        if niveau not in NIVEAUX:
+            self.erreur(ou, "niveau de validation invalide")
+            return
+        rang = NIVEAUX.index(niveau)
 
         geometrie = s.get("geometrie")
         if geometrie:

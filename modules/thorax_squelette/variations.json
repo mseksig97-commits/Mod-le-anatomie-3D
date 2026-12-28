@@ -1,0 +1,138 @@
+[
+  {
+    "id": "cote_cervicale_turquie",
+    "structures": [
+      "costae"
+    ],
+    "description": "Côte cervicale (TA2 1116)",
+    "frequence": "1,43 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "cote_cervicale_oman",
+    "structures": [
+      "costae"
+    ],
+    "description": "Côte cervicale (TA2 1116)",
+    "frequence": "0,94 %, n = 1 165",
+    "population": "Patients d'un hôpital d'Oman, scanner cervical",
+    "sources": [
+      "al_subhi_2022"
+    ]
+  },
+  {
+    "id": "cote_bifide",
+    "structures": [
+      "costae"
+    ],
+    "description": "Côte bifide",
+    "frequence": "1,34 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "cote_surnumeraire",
+    "structures": [
+      "costae"
+    ],
+    "description": "Côte surnuméraire (TA2 1115)",
+    "frequence": "1,34 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "cote_absente",
+    "structures": [
+      "costae"
+    ],
+    "description": "Côte absente",
+    "frequence": "3,84 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "cote_12_hypoplasique",
+    "structures": [
+      "costa_12_dx",
+      "costa_12_sn"
+    ],
+    "description": "Douzième côte hypoplasique",
+    "frequence": "10,27 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "cotes_fusionnees",
+    "structures": [
+      "costae"
+    ],
+    "description": "Fusion de côtes",
+    "frequence": "0,45 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "anomalie_de_srb",
+    "structures": [
+      "costa_01_dx",
+      "costa_01_sn",
+      "costa_02_dx",
+      "costa_02_sn"
+    ],
+    "description": "Anomalie de Srb",
+    "frequence": "0,27 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "foramen_costal",
+    "structures": [
+      "costae"
+    ],
+    "description": "Foramen costal",
+    "frequence": "0,09 %, n = 1 120",
+    "population": "1 120 adultes, hôpital turc, scanner",
+    "sources": [
+      "oner_2024"
+    ]
+  },
+  {
+    "id": "foramen_sternal",
+    "structures": [
+      "corpus_sterni"
+    ],
+    "description": "Foramen sternal, à risque lors d'une ponction sternale",
+    "frequence": "3,5 %, n = 200",
+    "population": "200 adultes, scanner",
+    "sources": [
+      "atesoglu_2018"
+    ]
+  },
+  {
+    "id": "fente_sternale",
+    "structures": [
+      "sternum"
+    ],
+    "description": "Fente sternale",
+    "frequence": "0,5 %, n = 200",
+    "population": "200 adultes, scanner",
+    "sources": [
+      "atesoglu_2018"
+    ]
+  }
+]

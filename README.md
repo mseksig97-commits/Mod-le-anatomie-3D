@@ -2,7 +2,7 @@
 
 Modèles anatomiques humains en 3D destinés aux professionnels de santé, anatomistes et chirurgiens. Chaque modèle doit être anatomiquement justifiable, documenté et reproductible, et pas seulement réaliste.
 
-**État : cadre de travail en place, aucun module anatomique commencé.**
+**État : région en cours, le [thorax](docs/thorax.md). Premier module : la [cage thoracique osseuse](modules/thorax_squelette/), étapes 1 et 2 ébauchées, aucune géométrie.**
 
 | Où | Quoi |
 |---|---|
