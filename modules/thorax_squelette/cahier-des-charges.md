@@ -33,6 +33,16 @@ Repères à identifier sur les pièces, avec leur numéro TA2 :
 
 Modèle **individuel**. Le choix du sujet est en attente. Les données publiées servent à situer le sujet dans une variabilité, jamais à le déformer vers une moyenne.
 
+### Examen préalable du scanner de la femme du Visible Human
+
+601 coupes examinées (`c_vf1050` à `c_vf1650`, positions -87 à -687 mm), de la tête au bassin exclu. Examen visuel rapide de projections et de quatre coupes, sans valeur diagnostique.
+
+- Coupes jointives de 1 mm, sans lacune ; thorax entier dans le champ.
+- La taille du pixel change aux positions -246, -264 et -286 mm (0,488, 0,723, 0,859 puis 0,938 mm). Chaque coupe doit être rééchantillonnée d'après son en-tête, sinon le haut du thorax est déformé.
+- Cartilages costaux partiellement calcifiés, donc en partie visibles.
+- Artéfacts en bandes à hauteur des bras, et lit du scanner au contact du dos.
+- Le nombre de côtes et de vertèbres, les variations et les lésions restent à établir.
+
 ## Niveau de détail et tolérances proposées
 
 | Élément | Tolérance proposée |
@@ -44,12 +54,12 @@ Modèle **individuel**. Le choix du sujet est en attente. Les données publiées
 
 ## Stratégie de recherche
 
-Recherche web générale du 28 décembre 2026, sans interrogation structurée de PubMed, d'Embase ou de Scopus. **Elle n'est pas systématique.** Thèmes : morphométrie des côtes, du sternum et des vertèbres thoraciques, fréquence des variations costales, jeux de données de côtes.
+Recherche web générale du 28 décembre 2026, complétée par quelques requêtes PubMed ; ni Embase ni Scopus. **Elle n'est pas systématique.** Thèmes : morphométrie des côtes, du sternum et des vertèbres thoraciques, fréquence des variations costales, jeux de données de côtes.
 
 À compléter :
 
-- longueur, corde et courbure de chaque côte. Une étude de 1 042 sujets et 20 627 côtes a été repérée ([PMID 28612467](https://pubmed.ncbi.nlm.nih.gov/28612467/)), mais sa référence complète n'a pas pu être confirmée, elle n'est donc pas encore dans `sources.json` ;
-- cartilages costaux ;
+- coefficients de forme des côtes dans Holcombe 2017 ;
+- cartilages costaux 1 à 3, 7 à 9, 11 et 12 ;
 - seconde étude indépendante des vertèbres ;
 - nombre de vertèbres thoraciques (11 ou 13) dans une population non sélectionnée ;
 - masques de côtes sous CC BY 4.0 pour la comparaison ([Zenodo 14864106](https://zenodo.org/records/14864106)), licences des images d'origine à vérifier.

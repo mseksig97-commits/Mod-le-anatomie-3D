@@ -76,7 +76,6 @@
     "id": "transcription_a_relire",
     "structures": [
       "skeleton_thoracis",
-      "sternum",
       "vertebra_thoracica_01",
       "vertebra_thoracica_02",
       "vertebra_thoracica_03",
@@ -88,12 +87,9 @@
       "vertebra_thoracica_09",
       "vertebra_thoracica_10",
       "vertebra_thoracica_11",
-      "vertebra_thoracica_12",
-      "manubrium_sterni",
-      "corpus_sterni",
-      "processus_xiphoideus"
+      "vertebra_thoracica_12"
     ],
-    "description": "Les valeurs ont été relevées par extraction automatique des pages, sans relecture des tableaux d'origine.",
+    "description": "Les valeurs de Tan 2004, Lien 2007 et Robinson 2024 ont été relevées par extraction automatique des pages, sans relecture des tableaux d'origine.",
     "impact": "Une erreur de ligne ou de colonne fausserait la comparaison du modèle.",
     "bloquante": true,
     "etat": "ouverte",
@@ -149,7 +145,7 @@
       "costa_12_dx",
       "costa_12_sn"
     ],
-    "description": "Aucune longueur, corde ou courbure par côte n'a encore été obtenue ; les côtes 1 et 12 manquent dans Holcombe 2023.",
+    "description": "Longueur connue pour les côtes 4 à 6 seulement, dans une étude de 19 témoins. Les coefficients de Holcombe 2017 restent à relever ; les côtes 1 et 12 manquent dans Holcombe 2023.",
     "impact": "Pas de contrôle quantitatif possible de la forme des côtes.",
     "bloquante": true,
     "etat": "ouverte",
@@ -183,7 +179,7 @@
       "cartilago_costalis_12_dx",
       "cartilago_costalis_12_sn"
     ],
-    "description": "Aucune source n'est rattachée aux cartilages costaux : dimensions, calcifications, et disposition des côtes 8 à 12.",
+    "description": "Longueurs publiées pour les cartilages 4 à 6 et 10 seulement, chacune dans une petite étude. Rien sur les calcifications ni sur la jonction des côtes 8 à 10 et l'extrémité des côtes 11 et 12.",
     "impact": "Les cartilages sont peu visibles au scanner ; risque de forme extrapolée.",
     "bloquante": true,
     "etat": "ouverte",
@@ -220,6 +216,20 @@
     ],
     "description": "Les études sur scanner sont faites en décubitus et en inspiration, alors qu'un sujet post mortem ne l'est pas.",
     "impact": "L'orientation des côtes et les diamètres ne sont pas directement comparables.",
+    "bloquante": false,
+    "etat": "ouverte",
+    "resolution": null
+  },
+  {
+    "id": "sternum_reference_unique",
+    "structures": [
+      "sternum",
+      "manubrium_sterni",
+      "corpus_sterni",
+      "processus_xiphoideus"
+    ],
+    "description": "Largeurs et épaisseurs dans une seule étude ; longueurs dans deux études dont les points de mesure n'ont pas été comparés.",
+    "impact": "Valeurs de comparaison fragiles hors population grecque.",
     "bloquante": false,
     "etat": "ouverte",
     "resolution": null

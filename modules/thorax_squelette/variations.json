@@ -134,5 +134,66 @@
     "sources": [
       "atesoglu_2018"
     ]
+  },
+  {
+    "id": "foramen_sternal_grece",
+    "structures": [
+      "corpus_sterni"
+    ],
+    "description": "Foramen sternal ; l'article compte à part le foramen de la région xiphoïdienne",
+    "frequence": "5 %, n = 100",
+    "population": "100 adultes, hôpital grec, scanner",
+    "sources": [
+      "vatzia_2025"
+    ]
+  },
+  {
+    "id": "foramen_xiphoidien",
+    "structures": [
+      "processus_xiphoideus"
+    ],
+    "description": "Foramen de la région xiphoïdienne",
+    "frequence": "30 %, n = 100",
+    "population": "100 adultes, hôpital grec, scanner",
+    "sources": [
+      "vatzia_2025"
+    ]
+  },
+  {
+    "id": "xiphoide_bifide",
+    "structures": [
+      "processus_xiphoideus"
+    ],
+    "description": "Processus xiphoïde à double extrémité",
+    "frequence": "44 %, n = 100",
+    "population": "100 adultes, hôpital grec, scanner",
+    "sources": [
+      "vatzia_2025"
+    ]
+  },
+  {
+    "id": "fusion_manubriosternale",
+    "structures": [
+      "manubrium_sterni",
+      "corpus_sterni"
+    ],
+    "description": "Fusion manubriosternale",
+    "frequence": "3 %, n = 100",
+    "population": "100 adultes, hôpital grec, scanner",
+    "sources": [
+      "vatzia_2025"
+    ]
+  },
+  {
+    "id": "os_suprasternal",
+    "structures": [
+      "manubrium_sterni"
+    ],
+    "description": "Os suprasternal",
+    "frequence": "8 %, n = 100",
+    "population": "100 adultes, hôpital grec, scanner",
+    "sources": [
+      "vatzia_2025"
+    ]
   }
 ]

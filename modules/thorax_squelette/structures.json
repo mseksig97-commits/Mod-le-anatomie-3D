@@ -137,7 +137,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -150,7 +150,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -163,7 +163,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Écart type de 1,1 dans le résumé, invraisemblable, non repris ; unité supposée en mm.",
+        "justification": "Vérifié sur le résumé PubMed. Écart type de 1,1 dans le résumé, invraisemblable, non repris ; unité supposée en mm.",
         "valeur_modele": null
       },
       {
@@ -176,7 +176,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Unité supposée en mm.",
+        "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
         "valeur_modele": null
       },
       {
@@ -189,7 +189,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -202,7 +202,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -215,7 +215,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le résumé PubMed. Transcription à relire sur le tableau d'origine.",
         "valeur_modele": null
       },
       {
@@ -228,7 +228,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le résumé PubMed. Transcription à relire sur le tableau d'origine.",
         "valeur_modele": null
       }
     ]
@@ -2936,7 +2936,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur de la côte, témoins",
+        "valeur": 288.9,
+        "unite": "mm",
+        "dispersion": "ET 12.2",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -2952,7 +2966,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur de la côte, témoins",
+        "valeur": 288.9,
+        "unite": "mm",
+        "dispersion": "ET 12.2",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -2968,7 +2996,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur de la côte, témoins",
+        "valeur": 303.2,
+        "unite": "mm",
+        "dispersion": "ET 12.7",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -2984,7 +3026,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur de la côte, témoins",
+        "valeur": 303.2,
+        "unite": "mm",
+        "dispersion": "ET 12.7",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3000,7 +3056,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur de la côte, témoins",
+        "valeur": 309.4,
+        "unite": "mm",
+        "dispersion": "ET 12.3",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3016,7 +3086,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur de la côte, témoins",
+        "valeur": 309.4,
+        "unite": "mm",
+        "dispersion": "ET 12.3",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3320,7 +3404,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur du cartilage, témoins",
+        "valeur": 52.9,
+        "unite": "mm",
+        "dispersion": "ET 5.2",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3336,7 +3434,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur du cartilage, témoins",
+        "valeur": 52.9,
+        "unite": "mm",
+        "dispersion": "ET 5.2",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3352,7 +3464,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur du cartilage, témoins",
+        "valeur": 69.2,
+        "unite": "mm",
+        "dispersion": "ET 7.1",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3368,7 +3494,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur du cartilage, témoins",
+        "valeur": 69.2,
+        "unite": "mm",
+        "dispersion": "ET 7.1",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3384,7 +3524,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur du cartilage, témoins",
+        "valeur": 99.1,
+        "unite": "mm",
+        "dispersion": "ET 9.1",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3400,7 +3554,21 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur du cartilage, témoins",
+        "valeur": 99.1,
+        "unite": "mm",
+        "dispersion": "ET 9.1",
+        "effectif": 19,
+        "statut": "incertain",
+        "sources": [
+          "park_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3512,7 +3680,73 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur",
+        "valeur": 64.1,
+        "unite": "mm",
+        "dispersion": "ET 19.7",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "longueur curviligne",
+        "valeur": 69.6,
+        "unite": "mm",
+        "dispersion": "ET 21.0",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "largeur maximale",
+        "valeur": 11.0,
+        "unite": "mm",
+        "dispersion": "ET 2.1",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "largeur à mi-longueur",
+        "valeur": 8.3,
+        "unite": "mm",
+        "dispersion": "ET 1.7",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "épaisseur",
+        "valeur": 5.7,
+        "unite": "mm",
+        "dispersion": "ET 0.9",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3528,7 +3762,73 @@
     "justification": null,
     "sources": [],
     "simplifications": [],
-    "mesures": [],
+    "mesures": [
+      {
+        "nom": "longueur",
+        "valeur": 64.1,
+        "unite": "mm",
+        "dispersion": "ET 19.7",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "longueur curviligne",
+        "valeur": 69.6,
+        "unite": "mm",
+        "dispersion": "ET 21.0",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "largeur maximale",
+        "valeur": 11.0,
+        "unite": "mm",
+        "dispersion": "ET 2.1",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "largeur à mi-longueur",
+        "valeur": 8.3,
+        "unite": "mm",
+        "dispersion": "ET 1.7",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      },
+      {
+        "nom": "épaisseur",
+        "valeur": 5.7,
+        "unite": "mm",
+        "dispersion": "ET 0.9",
+        "effectif": 16,
+        "statut": "incertain",
+        "sources": [
+          "hwang_2015"
+        ],
+        "justification": "Vérifié sur le résumé PubMed. Étude unique.",
+        "valeur_modele": null
+      }
+    ],
     "geometrie": null,
     "validation": "V0",
     "relectures": []
@@ -3619,7 +3919,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3632,7 +3932,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3645,7 +3945,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Unité supposée en mm.",
+        "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
         "valeur_modele": null
       },
       {
@@ -3658,7 +3958,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Unité supposée en mm.",
+        "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
         "valeur_modele": null
       },
       {
@@ -3671,7 +3971,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3684,7 +3984,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3697,7 +3997,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3710,7 +4010,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3723,7 +4023,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3736,7 +4036,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       }
     ],
@@ -3766,7 +4066,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3779,7 +4079,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3792,7 +4092,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Unité supposée en mm.",
+        "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
         "valeur_modele": null
       },
       {
@@ -3805,7 +4105,7 @@
         "sources": [
           "atesoglu_2018"
         ],
-        "justification": "Unité supposée en mm.",
+        "justification": "Vérifié sur le résumé PubMed. Unité supposée en mm.",
         "valeur_modele": null
       },
       {
@@ -3818,7 +4118,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3831,7 +4131,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3844,7 +4144,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3857,7 +4157,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3870,7 +4170,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3883,7 +4183,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3896,7 +4196,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3909,7 +4209,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3922,7 +4222,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3935,7 +4235,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       }
     ],
@@ -3965,7 +4265,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3978,7 +4278,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -3991,7 +4291,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       },
       {
@@ -4004,7 +4304,7 @@
         "sources": [
           "vatzia_2025"
         ],
-        "justification": "Transcription à relire sur le tableau d'origine.",
+        "justification": "Vérifié sur le tableau 1 de l'article.",
         "valeur_modele": null
       }
     ],
