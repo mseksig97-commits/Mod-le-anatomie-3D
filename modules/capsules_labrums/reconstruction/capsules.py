@@ -65,10 +65,11 @@ def colle(noms,P,maxi=4):
         if B is None:B,e=q.copy(),d
         else:m=d<e;B[m]=q[m];e=np.minimum(e,d)
     m=e>maxi;B[m]=P[m];return B
-def nappe(A,B,obst,e,ferme=True,sph=None,marge=.25,extra=(),bords=None,it=70,trans=.25):
+def nappe(A,B,obst,e,ferme=True,sph=None,marge=.25,extra=(),bords=None,it=70,trans=.25,bombe=0):
     """A,B : (n,3) ; renvoie la surface moyenne P (m,n,3)"""
     lo=np.minimum(A.min(0),B.min(0))-14;hi=np.maximum(A.max(0),B.max(0))+14;h=.7;C=champ(obst,lo,hi,h);dl=nd.gaussian_filter(C[2],1.6);dl=np.minimum(dl,C[2]+.35);C2=(C[0],C[1],dl,np.stack([np.gradient(dl,h,axis=i) for i in range(3)]))
     L=np.linalg.norm(B-A,axis=1).mean();q=12;P=A+(B-A)*np.linspace(0,1,q)[:,None,None]
+    if bombe:w=A.mean(0)-B.mean(0);w=w/np.linalg.norm(w);O=(A.mean(0)+B.mean(0))/2;y=P-O;y=y-(y@w)[...,None]*w;P=P+bombe*np.sin(np.linspace(0,np.pi,q))[:,None,None]*y/np.linalg.norm(y,axis=2,keepdims=True).clip(1e-6)
     def pousse(P,cl):
         for _ in range(2):
             d,g=lit(C2,P)

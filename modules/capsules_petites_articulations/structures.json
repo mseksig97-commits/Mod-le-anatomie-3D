@@ -1,0 +1,4507 @@
+[
+ {
+  "id": "capsulae_articulationum_minorum",
+  "terme_latin": "Capsulae articulares articulationum minorum",
+  "terme_francais": "Capsules des petites articulations",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsulae_columnae",
+  "terme_latin": "Capsulae columnae vertebralis et cranii",
+  "terme_francais": "Capsules du rachis, du crâne et de la mâchoire",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "capsulae_articulationum_minorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsulae_costarum",
+  "terme_latin": "Capsulae articulationum costovertebralium",
+  "terme_francais": "Capsules costovertébrales",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "capsulae_articulationum_minorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsulae_membri_superioris",
+  "terme_latin": "Capsulae membri superioris",
+  "terme_francais": "Capsules du membre supérieur",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "capsulae_articulationum_minorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsulae_membri_inferioris",
+  "terme_latin": "Capsulae membri inferioris",
+  "terme_francais": "Capsules du membre inférieur",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "capsulae_articulationum_minorum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsula_acromioclavicularis_dx",
+  "terme_latin": "Capsula articularis acromioclavicularis (dx)",
+  "terme_francais": "Capsule acromioclaviculaire, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1744",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Recul des insertions repris d’une étude cadavérique. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "stine_2009",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Insertion depuis le bord médial de l’acromion",
+    "valeur": 2.8,
+    "unite": "mm",
+    "dispersion": "2,3 à 3,3",
+    "effectif": 28,
+    "statut": "extrapole",
+    "sources": [
+     "stine_2009"
+    ],
+    "justification": "Valeur d’autres sujets, reprise pour placer l’insertion : ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 2.8
+   },
+   {
+    "nom": "Insertion depuis l’extrémité latérale de la clavicule",
+    "valeur": 3.5,
+    "unite": "mm",
+    "dispersion": "2,9 à 3,9",
+    "effectif": 28,
+    "statut": "extrapole",
+    "sources": [
+     "stine_2009"
+    ],
+    "justification": "Valeur d’autres sujets, reprise pour placer l’insertion : ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 3.5
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_acromioclavicularis_sn",
+  "terme_latin": "Capsula articularis acromioclavicularis (sn)",
+  "terme_francais": "Capsule acromioclaviculaire, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1744",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Recul des insertions repris d’une étude cadavérique. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "stine_2009",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Insertion depuis le bord médial de l’acromion",
+    "valeur": 2.8,
+    "unite": "mm",
+    "dispersion": "2,3 à 3,3",
+    "effectif": 28,
+    "statut": "extrapole",
+    "sources": [
+     "stine_2009"
+    ],
+    "justification": "Valeur d’autres sujets, reprise pour placer l’insertion : ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 2.8
+   },
+   {
+    "nom": "Insertion depuis l’extrémité latérale de la clavicule",
+    "valeur": 3.5,
+    "unite": "mm",
+    "dispersion": "2,9 à 3,9",
+    "effectif": 28,
+    "statut": "extrapole",
+    "sources": [
+     "stine_2009"
+    ],
+    "justification": "Valeur d’autres sujets, reprise pour placer l’insertion : ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 3.5
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_atlantoaxialis_lateralis_dx",
+  "terme_latin": "Capsula articularis atlantoaxialis lateralis (dx)",
+  "terme_francais": "Capsule atlantoaxiale latérale, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_atlantoaxialis_lateralis_sn",
+  "terme_latin": "Capsula articularis atlantoaxialis lateralis (sn)",
+  "terme_francais": "Capsule atlantoaxiale latérale, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_atlantooccipitalis_dx",
+  "terme_latin": "Capsula articularis atlantooccipitalis (dx)",
+  "terme_francais": "Capsule atlantooccipitale, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_atlantooccipitalis_sn",
+  "terme_latin": "Capsula articularis atlantooccipitalis (sn)",
+  "terme_francais": "Capsule atlantooccipitale, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_01_dx",
+  "terme_latin": "Capsula articularis capitis costae 1 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 1, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_01_sn",
+  "terme_latin": "Capsula articularis capitis costae 1 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 1, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_02_dx",
+  "terme_latin": "Capsula articularis capitis costae 2 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 2, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_02_sn",
+  "terme_latin": "Capsula articularis capitis costae 2 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 2, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_03_dx",
+  "terme_latin": "Capsula articularis capitis costae 3 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 3, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_03_sn",
+  "terme_latin": "Capsula articularis capitis costae 3 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 3, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_04_dx",
+  "terme_latin": "Capsula articularis capitis costae 4 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 4, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_04_sn",
+  "terme_latin": "Capsula articularis capitis costae 4 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 4, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_05_dx",
+  "terme_latin": "Capsula articularis capitis costae 5 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 5, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_05_sn",
+  "terme_latin": "Capsula articularis capitis costae 5 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 5, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_06_dx",
+  "terme_latin": "Capsula articularis capitis costae 6 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 6, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_06_sn",
+  "terme_latin": "Capsula articularis capitis costae 6 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 6, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_07_dx",
+  "terme_latin": "Capsula articularis capitis costae 7 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 7, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_07_sn",
+  "terme_latin": "Capsula articularis capitis costae 7 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 7, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_08_dx",
+  "terme_latin": "Capsula articularis capitis costae 8 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 8, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_08_sn",
+  "terme_latin": "Capsula articularis capitis costae 8 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 8, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_09_dx",
+  "terme_latin": "Capsula articularis capitis costae 9 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 9, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_09_sn",
+  "terme_latin": "Capsula articularis capitis costae 9 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 9, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_10_dx",
+  "terme_latin": "Capsula articularis capitis costae 10 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 10, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_10_sn",
+  "terme_latin": "Capsula articularis capitis costae 10 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 10, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_11_dx",
+  "terme_latin": "Capsula articularis capitis costae 11 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 11, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_11_sn",
+  "terme_latin": "Capsula articularis capitis costae 11 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 11, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_12_dx",
+  "terme_latin": "Capsula articularis capitis costae 12 (dx)",
+  "terme_francais": "Capsule de la tête de la côte 12, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_capitis_costae_12_sn",
+  "terme_latin": "Capsula articularis capitis costae 12 (sn)",
+  "terme_francais": "Capsule de la tête de la côte 12, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_carpometacarpea_pollicis_dx",
+  "terme_latin": "Capsula articularis carpometacarpea pollicis (dx)",
+  "terme_francais": "Capsule carpométacarpienne du pouce, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1830",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_carpometacarpea_pollicis_sn",
+  "terme_latin": "Capsula articularis carpometacarpea pollicis (sn)",
+  "terme_francais": "Capsule carpométacarpienne du pouce, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1830",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_01_dx",
+  "terme_latin": "Capsula articularis costotransversaria 1 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 1, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_01_sn",
+  "terme_latin": "Capsula articularis costotransversaria 1 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 1, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_02_dx",
+  "terme_latin": "Capsula articularis costotransversaria 2 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 2, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_02_sn",
+  "terme_latin": "Capsula articularis costotransversaria 2 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 2, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_03_dx",
+  "terme_latin": "Capsula articularis costotransversaria 3 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 3, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_03_sn",
+  "terme_latin": "Capsula articularis costotransversaria 3 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 3, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_04_dx",
+  "terme_latin": "Capsula articularis costotransversaria 4 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 4, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_04_sn",
+  "terme_latin": "Capsula articularis costotransversaria 4 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 4, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_05_dx",
+  "terme_latin": "Capsula articularis costotransversaria 5 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 5, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_05_sn",
+  "terme_latin": "Capsula articularis costotransversaria 5 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 5, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_06_dx",
+  "terme_latin": "Capsula articularis costotransversaria 6 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 6, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_06_sn",
+  "terme_latin": "Capsula articularis costotransversaria 6 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 6, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_07_dx",
+  "terme_latin": "Capsula articularis costotransversaria 7 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 7, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_07_sn",
+  "terme_latin": "Capsula articularis costotransversaria 7 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 7, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_08_dx",
+  "terme_latin": "Capsula articularis costotransversaria 8 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 8, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_08_sn",
+  "terme_latin": "Capsula articularis costotransversaria 8 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 8, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_09_dx",
+  "terme_latin": "Capsula articularis costotransversaria 9 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 9, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_09_sn",
+  "terme_latin": "Capsula articularis costotransversaria 9 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 9, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_10_dx",
+  "terme_latin": "Capsula articularis costotransversaria 10 (dx)",
+  "terme_francais": "Capsule costotransversaire de la côte 10, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_costotransversaria_10_sn",
+  "terme_latin": "Capsula articularis costotransversaria 10 (sn)",
+  "terme_francais": "Capsule costotransversaire de la côte 10, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_costarum",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_2_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 2 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 2e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_2_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 2 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 2e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_3_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 3 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 3e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_3_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 3 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 3e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_4_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 4 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 4e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_4_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 4 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 4e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_5_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 5 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 5e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_manus_5_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis manus 5 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 5e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1841",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec l’articulation proximale. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_2_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 2 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 2e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_2_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 2 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 2e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_3_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 3 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 3e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_3_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 3 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 3e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_4_dx",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 4 (dx)",
+  "terme_francais": "Capsule interphalangienne distale du 4e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_4_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 4 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 4e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_distalis_pedis_5_sn",
+  "terme_latin": "Capsula articularis interphalangea distalis pedis 5 (sn)",
+  "terme_francais": "Capsule interphalangienne distale du 5e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1970",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_manus_1_dx",
+  "terme_latin": "Capsula articularis interphalangea manus 1 (dx)",
+  "terme_francais": "Capsule interphalangienne du pouce, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1842",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "acar_2024",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_manus_1_sn",
+  "terme_latin": "Capsula articularis interphalangea manus 1 (sn)",
+  "terme_francais": "Capsule interphalangienne du pouce, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1842",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "acar_2024",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_pedis_1_dx",
+  "terme_latin": "Capsula articularis interphalangea pedis 1 (dx)",
+  "terme_francais": "Capsule interphalangienne de l’hallux, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1971",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_pedis_1_sn",
+  "terme_latin": "Capsula articularis interphalangea pedis 1 (sn)",
+  "terme_francais": "Capsule interphalangienne de l’hallux, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1971",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_pedis_5_dx",
+  "terme_latin": "Capsula articularis interphalangea pedis 5 (dx)",
+  "terme_francais": "Capsule interphalangienne du 5e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1971",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_2_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 2 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 2e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_2_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 2 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 2e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_3_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 3 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 3e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_3_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 3 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 3e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_4_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 4 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 4e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_4_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 4 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 4e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_5_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 5 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 5e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_manus_5_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis manus 5 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 5e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1840",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "chikenji_2010",
+   "punsola_izard_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_2_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 2 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 2e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_2_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 2 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 2e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_3_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 3 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 3e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_3_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 3 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 3e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_4_dx",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 4 (dx)",
+  "terme_francais": "Capsule interphalangienne proximale du 4e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_4_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 4 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 4e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_interphalangea_proximalis_pedis_5_sn",
+  "terme_latin": "Capsula articularis interphalangea proximalis pedis 5 (sn)",
+  "terme_francais": "Capsule interphalangienne proximale du 5e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1969",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "waizy_2014",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_1_dx",
+  "terme_latin": "Capsula articularis metacarpophalangea 1 (dx)",
+  "terme_francais": "Capsule métacarpophalangienne du pouce, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_1_sn",
+  "terme_latin": "Capsula articularis metacarpophalangea 1 (sn)",
+  "terme_francais": "Capsule métacarpophalangienne du pouce, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_2_dx",
+  "terme_latin": "Capsula articularis metacarpophalangea 2 (dx)",
+  "terme_francais": "Capsule métacarpophalangienne du 2e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_2_sn",
+  "terme_latin": "Capsula articularis metacarpophalangea 2 (sn)",
+  "terme_francais": "Capsule métacarpophalangienne du 2e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_3_dx",
+  "terme_latin": "Capsula articularis metacarpophalangea 3 (dx)",
+  "terme_francais": "Capsule métacarpophalangienne du 3e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_3_sn",
+  "terme_latin": "Capsula articularis metacarpophalangea 3 (sn)",
+  "terme_francais": "Capsule métacarpophalangienne du 3e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_4_dx",
+  "terme_latin": "Capsula articularis metacarpophalangea 4 (dx)",
+  "terme_francais": "Capsule métacarpophalangienne du 4e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_4_sn",
+  "terme_latin": "Capsula articularis metacarpophalangea 4 (sn)",
+  "terme_francais": "Capsule métacarpophalangienne du 4e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_5_dx",
+  "terme_latin": "Capsula articularis metacarpophalangea 5 (dx)",
+  "terme_francais": "Capsule métacarpophalangienne du 5e doigt, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metacarpophalangea_5_sn",
+  "terme_latin": "Capsula articularis metacarpophalangea 5 (sn)",
+  "terme_francais": "Capsule métacarpophalangienne du 5e doigt, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1835",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux ; son existence vient d’articles récents. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "hunter_smith_2015",
+   "sato_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_1_dx",
+  "terme_latin": "Capsula articularis metatarsophalangea 1 (dx)",
+  "terme_francais": "Capsule métatarsophalangienne de l’hallux, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_1_sn",
+  "terme_latin": "Capsula articularis metatarsophalangea 1 (sn)",
+  "terme_francais": "Capsule métatarsophalangienne de l’hallux, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_2_dx",
+  "terme_latin": "Capsula articularis metatarsophalangea 2 (dx)",
+  "terme_francais": "Capsule métatarsophalangienne du 2e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_2_sn",
+  "terme_latin": "Capsula articularis metatarsophalangea 2 (sn)",
+  "terme_francais": "Capsule métatarsophalangienne du 2e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_3_dx",
+  "terme_latin": "Capsula articularis metatarsophalangea 3 (dx)",
+  "terme_francais": "Capsule métatarsophalangienne du 3e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_3_sn",
+  "terme_latin": "Capsula articularis metatarsophalangea 3 (sn)",
+  "terme_francais": "Capsule métatarsophalangienne du 3e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_4_dx",
+  "terme_latin": "Capsula articularis metatarsophalangea 4 (dx)",
+  "terme_francais": "Capsule métatarsophalangienne du 4e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_4_sn",
+  "terme_latin": "Capsula articularis metatarsophalangea 4 (sn)",
+  "terme_francais": "Capsule métatarsophalangienne du 4e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_5_dx",
+  "terme_latin": "Capsula articularis metatarsophalangea 5 (dx)",
+  "terme_francais": "Capsule métatarsophalangienne du 5e orteil, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_metatarsophalangea_5_sn",
+  "terme_latin": "Capsula articularis metatarsophalangea 5 (sn)",
+  "terme_francais": "Capsule métatarsophalangienne du 5e orteil, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1964",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Gray (1918) ne décrit pas de capsule à ces articulations, mais des ligaments palmaires ou plantaires et collatéraux. Capsule supposée par analogie avec la main ; aucune source propre à cette articulation n’a été retenue. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_ossis_pisiformis_dx",
+  "terme_latin": "Capsula articularis ossis pisiformis (dx)",
+  "terme_francais": "Capsule de l’os pisiforme, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_ossis_pisiformis_sn",
+  "terme_latin": "Capsula articularis ossis pisiformis (sn)",
+  "terme_francais": "Capsule de l’os pisiforme, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536)",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_radiocarpea_dx",
+  "terme_latin": "Capsula articularis radiocarpea (dx)",
+  "terme_francais": "Capsule radiocarpienne, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1786",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_radiocarpea_sn",
+  "terme_latin": "Capsula articularis radiocarpea (sn)",
+  "terme_francais": "Capsule radiocarpienne, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1786",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_sternoclavicularis_dx",
+  "terme_latin": "Capsula articularis sternoclavicularis (dx)",
+  "terme_francais": "Capsule sternoclaviculaire, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1750",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_sternoclavicularis_sn",
+  "terme_latin": "Capsula articularis sternoclavicularis (sn)",
+  "terme_francais": "Capsule sternoclaviculaire, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1750",
+  "parent": "capsulae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_subtalaris_dx",
+  "terme_latin": "Capsula articularis subtalaris (dx)",
+  "terme_francais": "Capsule subtalaire, surface postérieure, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1924",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Limitée à la surface postérieure. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_subtalaris_sn",
+  "terme_latin": "Capsula articularis subtalaris (sn)",
+  "terme_francais": "Capsule subtalaire, surface postérieure, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1924",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Limitée à la surface postérieure. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_temporomandibularis_dx",
+  "terme_latin": "Capsula articularis temporomandibularis (dx)",
+  "terme_francais": "Capsule temporomandibulaire, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1622",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions placées à la main sur les os : pourtour de la fosse mandibulaire et tubercule articulaire, pôles latéral et médial puis col du condyle. Bouche ouverte, comme sur le scanner. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "christo_2005",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_temporomandibularis_sn",
+  "terme_latin": "Capsula articularis temporomandibularis (sn)",
+  "terme_francais": "Capsule temporomandibulaire, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1622",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions placées à la main sur les os : pourtour de la fosse mandibulaire et tubercule articulaire, pôles latéral et médial puis col du condyle. Bouche ouverte, comme sur le scanner. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "christo_2005",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_tibiofibularis_dx",
+  "terme_latin": "Capsula articularis tibiofibularis (dx)",
+  "terme_francais": "Capsule tibiofibulaire proximale, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1909",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_tibiofibularis_sn",
+  "terme_latin": "Capsula articularis tibiofibularis (sn)",
+  "terme_francais": "Capsule tibiofibulaire proximale, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1909",
+  "parent": "capsulae_membri_inferioris",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c2_c3_dx",
+  "terme_latin": "Capsula articularis zygapophysialis C2-C3 (dx)",
+  "terme_francais": "Capsule zygapophysaire C2-C3, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c2_c3_sn",
+  "terme_latin": "Capsula articularis zygapophysialis C2-C3 (sn)",
+  "terme_francais": "Capsule zygapophysaire C2-C3, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c3_c4_dx",
+  "terme_latin": "Capsula articularis zygapophysialis C3-C4 (dx)",
+  "terme_francais": "Capsule zygapophysaire C3-C4, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c3_c4_sn",
+  "terme_latin": "Capsula articularis zygapophysialis C3-C4 (sn)",
+  "terme_francais": "Capsule zygapophysaire C3-C4, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c4_c5_dx",
+  "terme_latin": "Capsula articularis zygapophysialis C4-C5 (dx)",
+  "terme_francais": "Capsule zygapophysaire C4-C5, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c4_c5_sn",
+  "terme_latin": "Capsula articularis zygapophysialis C4-C5 (sn)",
+  "terme_francais": "Capsule zygapophysaire C4-C5, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c5_c6_dx",
+  "terme_latin": "Capsula articularis zygapophysialis C5-C6 (dx)",
+  "terme_francais": "Capsule zygapophysaire C5-C6, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c5_c6_sn",
+  "terme_latin": "Capsula articularis zygapophysialis C5-C6 (sn)",
+  "terme_francais": "Capsule zygapophysaire C5-C6, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c6_c7_dx",
+  "terme_latin": "Capsula articularis zygapophysialis C6-C7 (dx)",
+  "terme_francais": "Capsule zygapophysaire C6-C7, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c6_c7_sn",
+  "terme_latin": "Capsula articularis zygapophysialis C6-C7 (sn)",
+  "terme_francais": "Capsule zygapophysaire C6-C7, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c7_t01_dx",
+  "terme_latin": "Capsula articularis zygapophysialis C7-T1 (dx)",
+  "terme_francais": "Capsule zygapophysaire C7-T1, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_c7_t01_sn",
+  "terme_latin": "Capsula articularis zygapophysialis C7-T1 (sn)",
+  "terme_francais": "Capsule zygapophysaire C7-T1, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l1_l2_dx",
+  "terme_latin": "Capsula articularis zygapophysialis L1-L2 (dx)",
+  "terme_francais": "Capsule zygapophysaire L1-L2, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l1_l2_sn",
+  "terme_latin": "Capsula articularis zygapophysialis L1-L2 (sn)",
+  "terme_francais": "Capsule zygapophysaire L1-L2, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l2_l3_dx",
+  "terme_latin": "Capsula articularis zygapophysialis L2-L3 (dx)",
+  "terme_francais": "Capsule zygapophysaire L2-L3, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l2_l3_sn",
+  "terme_latin": "Capsula articularis zygapophysialis L2-L3 (sn)",
+  "terme_francais": "Capsule zygapophysaire L2-L3, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l3_l4_dx",
+  "terme_latin": "Capsula articularis zygapophysialis L3-L4 (dx)",
+  "terme_francais": "Capsule zygapophysaire L3-L4, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l3_l4_sn",
+  "terme_latin": "Capsula articularis zygapophysialis L3-L4 (sn)",
+  "terme_francais": "Capsule zygapophysaire L3-L4, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l4_l5_dx",
+  "terme_latin": "Capsula articularis zygapophysialis L4-L5 (dx)",
+  "terme_francais": "Capsule zygapophysaire L4-L5, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l4_l5_sn",
+  "terme_latin": "Capsula articularis zygapophysialis L4-L5 (sn)",
+  "terme_francais": "Capsule zygapophysaire L4-L5, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l5_l6_dx",
+  "terme_latin": "Capsula articularis zygapophysialis L5-L6 (dx)",
+  "terme_francais": "Capsule zygapophysaire L5-L6, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l5_l6_sn",
+  "terme_latin": "Capsula articularis zygapophysialis L5-L6 (sn)",
+  "terme_francais": "Capsule zygapophysaire L5-L6, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l6_s1_dx",
+  "terme_latin": "Capsula articularis zygapophysialis L6-S1 (dx)",
+  "terme_francais": "Capsule zygapophysaire L6-S1, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_l6_s1_sn",
+  "terme_latin": "Capsula articularis zygapophysialis L6-S1 (sn)",
+  "terme_francais": "Capsule zygapophysaire L6-S1, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t01_t02_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T1-T2 (dx)",
+  "terme_francais": "Capsule zygapophysaire T1-T2, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t01_t02_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T1-T2 (sn)",
+  "terme_francais": "Capsule zygapophysaire T1-T2, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t02_t03_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T2-T3 (dx)",
+  "terme_francais": "Capsule zygapophysaire T2-T3, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t02_t03_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T2-T3 (sn)",
+  "terme_francais": "Capsule zygapophysaire T2-T3, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t03_t04_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T3-T4 (dx)",
+  "terme_francais": "Capsule zygapophysaire T3-T4, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t03_t04_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T3-T4 (sn)",
+  "terme_francais": "Capsule zygapophysaire T3-T4, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t04_t05_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T4-T5 (dx)",
+  "terme_francais": "Capsule zygapophysaire T4-T5, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t04_t05_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T4-T5 (sn)",
+  "terme_francais": "Capsule zygapophysaire T4-T5, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t05_t06_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T5-T6 (dx)",
+  "terme_francais": "Capsule zygapophysaire T5-T6, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t05_t06_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T5-T6 (sn)",
+  "terme_francais": "Capsule zygapophysaire T5-T6, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t06_t07_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T6-T7 (dx)",
+  "terme_francais": "Capsule zygapophysaire T6-T7, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t06_t07_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T6-T7 (sn)",
+  "terme_francais": "Capsule zygapophysaire T6-T7, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t07_t08_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T7-T8 (dx)",
+  "terme_francais": "Capsule zygapophysaire T7-T8, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t07_t08_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T7-T8 (sn)",
+  "terme_francais": "Capsule zygapophysaire T7-T8, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t08_t09_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T8-T9 (dx)",
+  "terme_francais": "Capsule zygapophysaire T8-T9, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t08_t09_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T8-T9 (sn)",
+  "terme_francais": "Capsule zygapophysaire T8-T9, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t09_t10_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T9-T10 (dx)",
+  "terme_francais": "Capsule zygapophysaire T9-T10, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t09_t10_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T9-T10 (sn)",
+  "terme_francais": "Capsule zygapophysaire T9-T10, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t10_t11_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T10-T11 (dx)",
+  "terme_francais": "Capsule zygapophysaire T10-T11, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t10_t11_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T10-T11 (sn)",
+  "terme_francais": "Capsule zygapophysaire T10-T11, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t11_t12_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T11-T12 (dx)",
+  "terme_francais": "Capsule zygapophysaire T11-T12, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t11_t12_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T11-T12 (sn)",
+  "terme_francais": "Capsule zygapophysaire T11-T12, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t12_l1_dx",
+  "terme_latin": "Capsula articularis zygapophysialis T12-L1 (dx)",
+  "terme_francais": "Capsule zygapophysaire T12-L1, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_zygapophysialis_t12_l1_sn",
+  "terme_latin": "Capsula articularis zygapophysialis T12-L1 (sn)",
+  "terme_francais": "Capsule zygapophysaire T12-L1, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536) ; l’articulation porte le numéro 1707",
+  "parent": "capsulae_columnae",
+  "statut": "extrapole",
+  "justification": "Insertions près du pourtour des surfaces articulaires, repérées par calcul sur les os du sujet. Épaisseur de 1,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et fusion avec ligaments et tendons non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

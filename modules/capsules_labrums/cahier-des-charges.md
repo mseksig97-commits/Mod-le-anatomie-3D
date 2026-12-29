@@ -10,7 +10,7 @@ Rédigé le 29 décembre 2026, non relu. Suite de la demande d'ajouter l'ensembl
 - capsules de l'épaule, du coude, de la hanche, du genou et de la cheville (articulation talocrurale) ;
 - zone orbiculaire de la hanche.
 
-**Non modélisées** : capsules acromioclaviculaire, sternoclaviculaire, temporomandibulaire, vertébrales, sacro-iliaque, tibiofibulaire proximale, du poignet, de la main et du pied. Non représentés non plus : membrane synoviale, récessus, bourses et orifices des tendons.
+Les capsules des petites articulations sont dans le module [`capsules_petites_articulations`](../capsules_petites_articulations/). Non représentés non plus : membrane synoviale, récessus, bourses et orifices des tendons.
 
 ## Origine
 

@@ -45,7 +45,6 @@ U('superposition_ligaments',q('capsula'),'Les ligaments voisins épaississent la
 U('orifices',q('capsula'),'Orifices et prolongements non représentés : tendon du long biceps, bourse du subscapulaire, bourse suprapatellaire, tendon du poplité, bourse de l’iliopsoas.','Capsule plus fermée que dans la réalité.'),
 U('insertion_coronoide',q('cubiti'),'Deux études donnent des distances différentes entre la pointe du processus coronoïde et l’insertion : 2,36 et 5,9 mm. Le modèle se place entre les deux.','Insertion à quelques millimètres près.'),
 U('capsule_coude_os',q('capsula_cubiti'),'La capsule entre par endroits dans l’humérus près de l’épicondyle médial : 0,4 % de la surface à droite, 3,7 mm au plus.','Contact local non réaliste.'),
-U('ligament_croise_posterieur',q('genus'),'La capsule recouvre environ 19 % du ligament croisé postérieur près du tibia.','Rapport entre capsule et ligament croisé postérieur approximatif.'),
-U('capsules_absentes',q('capsula_glenohumeralis'),'Capsules non modélisées : articulations acromioclaviculaire, sternoclaviculaire, temporomandibulaire, vertébrales, sacro-iliaque, du poignet, de la main, du pied et tibiofibulaire proximale.','Ensemble des capsules incomplet.')])
+U('ligament_croise_posterieur',q('genus'),'La capsule recouvre environ 19 % du ligament croisé postérieur près du tibia.','Rapport entre capsule et ligament croisé postérieur approximatif.')])
 J('variations.json',[])
 print(len(N))
