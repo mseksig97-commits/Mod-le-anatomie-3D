@@ -29,9 +29,10 @@ Le modèle est mesuré par la plus grande distance entre deux points, ce qui peu
 | Bassin, scapulas, fémurs, petits os | Perforations là où la corticale est trop mince | Seuil local, fermeture, lissage | Corrigé, en partie extrapolé |
 | Coudes | Coupés par le bord du champ | Reconstruits sur les cryosections du même sujet | Corrigé, position à 1 ou 2 mm près |
 | Humérus, radius, ulna | Diaphyses trop épaisses : seuil trop bas, aggravé par le bord du champ | Bord repris à mi-hauteur du signal | Corrigé |
-| Autres os longs | Même excès, 0,7 à 0,9 mm par face | Aucune | **Ouvert** |
+| Fémur, tibia, fibula, clavicule, scapula, os coxal, métacarpiens, métatarsiens | Même excès, confirmé sur les cryosections (médiane de 0,3 à 1,3 mm par face selon l'os) | Bord à mi-hauteur du signal ; écart médian restant de 0,06 à 0,35 mm | Corrigé |
+| Vertèbres, sacrum, patella, carpe, tarse, phalanges | Excès possible, contrôle non concluant | Correction limitée à la corticale dense | **Ouvert** |
 | Atlas et axis | Atlas tronqué en haut et empiétant de 2,7 mm sur l'occipital | Refaits sur le scanner de la tête à 0,49 mm | Corrigé |
-| Axis et troisième vertèbre cervicale | Chevauchement local allant jusqu'à 1,35 mm : l'axis vient du scanner de la tête, C3 du scanner du corps | À reprendre avec C3 sur le scanner de la tête | Ouvert |
+| Axis et troisième vertèbre cervicale | Chevauchement local allant jusqu'à 1,35 mm | Surfaces séparées à mi-distance, déplacement local de 1,5 mm au plus | Corrigé, contact approximatif |
 | Trapézoïde, trapèze, cunéiforme latéral | Volumes différents à droite et à gauche | Aucune | **Ouvert** |
 
 ## Coudes

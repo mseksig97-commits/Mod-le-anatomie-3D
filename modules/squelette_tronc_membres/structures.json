@@ -169,7 +169,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -188,13 +189,13 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 429.0
+    "valeur_modele": 428.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -209,7 +210,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -228,13 +230,13 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 430.4
+    "valeur_modele": 430.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -258,7 +260,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -282,7 +284,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -306,7 +308,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -330,7 +332,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -354,7 +356,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -378,7 +380,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -402,7 +404,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -426,7 +428,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; séparé du sacrum par un plan placé à la main"
+   "methode": "Isosurface du scanner à 200 UH ; séparé du sacrum par un plan placé à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -441,7 +443,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -459,13 +462,13 @@
      "collu_2026"
     ],
     "justification": "Population turque, scanner.",
-    "valeur_modele": 225.6
+    "valeur_modele": 225.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -480,7 +483,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -498,13 +502,13 @@
      "collu_2026"
     ],
     "justification": "Population turque, scanner.",
-    "valeur_modele": 224.0
+    "valeur_modele": 223.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -632,7 +636,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -656,7 +660,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -680,7 +684,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -704,7 +708,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -728,7 +732,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -743,7 +747,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -753,7 +758,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -768,7 +773,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -778,7 +784,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -793,7 +799,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées"
@@ -802,7 +809,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -817,7 +824,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées"
@@ -826,7 +834,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1042,7 +1050,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1057,7 +1065,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1075,13 +1084,13 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 346.0
+    "valeur_modele": 345.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1096,7 +1105,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées"
@@ -1105,7 +1115,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1129,7 +1139,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1144,7 +1154,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1162,13 +1173,13 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 351.6
+    "valeur_modele": 350.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1183,7 +1194,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées"
@@ -1192,7 +1204,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1216,7 +1228,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1240,7 +1252,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1265,7 +1277,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1289,7 +1301,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1314,7 +1326,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1339,7 +1351,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1363,7 +1375,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1388,7 +1400,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1403,7 +1415,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1421,13 +1434,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 46.3
+    "valeur_modele": 45.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1442,7 +1455,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1460,13 +1474,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 69.0
+    "valeur_modele": 68.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1481,7 +1495,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1499,13 +1514,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 70.4
+    "valeur_modele": 70.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1520,7 +1535,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1538,13 +1554,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 58.4
+    "valeur_modele": 58.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1559,7 +1575,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -1577,13 +1594,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 56.8
+    "valeur_modele": 56.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -1607,7 +1624,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1631,7 +1648,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1656,7 +1673,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1681,7 +1698,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1706,7 +1723,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1731,7 +1748,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1756,7 +1773,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1781,7 +1798,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1806,7 +1823,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1831,7 +1848,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1856,7 +1873,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1881,7 +1898,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1906,7 +1923,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1931,7 +1948,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1956,7 +1973,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -1981,7 +1998,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2005,7 +2022,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2029,7 +2046,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2054,7 +2071,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2078,7 +2095,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2103,7 +2120,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2128,7 +2145,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2152,7 +2169,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2177,7 +2194,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2192,7 +2209,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -2210,13 +2228,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 45.7
+    "valeur_modele": 45.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -2231,7 +2249,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -2249,13 +2268,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 69.9
+    "valeur_modele": 69.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -2270,7 +2289,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -2288,13 +2308,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 67.8
+    "valeur_modele": 67.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -2309,7 +2329,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -2328,13 +2349,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 57.4
+    "valeur_modele": 57.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -2349,7 +2370,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -2367,13 +2389,13 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 56.8
+    "valeur_modele": 56.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -2397,7 +2419,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2421,7 +2443,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2445,7 +2467,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2470,7 +2492,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2495,7 +2517,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2520,7 +2542,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2545,7 +2567,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2570,7 +2592,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2595,7 +2617,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2620,7 +2642,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2645,7 +2667,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2670,7 +2692,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2695,7 +2717,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2720,7 +2742,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2745,7 +2767,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2770,7 +2792,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2795,7 +2817,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2819,7 +2841,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2843,7 +2865,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2868,7 +2890,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2892,7 +2914,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2916,7 +2938,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2940,7 +2962,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2965,7 +2987,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -2980,7 +3002,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -2990,7 +3013,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3005,7 +3028,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3015,7 +3039,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3030,7 +3054,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3040,7 +3065,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3055,7 +3080,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3066,7 +3092,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3081,7 +3107,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3091,7 +3118,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3115,7 +3142,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3139,7 +3166,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3163,7 +3190,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3187,7 +3214,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3212,7 +3239,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3237,7 +3264,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3262,7 +3289,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3287,7 +3314,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3312,7 +3339,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3337,7 +3364,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3362,7 +3389,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3387,7 +3414,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3412,7 +3439,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3437,7 +3464,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3462,7 +3489,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3487,7 +3514,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3511,7 +3538,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3535,7 +3562,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3560,7 +3587,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3584,7 +3611,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3608,7 +3635,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3632,7 +3659,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3657,7 +3684,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3672,7 +3699,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3682,7 +3710,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3697,7 +3725,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3707,7 +3736,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3722,7 +3751,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3732,7 +3762,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3747,7 +3777,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3758,7 +3789,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3773,7 +3804,8 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
@@ -3783,7 +3815,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -3807,7 +3839,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3831,7 +3863,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3855,7 +3887,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3879,7 +3911,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3904,7 +3936,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3929,7 +3961,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3954,7 +3986,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -3979,7 +4011,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4004,7 +4036,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4029,7 +4061,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4054,7 +4086,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4079,7 +4111,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4104,7 +4136,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4129,7 +4161,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []
@@ -4154,7 +4186,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon"
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
   },
   "validation": "V2",
   "relectures": []

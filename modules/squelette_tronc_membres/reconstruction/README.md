@@ -41,4 +41,6 @@ Versions : TotalSegmentator 2.18.0, nnU-Net 2.9.2, PyTorch 2.15.0 (processeur), 
 
 7. **Coudes, atlas et axis.** Remplacés après coup : voir [`coudes/`](coudes/) et `crane/reconstruction/atlas.py`.
 
-Le fichier Blender détaillé (87 Mo) n'est pas versé dans le dépôt. SHA-256 : `3f2490eb28a93f2b389873a80f0ed1fb2623dd4a5b048ee279b65c6519c45cfb`.
+8. **Épaisseur.** Dernière étape, appliquée aussi aux vertèbres du thorax : voir [`epaisseur/`](epaisseur/).
+
+Le fichier Blender détaillé (92 Mo) n'est pas versé dans le dépôt. SHA-256 : `8cdcd923f19db848c0f1de670900fd31fb52fff90964bc6026150d87a12de421`.
