@@ -48,19 +48,19 @@ details ul{margin:4px 0;padding-left:18px;max-height:24vh;overflow:auto}
  <div class="rang" id="vues"></div>
  <div class="rang" id="regions" aria-label="Régions affichées"></div>
  <details id="doute" hidden><summary id="nd"></summary><ul id="ld"></ul></details>
- <details><summary>Origine et limites du modèle</summary><p id="note">Version allégée. Os et 7 dents : une seule femme (Visible Human). Courtesy of the U.S. National Library of Medicine. 21 dents ajoutées, en bleu : autre personne, STS-Tooth (Wang et al. 2025), CC BY 4.0, modifiées. Os reconstitué autour des racines, en ivoire clair. Ligaments, en ocre : construits d'après une description anatomique (Gray, 1918), pas vus sur les images de cette femme. Ménisques, en bleu-vert : relevés sur ses coupes anatomiques. Disques, même couleur : hauteur mesurée entre ses vertèbres, contour déduit.</p></details>
+ <details><summary>Origine et limites du modèle</summary><p id="note">Version allégée. Os et 7 dents : une seule femme (Visible Human). Courtesy of the U.S. National Library of Medicine. 21 dents ajoutées, en bleu : autre personne, STS-Tooth (Wang et al. 2025), CC BY 4.0, modifiées. Os reconstitué autour des racines, en ivoire clair. Ligaments, en ocre : construits d'après une description anatomique (Gray, 1918), pas vus sur les images de cette femme. Ménisques, en bleu-vert : relevés sur ses coupes anatomiques. Disques, même couleur : hauteur mesurée entre ses vertèbres, contour déduit. Cartilages du larynx : relevés sur ses coupes ; leurs ligaments sont construits par calcul.</p></details>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),toile=$('vue');
-const REGIONS=['Crâne','Rachis','Thorax','Membres supérieurs','Bassin et membres inférieurs','Dents et os ajoutés','Ligaments','Disques et ménisques'];
+const REGIONS=['Crâne','Rachis','Thorax','Membres supérieurs','Bassin et membres inférieurs','Dents et os ajoutés','Ligaments','Disques et ménisques','Larynx'];
 const VUES={'De face':[0,-1,0],'De dos':[0,1,0],'Côté droit':[-1,0,0],'Côté gauche':[1,0,0],'Dessus':[0,-.01,1]};
 const IVOIRE=0xe6d5b4,CARTILAGE=0x9fbfca,DENT=0xfffaf0,AJOUT=0xb4cfee,OSREC=0xf1e8d6,LIGAMENT=0xd9833a,DISQUE=0x7fb8c9,VIF=0x5fe0cf;
 const erreur=m=>{$('attente').hidden=false;$('barre').hidden=true;$('etat').textContent=m};
 let rendu,scene,cam,ctl,os=[],textes=[],choix=null,isole=false,fantome=false,demande=0;
-const caches=new Set(),regions=new Set([0,1,2,3,4,5,6,7]);
+const caches=new Set(),regions=new Set([0,1,2,3,4,5,6,7,8]);
 
 function dessiner(){if(!demande)demande=requestAnimationFrame(()=>{demande=0;if(ctl.update())dessiner();rendu.render(scene,cam)})}
 function taille(){const w=toile.clientWidth,h=toile.clientHeight;if(!w||!h)return;rendu.setPixelRatio(Math.min(devicePixelRatio,2));rendu.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();dessiner()}
@@ -85,7 +85,7 @@ function appliquer(){
 function choisir(o){choix=o;$('doute').open=false;if(!o){isole=fantome=false}appliquer()}
 
 $('vues').innerHTML=Object.keys(VUES).map(v=>`<button data-v="${v}">${v}</button>`).join('');
-$('regions').innerHTML=[6,7,0,1,2,3,4,5].map(i=>`<button data-r="${i}" aria-pressed="true">${REGIONS[i]}</button>`).join('');
+$('regions').innerHTML=[6,7,0,8,1,2,3,4,5].map(i=>`<button data-r="${i}" aria-pressed="true">${REGIONS[i]}</button>`).join('');
 $('vues').onclick=e=>{const v=e.target.dataset.v;if(v&&os.length)cadrer(VUES[v])};
 $('regions').onclick=e=>{const r=e.target.dataset.r;if(r===undefined||!os.length)return;const n=+r;regions.has(n)?regions.delete(n):regions.add(n);isole=false;if(choix&&!fantome&&!visible(choix)){choix=null;fantome=false}appliquer()};
 $('isoler').onclick=()=>{isole=!isole;if(isole)fantome=false;appliquer();cadrer()};

@@ -24,6 +24,7 @@ Les références portent sur d'autres populations que celle du sujet. Points pla
 | Condyles et tête de la mandibule | Étiquettes débordant sur l'atlas et le temporal | Séparation par l'interligne | Corrigé |
 | Paroi du sinus maxillaire | Perforée : os trop mince pour le scanner | Complétée le long de l'air, sommets marqués | Corrigé, extrapolé |
 | Ethmoïde, cornets | Lamelles absentes | Aucune | **Ouvert** |
+| Os hyoïde | Grandes cornes tronquées et fragment de cartilage thyroïde soudé, découverts le 29 décembre 2026 | Refait sur le scanner | Corrigé |
 | Limites du visage et de la base | En partie invisibles au scanner | Placées d'après l'anatomie habituelle, statut déclaré | **Ouvert** |
 
 ## Maillages et exports

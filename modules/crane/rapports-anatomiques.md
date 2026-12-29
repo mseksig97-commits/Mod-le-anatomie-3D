@@ -8,4 +8,4 @@ Rapports osseux visibles sur le modèle. Ils décrivent ce sujet et n'ont pas é
 - **Articulation temporomandibulaire.** La tête de la mandibule fait face à la fosse mandibulaire et au tubercule articulaire du temporal. L'interligne est visible des deux côtés.
 - **Articulation atlanto-occipitale.** Les condyles occipitaux reposent sur les masses latérales de l'atlas, qui appartient au module `squelette_tronc_membres`.
 - **Orbite.** Frontal, zygomatique, sphénoïde, maxillaire, ethmoïde, lacrymal et palatin en forment les parois. La paroi médiale et le plancher sont incomplets ou complétés.
-- **Os hyoïde.** Il est isolé, sans contact osseux, sous la mandibule et en avant du rachis cervical.
+- **Os hyoïde.** Il est sans contact osseux, sous la mandibule et en avant du rachis cervical. Des ligaments et des membranes le relient au [larynx](../larynx/).

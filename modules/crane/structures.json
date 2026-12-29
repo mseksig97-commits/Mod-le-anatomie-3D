@@ -639,15 +639,15 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Diploé et moelle comblés là où ils sont clos",
-   "Seuil abaissé à 130 UH ; petites et grandes cornes non séparées du corps",
+   "Moelle comblée là où elle est close",
+   "Petites et grandes cornes non séparées du corps",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; os isolé par son interligne"
+   "methode": "Isosurface du scanner à 130 UH, refaite le 29 décembre 2026 avec les grandes cornes entières, séparée des cartilages triticés et du cartilage thyroïde"
   },
   "validation": "V2",
   "relectures": []

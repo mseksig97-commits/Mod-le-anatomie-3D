@@ -1,0 +1,994 @@
+[
+ {
+  "id": "larynx",
+  "terme_latin": "Larynx",
+  "terme_francais": "Larynx",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "cartilagines_laryngis",
+  "terme_latin": "Cartilagines laryngis",
+  "terme_francais": "Cartilages du larynx",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "larynx",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "ligamenta_laryngis",
+  "terme_latin": "Ligamenta et membranae laryngis",
+  "terme_francais": "Ligaments et membranes du larynx",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "larynx",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "cartilago_arytenoidea_dx",
+  "terme_latin": "Cartilago arytenoidea (dx)",
+  "terme_francais": "Cartilage aryténoïde, côté droit",
+  "ta2_id": 983,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_arytenoidea_sn",
+  "terme_latin": "Cartilago arytenoidea (sn)",
+  "terme_francais": "Cartilage aryténoïde, côté gauche",
+  "ta2_id": 983,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_corniculata_dx",
+  "terme_latin": "Cartilago corniculata (dx)",
+  "terme_francais": "Cartilage corniculé, côté droit",
+  "ta2_id": 997,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_corniculata_sn",
+  "terme_latin": "Cartilago corniculata (sn)",
+  "terme_francais": "Cartilage corniculé, côté gauche",
+  "ta2_id": 997,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_cricoidea",
+  "terme_latin": "Cartilago cricoidea",
+  "terme_francais": "Cartilage cricoïde",
+  "ta2_id": 978,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_cuneiformis_dx",
+  "terme_latin": "Cartilago cuneiformis (dx)",
+  "terme_francais": "Cartilage cunéiforme, côté droit",
+  "ta2_id": 998,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_cuneiformis_sn",
+  "terme_latin": "Cartilago cuneiformis (sn)",
+  "terme_francais": "Cartilage cunéiforme, côté gauche",
+  "ta2_id": 998,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_epiglottica",
+  "terme_latin": "Cartilago epiglottica",
+  "terme_francais": "Cartilage épiglottique",
+  "ta2_id": 965,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [
+   {
+    "nom": "Longueur",
+    "valeur": 29.1,
+    "unite": "mm",
+    "dispersion": "± 0,5",
+    "effectif": 22,
+    "statut": "extrapole",
+    "sources": [
+     "vadgaonkar_2024"
+    ],
+    "justification": "Valeur d’autres sujets ; sexe non distingué",
+    "valeur_modele": 33.9
+   },
+   {
+    "nom": "Largeur",
+    "valeur": 22.2,
+    "unite": "mm",
+    "dispersion": "± 0,6",
+    "effectif": 22,
+    "statut": "extrapole",
+    "sources": [
+     "vadgaonkar_2024"
+    ],
+    "justification": "Valeur d’autres sujets ; sexe non distingué",
+    "valeur_modele": 22.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_thyreoidea",
+  "terme_latin": "Cartilago thyreoidea",
+  "terme_francais": "Cartilage thyroïde",
+  "ta2_id": 967,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main toutes les 3 à 6 coupes, puis interpolés",
+   "Cartilage et parties ossifiées non séparés",
+   "Surfaces lissées"
+  ],
+  "mesures": [
+   {
+    "nom": "Angle des deux lames, femmes",
+    "valeur": 98.56,
+    "unite": "degré",
+    "dispersion": "± 5,77",
+    "effectif": 38,
+    "statut": "extrapole",
+    "sources": [
+     "anglitoiu_2026"
+    ],
+    "justification": "Valeur d’autres sujets",
+    "valeur_modele": 77.5
+   },
+   {
+    "nom": "Angle des deux lames, femmes, scanner",
+    "valeur": 103.04,
+    "unite": "degré",
+    "dispersion": "± 14,81",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "sahin_2023"
+    ],
+    "justification": "Valeur d’autres sujets ; étude lue en résumé",
+    "valeur_modele": 77.5
+   },
+   {
+    "nom": "Hauteur sur la ligne médiane, femmes",
+    "valeur": 22.6,
+    "unite": "mm",
+    "dispersion": "± 2,54",
+    "effectif": 38,
+    "statut": "extrapole",
+    "sources": [
+     "anglitoiu_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; repères exacts non précisés, hauteur des lames du modèle 20 à 22 mm",
+    "valeur_modele": 16.1
+   },
+   {
+    "nom": "Commissure antérieure au bord inférieur, femmes",
+    "valeur": 7.72,
+    "unite": "mm",
+    "dispersion": "± 1,9",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "sahin_2023"
+    ],
+    "justification": "Valeur d’autres sujets ; étude lue en résumé",
+    "valeur_modele": 5.8
+   },
+   {
+    "nom": "Longueur antéropostérieure du larynx, femmes",
+    "valeur": 36.4,
+    "unite": "mm",
+    "dispersion": "± 2,57",
+    "effectif": 38,
+    "statut": "extrapole",
+    "sources": [
+     "anglitoiu_2026"
+    ],
+    "justification": "Valeur d’autres sujets",
+    "valeur_modele": 33.6
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le scanner par recalage rigide des parties ossifiées"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_triticea_dx",
+  "terme_latin": "Cartilago triticea (dx)",
+  "terme_francais": "Cartilage triticé, côté droit",
+  "ta2_id": 999,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Seule la partie calcifiée, visible au scanner, est représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner, séparée de la grande corne de l’os hyoïde"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "cartilago_triticea_sn",
+  "terme_latin": "Cartilago triticea (sn)",
+  "terme_francais": "Cartilage triticé, côté gauche",
+  "ta2_id": 999,
+  "hors_ta2": null,
+  "parent": "cartilagines_laryngis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Seule la partie calcifiée, visible au scanner, est représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner, séparée de la grande corne de l’os hyoïde"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "conus_elasticus_dx",
+  "terme_latin": "Conus elasticus (dx)",
+  "terme_francais": "Cône élastique, côté droit",
+  "ta2_id": 1660,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage cricoïde et Cartilage aryténoïde, côté droit, d’après la description citée. Trajet suivi sur les coupes : ligne pâle au bord médial du muscle thyroaryténoïdien. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "conus_elasticus_sn",
+  "terme_latin": "Conus elasticus (sn)",
+  "terme_francais": "Cône élastique, côté gauche",
+  "ta2_id": 1660,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage cricoïde et Cartilage aryténoïde, côté gauche, d’après la description citée. Trajet suivi sur les coupes : ligne pâle au bord médial du muscle thyroaryténoïdien. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ceratocricoideum_dx",
+  "terme_latin": "Ligamentum ceratocricoideum (dx)",
+  "terme_francais": "Ligament cératocricoïdien, côté droit",
+  "ta2_id": 1666,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Cartilage cricoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ceratocricoideum_sn",
+  "terme_latin": "Ligamentum ceratocricoideum (sn)",
+  "terme_francais": "Ligament cératocricoïdien, côté gauche",
+  "ta2_id": 1666,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Cartilage cricoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_cricoarytenoideum_dx",
+  "terme_latin": "Ligamentum cricoarytenoideum (dx)",
+  "terme_francais": "Ligament cricoaryténoïdien, côté droit",
+  "ta2_id": 1668,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage cricoïde et Cartilage aryténoïde, côté droit, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "sellars_1978",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_cricoarytenoideum_sn",
+  "terme_latin": "Ligamentum cricoarytenoideum (sn)",
+  "terme_francais": "Ligament cricoaryténoïdien, côté gauche",
+  "ta2_id": 1668,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage cricoïde et Cartilage aryténoïde, côté gauche, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "sellars_1978",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_cricothyreoideum_medianum",
+  "terme_latin": "Ligamentum cricothyreoideum medianum",
+  "terme_francais": "Ligament cricothyroïdien médian",
+  "ta2_id": 1662,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage cricoïde et Cartilage thyroïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "dover_1996",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur moyenne",
+    "valeur": 10.4,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": 15,
+    "statut": "extrapole",
+    "sources": [
+     "dover_1996"
+    ],
+    "justification": "Valeur d’autres sujets ; étude lue en résumé",
+    "valeur_modele": 9.6
+   },
+   {
+    "nom": "Largeur visible entre les muscles",
+    "valeur": 8.2,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": 15,
+    "statut": "extrapole",
+    "sources": [
+     "dover_1996"
+    ],
+    "justification": "Valeur d’autres sujets ; étude lue en résumé",
+    "valeur_modele": 9.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_hyoepiglotticum",
+  "terme_latin": "Ligamentum hyoepiglotticum",
+  "terme_francais": "Ligament hyoépiglottique",
+  "ta2_id": 1656,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage épiglottique et Os hyoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "reidenbach_1996",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_thyreoepiglotticum",
+  "terme_latin": "Ligamentum thyreoepiglotticum",
+  "terme_francais": "Ligament thyroépiglottique",
+  "ta2_id": 1655,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage épiglottique et Cartilage thyroïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "reidenbach_1996",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_thyreohyoideum_laterale_dx",
+  "terme_latin": "Ligamentum thyreohyoideum laterale (dx)",
+  "terme_francais": "Ligament thyrohyoïdien latéral, côté droit",
+  "ta2_id": 1653,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Os hyoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+  "terme_latin": "Ligamentum thyreohyoideum laterale, pars superior (sn)",
+  "terme_francais": "Ligament thyrohyoïdien latéral, partie au-dessus du cartilage triticé, côté gauche",
+  "ta2_id": 1653,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage triticé, côté gauche et Os hyoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,4 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_thyreohyoideum_laterale_sn",
+  "terme_latin": "Ligamentum thyreohyoideum laterale (sn)",
+  "terme_francais": "Ligament thyrohyoïdien latéral, côté gauche",
+  "ta2_id": 1653,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Cartilage triticé, côté gauche, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_thyreohyoideum_medianum",
+  "terme_latin": "Ligamentum thyreohyoideum medianum",
+  "terme_francais": "Ligament thyrohyoïdien médian",
+  "ta2_id": 1652,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Os hyoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 1,4 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_vestibulare_dx",
+  "terme_latin": "Ligamentum vestibulare (dx)",
+  "terme_francais": "Ligament vestibulaire, côté droit",
+  "ta2_id": 1659,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage aryténoïde, côté droit et Cartilage thyroïde, d’après la description citée. Trajet guidé par la bande pâle du pli vestibulaire sur les coupes ; le ligament lui-même n’en est pas distingué. Épaisseur de 1,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_vestibulare_sn",
+  "terme_latin": "Ligamentum vestibulare (sn)",
+  "terme_francais": "Ligament vestibulaire, côté gauche",
+  "ta2_id": 1659,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage aryténoïde, côté gauche et Cartilage thyroïde, d’après la description citée. Trajet guidé par la bande pâle du pli vestibulaire sur les coupes ; le ligament lui-même n’en est pas distingué. Épaisseur de 1,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_vocale_dx",
+  "terme_latin": "Ligamentum vocale (dx)",
+  "terme_francais": "Ligament vocal, côté droit",
+  "ta2_id": 1661,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage aryténoïde, côté droit et Cartilage thyroïde, d’après la description citée. Extrémités repérées sur les coupes : processus vocal et commissure antérieure. Épaisseur de 1,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_vocale_sn",
+  "terme_latin": "Ligamentum vocale (sn)",
+  "terme_francais": "Ligament vocal, côté gauche",
+  "ta2_id": 1661,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage aryténoïde, côté gauche et Cartilage thyroïde, d’après la description citée. Extrémités repérées sur les coupes : processus vocal et commissure antérieure. Épaisseur de 1,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "membrana_quadrangularis_dx",
+  "terme_latin": "Membrana quadrangularis (dx)",
+  "terme_francais": "Membrane quadrangulaire, côté droit",
+  "ta2_id": 1658,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage épiglottique et Cartilage aryténoïde, côté droit, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "fipat_ta2",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "membrana_quadrangularis_sn",
+  "terme_latin": "Membrana quadrangularis (sn)",
+  "terme_francais": "Membrane quadrangulaire, côté gauche",
+  "ta2_id": 1658,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage épiglottique et Cartilage aryténoïde, côté gauche, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "fipat_ta2",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "membrana_thyreohyoidea_dx",
+  "terme_latin": "Membrana thyreohyoidea (dx)",
+  "terme_francais": "Membrane thyrohyoïdienne, côté droit",
+  "ta2_id": 1651,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Os hyoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "membrana_thyreohyoidea_sn",
+  "terme_latin": "Membrana thyreohyoidea (sn)",
+  "terme_francais": "Membrane thyrohyoïdienne, côté gauche",
+  "ta2_id": 1651,
+  "hors_ta2": null,
+  "parent": "ligamenta_laryngis",
+  "statut": "extrapole",
+  "justification": "Insertions : Cartilage thyroïde et Os hyoïde, d’après la description citée. Tendu entre ses insertions, sans suivre un contour sur les images. Épaisseur de 0,8 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Bande ou nappe d’épaisseur constante",
+   "Muqueuse, muscles et espaces graisseux non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre les cartilages du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]
