@@ -14,4 +14,6 @@ Les scripts sont ceux qui ont produit le modèle. Ils lisent et écrivent dans l
 8. `atlas.py` : atlas et axis du module `squelette_tronc_membres`, refaits sur ce scanner plus fin.
 9. `exporter.py` : Blender et exports.
 
-Le fichier Blender détaillé (74 Mo) n'est pas versé dans le dépôt.
+Le fichier Blender détaillé (82 Mo) n'est pas versé dans le dépôt.
+
+**Lissage final.** Voir [`lissage/`](../../squelette_tronc_membres/reconstruction/lissage/).

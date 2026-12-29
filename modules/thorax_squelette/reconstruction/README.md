@@ -32,3 +32,5 @@ TotalSegmentator envoie par défaut des statistiques d'usage : mettre `send_usag
 Fichiers : le `.blend` contient les maillages détaillés en millimètres. Le `.glb` est allégé à 30 % des triangles, en mètres.
 
 **Épaisseur.** Les vertèbres passent ensuite par `squelette_tronc_membres/reconstruction/epaisseur/`, là où leur corticale est dense. Les côtes et le sternum ne sont pas modifiés : le contrôle sur les cryosections ne montre pas d'excès pour les côtes, et le sternum n'a pas été contrôlé.
+
+**Lissage final.** Voir [`lissage/`](../../squelette_tronc_membres/reconstruction/lissage/).

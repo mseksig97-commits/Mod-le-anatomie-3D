@@ -43,4 +43,6 @@ Versions : TotalSegmentator 2.18.0, nnU-Net 2.9.2, PyTorch 2.15.0 (processeur), 
 
 8. **Épaisseur.** Dernière étape, appliquée aussi aux vertèbres du thorax : voir [`epaisseur/`](epaisseur/).
 
-Le fichier Blender détaillé (92 Mo) n'est pas versé dans le dépôt. SHA-256 : `8cdcd923f19db848c0f1de670900fd31fb52fff90964bc6026150d87a12de421`.
+Le fichier Blender détaillé (93 Mo) n'est pas versé dans le dépôt. SHA-256 : `d180610eddeb9c69cdf0aad67eb7fd2dc1b65634a943eb192bdedfa54f01ebb4`.
+
+**Lissage final.** Voir [`lissage/`](lissage/).

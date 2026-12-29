@@ -1,747 +1,747 @@
 {
  "calcaneus_dx": {
   "triangles": 10970,
-  "p95_mm": 0.042,
-  "max_mm": 0.08
+  "p95_mm": 0.026,
+  "max_mm": 0.05
  },
  "calcaneus_sn": {
   "triangles": 10706,
-  "p95_mm": 0.042,
-  "max_mm": 0.095
+  "p95_mm": 0.027,
+  "max_mm": 0.062
  },
  "clavicula_dx": {
   "triangles": 8366,
-  "p95_mm": 0.052,
-  "max_mm": 0.105
+  "p95_mm": 0.025,
+  "max_mm": 0.046
  },
  "clavicula_sn": {
   "triangles": 8018,
-  "p95_mm": 0.053,
-  "max_mm": 0.108
+  "p95_mm": 0.026,
+  "max_mm": 0.052
  },
  "femur_dx": {
   "triangles": 57792,
-  "p95_mm": 0.039,
-  "max_mm": 0.089
+  "p95_mm": 0.017,
+  "max_mm": 0.034
  },
  "femur_sn": {
   "triangles": 57202,
-  "p95_mm": 0.039,
-  "max_mm": 0.09
+  "p95_mm": 0.018,
+  "max_mm": 0.041
  },
  "fibula_dx": {
   "triangles": 14776,
-  "p95_mm": 0.04,
-  "max_mm": 0.093
+  "p95_mm": 0.021,
+  "max_mm": 0.041
  },
  "fibula_sn": {
   "triangles": 14828,
-  "p95_mm": 0.04,
-  "max_mm": 0.08
+  "p95_mm": 0.022,
+  "max_mm": 0.046
  },
  "humerus_dx": {
   "triangles": 94774,
-  "p95_mm": 0.013,
-  "max_mm": 0.028
+  "p95_mm": 0.008,
+  "max_mm": 0.017
  },
  "humerus_sn": {
   "triangles": 93240,
-  "p95_mm": 0.013,
-  "max_mm": 0.026
+  "p95_mm": 0.008,
+  "max_mm": 0.022
  },
  "os_capitatum_dx": {
   "triangles": 1506,
-  "p95_mm": 0.112,
-  "max_mm": 0.188
+  "p95_mm": 0.082,
+  "max_mm": 0.192
  },
  "os_capitatum_sn": {
   "triangles": 1418,
-  "p95_mm": 0.091,
-  "max_mm": 0.206
+  "p95_mm": 0.058,
+  "max_mm": 0.132
  },
  "os_coccygis": {
   "triangles": 1316,
-  "p95_mm": 0.078,
-  "max_mm": 0.192
+  "p95_mm": 0.061,
+  "max_mm": 0.099
  },
  "os_coxae_dx": {
   "triangles": 60698,
-  "p95_mm": 0.045,
-  "max_mm": 0.119
+  "p95_mm": 0.02,
+  "max_mm": 0.045
  },
  "os_coxae_sn": {
   "triangles": 61254,
-  "p95_mm": 0.045,
-  "max_mm": 0.123
+  "p95_mm": 0.019,
+  "max_mm": 0.042
  },
  "os_cuboideum_dx": {
   "triangles": 3966,
-  "p95_mm": 0.065,
-  "max_mm": 0.138
- },
- "os_cuboideum_sn": {
-  "triangles": 3234,
-  "p95_mm": 0.055,
-  "max_mm": 0.137
- },
- "os_cuneiforme_intermedium_dx": {
-  "triangles": 1688,
-  "p95_mm": 0.118,
-  "max_mm": 0.222
- },
- "os_cuneiforme_intermedium_sn": {
-  "triangles": 2032,
-  "p95_mm": 0.113,
-  "max_mm": 0.289
- },
- "os_cuneiforme_laterale_dx": {
-  "triangles": 1692,
-  "p95_mm": 0.088,
-  "max_mm": 0.157
- },
- "os_cuneiforme_laterale_sn": {
-  "triangles": 2282,
-  "p95_mm": 0.095,
-  "max_mm": 0.179
- },
- "os_cuneiforme_mediale_dx": {
-  "triangles": 2986,
-  "p95_mm": 0.064,
-  "max_mm": 0.157
- },
- "os_cuneiforme_mediale_sn": {
-  "triangles": 3004,
-  "p95_mm": 0.061,
-  "max_mm": 0.185
- },
- "os_hamatum_dx": {
-  "triangles": 1478,
-  "p95_mm": 0.09,
-  "max_mm": 0.192
- },
- "os_hamatum_sn": {
-  "triangles": 1364,
-  "p95_mm": 0.108,
-  "max_mm": 0.247
- },
- "os_lunatum_dx": {
-  "triangles": 930,
-  "p95_mm": 0.07,
-  "max_mm": 0.156
- },
- "os_lunatum_sn": {
-  "triangles": 940,
-  "p95_mm": 0.068,
-  "max_mm": 0.092
- },
- "os_metacarpi_1_dx": {
-  "triangles": 2036,
-  "p95_mm": 0.049,
-  "max_mm": 0.082
- },
- "os_metacarpi_1_sn": {
-  "triangles": 2130,
-  "p95_mm": 0.053,
-  "max_mm": 0.133
- },
- "os_metacarpi_2_dx": {
-  "triangles": 2832,
-  "p95_mm": 0.057,
-  "max_mm": 0.109
- },
- "os_metacarpi_2_sn": {
-  "triangles": 2792,
-  "p95_mm": 0.06,
-  "max_mm": 0.148
- },
- "os_metacarpi_3_dx": {
-  "triangles": 3054,
-  "p95_mm": 0.064,
-  "max_mm": 0.185
- },
- "os_metacarpi_3_sn": {
-  "triangles": 3098,
-  "p95_mm": 0.064,
-  "max_mm": 0.146
- },
- "os_metacarpi_4_dx": {
-  "triangles": 1872,
-  "p95_mm": 0.055,
-  "max_mm": 0.128
- },
- "os_metacarpi_4_sn": {
-  "triangles": 1844,
-  "p95_mm": 0.062,
-  "max_mm": 0.115
- },
- "os_metacarpi_5_dx": {
-  "triangles": 1856,
-  "p95_mm": 0.062,
-  "max_mm": 0.128
- },
- "os_metacarpi_5_sn": {
-  "triangles": 1914,
-  "p95_mm": 0.078,
-  "max_mm": 0.194
- },
- "os_metatarsi_1_dx": {
-  "triangles": 4998,
-  "p95_mm": 0.052,
-  "max_mm": 0.124
- },
- "os_metatarsi_1_sn": {
-  "triangles": 4668,
-  "p95_mm": 0.057,
-  "max_mm": 0.134
- },
- "os_metatarsi_2_dx": {
-  "triangles": 3384,
-  "p95_mm": 0.064,
-  "max_mm": 0.152
- },
- "os_metatarsi_2_sn": {
-  "triangles": 3380,
-  "p95_mm": 0.068,
-  "max_mm": 0.136
- },
- "os_metatarsi_3_dx": {
-  "triangles": 3068,
-  "p95_mm": 0.054,
-  "max_mm": 0.121
- },
- "os_metatarsi_3_sn": {
-  "triangles": 3002,
   "p95_mm": 0.055,
   "max_mm": 0.139
  },
+ "os_cuboideum_sn": {
+  "triangles": 3234,
+  "p95_mm": 0.045,
+  "max_mm": 0.125
+ },
+ "os_cuneiforme_intermedium_dx": {
+  "triangles": 1688,
+  "p95_mm": 0.105,
+  "max_mm": 0.154
+ },
+ "os_cuneiforme_intermedium_sn": {
+  "triangles": 2032,
+  "p95_mm": 0.082,
+  "max_mm": 0.187
+ },
+ "os_cuneiforme_laterale_dx": {
+  "triangles": 1692,
+  "p95_mm": 0.066,
+  "max_mm": 0.143
+ },
+ "os_cuneiforme_laterale_sn": {
+  "triangles": 2282,
+  "p95_mm": 0.059,
+  "max_mm": 0.168
+ },
+ "os_cuneiforme_mediale_dx": {
+  "triangles": 2986,
+  "p95_mm": 0.051,
+  "max_mm": 0.125
+ },
+ "os_cuneiforme_mediale_sn": {
+  "triangles": 3004,
+  "p95_mm": 0.046,
+  "max_mm": 0.073
+ },
+ "os_hamatum_dx": {
+  "triangles": 1478,
+  "p95_mm": 0.074,
+  "max_mm": 0.253
+ },
+ "os_hamatum_sn": {
+  "triangles": 1364,
+  "p95_mm": 0.076,
+  "max_mm": 0.124
+ },
+ "os_lunatum_dx": {
+  "triangles": 930,
+  "p95_mm": 0.049,
+  "max_mm": 0.079
+ },
+ "os_lunatum_sn": {
+  "triangles": 940,
+  "p95_mm": 0.052,
+  "max_mm": 0.072
+ },
+ "os_metacarpi_1_dx": {
+  "triangles": 2036,
+  "p95_mm": 0.032,
+  "max_mm": 0.056
+ },
+ "os_metacarpi_1_sn": {
+  "triangles": 2130,
+  "p95_mm": 0.037,
+  "max_mm": 0.071
+ },
+ "os_metacarpi_2_dx": {
+  "triangles": 2832,
+  "p95_mm": 0.034,
+  "max_mm": 0.074
+ },
+ "os_metacarpi_2_sn": {
+  "triangles": 2792,
+  "p95_mm": 0.037,
+  "max_mm": 0.069
+ },
+ "os_metacarpi_3_dx": {
+  "triangles": 3054,
+  "p95_mm": 0.039,
+  "max_mm": 0.072
+ },
+ "os_metacarpi_3_sn": {
+  "triangles": 3098,
+  "p95_mm": 0.038,
+  "max_mm": 0.077
+ },
+ "os_metacarpi_4_dx": {
+  "triangles": 1872,
+  "p95_mm": 0.04,
+  "max_mm": 0.072
+ },
+ "os_metacarpi_4_sn": {
+  "triangles": 1844,
+  "p95_mm": 0.046,
+  "max_mm": 0.081
+ },
+ "os_metacarpi_5_dx": {
+  "triangles": 1856,
+  "p95_mm": 0.045,
+  "max_mm": 0.078
+ },
+ "os_metacarpi_5_sn": {
+  "triangles": 1914,
+  "p95_mm": 0.05,
+  "max_mm": 0.073
+ },
+ "os_metatarsi_1_dx": {
+  "triangles": 4998,
+  "p95_mm": 0.034,
+  "max_mm": 0.066
+ },
+ "os_metatarsi_1_sn": {
+  "triangles": 4668,
+  "p95_mm": 0.035,
+  "max_mm": 0.055
+ },
+ "os_metatarsi_2_dx": {
+  "triangles": 3384,
+  "p95_mm": 0.039,
+  "max_mm": 0.081
+ },
+ "os_metatarsi_2_sn": {
+  "triangles": 3380,
+  "p95_mm": 0.04,
+  "max_mm": 0.095
+ },
+ "os_metatarsi_3_dx": {
+  "triangles": 3068,
+  "p95_mm": 0.036,
+  "max_mm": 0.061
+ },
+ "os_metatarsi_3_sn": {
+  "triangles": 3002,
+  "p95_mm": 0.037,
+  "max_mm": 0.058
+ },
  "os_metatarsi_4_dx": {
   "triangles": 2892,
-  "p95_mm": 0.053,
-  "max_mm": 0.144
+  "p95_mm": 0.034,
+  "max_mm": 0.068
  },
  "os_metatarsi_4_sn": {
   "triangles": 2832,
-  "p95_mm": 0.051,
-  "max_mm": 0.118
+  "p95_mm": 0.034,
+  "max_mm": 0.056
  },
  "os_metatarsi_5_dx": {
   "triangles": 3112,
-  "p95_mm": 0.049,
-  "max_mm": 0.11
+  "p95_mm": 0.034,
+  "max_mm": 0.062
  },
  "os_metatarsi_5_sn": {
   "triangles": 3238,
-  "p95_mm": 0.052,
-  "max_mm": 0.096
+  "p95_mm": 0.035,
+  "max_mm": 0.061
  },
  "os_naviculare_dx": {
   "triangles": 3302,
-  "p95_mm": 0.072,
-  "max_mm": 0.153
+  "p95_mm": 0.053,
+  "max_mm": 0.101
  },
  "os_naviculare_sn": {
   "triangles": 3230,
-  "p95_mm": 0.058,
-  "max_mm": 0.244
+  "p95_mm": 0.047,
+  "max_mm": 0.094
  },
  "os_pisiforme_dx": {
   "triangles": 462,
-  "p95_mm": 0.077,
-  "max_mm": 0.124
+  "p95_mm": 0.052,
+  "max_mm": 0.059
  },
  "os_pisiforme_sn": {
   "triangles": 428,
-  "p95_mm": 0.073,
-  "max_mm": 0.106
+  "p95_mm": 0.047,
+  "max_mm": 0.057
  },
  "os_sacrum": {
   "triangles": 40144,
-  "p95_mm": 0.066,
-  "max_mm": 0.176
+  "p95_mm": 0.04,
+  "max_mm": 0.083
  },
  "os_scaphoideum_dx": {
   "triangles": 1422,
-  "p95_mm": 0.09,
-  "max_mm": 0.16
+  "p95_mm": 0.057,
+  "max_mm": 0.112
  },
  "os_scaphoideum_sn": {
   "triangles": 1272,
-  "p95_mm": 0.064,
-  "max_mm": 0.161
+  "p95_mm": 0.055,
+  "max_mm": 0.092
  },
  "os_sesamoideum_hallucis_laterale_dx": {
   "triangles": 668,
-  "p95_mm": 0.086,
-  "max_mm": 0.131
+  "p95_mm": 0.061,
+  "max_mm": 0.074
  },
  "os_sesamoideum_hallucis_laterale_sn": {
   "triangles": 762,
-  "p95_mm": 0.092,
-  "max_mm": 0.143
+  "p95_mm": 0.058,
+  "max_mm": 0.085
  },
  "os_sesamoideum_hallucis_mediale_dx": {
   "triangles": 492,
-  "p95_mm": 0.071,
-  "max_mm": 0.093
+  "p95_mm": 0.064,
+  "max_mm": 0.115
  },
  "os_sesamoideum_hallucis_mediale_sn": {
   "triangles": 672,
-  "p95_mm": 0.083,
-  "max_mm": 0.154
+  "p95_mm": 0.066,
+  "max_mm": 0.122
  },
  "os_sesamoideum_indicis_dx": {
   "triangles": 108,
-  "p95_mm": 0.095,
-  "max_mm": 0.123
+  "p95_mm": 0.103,
+  "max_mm": 0.119
  },
  "os_sesamoideum_indicis_sn": {
   "triangles": 110,
-  "p95_mm": 0.085,
-  "max_mm": 0.105
+  "p95_mm": 0.087,
+  "max_mm": 0.096
  },
  "os_sesamoideum_pollicis_radiale_dx": {
   "triangles": 90,
-  "p95_mm": 0.114,
-  "max_mm": 0.123
+  "p95_mm": 0.107,
+  "max_mm": 0.122
  },
  "os_sesamoideum_pollicis_ulnare_dx": {
   "triangles": 118,
-  "p95_mm": 0.107,
-  "max_mm": 0.124
+  "p95_mm": 0.097,
+  "max_mm": 0.098
  },
  "os_sesamoideum_pollicis_ulnare_sn": {
   "triangles": 80,
-  "p95_mm": 0.127,
-  "max_mm": 0.196
+  "p95_mm": 0.114,
+  "max_mm": 0.114
  },
  "os_trapezium_dx": {
   "triangles": 1120,
-  "p95_mm": 0.097,
-  "max_mm": 0.162
+  "p95_mm": 0.08,
+  "max_mm": 0.117
  },
  "os_trapezium_sn": {
   "triangles": 1178,
-  "p95_mm": 0.074,
-  "max_mm": 0.146
+  "p95_mm": 0.063,
+  "max_mm": 0.122
  },
  "os_trapezoideum_dx": {
   "triangles": 1096,
-  "p95_mm": 0.122,
-  "max_mm": 0.195
+  "p95_mm": 0.113,
+  "max_mm": 0.186
  },
  "os_trapezoideum_sn": {
   "triangles": 864,
-  "p95_mm": 0.118,
-  "max_mm": 0.199
+  "p95_mm": 0.08,
+  "max_mm": 0.142
  },
  "os_triquetrum_dx": {
   "triangles": 806,
-  "p95_mm": 0.095,
-  "max_mm": 0.128
+  "p95_mm": 0.078,
+  "max_mm": 0.156
  },
  "os_triquetrum_sn": {
   "triangles": 752,
-  "p95_mm": 0.07,
-  "max_mm": 0.195
+  "p95_mm": 0.057,
+  "max_mm": 0.079
  },
  "patella_dx": {
   "triangles": 4386,
-  "p95_mm": 0.039,
-  "max_mm": 0.095
+  "p95_mm": 0.023,
+  "max_mm": 0.044
  },
  "patella_sn": {
   "triangles": 4356,
-  "p95_mm": 0.039,
-  "max_mm": 0.077
+  "p95_mm": 0.023,
+  "max_mm": 0.043
  },
  "phalanx_distalis_manus_1_dx": {
   "triangles": 668,
-  "p95_mm": 0.089,
-  "max_mm": 0.122
+  "p95_mm": 0.063,
+  "max_mm": 0.1
  },
  "phalanx_distalis_manus_1_sn": {
   "triangles": 632,
-  "p95_mm": 0.078,
-  "max_mm": 0.111
+  "p95_mm": 0.065,
+  "max_mm": 0.084
  },
  "phalanx_distalis_manus_2_dx": {
   "triangles": 396,
-  "p95_mm": 0.076,
-  "max_mm": 0.135
+  "p95_mm": 0.081,
+  "max_mm": 0.13
  },
  "phalanx_distalis_manus_2_sn": {
   "triangles": 374,
-  "p95_mm": 0.077,
-  "max_mm": 0.087
+  "p95_mm": 0.062,
+  "max_mm": 0.096
  },
  "phalanx_distalis_manus_3_dx": {
   "triangles": 360,
-  "p95_mm": 0.09,
-  "max_mm": 0.123
+  "p95_mm": 0.084,
+  "max_mm": 0.096
  },
  "phalanx_distalis_manus_3_sn": {
   "triangles": 386,
-  "p95_mm": 0.078,
-  "max_mm": 0.122
+  "p95_mm": 0.06,
+  "max_mm": 0.127
  },
  "phalanx_distalis_manus_4_dx": {
   "triangles": 322,
-  "p95_mm": 0.092,
-  "max_mm": 0.171
+  "p95_mm": 0.068,
+  "max_mm": 0.085
  },
  "phalanx_distalis_manus_4_sn": {
   "triangles": 324,
-  "p95_mm": 0.084,
-  "max_mm": 0.123
+  "p95_mm": 0.091,
+  "max_mm": 0.111
  },
  "phalanx_distalis_manus_5_dx": {
   "triangles": 254,
-  "p95_mm": 0.074,
-  "max_mm": 0.129
+  "p95_mm": 0.081,
+  "max_mm": 0.098
  },
  "phalanx_distalis_manus_5_sn": {
   "triangles": 252,
-  "p95_mm": 0.073,
+  "p95_mm": 0.071,
   "max_mm": 0.091
  },
  "phalanx_distalis_pedis_1_dx": {
   "triangles": 1258,
-  "p95_mm": 0.06,
-  "max_mm": 0.101
+  "p95_mm": 0.052,
+  "max_mm": 0.084
  },
  "phalanx_distalis_pedis_1_sn": {
   "triangles": 1370,
-  "p95_mm": 0.056,
-  "max_mm": 0.113
+  "p95_mm": 0.048,
+  "max_mm": 0.067
  },
  "phalanx_distalis_pedis_2_dx": {
   "triangles": 350,
-  "p95_mm": 0.069,
-  "max_mm": 0.106
+  "p95_mm": 0.066,
+  "max_mm": 0.085
  },
  "phalanx_distalis_pedis_2_sn": {
   "triangles": 344,
-  "p95_mm": 0.067,
-  "max_mm": 0.073
+  "p95_mm": 0.07,
+  "max_mm": 0.115
  },
  "phalanx_distalis_pedis_3_dx": {
   "triangles": 380,
-  "p95_mm": 0.06,
-  "max_mm": 0.078
+  "p95_mm": 0.067,
+  "max_mm": 0.077
  },
  "phalanx_distalis_pedis_3_sn": {
   "triangles": 324,
-  "p95_mm": 0.059,
-  "max_mm": 0.074
+  "p95_mm": 0.067,
+  "max_mm": 0.099
  },
  "phalanx_distalis_pedis_4_dx": {
   "triangles": 296,
-  "p95_mm": 0.082,
-  "max_mm": 0.099
+  "p95_mm": 0.065,
+  "max_mm": 0.088
  },
  "phalanx_distalis_pedis_4_sn": {
   "triangles": 262,
-  "p95_mm": 0.08,
-  "max_mm": 0.106
+  "p95_mm": 0.077,
+  "max_mm": 0.101
  },
  "phalanx_distalis_pedis_5_sn": {
   "triangles": 300,
-  "p95_mm": 0.087,
-  "max_mm": 0.112
+  "p95_mm": 0.088,
+  "max_mm": 0.126
  },
  "phalanx_media_distalis_pedis_5_dx": {
   "triangles": 428,
-  "p95_mm": 0.081,
-  "max_mm": 0.129
+  "p95_mm": 0.073,
+  "max_mm": 0.124
  },
  "phalanx_media_manus_2_dx": {
   "triangles": 900,
-  "p95_mm": 0.077,
-  "max_mm": 0.102
+  "p95_mm": 0.058,
+  "max_mm": 0.087
  },
  "phalanx_media_manus_2_sn": {
   "triangles": 812,
-  "p95_mm": 0.066,
-  "max_mm": 0.091
+  "p95_mm": 0.052,
+  "max_mm": 0.075
  },
  "phalanx_media_manus_3_dx": {
   "triangles": 1022,
-  "p95_mm": 0.06,
-  "max_mm": 0.09
+  "p95_mm": 0.045,
+  "max_mm": 0.068
  },
  "phalanx_media_manus_3_sn": {
   "triangles": 1058,
-  "p95_mm": 0.062,
-  "max_mm": 0.099
+  "p95_mm": 0.045,
+  "max_mm": 0.068
  },
  "phalanx_media_manus_4_dx": {
   "triangles": 932,
-  "p95_mm": 0.075,
-  "max_mm": 0.095
+  "p95_mm": 0.042,
+  "max_mm": 0.087
  },
  "phalanx_media_manus_4_sn": {
   "triangles": 908,
-  "p95_mm": 0.066,
-  "max_mm": 0.136
+  "p95_mm": 0.048,
+  "max_mm": 0.074
  },
  "phalanx_media_manus_5_dx": {
   "triangles": 636,
-  "p95_mm": 0.076,
-  "max_mm": 0.141
+  "p95_mm": 0.051,
+  "max_mm": 0.083
  },
  "phalanx_media_manus_5_sn": {
   "triangles": 578,
-  "p95_mm": 0.069,
-  "max_mm": 0.128
+  "p95_mm": 0.05,
+  "max_mm": 0.081
  },
  "phalanx_media_pedis_2_dx": {
   "triangles": 492,
-  "p95_mm": 0.062,
-  "max_mm": 0.095
+  "p95_mm": 0.068,
+  "max_mm": 0.071
  },
  "phalanx_media_pedis_2_sn": {
   "triangles": 488,
-  "p95_mm": 0.076,
-  "max_mm": 0.123
+  "p95_mm": 0.066,
+  "max_mm": 0.085
  },
  "phalanx_media_pedis_3_dx": {
   "triangles": 368,
-  "p95_mm": 0.085,
-  "max_mm": 0.133
+  "p95_mm": 0.063,
+  "max_mm": 0.085
  },
  "phalanx_media_pedis_3_sn": {
   "triangles": 344,
-  "p95_mm": 0.093,
-  "max_mm": 0.166
+  "p95_mm": 0.069,
+  "max_mm": 0.137
  },
  "phalanx_media_pedis_4_dx": {
   "triangles": 320,
-  "p95_mm": 0.119,
-  "max_mm": 0.136
+  "p95_mm": 0.083,
+  "max_mm": 0.1
  },
  "phalanx_media_pedis_4_sn": {
   "triangles": 268,
-  "p95_mm": 0.122,
-  "max_mm": 0.175
+  "p95_mm": 0.076,
+  "max_mm": 0.109
  },
  "phalanx_media_pedis_5_sn": {
   "triangles": 288,
-  "p95_mm": 0.099,
-  "max_mm": 0.175
+  "p95_mm": 0.083,
+  "max_mm": 0.114
  },
  "phalanx_proximalis_manus_1_dx": {
   "triangles": 1272,
-  "p95_mm": 0.068,
-  "max_mm": 0.11
+  "p95_mm": 0.045,
+  "max_mm": 0.079
  },
  "phalanx_proximalis_manus_1_sn": {
   "triangles": 1220,
-  "p95_mm": 0.066,
-  "max_mm": 0.106
+  "p95_mm": 0.042,
+  "max_mm": 0.071
  },
  "phalanx_proximalis_manus_2_dx": {
   "triangles": 1646,
-  "p95_mm": 0.055,
-  "max_mm": 0.086
+  "p95_mm": 0.035,
+  "max_mm": 0.056
  },
  "phalanx_proximalis_manus_2_sn": {
   "triangles": 1584,
-  "p95_mm": 0.049,
-  "max_mm": 0.078
+  "p95_mm": 0.036,
+  "max_mm": 0.055
  },
  "phalanx_proximalis_manus_3_dx": {
   "triangles": 1806,
-  "p95_mm": 0.057,
-  "max_mm": 0.089
+  "p95_mm": 0.034,
+  "max_mm": 0.048
  },
  "phalanx_proximalis_manus_3_sn": {
   "triangles": 1802,
-  "p95_mm": 0.051,
-  "max_mm": 0.096
+  "p95_mm": 0.037,
+  "max_mm": 0.055
  },
  "phalanx_proximalis_manus_4_dx": {
   "triangles": 1424,
-  "p95_mm": 0.065,
-  "max_mm": 0.153
+  "p95_mm": 0.038,
+  "max_mm": 0.068
  },
  "phalanx_proximalis_manus_4_sn": {
   "triangles": 1530,
-  "p95_mm": 0.063,
-  "max_mm": 0.109
+  "p95_mm": 0.042,
+  "max_mm": 0.059
  },
  "phalanx_proximalis_manus_5_dx": {
   "triangles": 1134,
-  "p95_mm": 0.057,
-  "max_mm": 0.103
+  "p95_mm": 0.045,
+  "max_mm": 0.06
  },
  "phalanx_proximalis_manus_5_sn": {
   "triangles": 1112,
-  "p95_mm": 0.066,
-  "max_mm": 0.096
+  "p95_mm": 0.05,
+  "max_mm": 0.098
  },
  "phalanx_proximalis_pedis_1_dx": {
   "triangles": 2420,
-  "p95_mm": 0.071,
-  "max_mm": 0.169
+  "p95_mm": 0.041,
+  "max_mm": 0.073
  },
  "phalanx_proximalis_pedis_1_sn": {
   "triangles": 2408,
-  "p95_mm": 0.053,
-  "max_mm": 0.089
+  "p95_mm": 0.04,
+  "max_mm": 0.064
  },
  "phalanx_proximalis_pedis_2_dx": {
   "triangles": 1058,
-  "p95_mm": 0.067,
-  "max_mm": 0.094
+  "p95_mm": 0.046,
+  "max_mm": 0.089
  },
  "phalanx_proximalis_pedis_2_sn": {
   "triangles": 974,
-  "p95_mm": 0.072,
-  "max_mm": 0.141
+  "p95_mm": 0.049,
+  "max_mm": 0.089
  },
  "phalanx_proximalis_pedis_3_dx": {
   "triangles": 918,
-  "p95_mm": 0.075,
-  "max_mm": 0.114
+  "p95_mm": 0.052,
+  "max_mm": 0.08
  },
  "phalanx_proximalis_pedis_3_sn": {
   "triangles": 848,
-  "p95_mm": 0.074,
-  "max_mm": 0.109
+  "p95_mm": 0.069,
+  "max_mm": 0.117
  },
  "phalanx_proximalis_pedis_4_dx": {
   "triangles": 820,
-  "p95_mm": 0.068,
-  "max_mm": 0.106
+  "p95_mm": 0.064,
+  "max_mm": 0.087
  },
  "phalanx_proximalis_pedis_4_sn": {
   "triangles": 778,
-  "p95_mm": 0.075,
-  "max_mm": 0.156
+  "p95_mm": 0.061,
+  "max_mm": 0.108
  },
  "phalanx_proximalis_pedis_5_dx": {
   "triangles": 878,
-  "p95_mm": 0.06,
-  "max_mm": 0.09
+  "p95_mm": 0.052,
+  "max_mm": 0.087
  },
  "phalanx_proximalis_pedis_5_sn": {
   "triangles": 852,
-  "p95_mm": 0.065,
-  "max_mm": 0.089
+  "p95_mm": 0.051,
+  "max_mm": 0.083
  },
  "radius_dx": {
   "triangles": 40200,
-  "p95_mm": 0.013,
-  "max_mm": 0.027
+  "p95_mm": 0.009,
+  "max_mm": 0.021
  },
  "radius_sn": {
   "triangles": 40476,
-  "p95_mm": 0.014,
-  "max_mm": 0.03
+  "p95_mm": 0.009,
+  "max_mm": 0.02
  },
  "scapula_dx": {
   "triangles": 29306,
-  "p95_mm": 0.046,
-  "max_mm": 0.119
+  "p95_mm": 0.026,
+  "max_mm": 0.051
  },
  "scapula_sn": {
   "triangles": 28346,
-  "p95_mm": 0.046,
-  "max_mm": 0.103
+  "p95_mm": 0.025,
+  "max_mm": 0.051
  },
  "talus_dx": {
   "triangles": 6998,
-  "p95_mm": 0.044,
-  "max_mm": 0.122
+  "p95_mm": 0.035,
+  "max_mm": 0.071
  },
  "talus_sn": {
   "triangles": 6890,
-  "p95_mm": 0.048,
-  "max_mm": 0.135
+  "p95_mm": 0.032,
+  "max_mm": 0.065
  },
  "tibia_dx": {
   "triangles": 38618,
-  "p95_mm": 0.036,
-  "max_mm": 0.085
+  "p95_mm": 0.018,
+  "max_mm": 0.036
  },
  "tibia_sn": {
   "triangles": 38732,
-  "p95_mm": 0.037,
-  "max_mm": 0.08
+  "p95_mm": 0.019,
+  "max_mm": 0.04
  },
  "ulna_dx": {
   "triangles": 45524,
-  "p95_mm": 0.013,
-  "max_mm": 0.029
+  "p95_mm": 0.009,
+  "max_mm": 0.019
  },
  "ulna_sn": {
   "triangles": 45374,
-  "p95_mm": 0.013,
-  "max_mm": 0.028
+  "p95_mm": 0.009,
+  "max_mm": 0.019
  },
  "vertebra_cervicalis_1": {
   "triangles": 31038,
-  "p95_mm": 0.017,
-  "max_mm": 0.038
+  "p95_mm": 0.014,
+  "max_mm": 0.027
  },
  "vertebra_cervicalis_2": {
   "triangles": 24688,
-  "p95_mm": 0.018,
-  "max_mm": 0.038
+  "p95_mm": 0.015,
+  "max_mm": 0.03
  },
  "vertebra_cervicalis_3": {
   "triangles": 4728,
-  "p95_mm": 0.073,
-  "max_mm": 0.122
+  "p95_mm": 0.049,
+  "max_mm": 0.076
  },
  "vertebra_cervicalis_4": {
   "triangles": 4982,
-  "p95_mm": 0.069,
-  "max_mm": 0.123
+  "p95_mm": 0.051,
+  "max_mm": 0.09
  },
  "vertebra_cervicalis_5": {
   "triangles": 5490,
-  "p95_mm": 0.061,
-  "max_mm": 0.151
+  "p95_mm": 0.048,
+  "max_mm": 0.074
  },
  "vertebra_cervicalis_6": {
   "triangles": 5450,
-  "p95_mm": 0.063,
-  "max_mm": 0.116
+  "p95_mm": 0.048,
+  "max_mm": 0.092
  },
  "vertebra_cervicalis_7": {
   "triangles": 6242,
-  "p95_mm": 0.059,
-  "max_mm": 0.139
+  "p95_mm": 0.043,
+  "max_mm": 0.082
  },
  "vertebra_lumbalis_1": {
   "triangles": 11816,
-  "p95_mm": 0.075,
-  "max_mm": 0.159
+  "p95_mm": 0.042,
+  "max_mm": 0.076
  },
  "vertebra_lumbalis_2": {
   "triangles": 13206,
-  "p95_mm": 0.063,
-  "max_mm": 0.126
+  "p95_mm": 0.039,
+  "max_mm": 0.076
  },
  "vertebra_lumbalis_3": {
   "triangles": 14882,
-  "p95_mm": 0.063,
-  "max_mm": 0.135
+  "p95_mm": 0.037,
+  "max_mm": 0.068
  },
  "vertebra_lumbalis_4": {
   "triangles": 15048,
-  "p95_mm": 0.062,
-  "max_mm": 0.128
+  "p95_mm": 0.037,
+  "max_mm": 0.085
  },
  "vertebra_lumbalis_5": {
   "triangles": 14460,
-  "p95_mm": 0.061,
-  "max_mm": 0.143
+  "p95_mm": 0.038,
+  "max_mm": 0.077
  },
  "vertebra_lumbalis_6": {
   "triangles": 15026,
-  "p95_mm": 0.064,
-  "max_mm": 0.144
+  "p95_mm": 0.038,
+  "max_mm": 0.074
  }
 }

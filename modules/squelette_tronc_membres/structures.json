@@ -175,7 +175,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -216,7 +217,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -230,7 +232,7 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 430.0
+    "valeur_modele": 429.8
    }
   ],
   "geometrie": {
@@ -254,7 +256,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -278,7 +281,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -302,7 +306,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -326,7 +331,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -350,7 +356,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -374,7 +381,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -398,7 +406,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -422,7 +431,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -448,7 +458,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -462,7 +473,7 @@
      "collu_2026"
     ],
     "justification": "Population turque, scanner.",
-    "valeur_modele": 225.1
+    "valeur_modele": 225.0
    }
   ],
   "geometrie": {
@@ -488,7 +499,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -530,7 +542,8 @@
    "Cavités médullaires comblées",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -558,7 +571,8 @@
    "Cavités médullaires comblées",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -582,7 +596,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -606,7 +621,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -630,7 +646,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -654,7 +671,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -678,7 +696,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -702,7 +721,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -726,7 +746,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -752,7 +773,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -778,7 +800,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -803,7 +826,8 @@
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -828,7 +852,8 @@
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -856,7 +881,8 @@
    "Cavités médullaires comblées",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -884,7 +910,8 @@
    "Cavités médullaires comblées",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -952,7 +979,8 @@
    "Cavités médullaires comblées",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -980,7 +1008,8 @@
    "Cavités médullaires comblées",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1044,7 +1073,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1070,7 +1100,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1084,7 +1115,7 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 345.4
+    "valeur_modele": 345.1
    }
   ],
   "geometrie": {
@@ -1109,7 +1140,8 @@
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1133,7 +1165,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1159,7 +1192,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1173,7 +1207,7 @@
      "simon_2023"
     ],
     "justification": "Radiographies debout, points de mesure différents de la longueur maximale du modèle.",
-    "valeur_modele": 350.9
+    "valeur_modele": 350.3
    }
   ],
   "geometrie": {
@@ -1198,7 +1232,8 @@
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1222,7 +1257,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1246,7 +1282,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1271,7 +1308,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1295,7 +1333,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1320,7 +1359,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1345,7 +1385,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1369,7 +1410,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1394,7 +1436,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1420,7 +1463,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1460,7 +1504,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1474,7 +1519,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 68.7
+    "valeur_modele": 68.6
    }
   ],
   "geometrie": {
@@ -1500,7 +1545,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1514,7 +1560,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 70.1
+    "valeur_modele": 70.0
    }
   ],
   "geometrie": {
@@ -1540,7 +1586,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1554,7 +1601,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 58.0
+    "valeur_modele": 57.8
    }
   ],
   "geometrie": {
@@ -1580,7 +1627,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -1594,7 +1642,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 56.6
+    "valeur_modele": 56.3
    }
   ],
   "geometrie": {
@@ -1618,7 +1666,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1642,7 +1691,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1667,7 +1717,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1692,7 +1743,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1717,7 +1769,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1742,7 +1795,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1767,7 +1821,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1792,7 +1847,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1817,7 +1873,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1842,7 +1899,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1867,7 +1925,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1892,7 +1951,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1917,7 +1977,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1942,7 +2003,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1967,7 +2029,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -1992,7 +2055,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2016,7 +2080,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2040,7 +2105,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2065,7 +2131,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2089,7 +2156,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2114,7 +2182,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2139,7 +2208,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2163,7 +2233,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2188,7 +2259,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2214,7 +2286,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -2228,7 +2301,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 45.3
+    "valeur_modele": 45.2
    }
   ],
   "geometrie": {
@@ -2254,7 +2327,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -2268,7 +2342,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 69.5
+    "valeur_modele": 69.4
    }
   ],
   "geometrie": {
@@ -2294,7 +2368,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -2308,7 +2383,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 67.4
+    "valeur_modele": 67.3
    }
   ],
   "geometrie": {
@@ -2335,7 +2410,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -2349,7 +2425,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 57.1
+    "valeur_modele": 56.9
    }
   ],
   "geometrie": {
@@ -2375,7 +2451,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [
    {
@@ -2389,7 +2466,7 @@
      "rodriguez_2027"
     ],
     "justification": "Adultes colombiens, scanner.",
-    "valeur_modele": 56.5
+    "valeur_modele": 56.3
    }
   ],
   "geometrie": {
@@ -2413,7 +2490,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2437,7 +2515,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2461,7 +2540,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2486,7 +2566,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2511,7 +2592,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2536,7 +2618,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2561,7 +2644,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2586,7 +2670,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2611,7 +2696,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2636,7 +2722,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2661,7 +2748,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2686,7 +2774,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2711,7 +2800,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2736,7 +2826,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2761,7 +2852,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2786,7 +2878,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2811,7 +2904,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2835,7 +2929,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2859,7 +2954,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2884,7 +2980,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2908,7 +3005,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2932,7 +3030,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2956,7 +3055,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -2981,7 +3081,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3007,7 +3108,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3033,7 +3135,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3059,7 +3162,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3086,7 +3190,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3112,7 +3217,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3136,7 +3242,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3160,7 +3267,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3184,7 +3292,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3208,7 +3317,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3233,7 +3343,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3258,7 +3369,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3283,7 +3395,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3308,7 +3421,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3333,7 +3447,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3358,7 +3473,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3383,7 +3499,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3408,7 +3525,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3433,7 +3551,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3458,7 +3577,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3483,7 +3603,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3508,7 +3629,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3532,7 +3654,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3556,7 +3679,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3581,7 +3705,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3605,7 +3730,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3629,7 +3755,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3653,7 +3780,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3678,7 +3806,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)"
+   "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3704,7 +3833,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3730,7 +3860,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3756,7 +3887,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3783,7 +3915,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3809,7 +3942,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas"
+   "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3833,7 +3967,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3857,7 +3992,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3881,7 +4017,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3905,7 +4042,8 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Cavités médullaires comblées"
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3930,7 +4068,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3955,7 +4094,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -3980,7 +4120,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4005,7 +4146,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4030,7 +4172,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4055,7 +4198,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4080,7 +4224,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4105,7 +4250,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4130,7 +4276,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4155,7 +4302,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
@@ -4180,7 +4328,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane"
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
   ],
   "mesures": [],
   "geometrie": {
