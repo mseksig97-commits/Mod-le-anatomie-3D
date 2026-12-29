@@ -1,6 +1,8 @@
 """Noms, hiérarchie et fiches du module ligaments ; usage : fiche.py <brut.pkl> <dépôt> <maillages.npz>"""
 import json,re,sys,pickle,csv,numpy as np
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent))
+from noms_ta2 import officiel,OS as OSL
 F=dict(l.split('=') for l in '''cruciatum_anterius=Ligament croisé antérieur
 cruciatum_posterius=Ligament croisé postérieur
 collaterale_fibulare=Ligament collatéral fibulaire du genou
@@ -150,6 +152,8 @@ def francais(b):
     if m:return F[m[1]]+' '+ADJ[m[2]]
     raise KeyError(b)
 def latin(b):
+    m=re.search(r'_(ca|ha|td|tm|c1|c2|c3|cu)_m(\d)$',b)
+    if m:return latin(b[:m.start()])+f', {OSL[m[1]]} et os '+('metatarsi ' if 'metatars' in b else 'metacarpi ')+m[2]
     x=re.sub(r'_([ctls]\d+)_([ctls]\d+)$',lambda m:f' {niv(m[1])}-{niv(m[2])}',b);x=re.sub(r'_(\d\d)$',lambda m:', costa '+str(int(m[1])),x);x=re.sub(r'_(manus|pedis)_(\d)',r' \1, digitus \2,',x).rstrip(',').replace(',_',', ')
     x=x.replace('_pars_',', pars ').replace('talofibulare','talofibulare');x=x.replace('_',' ');return x[0].upper()+x[1:]
 G=[('columnae_vertebralis','Ligamenta columnae vertebralis','Ligaments du rachis'),('craniocervicalia','Ligamenta craniocervicalia et mandibulae','Ligaments de la jonction craniocervicale et de la mandibule'),('thoracis','Ligamenta thoracis','Ligaments du thorax'),('cinguli_pectoralis','Ligamenta cinguli pectoralis et humeri','Ligaments de la ceinture scapulaire et de l’épaule'),('cubiti_antebrachii','Ligamenta cubiti et antebrachii','Ligaments du coude et de l’avant-bras'),('manus','Ligamenta manus','Ligaments du poignet et de la main'),('pelvis_coxae','Ligamenta pelvis et coxae','Ligaments du bassin et de la hanche'),('genus_cruris','Ligamenta genus et cruris','Ligaments du genou et de la jambe'),('pedis','Ligamenta pedis','Ligaments de la cheville et du pied')]
@@ -182,7 +186,7 @@ if __name__=='__main__':
     for g,l,f in G:ST.append(dict(id='ligamenta_'+g,terme_latin=l,terme_francais=f,ta2_id=None,hors_ta2='Regroupement propre au projet',parent='ligamenta',groupe=True,mesures=[]))
     for m in('crane','thorax_squelette','squelette_tronc_membres'):
         for s in json.load(open(D.parent/m/'structures.json')):fr[s['id']]=s['terme_francais']
-    out={};lignes=[]
+    out={};lignes=[];REN={}
     for n in sorted(R):
         x=R[n];b=re.sub(r'_(dx|sn)$','',n);c=n[-2:] if n!=b else None;cote={'dx':', côté droit','sn':', côté gauche',None:''}[c];a,o=x['os'];g=G[groupe((a,o),n)]
         src=['gray_1918','nlm_vhp'];mes=[]
@@ -191,12 +195,14 @@ if __name__=='__main__':
                 if e:
                     mes.append(dict(nom=lab,valeur=e[0],unite='mm',dispersion=e[1],effectif=e[2],statut='extrapole',sources=[e[3]],justification=('Milieu de l’étendue publiée, faute de moyenne globale' if e[3]=='matsui_2017' else 'Valeur d’autres sujets, une seule étude lue en résumé'),valeur_modele=round(float(v),1)))
                     if e[3] not in src:src.append(e[3])
-        ST.append(dict(id=n,terme_latin=latin(b)+(f' ({c})' if c else ''),terme_francais=francais(b)+cote,ta2_id=None,hors_ta2='Identifiant TA2 non relevé : le chapitre des articulations n’a pas pu être consulté. Conformité du terme à vérifier.',parent='ligamenta_'+g[0],statut='extrapole',justification=f'Ligament non visible sur les images du sujet. Insertions : {fr[a]} et {fr[o]}, d’après la description citée. Épaisseur choisie par le projet, sans mesure.',sources=src,simplifications=['Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os','Fibres, faisceaux et fusion avec la capsule non représentés'],mesures=mes,geometrie=dict(source='nlm_vhp',individu='vh_femme',methode='Construit par calcul sur les os du sujet ; '+('insertion relevée à droite puis reportée à gauche par superposition de l’os' if c=='sn' and not re.search(r'flavum|costo|costa|intertransv|phalang|interossea|annulare|chorda|profundum',n) else 'insertion relevée sur l’os')),validation='V2',relectures=[]))
+        nb,num,note=officiel(b);REN[b]=nb;REN[n]=nb+(f'_{c}' if c else '')
+        ST.append(dict(id=n,terme_latin=latin(nb)+(f' ({c})' if c else ''),terme_francais=francais(b)+cote,ta2_id=num,hors_ta2=note,parent='ligamenta_'+g[0],statut='extrapole',justification=f'Ligament non visible sur les images du sujet. Insertions : {fr[a]} et {fr[o]}, d’après la description citée. Épaisseur choisie par le projet, sans mesure.',sources=src,simplifications=['Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os','Fibres, faisceaux et fusion avec la capsule non représentés'],mesures=mes,geometrie=dict(source='nlm_vhp',individu='vh_femme',methode='Construit par calcul sur les os du sujet ; '+('insertion relevée à droite puis reportée à gauche par superposition de l’os' if c=='sn' and not re.search(r'flavum|costo|costa|intertransv|phalang|interossea|annulare|chorda|profundum',n) else 'insertion relevée sur l’os')),validation='V2',relectures=[]))
         out[n+'/v']=x['v'].astype('f4');out[n+'/t']=x['t'].astype('i4');out[n+'/comble']=np.zeros(len(x['v']),bool)
         lignes.append([n,a,o,round(float(x['long']),1),round(float(x['larg']),1),x['e'],round(100*x['dedans'],1),round(x['axe'],2)])
-    L=[s['id'] for s in ST if not s.get('groupe')];J=lambda f,d:(D/f).write_text(json.dumps(d,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
-    J('structures.json',ST);np.savez(sys.argv[3],**out)
-    with open(D/'reconstruction/dimensions.csv','w',newline='') as f:w=csv.writer(f);w.writerow(['ligament','os_a','os_b','longueur_mm','largeur_mm','epaisseur_choisie_mm','part_dans_l_os_pct','distance_min_axe_os_mm']);w.writerows(lignes)
+    L=[s['id'] for s in ST if not s.get('groupe')];assert len({REN[n] for n in L})==len(L)
+    J=lambda f,d:(D/f).write_text(re.sub(r'"([a-z0-9_]+)"',lambda m:'"'+REN.get(m[1],m[1])+'"',json.dumps(d,ensure_ascii=False,indent=1))+'\n',encoding='utf-8')
+    J('structures.json',ST);np.savez(sys.argv[3],**{REN[k.rsplit('/',1)[0]]+'/'+k.rsplit('/',1)[1]:v for k,v in out.items()})
+    with open(D/'reconstruction/dimensions.csv','w',newline='') as f:w=csv.writer(f);w.writerow(['ligament','os_a','os_b','longueur_mm','largeur_mm','epaisseur_choisie_mm','part_dans_l_os_pct','distance_min_axe_os_mm']);w.writerows([[REN[l[0]]]+l[1:] for l in lignes])
     J('module.json',dict(id='ligaments',titre='Ligaments du squelette',type_modele='individuel',individus=[dict(id='vh_femme',sexe='femme',age=None,source='nlm_vhp')],population_et_methode=None,recalage=None,usage_commercial=None,unite='mm',repere='LPS',fichier_glb='modele/ligaments.glb'))
     def S(id,ref,acces,doi,pmid,lec,fia,st,don,lim,lic='Droits réservés ; seules des valeurs numériques sont citées',re_='interdite'):return dict(id=id,reference=ref,acces=acces,doi=doi,pmid=pmid,lecture=lec,fiabilite=fia,structures_concernees=st,donnees_exploitables=don,limites=lim,licence=lic,reutilisation=re_,cohorte=None)
     P='https://pubmed.ncbi.nlm.nih.gov/'
@@ -215,7 +221,7 @@ if __name__=='__main__':
     U('aucune_relecture',L,'Aucun anatomiste n’a relu ce ligament.','Une insertion peut être décalée ou erronée.',True),
     U('source_unique',L,'Insertion tirée d’un seul traité, l’édition de Gray de 1918.','Les descriptions plus récentes peuvent différer.',True),
     U('epaisseur_choisie',L,'Épaisseur choisie par le projet, sans mesure.','Volume et section sans valeur anatomique.'),
-    U('ta2_non_releve',L,'Numéro de la Terminologia Anatomica non relevé.','Nom à vérifier dans le chapitre des articulations de la TA2.'),
+    U('ta2_non_individuel',[s['id'] for s in ST if s['ta2_id'] is None and not s.get('groupe')],'Ligament sans terme propre dans la Terminologia Anatomica.','Nom descriptif choisi par le projet ; il peut différer d’un auteur à l’autre.'),
     U('main_pied_petits',q('manus','pollicis','carp','triquetr','scapholun','trapezo','capitoham','pisom','pedis','hallucis','cuneo','cuneif','cubo','tarso','metatars'),'Petit ligament posé sur des os dont la limite est en partie placée à la main.','Position à quelques millimètres près.'),
     U('longitudinal_enveloppe',q('longitudinale'),'Le ligament suit une enveloppe lissée des corps vertébraux, car les disques ne sont pas modélisés.','Rapport avec les disques non représenté.'),
     U('rachis_calcule',q('flavum','interspin','intertransv','supraspin','costotrans','radiatum','lumbocost'),'Insertion repérée par calcul sur chaque vertèbre ou chaque côte, sans relevé individuel.','Niveau anatomique juste, contour approximatif.'),

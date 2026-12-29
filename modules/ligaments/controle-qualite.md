@@ -41,6 +41,10 @@ Hors dispersion : la partie calcanéocuboïdienne du ligament bifurqué (+1,4 à
 - OBJ, FBX, USD, GLB : rouverts, 718 pièces. STL : 718 fichiers écrits, 80 rouverts.
 - Version allégée : 95 % des points à 0,2 mm ou moins de l'original ; maximum 0,25 mm.
 
+## Nomenclature
+
+Termes latins comparés un à un au PDF officiel de la TA2 : 700 pièces ont un numéro, 18 n'ont pas de terme propre. Les noms de travail qui différaient ont été corrigés, y compris dans les identifiants.
+
 ## Conclusion
 
 Niveau **V2** pour les 718 pièces, toutes « extrapolées ». Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.
