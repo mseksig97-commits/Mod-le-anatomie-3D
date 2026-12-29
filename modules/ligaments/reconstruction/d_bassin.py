@@ -1,0 +1,29 @@
+from lig import *
+C,CS,S,X,F,L='os_coxae_dx','os_coxae_sn','os_sacrum','os_coccygis','femur_dx','vertebra_lumbalis_6'
+D={
+'ligamentum_sacrotuberale':dict(a=[(C,'P',-62,-818),(S,'P',-48,-826),(S,'P',-34,-846),(X,'P',-16,-866)],b=[(C,'L',38,-922),(C,'L',26,-941)],e=3),
+'ligamentum_sacrospinale':dict(a=[(S,'A',-35,-843),(X,'A',-17,-863),(X,'A',-14,-873)],b=[(C,'L',41,-882)],w=8,e=2.5),
+'ligamentum_sacroiliacum_anterius':dict(a=[(S,'A',-57,-778),(S,'A',-56,-812)],b=[(C,'A',-73,-775),(C,'A',-71,-812)],e=1.5),
+'ligamentum_sacroiliacum_posterius_breve':dict(a=[(S,'P',-28,-788),(S,'P',-32,-810)],b=[(C,'P',-56,-782),(C,'P',-57,-797)],e=3),
+'ligamentum_sacroiliacum_posterius_longum':dict(a=[(S,'P',-36,-824)],b=[(C,'P',-55,-800)],w=8,e=3),
+'ligamentum_sacroiliacum_interosseum':dict(a=[(S,'N',-42,57,-784),(S,'N',-44,66,-803)],b=[(C,'N',-60,57,-779),(C,'N',-60,68,-797)],e=6),
+'ligamentum_iliolumbale':dict(a=[(L,'A',-53,-751)],b=[(C,'L',38,-756)],w=9,wb=14,e=3),
+'membrana_obturatoria':dict(a=[(C,'L',-29,-894),(C,'L',-26,-908),(C,'L',-16,-921),(C,'L',-6,-925),(C,'L',2,-928)],b=[(C,'L',-14,-896),(C,'L',0,-897),(C,'L',10,-908),(C,'L',10,-918),(C,'L',8,-926)],e=1.2),
+'ligamentum_inguinale':dict(a=[(C,'A',-145,-822)],b=[(C,'A',-26,-904)],w=6,e=2.5),
+'ligamentum_sacrococcygeum_laterale':dict(a=[(S,'P',-24,-851)],b=[(X,'P',-15,-861)],w=3,e=1.5),
+'ligamentum_iliofemorale_pars_transversa':dict(a=[(C,'A',-123,-856)],b=[(F,'A',-155,-893)],w=10,wb=13,e=5),
+'ligamentum_iliofemorale_pars_descendens':dict(a=[(C,'A',-117,-862)],b=[(F,'A',-132,-922)],w=10,wb=16,e=5),
+'ligamentum_pubofemorale':dict(a=[(C,'A',-82,-896)],b=[(F,'A',-125,-920)],w=14,wb=10,e=3),
+'ligamentum_ischiofemorale':dict(a=[(C,'R',22,-893)],b=[(F,'P',-140,-894)],w=20,wb=12,e=3),
+'ligamentum_capitis_femoris':dict(a=[(F,'L',-8,-886)],b=[(C,'R',-12,-896)],w=8,e=2),
+'ligamentum_transversum_acetabuli':dict(a=[(C,'R',2,-900)],b=[(C,'R',-28,-897)],w=4,e=2.5),
+}
+M={
+'ligamentum_pubicum_superius':dict(a=[(C,'N',-20,-55,-901)],b=[(CS,'N',6,-55,-901)],w=6,e=2.5),
+'ligamentum_pubicum_inferius':dict(a=[(C,'N',-20,-38,-926)],b=[(CS,'N',6,-38,-926)],w=8,e=4),
+'ligamentum_sacrococcygeum_anterius':dict(a=[(S,'A',-9,-851)],b=[(X,'A',-9,-868)],w=8,e=1.5),
+'ligamentum_sacrococcygeum_posterius_superficiale':dict(a=[(S,'P',-15,-838),(S,'P',1,-838)],b=[(X,'P',-12,-864),(X,'P',-3,-864)],w=9,e=1.5),
+}
+if __name__=='__main__':
+    R={**faire(D),**faire(M)};lo,hi=[-175,-70,-960],[20,110,-735]
+    montre(None,'bassin.png',[C,CS,S,X,L,F],lo,hi,'AP',.25,n=2,res=R);montre(None,'bassin2.png',[C,S,X,L],[-170,-70,-960],[-7,110,-735],'L',.25,n=2,res=R);montre(None,'bassin3.png',[C,F],[-190,-70,-960],[-60,70,-840],'RP',.25,n=2,res=R)

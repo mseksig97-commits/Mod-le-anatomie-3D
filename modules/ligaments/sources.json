@@ -1,0 +1,139 @@
+[
+ {
+  "id": "nlm_vhp",
+  "reference": "U.S. National Library of Medicine. The Visible Human Project.",
+  "acces": "https://www.nlm.nih.gov/research/visible/getting_data.html",
+  "doi": "10.5281/zenodo.12690049",
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "corps entier"
+  ],
+  "donnees_exploitables": "Femme : scanner post mortem en coupes jointives de 1 mm, deux séries de la tête aux pieds ; cryosections tous les 0,33 mm",
+  "limites": "Un seul sujet ; coudes coupés par le bord du champ du scanner ; deux séries séparées au milieu des fémurs ; taille du pixel variable selon la hauteur ; lésions du sujet non recherchées",
+  "licence": "Conditions de la NLM (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) : mention « Courtesy of the U.S. National Library of Medicine », aucune approbation de la NLM suggérée, et signaler si les données ne sont pas la version la plus récente",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "gray_1918",
+  "reference": "Gray H. Anatomy of the Human Body, 20e édition (Lewis WH, éd.). Philadelphia: Lea & Febiger, 1918. Chapitre Syndesmology.",
+  "acces": "https://theodora.com/anatomy/the_knee_joint.html",
+  "doi": null,
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "Tous les ligaments du module"
+  ],
+  "donnees_exploitables": "Os et zones d’insertion de chaque ligament ; quelques dimensions (ligament patellaire environ 8 cm, ligament collatéral tibial environ 10 cm)",
+  "limites": "Traité ancien, lu en extraits sur une copie en ligne (24 pages d’articulations) ; nomenclature différente de la TA2 ; presque aucune mesure ; source unique pour les insertions",
+  "licence": "Édition de 1918, domaine public aux États-Unis",
+  "reutilisation": "libre",
+  "cohorte": null
+ },
+ {
+  "id": "saxena_2012",
+  "reference": "Saxena A, Ray B, Rajagopal KV, D’Souza AS, Pyrtuh S. Morphometry and magnetic resonance imaging of anterior cruciate ligament and measurement of secondary signs of anterior cruciate ligament tear. Bratisl Lek Listy 2012;113(9):539-43.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/22979909/",
+  "doi": "10.4149/bll_2012_121",
+  "pmid": "22979909",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_cruciatum_anterius"
+  ],
+  "donnees_exploitables": "Longueur 32,5 ± 4,33 mm, largeur 9,38 ± 1,58 mm",
+  "limites": "26 genoux formolés, 21 hommes et 5 femmes",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "laprade_2007",
+  "reference": "LaPrade RF, Engebretsen AH, Ly TV, Johansen S, Wentorf FA, Engebretsen L. The anatomy of the medial part of the knee. J Bone Joint Surg Am 2007;89(9):2000-10.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/17768198/",
+  "doi": "10.2106/JBJS.F.01176",
+  "pmid": "17768198",
+  "lecture": "resume",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "ligamentum_collaterale_tibiale"
+  ],
+  "donnees_exploitables": "Longueur moyenne 94,8 mm ; insertion tibiale distale 61,2 mm sous l’interligne",
+  "limites": "8 genoux ; pas de dispersion dans le résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "matsui_2017",
+  "reference": "Matsui K, Takao M, Tochigi Y, Ozeki S, Glazebrook M. Anatomy of anterior talofibular ligament and calcaneofibular ligament for minimally invasive surgery: a systematic review. Knee Surg Sports Traumatol Arthrosc 2017;25(6):1892-1902.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/27295109/",
+  "doi": "10.1007/s00167-016-4194-y",
+  "pmid": "27295109",
+  "lecture": "resume",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "ligamentum_talofibulare_anterius",
+   "ligamentum_calcaneofibulare"
+  ],
+  "donnees_exploitables": "Longueurs 12 à 24,8 mm (talofibulaire antérieur) et 18,5 à 35,8 mm (calcanéofibulaire) ; largeurs 5 à 11,1 et 4,6 à 7,6 mm",
+  "limites": "Étendue de 16 études, sans moyenne globale",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "kitsoulis_2011",
+  "reference": "Kitsoulis P, Marini A, Pseftinakou A, Iliou K, Galani V, Paraskevas G. Morphological study of the calcaneofibular ligament in cadavers. Folia Morphol (Warsz) 2011;70(3):180-4.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/21866529/",
+  "doi": null,
+  "pmid": "21866529",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_calcaneofibulare"
+  ],
+  "donnees_exploitables": "Longueur 31,8 mm, largeur 4,4 mm, épaisseur 1,5 mm",
+  "limites": "72 membres ; pas de dispersion dans le résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "kafka_2019",
+  "reference": "Kafka RM, Aveytua IL, Choi PJ, et al. Anatomico-radiological Study of the Bifurcate Ligament of the Foot with Clinical Significance. Cureus 2019;11(1):e3847.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/30891387/",
+  "doi": "10.7759/cureus.3847",
+  "pmid": "30891387",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_bifurcatum"
+  ],
+  "donnees_exploitables": "Longueurs 22,7 ± 4,12 mm (calcanéonaviculaire) et 10,9 ± 2,53 mm (calcanéocuboïdien)",
+  "limites": "53 pieds embaumés",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "demir_2019",
+  "reference": "Demir M, Güneri B. Geometric Morphology of the Coracoacromial Ligament: A Cadaveric Study. Biomed Res Int 2019;2019:3024769.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/30881984/",
+  "doi": "10.1155/2019/3024769",
+  "pmid": "30881984",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_coracoacromiale"
+  ],
+  "donnees_exploitables": "Bord latéral 34,94 ± 4,59 mm, bord médial 33,58 ± 5,31 mm",
+  "limites": "60 épaules, sujets de 61 à 98 ans",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ }
+]

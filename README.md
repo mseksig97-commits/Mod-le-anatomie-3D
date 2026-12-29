@@ -2,7 +2,7 @@
 
 Modèles anatomiques humains en 3D destinés aux professionnels de santé, anatomistes et chirurgiens. Chaque modèle doit être anatomiquement justifiable, documenté et reproductible, et pas seulement réaliste.
 
-**État : squelette complet, 260 pièces, non validé : 236 du même sujet, 21 dents venues d'un autre individu et 3 pièces d'os alvéolaire reconstitué. Trois modules : la [cage thoracique osseuse](modules/thorax_squelette/) (59 pièces), le [tronc et les membres](modules/squelette_tronc_membres/) (149 pièces) et le [crâne](modules/crane/) (52 pièces, dents et os hyoïde compris).**
+**État : squelette complet et ligaments, 978 pièces, non validé. Les 260 pièces osseuses et dentaires comprennent 236 pièces du même sujet, 21 dents venues d'un autre individu et 3 pièces d'os alvéolaire reconstitué. Les 718 [ligaments](modules/ligaments/) sont construits d'après une description anatomique, pas observés sur le sujet. Quatre modules : la [cage thoracique osseuse](modules/thorax_squelette/) (59 pièces), le [tronc et les membres](modules/squelette_tronc_membres/) (149), le [crâne](modules/crane/) (52, dents et os hyoïde compris) et les ligaments.**
 
 | Où | Quoi |
 |---|---|

@@ -1,0 +1,41 @@
+[
+ {
+  "id": "ligament_calcaneocuboidien_absent",
+  "structures": [
+   "ligamentum_bifurcatum_pars_calcaneocuboidea_dx",
+   "ligamentum_bifurcatum_pars_calcaneocuboidea_sn"
+  ],
+  "description": "Absence de la partie calcanéocuboïdienne du ligament bifurqué",
+  "frequence": "9,4 %, n = 53",
+  "population": "Pieds embaumés",
+  "sources": [
+   "kafka_2019"
+  ]
+ },
+ {
+  "id": "calcaneofibulaire_faisceaux",
+  "structures": [
+   "ligamentum_calcaneofibulare_dx",
+   "ligamentum_calcaneofibulare_sn"
+  ],
+  "description": "Ligament calcanéofibulaire à deux ou trois faisceaux",
+  "frequence": "22,2 % à deux faisceaux et 5,6 % à trois, n = 72",
+  "population": "Membres inférieurs de cadavres",
+  "sources": [
+   "kitsoulis_2011"
+  ]
+ },
+ {
+  "id": "coracoacromial_formes",
+  "structures": [
+   "ligamentum_coracoacromiale_dx",
+   "ligamentum_coracoacromiale_sn"
+  ],
+  "description": "Forme du ligament coracoacromial : en V, en bande large, quadrangulaire, en Y ou à faisceaux multiples. Une bande simple est modélisée.",
+  "frequence": "40 %, 20 %, 15 %, 15 % et 10 %, n = 60",
+  "population": "Épaules de sujets de 61 à 98 ans",
+  "sources": [
+   "demir_2019"
+  ]
+ }
+]
