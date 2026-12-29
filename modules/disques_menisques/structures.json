@@ -1,0 +1,820 @@
+[
+ {
+  "id": "disci_et_menisci",
+  "terme_latin": "Disci intervertebrales et menisci",
+  "terme_francais": "Disques intervertébraux et ménisques",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "disci_intervertebrales",
+  "terme_latin": "Disci intervertebrales",
+  "terme_francais": "Disques intervertébraux",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "disci_et_menisci",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "menisci_genus",
+  "terme_latin": "Menisci genus",
+  "terme_francais": "Ménisques du genou",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "disci_et_menisci",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "discus_intervertebralis_c2_c3",
+  "terme_latin": "Discus intervertebralis C2-C3",
+  "terme_francais": "Disque intervertébral C2-C3",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_c3_c4",
+  "terme_latin": "Discus intervertebralis C3-C4",
+  "terme_francais": "Disque intervertébral C3-C4",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_c4_c5",
+  "terme_latin": "Discus intervertebralis C4-C5",
+  "terme_francais": "Disque intervertébral C4-C5",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_c5_c6",
+  "terme_latin": "Discus intervertebralis C5-C6",
+  "terme_francais": "Disque intervertébral C5-C6",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_c6_c7",
+  "terme_latin": "Discus intervertebralis C6-C7",
+  "terme_francais": "Disque intervertébral C6-C7",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_c7_t01",
+  "terme_latin": "Discus intervertebralis C7-T1",
+  "terme_francais": "Disque intervertébral C7-T1",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t01_t02",
+  "terme_latin": "Discus intervertebralis T1-T2",
+  "terme_francais": "Disque intervertébral T1-T2",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t02_t03",
+  "terme_latin": "Discus intervertebralis T2-T3",
+  "terme_francais": "Disque intervertébral T2-T3",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t03_t04",
+  "terme_latin": "Discus intervertebralis T3-T4",
+  "terme_francais": "Disque intervertébral T3-T4",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t04_t05",
+  "terme_latin": "Discus intervertebralis T4-T5",
+  "terme_francais": "Disque intervertébral T4-T5",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t05_t06",
+  "terme_latin": "Discus intervertebralis T5-T6",
+  "terme_francais": "Disque intervertébral T5-T6",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t06_t07",
+  "terme_latin": "Discus intervertebralis T6-T7",
+  "terme_francais": "Disque intervertébral T6-T7",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t07_t08",
+  "terme_latin": "Discus intervertebralis T7-T8",
+  "terme_francais": "Disque intervertébral T7-T8",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t08_t09",
+  "terme_latin": "Discus intervertebralis T8-T9",
+  "terme_francais": "Disque intervertébral T8-T9",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t09_t10",
+  "terme_latin": "Discus intervertebralis T9-T10",
+  "terme_francais": "Disque intervertébral T9-T10",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t10_t11",
+  "terme_latin": "Discus intervertebralis T10-T11",
+  "terme_francais": "Disque intervertébral T10-T11",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t11_t12",
+  "terme_latin": "Discus intervertebralis T11-T12",
+  "terme_francais": "Disque intervertébral T11-T12",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_t12_l1",
+  "terme_latin": "Discus intervertebralis T12-L1",
+  "terme_francais": "Disque intervertébral T12-L1",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur, moyenne des bords et du centre, femmes",
+    "valeur": 4.8,
+    "unite": "mm",
+    "dispersion": "± 0,8",
+    "effectif": 131,
+    "statut": "extrapole",
+    "sources": [
+     "bach_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 4.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_l1_l2",
+  "terme_latin": "Discus intervertebralis L1-L2",
+  "terme_francais": "Disque intervertébral L1-L2",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur, moyenne des bords et du centre, femmes",
+    "valeur": 5.8,
+    "unite": "mm",
+    "dispersion": "± 0,9",
+    "effectif": 131,
+    "statut": "extrapole",
+    "sources": [
+     "bach_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 6.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_l2_l3",
+  "terme_latin": "Discus intervertebralis L2-L3",
+  "terme_francais": "Disque intervertébral L2-L3",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur, moyenne des bords et du centre, femmes",
+    "valeur": 6.9,
+    "unite": "mm",
+    "dispersion": "± 1,1",
+    "effectif": 131,
+    "statut": "extrapole",
+    "sources": [
+     "bach_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 7.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_l3_l4",
+  "terme_latin": "Discus intervertebralis L3-L4",
+  "terme_francais": "Disque intervertébral L3-L4",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur, moyenne des bords et du centre, femmes",
+    "valeur": 7.6,
+    "unite": "mm",
+    "dispersion": "± 1,2",
+    "effectif": 131,
+    "statut": "extrapole",
+    "sources": [
+     "bach_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 8.2
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_l4_l5",
+  "terme_latin": "Discus intervertebralis L4-L5",
+  "terme_francais": "Disque intervertébral L4-L5",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur, moyenne des bords et du centre, femmes",
+    "valeur": 8.5,
+    "unite": "mm",
+    "dispersion": "± 1,6",
+    "effectif": 131,
+    "statut": "extrapole",
+    "sources": [
+     "bach_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 7.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_l5_l6",
+  "terme_latin": "Discus intervertebralis L5-L6",
+  "terme_francais": "Disque intervertébral L5-L6",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_intervertebralis_l6_s1",
+  "terme_latin": "Discus intervertebralis L6-S1",
+  "terme_francais": "Disque intervertébral L6-S1",
+  "ta2_id": 1684,
+  "hors_ta2": null,
+  "parent": "disci_intervertebrales",
+  "statut": "extrapole",
+  "justification": "Bords du disque non distingués des tissus voisins au scanner. Hauteur mesurée entre les deux plateaux osseux du sujet ; contour déduit de leur étendue commune.",
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau fibreux, noyau pulpeux et plaques cartilagineuses non séparés",
+   "Bombement du bord choisi par le projet, 0,8 mm au plus"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur, moyenne des bords et du centre, femmes",
+    "valeur": 8.6,
+    "unite": "mm",
+    "dispersion": "± 1,8",
+    "effectif": 131,
+    "statut": "extrapole",
+    "sources": [
+     "bach_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé ; niveau L5-S1 de l’étude comparé à L6-S1, faute de sixième vertèbre lombale dans l’étude",
+    "valeur_modele": 7.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Espace entre les plateaux vertébraux du modèle, limité à leur contour commun et vérifié sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "meniscus_medialis_dx",
+  "terme_latin": "Meniscus medialis (dx)",
+  "terme_francais": "Ménisque médial, côté droit",
+  "ta2_id": 1888,
+  "hors_ta2": null,
+  "parent": "menisci_genus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main sur des sections radiaires puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le tibia du modèle par recalage rigide"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "meniscus_medialis_sn",
+  "terme_latin": "Meniscus medialis (sn)",
+  "terme_francais": "Ménisque médial, côté gauche",
+  "ta2_id": 1888,
+  "hors_ta2": null,
+  "parent": "menisci_genus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main sur des sections radiaires puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le tibia du modèle par recalage rigide"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "meniscus_lateralis_dx",
+  "terme_latin": "Meniscus lateralis (dx)",
+  "terme_francais": "Ménisque latéral, côté droit",
+  "ta2_id": 1885,
+  "hors_ta2": null,
+  "parent": "menisci_genus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main sur des sections radiaires puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le tibia du modèle par recalage rigide"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "meniscus_lateralis_sn",
+  "terme_latin": "Meniscus lateralis (sn)",
+  "terme_francais": "Ménisque latéral, côté gauche",
+  "ta2_id": 1885,
+  "hors_ta2": null,
+  "parent": "menisci_genus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp_cryosections",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Contours tracés à la main sur des sections radiaires puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le tibia du modèle par recalage rigide"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

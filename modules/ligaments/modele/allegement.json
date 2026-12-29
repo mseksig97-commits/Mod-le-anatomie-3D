@@ -36,13 +36,13 @@
  },
  "ligamentum_anterius_capitis_fibulae_dx": {
   "triangles": 390,
-  "p95_mm": 0.019,
-  "max_mm": 0.035
+  "p95_mm": 0.021,
+  "max_mm": 0.028
  },
  "ligamentum_anterius_capitis_fibulae_sn": {
   "triangles": 452,
-  "p95_mm": 0.029,
-  "max_mm": 0.035
+  "p95_mm": 0.03,
+  "max_mm": 0.046
  },
  "ligamentum_anulare_radii_dx": {
   "triangles": 604,
@@ -80,9 +80,9 @@
   "max_mm": 0.019
  },
  "ligamentum_calcaneocuboideum_dx": {
-  "triangles": 126,
-  "p95_mm": 0.03,
-  "max_mm": 0.056
+  "triangles": 132,
+  "p95_mm": 0.041,
+  "max_mm": 0.051
  },
  "ligamentum_calcaneocuboideum_plantare_dx": {
   "triangles": 690,
@@ -95,9 +95,9 @@
   "max_mm": 0.031
  },
  "ligamentum_calcaneocuboideum_sn": {
-  "triangles": 114,
-  "p95_mm": 0.026,
-  "max_mm": 0.067
+  "triangles": 120,
+  "p95_mm": 0.034,
+  "max_mm": 0.042
  },
  "ligamentum_calcaneofibulare_dx": {
   "triangles": 204,
@@ -106,8 +106,8 @@
  },
  "ligamentum_calcaneofibulare_sn": {
   "triangles": 204,
-  "p95_mm": 0.025,
-  "max_mm": 0.031
+  "p95_mm": 0.02,
+  "max_mm": 0.026
  },
  "ligamentum_calcaneonaviculare_dx": {
   "triangles": 150,
@@ -116,28 +116,28 @@
  },
  "ligamentum_calcaneonaviculare_plantare_dx": {
   "triangles": 592,
-  "p95_mm": 0.018,
-  "max_mm": 0.032
+  "p95_mm": 0.021,
+  "max_mm": 0.028
  },
  "ligamentum_calcaneonaviculare_plantare_sn": {
   "triangles": 546,
-  "p95_mm": 0.015,
-  "max_mm": 0.019
+  "p95_mm": 0.017,
+  "max_mm": 0.038
  },
  "ligamentum_calcaneonaviculare_sn": {
   "triangles": 156,
-  "p95_mm": 0.03,
+  "p95_mm": 0.028,
   "max_mm": 0.039
  },
  "ligamentum_calcaneotibiale_dx": {
   "triangles": 460,
-  "p95_mm": 0.013,
-  "max_mm": 0.017
+  "p95_mm": 0.016,
+  "max_mm": 0.026
  },
  "ligamentum_calcaneotibiale_sn": {
-  "triangles": 402,
-  "p95_mm": 0.009,
-  "max_mm": 0.018
+  "triangles": 416,
+  "p95_mm": 0.007,
+  "max_mm": 0.008
  },
  "ligamentum_capitis_femoris_dx": {
   "triangles": 152,
@@ -145,8 +145,8 @@
   "max_mm": 0.032
  },
  "ligamentum_capitis_femoris_sn": {
-  "triangles": 192,
-  "p95_mm": 0.016,
+  "triangles": 200,
+  "p95_mm": 0.014,
   "max_mm": 0.023
  },
  "ligamentum_capitohamatum_dorsale_dx": {
@@ -291,13 +291,13 @@
  },
  "ligamentum_collaterale_fibulare_dx": {
   "triangles": 468,
-  "p95_mm": 0.007,
+  "p95_mm": 0.008,
   "max_mm": 0.013
  },
  "ligamentum_collaterale_fibulare_sn": {
-  "triangles": 444,
-  "p95_mm": 0.014,
-  "max_mm": 0.019
+  "triangles": 450,
+  "p95_mm": 0.013,
+  "max_mm": 0.02
  },
  "ligamentum_collaterale_radiale_carpi_dx": {
   "triangles": 90,
@@ -316,18 +316,18 @@
  },
  "ligamentum_collaterale_radiale_cubiti_sn": {
   "triangles": 618,
-  "p95_mm": 0.01,
+  "p95_mm": 0.013,
   "max_mm": 0.017
  },
  "ligamentum_collaterale_tibiale_dx": {
   "triangles": 2342,
-  "p95_mm": 0.01,
-  "max_mm": 0.025
+  "p95_mm": 0.012,
+  "max_mm": 0.024
  },
  "ligamentum_collaterale_tibiale_sn": {
-  "triangles": 2178,
-  "p95_mm": 0.011,
-  "max_mm": 0.019
+  "triangles": 2322,
+  "p95_mm": 0.012,
+  "max_mm": 0.018
  },
  "ligamentum_collaterale_ulnare_carpi_dx": {
   "triangles": 126,
@@ -396,8 +396,8 @@
  },
  "ligamentum_coracohumerale_sn": {
   "triangles": 756,
-  "p95_mm": 0.018,
-  "max_mm": 0.027
+  "p95_mm": 0.02,
+  "max_mm": 0.04
  },
  "ligamentum_costoclaviculare_dx": {
   "triangles": 272,
@@ -721,23 +721,23 @@
  },
  "ligamentum_cruciatum_anterius_dx": {
   "triangles": 738,
-  "p95_mm": 0.031,
-  "max_mm": 0.049
+  "p95_mm": 0.036,
+  "max_mm": 0.064
  },
  "ligamentum_cruciatum_anterius_sn": {
   "triangles": 738,
-  "p95_mm": 0.035,
-  "max_mm": 0.059
+  "p95_mm": 0.031,
+  "max_mm": 0.044
  },
  "ligamentum_cruciatum_posterius_dx": {
   "triangles": 764,
-  "p95_mm": 0.023,
-  "max_mm": 0.035
+  "p95_mm": 0.024,
+  "max_mm": 0.042
  },
  "ligamentum_cruciatum_posterius_sn": {
   "triangles": 748,
-  "p95_mm": 0.03,
-  "max_mm": 0.047
+  "p95_mm": 0.027,
+  "max_mm": 0.038
  },
  "ligamentum_cuboideonaviculare_dorsale_dx": {
   "triangles": 108,
@@ -796,8 +796,8 @@
  },
  "ligamentum_cuneonaviculare_dorsale_1_sn": {
   "triangles": 142,
-  "p95_mm": 0.014,
-  "max_mm": 0.022
+  "p95_mm": 0.017,
+  "max_mm": 0.024
  },
  "ligamentum_cuneonaviculare_dorsale_2_dx": {
   "triangles": 144,
@@ -841,12 +841,12 @@
  },
  "ligamentum_cuneonaviculare_plantare_3_dx": {
   "triangles": 144,
-  "p95_mm": 0.024,
-  "max_mm": 0.033
+  "p95_mm": 0.021,
+  "max_mm": 0.029
  },
  "ligamentum_cuneonaviculare_plantare_3_sn": {
   "triangles": 156,
-  "p95_mm": 0.022,
+  "p95_mm": 0.021,
   "max_mm": 0.023
  },
  "ligamentum_flavum_c2_c3_dx": {
@@ -1101,13 +1101,13 @@
  },
  "ligamentum_glenohumerale_medium_dx": {
   "triangles": 506,
-  "p95_mm": 0.027,
-  "max_mm": 0.05
+  "p95_mm": 0.026,
+  "max_mm": 0.057
  },
  "ligamentum_glenohumerale_medium_sn": {
-  "triangles": 552,
-  "p95_mm": 0.028,
-  "max_mm": 0.067
+  "triangles": 496,
+  "p95_mm": 0.025,
+  "max_mm": 0.042
  },
  "ligamentum_glenohumerale_superius_dx": {
   "triangles": 330,
@@ -1116,28 +1116,28 @@
  },
  "ligamentum_glenohumerale_superius_sn": {
   "triangles": 318,
-  "p95_mm": 0.038,
-  "max_mm": 0.046
+  "p95_mm": 0.036,
+  "max_mm": 0.048
  },
  "ligamentum_iliofemorale_pars_descendens_dx": {
   "triangles": 1748,
-  "p95_mm": 0.014,
-  "max_mm": 0.021
+  "p95_mm": 0.013,
+  "max_mm": 0.03
  },
  "ligamentum_iliofemorale_pars_descendens_sn": {
-  "triangles": 1778,
-  "p95_mm": 0.013,
-  "max_mm": 0.028
+  "triangles": 1754,
+  "p95_mm": 0.014,
+  "max_mm": 0.022
  },
  "ligamentum_iliofemorale_pars_transversa_dx": {
-  "triangles": 1124,
-  "p95_mm": 0.013,
-  "max_mm": 0.025
+  "triangles": 1044,
+  "p95_mm": 0.015,
+  "max_mm": 0.036
  },
  "ligamentum_iliofemorale_pars_transversa_sn": {
   "triangles": 1092,
   "p95_mm": 0.012,
-  "max_mm": 0.019
+  "max_mm": 0.027
  },
  "ligamentum_iliolumbale_dx": {
   "triangles": 594,
@@ -1195,14 +1195,14 @@
   "max_mm": 0.091
  },
  "ligamentum_intercuneiforme_plantare_2_dx": {
-  "triangles": 90,
-  "p95_mm": 0.13,
-  "max_mm": 0.166
+  "triangles": 96,
+  "p95_mm": 0.114,
+  "max_mm": 0.139
  },
  "ligamentum_intercuneiforme_plantare_2_sn": {
-  "triangles": 90,
-  "p95_mm": 0.132,
-  "max_mm": 0.151
+  "triangles": 96,
+  "p95_mm": 0.086,
+  "max_mm": 0.114
  },
  "ligamentum_interphalangeum_collaterale_distale_manus_2_radiale_dx": {
   "triangles": 72,
@@ -2031,13 +2031,13 @@
  },
  "ligamentum_longitudinale_anterius": {
   "triangles": 13672,
-  "p95_mm": 0.016,
-  "max_mm": 0.03
+  "p95_mm": 0.02,
+  "max_mm": 0.037
  },
  "ligamentum_longitudinale_posterius": {
   "triangles": 8608,
-  "p95_mm": 0.016,
-  "max_mm": 0.026
+  "p95_mm": 0.02,
+  "max_mm": 0.034
  },
  "ligamentum_lumbocostale_dx": {
   "triangles": 128,
@@ -2570,9 +2570,9 @@
   "max_mm": 0.02
  },
  "ligamentum_patellae_sn": {
-  "triangles": 2044,
+  "triangles": 1986,
   "p95_mm": 0.008,
-  "max_mm": 0.014
+  "max_mm": 0.016
  },
  "ligamentum_pisohamatum_dx": {
   "triangles": 102,
@@ -2597,12 +2597,12 @@
  "ligamentum_plantare_longum_dx": {
   "triangles": 3456,
   "p95_mm": 0.006,
-  "max_mm": 0.013
+  "max_mm": 0.01
  },
  "ligamentum_plantare_longum_sn": {
   "triangles": 3492,
   "p95_mm": 0.007,
-  "max_mm": 0.011
+  "max_mm": 0.012
  },
  "ligamentum_popliteum_arcuatum_dx": {
   "triangles": 690,
@@ -2616,43 +2616,43 @@
  },
  "ligamentum_popliteum_obliquum_dx": {
   "triangles": 1404,
-  "p95_mm": 0.007,
-  "max_mm": 0.012
+  "p95_mm": 0.009,
+  "max_mm": 0.018
  },
  "ligamentum_popliteum_obliquum_sn": {
-  "triangles": 1252,
-  "p95_mm": 0.005,
-  "max_mm": 0.011
+  "triangles": 1340,
+  "p95_mm": 0.006,
+  "max_mm": 0.012
  },
  "ligamentum_posterius_capitis_fibulae_dx": {
-  "triangles": 330,
-  "p95_mm": 0.05,
-  "max_mm": 0.092
+  "triangles": 342,
+  "p95_mm": 0.051,
+  "max_mm": 0.064
  },
  "ligamentum_posterius_capitis_fibulae_sn": {
   "triangles": 330,
-  "p95_mm": 0.041,
-  "max_mm": 0.05
+  "p95_mm": 0.037,
+  "max_mm": 0.045
  },
  "ligamentum_pubicum_inferius": {
   "triangles": 366,
-  "p95_mm": 0.016,
-  "max_mm": 0.032
+  "p95_mm": 0.013,
+  "max_mm": 0.022
  },
  "ligamentum_pubicum_superius": {
   "triangles": 244,
-  "p95_mm": 0.012,
+  "p95_mm": 0.016,
   "max_mm": 0.02
  },
  "ligamentum_pubofemorale_dx": {
   "triangles": 1266,
-  "p95_mm": 0.016,
-  "max_mm": 0.027
+  "p95_mm": 0.01,
+  "max_mm": 0.023
  },
  "ligamentum_pubofemorale_sn": {
   "triangles": 1116,
-  "p95_mm": 0.017,
-  "max_mm": 0.036
+  "p95_mm": 0.01,
+  "max_mm": 0.018
  },
  "ligamentum_quadratum_dx": {
   "triangles": 86,
@@ -2876,7 +2876,7 @@
  },
  "ligamentum_sacroiliacum_anterius_dx": {
   "triangles": 1214,
-  "p95_mm": 0.017,
+  "p95_mm": 0.019,
   "max_mm": 0.033
  },
  "ligamentum_sacroiliacum_anterius_sn": {
@@ -2886,18 +2886,18 @@
  },
  "ligamentum_sacroiliacum_interosseum_dx": {
   "triangles": 594,
-  "p95_mm": 0.035,
-  "max_mm": 0.05
+  "p95_mm": 0.041,
+  "max_mm": 0.057
  },
  "ligamentum_sacroiliacum_interosseum_sn": {
   "triangles": 576,
-  "p95_mm": 0.047,
-  "max_mm": 0.062
+  "p95_mm": 0.04,
+  "max_mm": 0.054
  },
  "ligamentum_sacroiliacum_posterius_breve_dx": {
   "triangles": 1458,
-  "p95_mm": 0.009,
-  "max_mm": 0.012
+  "p95_mm": 0.01,
+  "max_mm": 0.017
  },
  "ligamentum_sacroiliacum_posterius_breve_sn": {
   "triangles": 1458,
@@ -2906,13 +2906,13 @@
  },
  "ligamentum_sacroiliacum_posterius_longum_dx": {
   "triangles": 392,
-  "p95_mm": 0.017,
-  "max_mm": 0.03
+  "p95_mm": 0.018,
+  "max_mm": 0.031
  },
  "ligamentum_sacroiliacum_posterius_longum_sn": {
   "triangles": 402,
   "p95_mm": 0.023,
-  "max_mm": 0.041
+  "max_mm": 0.04
  },
  "ligamentum_sacrospinale_dx": {
   "triangles": 5202,
@@ -2922,7 +2922,7 @@
  "ligamentum_sacrospinale_sn": {
   "triangles": 5174,
   "p95_mm": 0.002,
-  "max_mm": 0.004
+  "max_mm": 0.005
  },
  "ligamentum_sacrotuberale_dx": {
   "triangles": 10100,
@@ -2931,7 +2931,7 @@
  },
  "ligamentum_sacrotuberale_sn": {
   "triangles": 10100,
-  "p95_mm": 0.002,
+  "p95_mm": 0.003,
   "max_mm": 0.013
  },
  "ligamentum_scapholunatum_dorsale_dx": {
@@ -3130,94 +3130,94 @@
   "max_mm": 0.006
  },
  "ligamentum_talocalcaneum_interosseum_dx": {
-  "triangles": 230,
-  "p95_mm": 0.102,
-  "max_mm": 0.153
+  "triangles": 200,
+  "p95_mm": 0.061,
+  "max_mm": 0.131
  },
  "ligamentum_talocalcaneum_interosseum_sn": {
-  "triangles": 158,
-  "p95_mm": 0.14,
-  "max_mm": 0.148
+  "triangles": 200,
+  "p95_mm": 0.11,
+  "max_mm": 0.132
  },
  "ligamentum_talocalcaneum_laterale_dx": {
   "triangles": 120,
-  "p95_mm": 0.024,
-  "max_mm": 0.03
+  "p95_mm": 0.015,
+  "max_mm": 0.016
  },
  "ligamentum_talocalcaneum_laterale_sn": {
   "triangles": 126,
-  "p95_mm": 0.025,
-  "max_mm": 0.036
- },
- "ligamentum_talocalcaneum_mediale_dx": {
-  "triangles": 108,
-  "p95_mm": 0.063,
-  "max_mm": 0.1
- },
- "ligamentum_talocalcaneum_mediale_sn": {
-  "triangles": 108,
-  "p95_mm": 0.063,
-  "max_mm": 0.108
- },
- "ligamentum_talocalcaneum_posterius_dx": {
-  "triangles": 108,
   "p95_mm": 0.026,
   "max_mm": 0.033
  },
+ "ligamentum_talocalcaneum_mediale_dx": {
+  "triangles": 122,
+  "p95_mm": 0.083,
+  "max_mm": 0.093
+ },
+ "ligamentum_talocalcaneum_mediale_sn": {
+  "triangles": 108,
+  "p95_mm": 0.106,
+  "max_mm": 0.11
+ },
+ "ligamentum_talocalcaneum_posterius_dx": {
+  "triangles": 108,
+  "p95_mm": 0.029,
+  "max_mm": 0.038
+ },
  "ligamentum_talocalcaneum_posterius_sn": {
   "triangles": 122,
-  "p95_mm": 0.025,
-  "max_mm": 0.033
+  "p95_mm": 0.034,
+  "max_mm": 0.046
  },
  "ligamentum_talofibulare_anterius_dx": {
   "triangles": 248,
-  "p95_mm": 0.019,
-  "max_mm": 0.034
+  "p95_mm": 0.018,
+  "max_mm": 0.036
  },
  "ligamentum_talofibulare_anterius_sn": {
   "triangles": 220,
-  "p95_mm": 0.031,
-  "max_mm": 0.037
+  "p95_mm": 0.028,
+  "max_mm": 0.036
  },
  "ligamentum_talofibulare_posterius_dx": {
   "triangles": 218,
-  "p95_mm": 0.049,
-  "max_mm": 0.067
+  "p95_mm": 0.036,
+  "max_mm": 0.052
  },
  "ligamentum_talofibulare_posterius_sn": {
-  "triangles": 248,
-  "p95_mm": 0.045,
-  "max_mm": 0.053
+  "triangles": 240,
+  "p95_mm": 0.04,
+  "max_mm": 0.077
  },
  "ligamentum_talonaviculare_dx": {
-  "triangles": 500,
-  "p95_mm": 0.032,
-  "max_mm": 0.049
+  "triangles": 528,
+  "p95_mm": 0.028,
+  "max_mm": 0.034
  },
  "ligamentum_talonaviculare_sn": {
-  "triangles": 524,
-  "p95_mm": 0.022,
-  "max_mm": 0.037
+  "triangles": 500,
+  "p95_mm": 0.031,
+  "max_mm": 0.043
  },
  "ligamentum_talotibiale_anterius_dx": {
   "triangles": 164,
-  "p95_mm": 0.02,
-  "max_mm": 0.029
+  "p95_mm": 0.019,
+  "max_mm": 0.019
  },
  "ligamentum_talotibiale_anterius_sn": {
-  "triangles": 122,
+  "triangles": 128,
   "p95_mm": 0.036,
-  "max_mm": 0.05
+  "max_mm": 0.047
  },
  "ligamentum_talotibiale_posterius_dx": {
   "triangles": 368,
-  "p95_mm": 0.014,
-  "max_mm": 0.024
+  "p95_mm": 0.013,
+  "max_mm": 0.021
  },
  "ligamentum_talotibiale_posterius_sn": {
   "triangles": 356,
-  "p95_mm": 0.022,
-  "max_mm": 0.037
+  "p95_mm": 0.021,
+  "max_mm": 0.041
  },
  "ligamentum_tarsometatarseum_dorsale_c1_m1_dx": {
   "triangles": 236,
@@ -3290,14 +3290,14 @@
   "max_mm": 0.03
  },
  "ligamentum_tarsometatarseum_dorsale_cu_m5_dx": {
-  "triangles": 144,
-  "p95_mm": 0.023,
-  "max_mm": 0.028
+  "triangles": 176,
+  "p95_mm": 0.021,
+  "max_mm": 0.024
  },
  "ligamentum_tarsometatarseum_dorsale_cu_m5_sn": {
   "triangles": 136,
-  "p95_mm": 0.02,
-  "max_mm": 0.026
+  "p95_mm": 0.022,
+  "max_mm": 0.025
  },
  "ligamentum_tarsometatarseum_plantare_c1_m1_dx": {
   "triangles": 230,
@@ -3341,13 +3341,13 @@
  },
  "ligamentum_tarsometatarseum_plantare_cu_m5_dx": {
   "triangles": 122,
-  "p95_mm": 0.026,
-  "max_mm": 0.03
+  "p95_mm": 0.027,
+  "max_mm": 0.037
  },
  "ligamentum_tarsometatarseum_plantare_cu_m5_sn": {
   "triangles": 144,
-  "p95_mm": 0.038,
-  "max_mm": 0.065
+  "p95_mm": 0.053,
+  "max_mm": 0.071
  },
  "ligamentum_temporomandibulare_laterale_dx": {
   "triangles": 382,
@@ -3361,43 +3361,43 @@
  },
  "ligamentum_tibiofibulare_anterius_dx": {
   "triangles": 316,
-  "p95_mm": 0.025,
-  "max_mm": 0.032
+  "p95_mm": 0.031,
+  "max_mm": 0.04
  },
  "ligamentum_tibiofibulare_anterius_sn": {
   "triangles": 358,
-  "p95_mm": 0.023,
+  "p95_mm": 0.028,
   "max_mm": 0.035
  },
  "ligamentum_tibiofibulare_posterius_dx": {
   "triangles": 402,
-  "p95_mm": 0.03,
-  "max_mm": 0.04
+  "p95_mm": 0.032,
+  "max_mm": 0.049
  },
  "ligamentum_tibiofibulare_posterius_sn": {
-  "triangles": 388,
-  "p95_mm": 0.026,
-  "max_mm": 0.037
+  "triangles": 402,
+  "p95_mm": 0.027,
+  "max_mm": 0.053
  },
  "ligamentum_tibionaviculare_dx": {
   "triangles": 826,
   "p95_mm": 0.008,
-  "max_mm": 0.022
+  "max_mm": 0.015
  },
  "ligamentum_tibionaviculare_sn": {
-  "triangles": 822,
+  "triangles": 764,
   "p95_mm": 0.005,
-  "max_mm": 0.009
+  "max_mm": 0.007
  },
  "ligamentum_transversum_acetabuli_dx": {
   "triangles": 252,
-  "p95_mm": 0.091,
-  "max_mm": 0.137
+  "p95_mm": 0.096,
+  "max_mm": 0.134
  },
  "ligamentum_transversum_acetabuli_sn": {
   "triangles": 252,
-  "p95_mm": 0.071,
-  "max_mm": 0.073
+  "p95_mm": 0.068,
+  "max_mm": 0.079
  },
  "ligamentum_transversum_atlantis": {
   "triangles": 432,
@@ -3537,12 +3537,12 @@
  "membrana_interossea_cruris_dx": {
   "triangles": 2070,
   "p95_mm": 0.013,
-  "max_mm": 0.076
+  "max_mm": 0.026
  },
  "membrana_interossea_cruris_sn": {
-  "triangles": 1904,
-  "p95_mm": 0.013,
-  "max_mm": 0.026
+  "triangles": 1986,
+  "p95_mm": 0.012,
+  "max_mm": 0.022
  },
  "membrana_obturatoria_dx": {
   "triangles": 4056,
@@ -3551,7 +3551,7 @@
  },
  "membrana_obturatoria_sn": {
   "triangles": 4140,
-  "p95_mm": 0.005,
+  "p95_mm": 0.004,
   "max_mm": 0.014
  },
  "membrana_tectoria_columnae_vertebralis_cervicalis": {
@@ -3576,16 +3576,16 @@
  },
  "retinaculum_laterale_patellae_sn": {
   "triangles": 2284,
-  "p95_mm": 0.007,
-  "max_mm": 0.013
+  "p95_mm": 0.005,
+  "max_mm": 0.011
  },
  "retinaculum_mediale_patellae_dx": {
   "triangles": 2308,
-  "p95_mm": 0.006,
+  "p95_mm": 0.005,
   "max_mm": 0.015
  },
  "retinaculum_mediale_patellae_sn": {
-  "triangles": 2364,
+  "triangles": 2332,
   "p95_mm": 0.006,
   "max_mm": 0.01
  }

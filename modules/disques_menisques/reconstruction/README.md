@@ -1,0 +1,9 @@
+# Construction des disques et des ménisques
+
+**Ménisques** : `tel.py` télécharge les cryosections des genoux ; `vol.py` et `rad.py` en tirent des sections radiaires ; `profils.py` contient les contours tracés à la main ; `recal.py` recale fémur et tibia sur les coupes et `verif.py` mesure l'écart ; `meniscus.py` construit les surfaces ; `vue.py` les superpose aux coupes.
+
+**Disques** : `disques.py` repère les deux plateaux, prend l'espace entre eux et le limite à leur contour commun ; `dv.py` superpose le résultat au scanner.
+
+**Assemblage** : `pousser.py` écarte les ménisques des os ; `contourner_disques.py` fait passer les ligaments longitudinaux autour des disques ; `controle.py` mesure les recouvrements ; `fiche.py` écrit les fiches ; `exporter.py` produit les exports ; `rendu.py` les vues.
+
+Les scripts gardent les chemins de travail de l'auteur (`/tmp/...`) et importent des fonctions du module `ligaments` (`d_axe.py`) et de `squelette_tronc_membres/reconstruction/surepaisseurs` (`retablir.py`). Images et maillages détaillés ne sont pas versés dans le dépôt.

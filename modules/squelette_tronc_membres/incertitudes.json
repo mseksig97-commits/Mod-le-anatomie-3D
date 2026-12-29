@@ -589,5 +589,24 @@
   "bloquante": true,
   "etat": "ouverte",
   "resolution": null
+ },
+ {
+  "id": "surepaisseurs_non_controlees",
+  "structures": [
+   "os_sacrum",
+   "clavicula_sn",
+   "clavicula_dx",
+   "ulna_sn",
+   "radius_sn",
+   "ulna_dx",
+   "radius_dx",
+   "os_cuboideum_sn",
+   "os_cuboideum_dx"
+  ],
+  "description": "Des zones comblées à tort ont été trouvées et corrigées sur neuf autres os. Celui-ci n'a pas été recontrôlé de la même façon.",
+  "impact": "Surface articulaire possiblement trop épaisse de un à quelques millimètres.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
  }
 ]

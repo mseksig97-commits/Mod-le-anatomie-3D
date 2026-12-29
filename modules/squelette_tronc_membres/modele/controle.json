@@ -4,29 +4,29 @@
    "triangles": 190676,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 480.06,
+   "volume_cm3": 472.7,
    "centre_lps_mm": [
     91.0,
-    -6.6,
-    -1079.4
+    -6.7,
+    -1079.3
    ],
-   "longueur_maximale_mm": 428.5,
-   "part_surface_au_seuil": 0.15,
-   "deplacement_pour_100_UH_mm": 0.64
+   "longueur_maximale_mm": 424.9,
+   "part_surface_au_seuil": 0.24,
+   "deplacement_pour_100_UH_mm": 0.63
   },
   "femur_dx": {
    "triangles": 192640,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 488.09,
+   "volume_cm3": 482.22,
    "centre_lps_mm": [
     -107.6,
     1.1,
-    -1080.9
+    -1080.8
    ],
-   "longueur_maximale_mm": 429.8,
-   "part_surface_au_seuil": 0.17,
-   "deplacement_pour_100_UH_mm": 0.63
+   "longueur_maximale_mm": 426.5,
+   "part_surface_au_seuil": 0.24,
+   "deplacement_pour_100_UH_mm": 0.64
   },
   "vertebra_lumbalis_1": {
    "triangles": 39392,
@@ -136,57 +136,57 @@
    "triangles": 204186,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 345.11,
+   "volume_cm3": 343.82,
    "centre_lps_mm": [
     74.5,
     1.0,
     -836.0
    ],
    "longueur_maximale_mm": 225.0,
-   "part_surface_au_seuil": 0.21,
-   "deplacement_pour_100_UH_mm": 0.63
+   "part_surface_au_seuil": 0.22,
+   "deplacement_pour_100_UH_mm": 0.62
   },
   "os_coxae_dx": {
    "triangles": 202330,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 342.71,
+   "volume_cm3": 340.57,
    "centre_lps_mm": [
     -88.6,
     1.6,
-    -836.9
+    -836.8
    ],
    "longueur_maximale_mm": 223.6,
-   "part_surface_au_seuil": 0.21,
-   "deplacement_pour_100_UH_mm": 0.64
+   "part_surface_au_seuil": 0.23,
+   "deplacement_pour_100_UH_mm": 0.62
   },
   "humerus_sn": {
    "triangles": 310804,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 139.83,
+   "volume_cm3": 139.45,
    "centre_lps_mm": [
     189.2,
     33.6,
     -416.5
    ],
-   "longueur_maximale_mm": 292.2,
-   "part_surface_au_seuil": 0.09,
-   "deplacement_pour_100_UH_mm": 1.07
+   "longueur_maximale_mm": 291.2,
+   "part_surface_au_seuil": 0.1,
+   "deplacement_pour_100_UH_mm": 0.99
   },
   "humerus_dx": {
    "triangles": 315916,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 141.46,
+   "volume_cm3": 141.09,
    "centre_lps_mm": [
     -200.5,
     30.9,
     -431.5
    ],
-   "longueur_maximale_mm": 296.9,
-   "part_surface_au_seuil": 0.1,
-   "deplacement_pour_100_UH_mm": 1.08
+   "longueur_maximale_mm": 295.9,
+   "part_surface_au_seuil": 0.12,
+   "deplacement_pour_100_UH_mm": 1.02
   },
   "vertebra_cervicalis_1": {
    "triangles": 103460,
@@ -395,7 +395,7 @@
    "triangles": 14524,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 22.46,
+   "volume_cm3": 22.36,
    "centre_lps_mm": [
     76.5,
     -43.6,
@@ -409,35 +409,35 @@
    "triangles": 129112,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 284.39,
+   "volume_cm3": 275.93,
    "centre_lps_mm": [
-    56.0,
-    11.9,
+    55.9,
+    11.8,
     -1423.4
    ],
-   "longueur_maximale_mm": 345.1,
-   "part_surface_au_seuil": 0.17,
-   "deplacement_pour_100_UH_mm": 0.72
+   "longueur_maximale_mm": 345.2,
+   "part_surface_au_seuil": 0.32,
+   "deplacement_pour_100_UH_mm": 0.54
   },
   "fibula_sn": {
    "triangles": 49428,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 44.68,
+   "volume_cm3": 44.58,
    "centre_lps_mm": [
     72.8,
     41.0,
     -1466.6
    ],
    "longueur_maximale_mm": 337.8,
-   "part_surface_au_seuil": 0.1,
-   "deplacement_pour_100_UH_mm": 0.89
+   "part_surface_au_seuil": 0.11,
+   "deplacement_pour_100_UH_mm": 0.87
   },
   "patella_dx": {
    "triangles": 14624,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 22.49,
+   "volume_cm3": 22.46,
    "centre_lps_mm": [
     -98.7,
     -32.9,
@@ -451,29 +451,29 @@
    "triangles": 128728,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 284.95,
+   "volume_cm3": 278.06,
    "centre_lps_mm": [
     -71.3,
-    24.9,
-    -1429.1
+    24.8,
+    -1429.2
    ],
-   "longueur_maximale_mm": 350.3,
-   "part_surface_au_seuil": 0.16,
-   "deplacement_pour_100_UH_mm": 0.78
+   "longueur_maximale_mm": 348.9,
+   "part_surface_au_seuil": 0.27,
+   "deplacement_pour_100_UH_mm": 0.61
   },
   "fibula_dx": {
    "triangles": 49256,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 44.56,
+   "volume_cm3": 44.48,
    "centre_lps_mm": [
     -84.4,
     57.3,
     -1470.4
    ],
    "longueur_maximale_mm": 343.4,
-   "part_surface_au_seuil": 0.11,
-   "deplacement_pour_100_UH_mm": 0.84
+   "part_surface_au_seuil": 0.12,
+   "deplacement_pour_100_UH_mm": 0.82
   },
   "os_scaphoideum_sn": {
    "triangles": 4244,
@@ -1281,44 +1281,44 @@
    "deplacement_pour_100_UH_mm": 0.58
   },
   "talus_sn": {
-   "triangles": 22968,
+   "triangles": 132304,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 37.04,
+   "volume_cm3": 37.79,
    "centre_lps_mm": [
-    31.1,
-    17.7,
-    -1625.5
+    31.0,
+    17.6,
+    -1625.6
    ],
-   "longueur_maximale_mm": 64.6,
-   "part_surface_au_seuil": 0.47,
-   "deplacement_pour_100_UH_mm": 0.62
+   "longueur_maximale_mm": 65.0,
+   "part_surface_au_seuil": 0.48,
+   "deplacement_pour_100_UH_mm": 0.58
   },
   "calcaneus_sn": {
    "triangles": 35692,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 69.47,
+   "volume_cm3": 68.39,
    "centre_lps_mm": [
-    26.5,
+    26.4,
     47.9,
-    -1644.0
+    -1644.2
    ],
    "longueur_maximale_mm": 87.1,
-   "part_surface_au_seuil": 0.73,
-   "deplacement_pour_100_UH_mm": 0.55
+   "part_surface_au_seuil": 0.76,
+   "deplacement_pour_100_UH_mm": 0.54
   },
   "os_naviculare_sn": {
    "triangles": 10772,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 11.63,
+   "volume_cm3": 11.54,
    "centre_lps_mm": [
     22.5,
     -3.9,
     -1651.9
    ],
-   "part_surface_au_seuil": 0.41,
+   "part_surface_au_seuil": 0.42,
    "deplacement_pour_100_UH_mm": 0.56
   },
   "os_cuneiforme_mediale_sn": {
@@ -1666,30 +1666,30 @@
    "deplacement_pour_100_UH_mm": 0.62
   },
   "talus_dx": {
-   "triangles": 23328,
+   "triangles": 134096,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 38.22,
+   "volume_cm3": 37.65,
    "centre_lps_mm": [
-    -48.2,
-    30.5,
-    -1635.0
+    -48.0,
+    30.3,
+    -1634.7
    ],
-   "longueur_maximale_mm": 63.9,
-   "part_surface_au_seuil": 0.41,
-   "deplacement_pour_100_UH_mm": 0.62
+   "longueur_maximale_mm": 64.4,
+   "part_surface_au_seuil": 0.47,
+   "deplacement_pour_100_UH_mm": 0.53
   },
   "calcaneus_dx": {
    "triangles": 36572,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 70.16,
+   "volume_cm3": 70.1,
    "centre_lps_mm": [
     -38.8,
     59.5,
     -1653.4
    ],
-   "longueur_maximale_mm": 89.2,
+   "longueur_maximale_mm": 88.6,
    "part_surface_au_seuil": 0.78,
    "deplacement_pour_100_UH_mm": 0.55
   },
@@ -1697,13 +1697,13 @@
    "triangles": 11008,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 10.86,
+   "volume_cm3": 10.73,
    "centre_lps_mm": [
     -44.7,
     7.1,
     -1660.3
    ],
-   "part_surface_au_seuil": 0.38,
+   "part_surface_au_seuil": 0.41,
    "deplacement_pour_100_UH_mm": 0.59
   },
   "os_cuneiforme_mediale_dx": {
@@ -2040,7 +2040,7 @@
  "asymetries": {
   "femur": {
    "volume_dx_sur_sn": 1.02,
-   "longueur_dx_moins_sn_mm": 1.3
+   "longueur_dx_moins_sn_mm": 1.6
   },
   "os_coxae": {
    "volume_dx_sur_sn": 0.99,
@@ -2071,8 +2071,8 @@
    "longueur_dx_moins_sn_mm": -0.7
   },
   "tibia": {
-   "volume_dx_sur_sn": 1.0,
-   "longueur_dx_moins_sn_mm": 5.2
+   "volume_dx_sur_sn": 1.01,
+   "longueur_dx_moins_sn_mm": 3.7
   },
   "fibula": {
    "volume_dx_sur_sn": 1.0,
@@ -2185,12 +2185,12 @@
    "longueur_dx_moins_sn_mm": 0.7
   },
   "talus": {
-   "volume_dx_sur_sn": 1.03,
-   "longueur_dx_moins_sn_mm": -0.7
+   "volume_dx_sur_sn": 1.0,
+   "longueur_dx_moins_sn_mm": -0.6
   },
   "calcaneus": {
-   "volume_dx_sur_sn": 1.01,
-   "longueur_dx_moins_sn_mm": 2.1
+   "volume_dx_sur_sn": 1.03,
+   "longueur_dx_moins_sn_mm": 1.5
   },
   "os_naviculare": {
    "volume_dx_sur_sn": 0.93

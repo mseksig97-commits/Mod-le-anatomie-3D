@@ -8,9 +8,9 @@ Vues antérieure, latérale gauche et postérieure, vues rapprochées du bassin,
 
 | Os | Modèle, droite et gauche | Référence | Source | Décision |
 |---|---|---|---|---|
-| Fémur | 430,4 et 429,0 mm | 430,6 ± 43,1 | simon_2023 | Cohérent |
-| Tibia | 351,6 et 346,0 mm | 350,2 ± 27,8 | simon_2023 | Cohérent |
-| Os coxal, hauteur | 224,0 et 225,6 mm | 203,5 ± 9,3 | collu_2026 | **Plus de 2 écarts types**, non expliqué |
+| Fémur | 426,5 et 424,9 mm | 430,6 ± 43,1 | simon_2023 | Cohérent |
+| Tibia | 348,9 et 345,2 mm | 350,2 ± 27,8 | simon_2023 | Cohérent |
+| Os coxal, hauteur | 223,6 et 225,0 mm | 203,5 ± 9,3 | collu_2026 | **Plus de 2 écarts types**, non expliqué |
 | Métacarpien 1 | 45,7 et 46,3 mm | 42,9 ± 3,0 | rodriguez_2027 | Environ 1 écart type |
 | Métacarpien 2 | 69,9 et 69,0 mm | 64,0 ± 4,5 | rodriguez_2027 | 1,1 à 1,3 écart type |
 | Métacarpien 3 | 67,8 et 70,4 mm | 62,6 ± 4,4 | rodriguez_2027 | 1,2 à 1,8 écart type |
@@ -31,6 +31,7 @@ Le modèle est mesuré par la plus grande distance entre deux points, ce qui peu
 | Humérus, radius, ulna | Diaphyses trop épaisses : seuil trop bas, aggravé par le bord du champ | Bord repris à mi-hauteur du signal | Corrigé |
 | Fémur, tibia, fibula, clavicule, scapula, os coxal, métacarpiens, métatarsiens | Même excès, confirmé sur les cryosections (médiane de 0,3 à 1,3 mm par face selon l'os) | Bord à mi-hauteur du signal ; écart médian restant de 0,06 à 0,35 mm | Corrigé |
 | Vertèbres, sacrum, patella, carpe, tarse, phalanges | Excès possible, contrôle non concluant | Correction limitée à la corticale dense | **Ouvert** |
+| Fémurs, tibias, os coxaux, talus, calcanéus | Os trop épais de 1 à 5 mm près des articulations, crêtes inexistantes sur les tibias, fosse acétabulaire et sinus du tarse comblés à tort | Bord osseux du scanner rétabli ([détail](reconstruction/surepaisseurs/README.md)) | Corrigé ; cuboïde, sacrum, ulna, radius et clavicules non recontrôlés |
 | Atlas et axis | Atlas tronqué en haut et empiétant de 2,7 mm sur l'occipital | Refaits sur le scanner de la tête à 0,49 mm | Corrigé |
 | Axis et troisième vertèbre cervicale | Chevauchement local allant jusqu'à 1,35 mm | Surfaces séparées à mi-distance, déplacement local de 1,5 mm au plus | Corrigé, contact approximatif |
 | Trapézoïde, trapèze, cunéiforme latéral | Volumes différents à droite et à gauche | Aucune | **Ouvert** |

@@ -3287,8 +3287,8 @@
    "ligamentum_longitudinale_anterius",
    "ligamentum_longitudinale_posterius"
   ],
-  "description": "Le ligament suit une enveloppe lissée des corps vertébraux, car les disques ne sont pas modélisés.",
-  "impact": "Rapport avec les disques non représenté.",
+  "description": "Le ligament suit une enveloppe lissée des corps vertébraux, calculée avant les disques du module disques_menisques.",
+  "impact": "Rapport avec les disques approximatif.",
   "bloquante": false,
   "etat": "ouverte",
   "resolution": null
@@ -3556,7 +3556,7 @@
    "ligamentum_patellae_dx",
    "ligamentum_patellae_sn"
   ],
-  "description": "57 mm dans le modèle contre environ 80 mm dans la description citée.",
+  "description": "55 à 57 mm dans le modèle contre environ 80 mm dans la description citée.",
   "impact": "Position de la patella au scanner ou limite de la description ; cause non établie.",
   "bloquante": false,
   "etat": "ouverte",
@@ -3578,8 +3578,6 @@
    "ligamentum_cuneometatarseum_interosseum_mediale_sn",
    "ligamentum_intertransversarium_t11_t12_dx",
    "ligamentum_sternochondrale_radiatum_anterius_01_dx",
-   "ligamentum_talocalcaneum_interosseum_dx",
-   "ligamentum_talocalcaneum_interosseum_sn",
    "ligamentum_transversum_acetabuli_dx",
    "ligamentum_transversum_acetabuli_sn"
   ],

@@ -2,12 +2,12 @@
  "calcaneus_dx": {
   "triangles": 10970,
   "p95_mm": 0.026,
-  "max_mm": 0.05
+  "max_mm": 0.063
  },
  "calcaneus_sn": {
   "triangles": 10706,
   "p95_mm": 0.027,
-  "max_mm": 0.062
+  "max_mm": 0.049
  },
  "clavicula_dx": {
   "triangles": 8366,
@@ -22,32 +22,32 @@
  "femur_dx": {
   "triangles": 57792,
   "p95_mm": 0.017,
-  "max_mm": 0.034
+  "max_mm": 0.036
  },
  "femur_sn": {
   "triangles": 57202,
-  "p95_mm": 0.018,
+  "p95_mm": 0.017,
   "max_mm": 0.041
  },
  "fibula_dx": {
   "triangles": 14776,
   "p95_mm": 0.021,
-  "max_mm": 0.041
+  "max_mm": 0.043
  },
  "fibula_sn": {
   "triangles": 14828,
   "p95_mm": 0.022,
-  "max_mm": 0.046
+  "max_mm": 0.043
  },
  "humerus_dx": {
   "triangles": 94774,
   "p95_mm": 0.008,
-  "max_mm": 0.017
+  "max_mm": 0.016
  },
  "humerus_sn": {
   "triangles": 93240,
-  "p95_mm": 0.008,
-  "max_mm": 0.022
+  "p95_mm": 0.007,
+  "max_mm": 0.017
  },
  "os_capitatum_dx": {
   "triangles": 1506,
@@ -67,7 +67,7 @@
  "os_coxae_dx": {
   "triangles": 60698,
   "p95_mm": 0.02,
-  "max_mm": 0.045
+  "max_mm": 0.048
  },
  "os_coxae_sn": {
   "triangles": 61254,
@@ -236,13 +236,13 @@
  },
  "os_naviculare_dx": {
   "triangles": 3302,
-  "p95_mm": 0.053,
-  "max_mm": 0.101
+  "p95_mm": 0.056,
+  "max_mm": 0.091
  },
  "os_naviculare_sn": {
   "triangles": 3230,
-  "p95_mm": 0.047,
-  "max_mm": 0.094
+  "p95_mm": 0.051,
+  "max_mm": 0.089
  },
  "os_pisiforme_dx": {
   "triangles": 462,
@@ -346,13 +346,13 @@
  },
  "patella_dx": {
   "triangles": 4386,
-  "p95_mm": 0.023,
-  "max_mm": 0.044
+  "p95_mm": 0.022,
+  "max_mm": 0.04
  },
  "patella_sn": {
   "triangles": 4356,
   "p95_mm": 0.023,
-  "max_mm": 0.043
+  "max_mm": 0.037
  },
  "phalanx_distalis_manus_1_dx": {
   "triangles": 668,
@@ -650,23 +650,23 @@
   "max_mm": 0.051
  },
  "talus_dx": {
-  "triangles": 6998,
-  "p95_mm": 0.035,
-  "max_mm": 0.071
+  "triangles": 40228,
+  "p95_mm": 0.007,
+  "max_mm": 0.014
  },
  "talus_sn": {
-  "triangles": 6890,
-  "p95_mm": 0.032,
-  "max_mm": 0.065
+  "triangles": 39690,
+  "p95_mm": 0.007,
+  "max_mm": 0.013
  },
  "tibia_dx": {
   "triangles": 38618,
-  "p95_mm": 0.018,
-  "max_mm": 0.036
+  "p95_mm": 0.016,
+  "max_mm": 0.038
  },
  "tibia_sn": {
   "triangles": 38732,
-  "p95_mm": 0.019,
+  "p95_mm": 0.017,
   "max_mm": 0.04
  },
  "ulna_dx": {

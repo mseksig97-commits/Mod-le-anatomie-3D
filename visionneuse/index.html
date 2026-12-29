@@ -40,7 +40,7 @@ details ul{margin:4px 0;padding-left:18px;max-height:24vh;overflow:auto}
 <main>
  <canvas id="vue" tabindex="0" aria-label="Squelette en 3D. Flèches pour tourner, plus et moins pour zoomer."></canvas>
  <div id="attente" role="status"><span id="etat">Chargement du modèle</span><div id="barre"><i></i></div></div>
- <section id="liste" hidden aria-label="Recherche d'un os ou d'un ligament"><div><input id="q" type="search" placeholder="Fémur, croisé, C3…" aria-label="Nom latin ou français" autocomplete="off"><button id="fermer">Fermer</button></div><ul id="res"></ul></section>
+ <section id="liste" hidden aria-label="Recherche d'une pièce"><div><input id="q" type="search" placeholder="Fémur, croisé, C3…" aria-label="Nom latin ou français" autocomplete="off"><button id="fermer">Fermer</button></div><ul id="res"></ul></section>
 </main>
 <footer>
  <div id="fiche" aria-live="polite"><p id="la">Touchez un os ou un ligament</p><p id="fr">Un doigt pour tourner, deux pour zoomer et déplacer</p></div>
@@ -48,19 +48,19 @@ details ul{margin:4px 0;padding-left:18px;max-height:24vh;overflow:auto}
  <div class="rang" id="vues"></div>
  <div class="rang" id="regions" aria-label="Régions affichées"></div>
  <details id="doute" hidden><summary id="nd"></summary><ul id="ld"></ul></details>
- <details><summary>Origine et limites du modèle</summary><p id="note">Version allégée. Os et 7 dents : une seule femme (Visible Human). Courtesy of the U.S. National Library of Medicine. 21 dents ajoutées, en bleu : autre personne, STS-Tooth (Wang et al. 2025), CC BY 4.0, modifiées. Os reconstitué autour des racines, en ivoire clair. Ligaments, en ocre : construits d'après une description anatomique (Gray, 1918), pas vus sur les images de cette femme.</p></details>
+ <details><summary>Origine et limites du modèle</summary><p id="note">Version allégée. Os et 7 dents : une seule femme (Visible Human). Courtesy of the U.S. National Library of Medicine. 21 dents ajoutées, en bleu : autre personne, STS-Tooth (Wang et al. 2025), CC BY 4.0, modifiées. Os reconstitué autour des racines, en ivoire clair. Ligaments, en ocre : construits d'après une description anatomique (Gray, 1918), pas vus sur les images de cette femme. Ménisques, en bleu-vert : relevés sur ses coupes anatomiques. Disques, même couleur : hauteur mesurée entre ses vertèbres, contour déduit.</p></details>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),toile=$('vue');
-const REGIONS=['Crâne','Rachis','Thorax','Membres supérieurs','Bassin et membres inférieurs','Dents et os ajoutés','Ligaments'];
+const REGIONS=['Crâne','Rachis','Thorax','Membres supérieurs','Bassin et membres inférieurs','Dents et os ajoutés','Ligaments','Disques et ménisques'];
 const VUES={'De face':[0,-1,0],'De dos':[0,1,0],'Côté droit':[-1,0,0],'Côté gauche':[1,0,0],'Dessus':[0,-.01,1]};
-const IVOIRE=0xe6d5b4,CARTILAGE=0x9fbfca,DENT=0xfffaf0,AJOUT=0xb4cfee,OSREC=0xf1e8d6,LIGAMENT=0xd9833a,VIF=0x5fe0cf;
+const IVOIRE=0xe6d5b4,CARTILAGE=0x9fbfca,DENT=0xfffaf0,AJOUT=0xb4cfee,OSREC=0xf1e8d6,LIGAMENT=0xd9833a,DISQUE=0x7fb8c9,VIF=0x5fe0cf;
 const erreur=m=>{$('attente').hidden=false;$('barre').hidden=true;$('etat').textContent=m};
 let rendu,scene,cam,ctl,os=[],textes=[],choix=null,isole=false,fantome=false,demande=0;
-const caches=new Set(),regions=new Set([0,1,2,3,4,5,6]);
+const caches=new Set(),regions=new Set([0,1,2,3,4,5,6,7]);
 
 function dessiner(){if(!demande)demande=requestAnimationFrame(()=>{demande=0;if(ctl.update())dessiner();rendu.render(scene,cam)})}
 function taille(){const w=toile.clientWidth,h=toile.clientHeight;if(!w||!h)return;rendu.setPixelRatio(Math.min(devicePixelRatio,2));rendu.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();dessiner()}
@@ -85,7 +85,7 @@ function appliquer(){
 function choisir(o){choix=o;$('doute').open=false;if(!o){isole=fantome=false}appliquer()}
 
 $('vues').innerHTML=Object.keys(VUES).map(v=>`<button data-v="${v}">${v}</button>`).join('');
-$('regions').innerHTML=[6,0,1,2,3,4,5].map(i=>`<button data-r="${i}" aria-pressed="true">${REGIONS[i]}</button>`).join('');
+$('regions').innerHTML=[6,7,0,1,2,3,4,5].map(i=>`<button data-r="${i}" aria-pressed="true">${REGIONS[i]}</button>`).join('');
 $('vues').onclick=e=>{const v=e.target.dataset.v;if(v&&os.length)cadrer(VUES[v])};
 $('regions').onclick=e=>{const r=e.target.dataset.r;if(r===undefined||!os.length)return;const n=+r;regions.has(n)?regions.delete(n):regions.add(n);isole=false;if(choix&&!fantome&&!visible(choix)){choix=null;fantome=false}appliquer()};
 $('isoler').onclick=()=>{isole=!isole;if(isole)fantome=false;appliquer();cadrer()};
@@ -115,7 +115,7 @@ async function demarrer(){
   const d=await(await fetch('os.json')).json(),buf=await lire('squelette.bin',d.taille);textes=d.textes;$('etat').textContent='Préparation des pièces';await new Promise(r=>setTimeout(r,30));
   for(const o of d.os){const q=new Uint16Array(buf,o.o,o.v*3),p=new Float32Array(o.v*3);for(let i=0;i<p.length;i++)p[i]=q[i]/65535*o.e[i%3]+o.lo[i%3];
     const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setIndex(new THREE.BufferAttribute(new Uint16Array(buf,o.o+o.v*6,o.t*3),1));g.computeVertexNormals();
-    o.c=o.g===6?LIGAMENT:o.id.startsWith('cartilago')?CARTILAGE:o.g===5?(o.id.startsWith('dens')?AJOUT:OSREC):o.id.startsWith('dens')?DENT:IVOIRE;o.cle=net(o.la+' '+o.fr);
+    o.c=o.g===6?LIGAMENT:o.g===7?DISQUE:o.id.startsWith('cartilago')?CARTILAGE:o.g===5?(o.id.startsWith('dens')?AJOUT:OSREC):o.id.startsWith('dens')?DENT:IVOIRE;o.cle=net(o.la+' '+o.fr);
     o.m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:o.c,roughness:.62,metalness:0}));o.m.userData.o=o;scene.add(o.m);os.push(o)}
   os.sort((a,b)=>a.g-b.g||a.fr.localeCompare(b.fr,'fr',{numeric:true}));
   new ResizeObserver(taille).observe(toile);taille();cadrer([0,-1,0]);$('attente').hidden=true;
