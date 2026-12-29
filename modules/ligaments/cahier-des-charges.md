@@ -16,11 +16,11 @@ Rédigé le 29 décembre 2026, non relu. Demande : ajouter au modèle l'ensemble
 
 Liste établie en comparant le module au chapitre des articulations de la TA2, numéros entre parenthèses.
 
-- **Capsules, disques et labrums** : capsules articulaires, disque interpubien (1856), labrums (1765, 1880), disques temporomandibulaire, acromioclaviculaire, sternoclaviculaire et radio-ulnaire (1623, 1746, 1751, 1782).
+- **Capsules et disques** : capsules des petites articulations, celles des grandes étant dans le module [`capsules_labrums`](../capsules_labrums/) avec les labrums ; disque interpubien (1856), disques temporomandibulaire, acromioclaviculaire, sternoclaviculaire et radio-ulnaire (1623, 1746, 1751, 1782).
 - **Tête et cou** : stylohyoïdien et stylomandibulaire (1567, 1569), car le processus styloïde n'est pas reconnaissable ; ptérygospinal (1566) ; temporomandibulaire médial (1625) ; atlantodental antérieur (1698) ; parodontaux ; ligaments de l'oreille. Ceux du larynx sont dans le module [`larynx`](../larynx/).
 - **Rachis et thorax** : intertransversaires cervicaux ; intercornual (1681) ; sacrococcygien postérieur profond (1690) ; intra-articulaires des têtes costales (1723) et sternochondral (1731) ; membranes intercostales (1710, 1711) et du sternum (1733) ; interchondraux (1736).
 - **Poignet et main** : ulnocarpien dorsal (1794) ; ulnopisiforme (1799) ; radiolunaire long (1791) comme pièce propre, car la bande radiocarpienne palmaire de Gray couvre déjà ce trajet ; scaphotriquétral palmaire (1811). Le scaphocapital (1810) et le triquétrocapital (1812) correspondent aux deux faisceaux du ligament radié du carpe.
-- **Hanche et genou** : zone orbiculaire (1874) ; poplitéofibulaire (1906), car il part du tendon du muscle poplité, qui n’est pas modélisé ; fabellofibulaire (1907), car aucune fabella n’est identifiable à droite et seul un nodule de 3 mm, de nature incertaine, est visible à gauche.
+- **Genou** : poplitéofibulaire (1906), car il part du tendon du muscle poplité, qui n’est pas modélisé ; fabellofibulaire (1907), car aucune fabella n’est identifiable à droite et seul un nodule de 3 mm, de nature incertaine, est visible à gauche.
 - **Cheville et pied** : tibiofibulaire transverse (1871) ; talocalcanéen antérieur (1929) ; intersésamoïdien (1963) ; interosseux du tarse et du métatarse (1945, 1952, 1960), sauf un cunéométatarsien ; rétinaculums de la cheville.
 - **Hors de ce chapitre** : ligaments lacunaire et pectinéal, rétinaculum dorsal du poignet, ligaments des viscères.
 

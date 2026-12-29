@@ -2,8 +2,8 @@ import bpy
 import json,re,numpy as np,fast_simplification as fs,sys
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
-R='/home/user/Mod-le-anatomie-3D/modules/';Z={**np.load('/tmp/ep/lisse.npz'),**np.load('/tmp/m5/maillages.npz'),**np.load('/tmp/m6/maillages.npz'),**np.load('/tmp/m7/maillages.npz')};S={};I={}
-for m in('crane','thorax_squelette','squelette_tronc_membres','ligaments','disques_menisques','larynx'):
+R='/home/user/Mod-le-anatomie-3D/modules/';Z={**np.load('/tmp/ep/lisse.npz'),**np.load('/tmp/m5/maillages.npz'),**np.load('/tmp/m6/maillages.npz'),**np.load('/tmp/m7/maillages.npz'),**np.load('/tmp/m8/maillages.npz')};S={};I={}
+for m in('crane','thorax_squelette','squelette_tronc_membres','ligaments','disques_menisques','larynx','capsules_labrums'):
     for s in json.load(open(R+m+'/structures.json')):
         if not s.get('groupe'):S[s['id']]=s
     x=json.load(open(R+m+'/incertitudes.json'));x=x if isinstance(x,list) else x['incertitudes']
@@ -14,6 +14,7 @@ CR={s['id'] for s in json.load(open(R+'crane/structures.json'))}
 LIG={s['id'] for s in json.load(open(R+'ligaments/structures.json'))}
 LAR={s['id'] for s in json.load(open(R+'larynx/structures.json'))};LAL={n for n in LAR if n.startswith(('lig','mem','con'))}
 def grp(n):
+    if n.startswith(('capsula','labrum','zona')):return 9
     if n in LAL:return 6
     if n in LAR:return 8
     if n.startswith(('discus_intervertebralis','meniscus')):return 7
@@ -44,6 +45,6 @@ for n in noms:
     for x in I.get(n,[]):
         if x not in textes:textes.append(x)
         k.append(textes.index(x))
-    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**({'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if n[0]=='d' else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
+    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**({'r':[3 if any(x in n for x in('cubiti','gleno')) else 4]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if n[0]=='d' else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
 open('p/squelette.bin','wb').write(b''.join(buf));json.dump(dict(taille=off,textes=textes,os=out),open('p/os.json','w'),ensure_ascii=False,separators=(',',':'))
-E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(9)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])
+E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(10)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])
