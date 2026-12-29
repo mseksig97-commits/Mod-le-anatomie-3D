@@ -31,7 +31,7 @@ Tous à un écart type ou moins. Le modèle prend la médiane d'une zone, l'étu
 | Hauteur au bord externe, médiane | 6,4 / 6,9 mm | 4,0 / 4,1 mm |
 | Largeur, médiane | 8,8 / 7,1 mm | 8,5 / 9,1 mm |
 
-Hauteurs et largeurs relevées avant l'écartement des os. **Aucune mesure publiée n'a été retenue pour comparaison.** Écart médian entre l'os des cryosections et le modèle après recalage : 0,1 à 0,2 mm au fémur et au tibia, quartiles de -0,7 à +0,8 mm. La flexion diffère d'environ 4° entre les deux images.
+Hauteurs et largeurs relevées avant l'écartement des os. **Longueur du bord externe : 79 et 81 mm au ménisque médial, 72 et 84 mm au latéral (droite, gauche), contre 111 ± 11 et 110 ± 13 mm dans une étude de 92 genoux (kohn_1994). Les ménisques du modèle sont trop courts : leurs cornes sont probablement incomplètes.** Écart médian entre l'os des cryosections et le modèle après recalage : 0,1 à 0,2 mm au fémur et au tibia, quartiles de -0,7 à +0,8 mm. La flexion diffère d'environ 4° entre les deux images.
 
 ## Contacts
 

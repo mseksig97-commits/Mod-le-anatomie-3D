@@ -28,7 +28,7 @@
    "Tous les ligaments du module"
   ],
   "donnees_exploitables": "Os et zones d’insertion de chaque ligament ; quelques dimensions (ligament patellaire environ 8 cm, ligament collatéral tibial environ 10 cm)",
-  "limites": "Traité ancien, lu en extraits sur une copie en ligne (24 pages d’articulations) ; nomenclature différente de la TA2 ; presque aucune mesure ; source unique pour les insertions",
+  "limites": "Traité ancien, lu en extraits sur une copie en ligne (24 pages d’articulations) ; nomenclature différente de la TA2 ; presque aucune mesure ; source principale des insertions",
   "licence": "Édition de 1918, domaine public aux États-Unis",
   "reutilisation": "libre",
   "cohorte": null
@@ -98,6 +98,283 @@
   ],
   "donnees_exploitables": "Longueur 31,8 mm, largeur 4,4 mm, épaisseur 1,5 mm",
   "limites": "72 membres ; pas de dispersion dans le résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "kruckeberg_2018",
+  "reference": "Kruckeberg BM, Chahla J, Moatshe G, et al. Quantitative and Qualitative Analysis of the Medial Patellar Ligaments: An Anatomic and Radiographic Study. Am J Sports Med 2018;46(1):153-162.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/29016187/",
+  "doi": "10.1177/0363546517729818",
+  "pmid": "29016187",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_patellofemorale_mediale",
+   "ligamentum_meniscopatellare",
+   "ligamentum_patellotibiale"
+  ],
+  "donnees_exploitables": "Centres des attaches par rapport à l’épicondyle médial, au tubercule de l’adducteur et aux pôles de la patella",
+  "limites": "10 genoux ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "kusayama_1994",
+  "reference": "Kusayama T, Harner CD, Carlin GJ, Xerogeanes JW, Smith BA. Anatomical and biomechanical characteristics of human meniscofemoral ligaments. Knee Surg Sports Traumatol Arthrosc 1994;2(4):234-7.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/8536047/",
+  "doi": "10.1007/BF01845594",
+  "pmid": "8536047",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_meniscofemorale"
+  ],
+  "donnees_exploitables": "Fréquence et section des deux ligaments méniscofémoraux",
+  "limites": "26 genoux ; résumé seul ; insertions non décrites dans le résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "de_abreu_2007",
+  "reference": "de Abreu MR, Chung CB, Trudell D, Resnick D. Meniscofemoral ligaments: patterns of tears and pseudotears of the menisci using cadaveric and clinical material. Skeletal Radiol 2007;36(8):729-35.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/17483944/",
+  "doi": "10.1007/s00256-007-0298-2",
+  "pmid": "17483944",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_meniscofemorale"
+  ],
+  "donnees_exploitables": "Épaisseur moyenne 1,9 mm (antérieur) et 1,8 mm (postérieur) ; fréquence",
+  "limites": "49 patients en IRM ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "tchekryguin_2025",
+  "reference": "Tchekryguin NA, Neal MC, Blythe E, Archer B, Sadacharan C, Tippen SP. The Anterior Intermeniscal Ligament: A Comparative Study of Morphology in Male and Female Cadavers. Cureus 2025;17(5):e84021.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/40519373/",
+  "doi": "10.7759/cureus.84021",
+  "pmid": "40519373",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_transversum_genus"
+  ],
+  "donnees_exploitables": "Longueur et épaisseur par sexe et par côté ; attache aux cornes antérieures",
+  "limites": "112 genoux de cadavres",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "song_2024",
+  "reference": "Song ST, Wang XJ, Ye J, et al. The meniscotibial ligament does exist: An anatomic and histological description. Asia Pac J Sports Med Arthrosc Rehabil Technol 2024;37:33-39.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/39113679/",
+  "doi": "10.1016/j.asmart.2024.06.004",
+  "pmid": "39113679",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_meniscotibiale"
+  ],
+  "donnees_exploitables": "Attache tibiale à 10 ± 1,2 mm (médial) et 19 ± 1,0 mm (latéral) de la surface articulaire",
+  "limites": "6 genoux ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "aman_2019",
+  "reference": "Aman ZS, DePhillipo NN, Storaci HW, et al. Quantitative and Qualitative Assessment of Posterolateral Meniscal Anatomy. Am J Sports Med 2019;47(8):1797-1803.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/31136201/",
+  "doi": "10.1177/0363546519849933",
+  "pmid": "31136201",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_meniscotibiale_laterale"
+  ],
+  "donnees_exploitables": "Attache au bord postéro-inférieur du ménisque latéral sur 12,8 ± 3,9 mm",
+  "limites": "14 genoux d’hommes ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "berger_1990",
+  "reference": "Berger RA, Landsmeer JM. The palmar radiocarpal ligaments: a study of adult and fetal human wrist joints. J Hand Surg Am 1990;15(6):847-54.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/2269772/",
+  "doi": "10.1016/0363-5023(90)90002-9",
+  "pmid": "2269772",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_radiolunatum_breve"
+  ],
+  "donnees_exploitables": "Origine en avant de la facette lunaire du radius, insertion au bord proximal de la face palmaire du lunatum",
+  "limites": "54 poignets adultes ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "berger_1996",
+  "reference": "Berger RA. The gross and histologic anatomy of the scapholunate interosseous ligament. J Hand Surg Am 1996;21(2):170-8.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/8683042/",
+  "doi": "10.1016/S0363-5023(96)80096-7",
+  "pmid": "8683042",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_scapholunatum_interosseum",
+   "ligamentum_radioscapholunatum"
+  ],
+  "donnees_exploitables": "Trois régions, dorsale, proximale et palmaire ; place du ligament radioscapholunaire entre les deux dernières",
+  "limites": "37 poignets ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "berger_2001",
+  "reference": "Berger RA. The anatomy of the ligaments of the wrist and distal radioulnar joints. Clin Orthop Relat Res 2001;(383):32-40.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/11210966/",
+  "doi": "10.1097/00003086-200102000-00006",
+  "pmid": "11210966",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "Ligaments du poignet"
+  ],
+  "donnees_exploitables": "Liste et organisation des ligaments ; les ulnocarpiens s’attachent au ligament radio-ulnaire palmaire plutôt qu’à l’ulna",
+  "limites": "Revue ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "moritomo_2008",
+  "reference": "Moritomo H, Murase T, Arimitsu S, Oka K, Yoshikawa H, Sugamoto K. Change in the length of the ulnocarpal ligaments during radiocarpal motion. J Hand Surg Am 2008;33(8):1278-86.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/18929189/",
+  "doi": "10.1016/j.jhsa.2008.04.033",
+  "pmid": "18929189",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_ulnocapitatum",
+   "ligamentum_ulnotriquetrum"
+  ],
+  "donnees_exploitables": "Trajet au plus court entre la fovéa de l’ulna et chaque insertion",
+  "limites": "15 volontaires en IRM ; résumé seul ; longueurs absentes du résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "fermin_2023",
+  "reference": "Fermín TM, Zampeli F, Hagert E. The Lateral-W Construct: An Anatomical Variant of the Dorsal Wrist Ligaments. J Wrist Surg 2023;12(5):474-476.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/37841349/",
+  "doi": "10.1055/s-0042-1758706",
+  "pmid": "37841349",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_scaphotriquetrum_dorsale"
+  ],
+  "donnees_exploitables": "Du tubercule dorsal du triquétrum au sillon dorsal du scaphoïde ; fréquence des attaches",
+  "limites": "Présentation d’une variante ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "gheno_2010",
+  "reference": "Gheno R, Buck FM, Nico MAC, Trudell DJ, Resnick D. Differences between radial and ulnar deviation of the wrist in the study of the intrinsic intercarpal ligaments. Skeletal Radiol 2010;39(8):799-805.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/19820928/",
+  "doi": "10.1007/s00256-009-0796-5",
+  "pmid": "19820928",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_scaphotrapeziotrapezoideum",
+   "ligamentum_triquetrohamatum"
+  ],
+  "donnees_exploitables": "Description des insertions des ligaments intrinsèques",
+  "limites": "10 poignets ; étude d’imagerie, sans mesure des ligaments",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "rayan_2005",
+  "reference": "Rayan GM, Jameson BH, Chung KW. The pisotriquetral joint: anatomic, biomechanical, and radiographic analysis. J Hand Surg Am 2005;30(3):596-602.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/15925173/",
+  "doi": "10.1016/j.jhsa.2004.12.015",
+  "pmid": "15925173",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_pisotriquetrum"
+  ],
+  "donnees_exploitables": "Deux ligaments pisotriquétraux, radial et ulnaire",
+  "limites": "12 membres ; résumé seul ; points d’insertion non donnés",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "ritt_1996",
+  "reference": "Ritt MJ, Berger RA, Bishop AT, An KN. The capitohamate ligaments. A comparison of biomechanical properties. J Hand Surg Br 1996;21(4):451-4.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/8856532/",
+  "doi": "10.1016/s0266-7681(96)80044-1",
+  "pmid": "8856532",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_capitohamatum_interosseum"
+  ],
+  "donnees_exploitables": "Trois ligaments, dorsal, palmaire et profond",
+  "limites": "12 sujets ; étude mécanique ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "nanno_2007",
+  "reference": "Nanno M, Buford WL, Patterson RM, Andersen CR, Viegas SF. Three-dimensional analysis of the ligamentous attachments of the second through fifth carpometacarpal joints. Clin Anat 2007;20(5):530-44.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/17072871/",
+  "doi": "10.1002/ca.20426",
+  "pmid": "17072871",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_metacarpeum_interosseum"
+  ],
+  "donnees_exploitables": "Trois ligaments interosseux entre les métacarpiens 2 à 5",
+  "limites": "10 poignets ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "dzwierzynski_1997",
+  "reference": "Dzwierzynski WW, Matloub HS, Yan JG, Deng S, Sanger JR, Yousif NJ. Anatomy of the intermetacarpal ligaments of the carpometacarpal joints of the fingers. J Hand Surg Am 1997;22(5):931-4.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/9330157/",
+  "doi": "10.1016/S0363-5023(97)80093-7",
+  "pmid": "9330157",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "ligamentum_metacarpeum_interosseum"
+  ],
+  "donnees_exploitables": "Deux ligaments interosseux disposés en V",
+  "limites": "10 cadavres ; résumé seul",
   "licence": "Droits réservés ; seules des valeurs numériques sont citées",
   "reutilisation": "interdite",
   "cohorte": null

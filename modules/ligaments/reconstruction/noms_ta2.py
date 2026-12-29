@@ -13,7 +13,12 @@ T=[
 ('membrana_interossea_antebrachii',None,1761),('membrana_interossea_cruris',None,1867),('membrana_obturatoria',None,1848),
 ('membrana_tectoria$','membrana_tectoria_columnae_vertebralis_cervicalis',1704),
 ('retinaculum_patellae_mediale','retinaculum_mediale_patellae',2623),('retinaculum_patellae_laterale','retinaculum_laterale_patellae',2624)]
-L='''acromioclaviculare 1745;alare 1695;annulare_radii>anulare_radii 1778;apicis_dentis 1697;atlantooccipitale_laterale 1634
+L='''collaterale_tibiale_pars_profunda 1898;meniscofemorale_anterius 1886;meniscofemorale_posterius 1887;transversum_genus 1889
+meniscotibiale_laterale 1901;meniscotibiale_mediale 1902;patellofemorale_mediale 1903;meniscopatellare_mediale>meniscopatellare 1904;patellotibiale_mediale>patellotibiale 1905
+radiolunatum_breve 1792;radioscapholunatum 1793;ulnocapitatum 1796;ulnotriquetrum 1798;scaphotriquetrum_dorsale 1807
+scaphotrapeziotrapezoideum 1809;triquetrohamatum 1813;pisotriquetrum 1814;scapholunatum_interosseum 1819;trapeziotrapezoideum_interosseum 1820
+capitohamatum_interosseum 1821;trapezoideocapitatum_interosseum 1822;lunotriquetrum_interosseum 1823;metacarpale_interosseum>metacarpeum_interosseum 1834
+acromioclaviculare 1745;alare 1695;annulare_radii>anulare_radii 1778;apicis_dentis 1697;atlantooccipitale_laterale 1634
 bifurcatum_pars_calcaneocuboidea>calcaneocuboideum 1933;bifurcatum_pars_calcaneonavicularis>calcaneonaviculare 1932
 calcaneocuboideum_dorsale 1939;calcaneocuboideum_plantare 1940;calcaneofibulare 1921;calcaneonaviculare_plantare 1937
 capitis_costae_radiatum>radiatum_capitis_costae 1722;capitis_femoris 1882;capitis_fibulae_anterius>anterius_capitis_fibulae 1910
@@ -47,7 +52,7 @@ supraspinale 1677;talocalcaneum_interosseum 1928;talocalcaneum_laterale 1925;tal
 talofibulare_anterius 1919;talofibulare_posterius 1920;talonaviculare 1936;tarsometatarsale_dorsale>tarsometatarseum_dorsale 1956
 tarsometatarsale_plantare>tarsometatarseum_plantare 1957;tibiofibulare_anterius 1869;tibiofibulare_posterius 1870
 transversum_acetabuli 1881;transversum_atlantis 1703;transversum_humeri 1771;transversum_scapulae_inferius>transversum_inferius_scapulae 1742
-transversum_scapulae_superius>transversum_superius_scapulae 1741;trapezoideocapitatum_palmare 1816;trapezoideum 1748;ulnocarpale_palmare>ulnocarpeum_palmare 1795'''
+transversum_scapulae_superius>transversum_superius_scapulae 1741;trapezoideocapitatum_palmare 1816;trapezoideum 1748;ulnocarpale_palmare>ulnolunatum 1797'''
 for x in L.replace('\n',';').split(';'):
     a,n=x.rsplit(' ',1);a,_,r=a.partition('>');T.append((P+a,P+r if r else None,int(n)))
 # petits ligaments du carpe que la TA2 ne nomme pas un par un

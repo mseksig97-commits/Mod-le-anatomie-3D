@@ -608,5 +608,16 @@
   "bloquante": false,
   "etat": "ouverte",
   "resolution": null
+ },
+ {
+  "id": "nodule_retro_condylien_gauche",
+  "structures": [
+   "femur_sn"
+  ],
+  "description": "Petit nodule dense d’environ 3 mm derrière le condyle latéral gauche au scanner. Il était soudé à tort au fémur ; il en a été séparé et n’est pas modélisé.",
+  "impact": "Nature non établie : petite fabella ou calcification. La surface du condyle sous le nodule est ajustée par calcul sur 5 mm de rayon.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
  }
 ]

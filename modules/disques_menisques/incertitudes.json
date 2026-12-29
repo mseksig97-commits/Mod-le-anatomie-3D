@@ -140,16 +140,16 @@
   "resolution": null
  },
  {
-  "id": "menisques_sans_mesure",
+  "id": "menisques_trop_courts",
   "structures": [
    "meniscus_medialis_dx",
    "meniscus_medialis_sn",
    "meniscus_lateralis_dx",
    "meniscus_lateralis_sn"
   ],
-  "description": "Aucune mesure publiée n’a été retenue pour comparer ces ménisques.",
-  "impact": "Vraisemblance des dimensions non contrôlée.",
-  "bloquante": false,
+  "description": "Bord externe mesuré à 79 et 81 mm (ménisque médial) et à 72 et 84 mm (latéral), droite puis gauche, contre 111 ± 11 et 110 ± 13 mm dans une étude de 92 genoux.",
+  "impact": "Les cornes sont probablement incomplètes dans le modèle. À reprendre sur les coupes avant toute mesure.",
+  "bloquante": true,
   "etat": "ouverte",
   "resolution": null
  }

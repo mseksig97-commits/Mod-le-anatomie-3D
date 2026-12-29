@@ -1672,6 +1672,60 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_capitohamatum_interosseum_dx",
+  "terme_latin": "Ligamentum capitohamatum interosseum (dx)",
+  "terme_francais": "Ligament capitohamatal interosseux, côté droit",
+  "ta2_id": 1821,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os capitatum, côté droit et Os hamatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "ritt_1996",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_capitohamatum_interosseum_sn",
+  "terme_latin": "Ligamentum capitohamatum interosseum (sn)",
+  "terme_francais": "Ligament capitohamatal interosseux, côté gauche",
+  "ta2_id": 1821,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os capitatum, côté gauche et Os hamatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "ritt_1996",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_capitohamatum_palmare_dx",
   "terme_latin": "Ligamentum capitohamatum palmare (dx)",
   "terme_francais": "Ligament capitohamatal palmaire, côté droit",
@@ -5757,13 +5811,65 @@
      "laprade_2007"
     ],
     "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
-    "valeur_modele": 100.2
+    "valeur_modele": 104.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
    "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_collaterale_tibiale_pars_profunda_dx",
+  "terme_latin": "Ligamentum collaterale tibiale, pars profunda (dx)",
+  "terme_francais": "Ligament collatéral tibial du genou, partie profonde, côté droit",
+  "ta2_id": 1898,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Fémur, côté droit et Ménisque médial, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "laprade_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_collaterale_tibiale_pars_profunda_sn",
+  "terme_latin": "Ligamentum collaterale tibiale, pars profunda (sn)",
+  "terme_francais": "Ligament collatéral tibial du genou, partie profonde, côté gauche",
+  "ta2_id": 1898,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Fémur, côté gauche et Ménisque médial, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "laprade_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
   },
   "validation": "V2",
   "relectures": []
@@ -5798,7 +5904,7 @@
      "laprade_2007"
     ],
     "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
-    "valeur_modele": 99.6
+    "valeur_modele": 103.2
    }
   ],
   "geometrie": {
@@ -12214,6 +12320,58 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_lunotriquetrum_interosseum_dx",
+  "terme_latin": "Ligamentum lunotriquetrum interosseum (dx)",
+  "terme_francais": "Ligament lunotriquétral interosseux, côté droit",
+  "ta2_id": 1823,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os lunatum, côté droit et Os triquétrum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_lunotriquetrum_interosseum_sn",
+  "terme_latin": "Ligamentum lunotriquetrum interosseum (sn)",
+  "terme_francais": "Ligament lunotriquétral interosseux, côté gauche",
+  "ta2_id": 1823,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os lunatum, côté gauche et Os triquétrum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_lunotriquetrum_palmare_dx",
   "terme_latin": "Ligamentum lunotriquetrum palmare (dx)",
   "terme_francais": "Ligament lunotriquétral palmaire, côté droit",
@@ -12250,6 +12408,306 @@
   "justification": "Ligament non visible sur les images du sujet. Insertions : Os lunatum, côté gauche et Os triquétrum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
   "sources": [
    "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscofemorale_anterius_dx",
+  "terme_latin": "Ligamentum meniscofemorale anterius (dx)",
+  "terme_francais": "Ligament méniscofémoral antérieur, côté droit",
+  "ta2_id": 1886,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque latéral, côté droit et Fémur, côté droit, d’après la description citée. Épaisseur moyenne publiée, prise chez d’autres sujets.",
+  "sources": [
+   "kusayama_1994",
+   "de_abreu_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscofemorale_anterius_sn",
+  "terme_latin": "Ligamentum meniscofemorale anterius (sn)",
+  "terme_francais": "Ligament méniscofémoral antérieur, côté gauche",
+  "ta2_id": 1886,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque latéral, côté gauche et Fémur, côté gauche, d’après la description citée. Épaisseur moyenne publiée, prise chez d’autres sujets.",
+  "sources": [
+   "kusayama_1994",
+   "de_abreu_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscofemorale_posterius_dx",
+  "terme_latin": "Ligamentum meniscofemorale posterius (dx)",
+  "terme_francais": "Ligament méniscofémoral postérieur, côté droit",
+  "ta2_id": 1887,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque latéral, côté droit et Fémur, côté droit, d’après la description citée. Épaisseur moyenne publiée, prise chez d’autres sujets.",
+  "sources": [
+   "gray_1918",
+   "kusayama_1994",
+   "de_abreu_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscofemorale_posterius_sn",
+  "terme_latin": "Ligamentum meniscofemorale posterius (sn)",
+  "terme_francais": "Ligament méniscofémoral postérieur, côté gauche",
+  "ta2_id": 1887,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque latéral, côté gauche et Fémur, côté gauche, d’après la description citée. Épaisseur moyenne publiée, prise chez d’autres sujets.",
+  "sources": [
+   "gray_1918",
+   "kusayama_1994",
+   "de_abreu_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscopatellare_dx",
+  "terme_latin": "Ligamentum meniscopatellare (dx)",
+  "terme_francais": "Ligament méniscopatellaire médial, côté droit",
+  "ta2_id": 1904,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Patella, côté droit et Ménisque médial, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "kruckeberg_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscopatellare_sn",
+  "terme_latin": "Ligamentum meniscopatellare (sn)",
+  "terme_francais": "Ligament méniscopatellaire médial, côté gauche",
+  "ta2_id": 1904,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Patella, côté gauche et Ménisque médial, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "kruckeberg_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscotibiale_laterale_dx",
+  "terme_latin": "Ligamentum meniscotibiale laterale (dx)",
+  "terme_francais": "Ligament méniscotibial latéral, côté droit",
+  "ta2_id": 1901,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque latéral, côté droit et Tibia, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "song_2024",
+   "aman_2019",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Largeur",
+    "valeur": 12.8,
+    "unite": "mm",
+    "dispersion": "± 3,9, attache au ménisque",
+    "effectif": 14,
+    "statut": "extrapole",
+    "sources": [
+     "aman_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 11.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscotibiale_laterale_sn",
+  "terme_latin": "Ligamentum meniscotibiale laterale (sn)",
+  "terme_francais": "Ligament méniscotibial latéral, côté gauche",
+  "ta2_id": 1901,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque latéral, côté gauche et Tibia, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "song_2024",
+   "aman_2019",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Largeur",
+    "valeur": 12.8,
+    "unite": "mm",
+    "dispersion": "± 3,9, attache au ménisque",
+    "effectif": 14,
+    "statut": "extrapole",
+    "sources": [
+     "aman_2019"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude lue en résumé",
+    "valeur_modele": 11.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscotibiale_mediale_dx",
+  "terme_latin": "Ligamentum meniscotibiale mediale (dx)",
+  "terme_francais": "Ligament méniscotibial médial, côté droit",
+  "ta2_id": 1902,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque médial, côté droit et Tibia, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "song_2024",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_meniscotibiale_mediale_sn",
+  "terme_latin": "Ligamentum meniscotibiale mediale (sn)",
+  "terme_francais": "Ligament méniscotibial médial, côté gauche",
+  "ta2_id": 1902,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque médial, côté gauche et Tibia, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "song_2024",
    "nlm_vhp"
   ],
   "simplifications": [
@@ -12406,6 +12864,168 @@
   "justification": "Ligament non visible sur les images du sujet. Insertions : Quatrième métacarpien, côté gauche et Cinquième métacarpien, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
   "sources": [
    "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_metacarpeum_interosseum_2_dx",
+  "terme_latin": "Ligamentum metacarpeum interosseum 2 (dx)",
+  "terme_francais": "Ligament métacarpien interosseux, bases 2 et 3, côté droit",
+  "ta2_id": 1834,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Deuxième métacarpien, côté droit et Troisième métacarpien, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "nanno_2007",
+   "dzwierzynski_1997",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_metacarpeum_interosseum_2_sn",
+  "terme_latin": "Ligamentum metacarpeum interosseum 2 (sn)",
+  "terme_francais": "Ligament métacarpien interosseux, bases 2 et 3, côté gauche",
+  "ta2_id": 1834,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Deuxième métacarpien, côté gauche et Troisième métacarpien, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "nanno_2007",
+   "dzwierzynski_1997",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_metacarpeum_interosseum_3_dx",
+  "terme_latin": "Ligamentum metacarpeum interosseum 3 (dx)",
+  "terme_francais": "Ligament métacarpien interosseux, bases 3 et 4, côté droit",
+  "ta2_id": 1834,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Troisième métacarpien, côté droit et Quatrième métacarpien, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "nanno_2007",
+   "dzwierzynski_1997",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_metacarpeum_interosseum_3_sn",
+  "terme_latin": "Ligamentum metacarpeum interosseum 3 (sn)",
+  "terme_francais": "Ligament métacarpien interosseux, bases 3 et 4, côté gauche",
+  "ta2_id": 1834,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Troisième métacarpien, côté gauche et Quatrième métacarpien, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "nanno_2007",
+   "dzwierzynski_1997",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_metacarpeum_interosseum_4_dx",
+  "terme_latin": "Ligamentum metacarpeum interosseum 4 (dx)",
+  "terme_francais": "Ligament métacarpien interosseux, bases 4 et 5, côté droit",
+  "ta2_id": 1834,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Quatrième métacarpien, côté droit et Cinquième métacarpien, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "nanno_2007",
+   "dzwierzynski_1997",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_metacarpeum_interosseum_4_sn",
+  "terme_latin": "Ligamentum metacarpeum interosseum 4 (sn)",
+  "terme_francais": "Ligament métacarpien interosseux, bases 4 et 5, côté gauche",
+  "ta2_id": 1834,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Quatrième métacarpien, côté gauche et Cinquième métacarpien, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "nanno_2007",
+   "dzwierzynski_1997",
    "nlm_vhp"
   ],
   "simplifications": [
@@ -14060,6 +14680,112 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_patellofemorale_mediale_dx",
+  "terme_latin": "Ligamentum patellofemorale mediale (dx)",
+  "terme_francais": "Ligament patellofémoral médial, côté droit",
+  "ta2_id": 1903,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Fémur, côté droit et Patella, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "kruckeberg_2018",
+   "laprade_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_patellofemorale_mediale_sn",
+  "terme_latin": "Ligamentum patellofemorale mediale (sn)",
+  "terme_francais": "Ligament patellofémoral médial, côté gauche",
+  "ta2_id": 1903,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Fémur, côté gauche et Patella, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "kruckeberg_2018",
+   "laprade_2007",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_patellotibiale_dx",
+  "terme_latin": "Ligamentum patellotibiale (dx)",
+  "terme_francais": "Ligament patellotibial médial, côté droit",
+  "ta2_id": 1905,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Patella, côté droit et Tibia, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "kruckeberg_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_patellotibiale_sn",
+  "terme_latin": "Ligamentum patellotibiale (sn)",
+  "terme_francais": "Ligament patellotibial médial, côté gauche",
+  "ta2_id": 1905,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Patella, côté gauche et Tibia, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "kruckeberg_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_pisohamatum_dx",
   "terme_latin": "Ligamentum pisohamatum (dx)",
   "terme_francais": "Ligament pisohamatal, côté droit",
@@ -14148,6 +14874,110 @@
   "justification": "Ligament non visible sur les images du sujet. Insertions : Os pisiforme, côté gauche et Cinquième métacarpien, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
   "sources": [
    "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_pisotriquetrum_radiale_dx",
+  "terme_latin": "Ligamentum pisotriquetrum radiale (dx)",
+  "terme_francais": "Ligament pisotriquétral, faisceau radial, côté droit",
+  "ta2_id": 1814,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os pisiforme, côté droit et Os triquétrum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "rayan_2005",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_pisotriquetrum_radiale_sn",
+  "terme_latin": "Ligamentum pisotriquetrum radiale (sn)",
+  "terme_francais": "Ligament pisotriquétral, faisceau radial, côté gauche",
+  "ta2_id": 1814,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os pisiforme, côté gauche et Os triquétrum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "rayan_2005",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_pisotriquetrum_ulnare_dx",
+  "terme_latin": "Ligamentum pisotriquetrum ulnare (dx)",
+  "terme_francais": "Ligament pisotriquétral, faisceau ulnaire, côté droit",
+  "ta2_id": 1814,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os pisiforme, côté droit et Os triquétrum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "rayan_2005",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_pisotriquetrum_ulnare_sn",
+  "terme_latin": "Ligamentum pisotriquetrum ulnare (sn)",
+  "terme_francais": "Ligament pisotriquétral, faisceau ulnaire, côté gauche",
+  "ta2_id": 1814,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os pisiforme, côté gauche et Os triquétrum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "rayan_2005",
    "nlm_vhp"
   ],
   "simplifications": [
@@ -15334,6 +16164,112 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_radiolunatum_breve_dx",
+  "terme_latin": "Ligamentum radiolunatum breve (dx)",
+  "terme_francais": "Ligament radiolunaire court, côté droit",
+  "ta2_id": 1792,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Radius, côté droit et Os lunatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_1990",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_radiolunatum_breve_sn",
+  "terme_latin": "Ligamentum radiolunatum breve (sn)",
+  "terme_francais": "Ligament radiolunaire court, côté gauche",
+  "ta2_id": 1792,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Radius, côté gauche et Os lunatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_1990",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_radioscapholunatum_dx",
+  "terme_latin": "Ligamentum radioscapholunatum (dx)",
+  "terme_francais": "Ligament radioscapholunaire, côté droit",
+  "ta2_id": 1793,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Radius, côté droit et Os lunatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_2001",
+   "berger_1996",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_radioscapholunatum_sn",
+  "terme_latin": "Ligamentum radioscapholunatum (sn)",
+  "terme_francais": "Ligament radioscapholunaire, côté gauche",
+  "ta2_id": 1793,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Radius, côté gauche et Os lunatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_2001",
+   "berger_1996",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_radioulnare_dorsale_dx",
   "terme_latin": "Ligamentum radioulnare dorsale (dx)",
   "terme_francais": "Ligament radio-ulnaire dorsal, côté droit",
@@ -15906,6 +16842,60 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_scapholunatum_interosseum_dx",
+  "terme_latin": "Ligamentum scapholunatum interosseum (dx)",
+  "terme_francais": "Ligament scapholunaire interosseux, côté droit",
+  "ta2_id": 1819,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté droit et Os lunatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "berger_1996",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scapholunatum_interosseum_sn",
+  "terme_latin": "Ligamentum scapholunatum interosseum (sn)",
+  "terme_francais": "Ligament scapholunaire interosseux, côté gauche",
+  "ta2_id": 1819,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté gauche et Os lunatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "berger_1996",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_scapholunatum_palmare_dx",
   "terme_latin": "Ligamentum scapholunatum palmare (dx)",
   "terme_francais": "Ligament scapholunaire palmaire, côté droit",
@@ -15942,6 +16932,162 @@
   "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté gauche et Os lunatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
   "sources": [
    "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scaphotrapeziotrapezoideum_pars_trapezia_dx",
+  "terme_latin": "Ligamentum scaphotrapeziotrapezoideum, pars trapezia (dx)",
+  "terme_francais": "Ligament scaphotrapéziotrapézoïdien, faisceau vers le trapèze, côté droit",
+  "ta2_id": 1809,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté droit et Os trapèze, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gheno_2010",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scaphotrapeziotrapezoideum_pars_trapezia_sn",
+  "terme_latin": "Ligamentum scaphotrapeziotrapezoideum, pars trapezia (sn)",
+  "terme_francais": "Ligament scaphotrapéziotrapézoïdien, faisceau vers le trapèze, côté gauche",
+  "ta2_id": 1809,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté gauche et Os trapèze, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gheno_2010",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scaphotrapeziotrapezoideum_pars_trapezoidea_dx",
+  "terme_latin": "Ligamentum scaphotrapeziotrapezoideum, pars trapezoidea (dx)",
+  "terme_francais": "Ligament scaphotrapéziotrapézoïdien, faisceau vers le trapézoïde, côté droit",
+  "ta2_id": 1809,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté droit et Os trapézoïde, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gheno_2010",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scaphotrapeziotrapezoideum_pars_trapezoidea_sn",
+  "terme_latin": "Ligamentum scaphotrapeziotrapezoideum, pars trapezoidea (sn)",
+  "terme_francais": "Ligament scaphotrapéziotrapézoïdien, faisceau vers le trapézoïde, côté gauche",
+  "ta2_id": 1809,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté gauche et Os trapézoïde, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gheno_2010",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scaphotriquetrum_dorsale_dx",
+  "terme_latin": "Ligamentum scaphotriquetrum dorsale (dx)",
+  "terme_francais": "Ligament scaphotriquétral dorsal, côté droit",
+  "ta2_id": 1807,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté droit et Os triquétrum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "fermin_2023",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_scaphotriquetrum_dorsale_sn",
+  "terme_latin": "Ligamentum scaphotriquetrum dorsale (sn)",
+  "terme_francais": "Ligament scaphotriquétral dorsal, côté gauche",
+  "ta2_id": 1807,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os scaphoïde, côté gauche et Os triquétrum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "fermin_2023",
    "nlm_vhp"
   ],
   "simplifications": [
@@ -18146,6 +19292,88 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_transversum_genus_dx",
+  "terme_latin": "Ligamentum transversum genus (dx)",
+  "terme_francais": "Ligament transverse du genou, côté droit",
+  "ta2_id": 1889,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque médial, côté droit et Ménisque latéral, côté droit, d’après la description citée. Épaisseur moyenne publiée, prise chez d’autres sujets.",
+  "sources": [
+   "gray_1918",
+   "tchekryguin_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Longueur",
+    "valeur": 34.18,
+    "unite": "mm",
+    "dispersion": "± 4,34, genou droit de femmes ; à gauche 34,78 ± 4,89",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "tchekryguin_2025"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude",
+    "valeur_modele": 38.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_transversum_genus_sn",
+  "terme_latin": "Ligamentum transversum genus (sn)",
+  "terme_francais": "Ligament transverse du genou, côté gauche",
+  "ta2_id": 1889,
+  "hors_ta2": null,
+  "parent": "ligamenta_genus_cruris",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ménisque médial, côté gauche et Ménisque latéral, côté gauche, d’après la description citée. Épaisseur moyenne publiée, prise chez d’autres sujets.",
+  "sources": [
+   "gray_1918",
+   "tchekryguin_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [
+   {
+    "nom": "Longueur",
+    "valeur": 34.18,
+    "unite": "mm",
+    "dispersion": "± 4,34, genou droit de femmes ; à gauche 34,78 ± 4,89",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "tchekryguin_2025"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude",
+    "valeur_modele": 34.1
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_transversum_humeri_dx",
   "terme_latin": "Ligamentum transversum humeri (dx)",
   "terme_francais": "Ligament transverse de l'humérus, côté droit",
@@ -18354,6 +19582,60 @@
   "relectures": []
  },
  {
+  "id": "ligamentum_trapeziotrapezoideum_interosseum_dx",
+  "terme_latin": "Ligamentum trapeziotrapezoideum interosseum (dx)",
+  "terme_francais": "Ligament trapéziotrapézoïdien interosseux, côté droit",
+  "ta2_id": 1820,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os trapèze, côté droit et Os trapézoïde, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "berger_2001",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_trapeziotrapezoideum_interosseum_sn",
+  "terme_latin": "Ligamentum trapeziotrapezoideum interosseum (sn)",
+  "terme_francais": "Ligament trapéziotrapézoïdien interosseux, côté gauche",
+  "ta2_id": 1820,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os trapèze, côté gauche et Os trapézoïde, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "berger_2001",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "ligamentum_trapeziotrapezoideum_palmare_dx",
   "terme_latin": "Ligamentum trapeziotrapezoideum palmare (dx)",
   "terme_francais": "Ligament trapéziotrapézoïdien palmaire, côté droit",
@@ -18442,6 +19724,60 @@
   "justification": "Ligament non visible sur les images du sujet. Insertions : Os trapézoïde, côté gauche et Os capitatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
   "sources": [
    "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_trapezoideocapitatum_interosseum_dx",
+  "terme_latin": "Ligamentum trapezoideocapitatum interosseum (dx)",
+  "terme_francais": "Ligament trapézoïdocapital interosseux, côté droit",
+  "ta2_id": 1822,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os trapézoïde, côté droit et Os capitatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "berger_2001",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_trapezoideocapitatum_interosseum_sn",
+  "terme_latin": "Ligamentum trapezoideocapitatum interosseum (sn)",
+  "terme_francais": "Ligament trapézoïdocapital interosseux, côté gauche",
+  "ta2_id": 1822,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os trapézoïde, côté gauche et Os capitatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gray_1918",
+   "berger_2001",
    "nlm_vhp"
   ],
   "simplifications": [
@@ -18562,10 +19898,116 @@
   "relectures": []
  },
  {
-  "id": "ligamentum_ulnocarpeum_palmare_dx",
-  "terme_latin": "Ligamentum ulnocarpeum palmare (dx)",
-  "terme_francais": "Ligament ulnocarpien palmaire, côté droit",
-  "ta2_id": 1795,
+  "id": "ligamentum_triquetrohamatum_dx",
+  "terme_latin": "Ligamentum triquetrohamatum (dx)",
+  "terme_francais": "Ligament triquétrohamatal, côté droit",
+  "ta2_id": 1813,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os triquétrum, côté droit et Os hamatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gheno_2010",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_triquetrohamatum_sn",
+  "terme_latin": "Ligamentum triquetrohamatum (sn)",
+  "terme_francais": "Ligament triquétrohamatal, côté gauche",
+  "ta2_id": 1813,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Os triquétrum, côté gauche et Os hamatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "gheno_2010",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ulnocapitatum_dx",
+  "terme_latin": "Ligamentum ulnocapitatum (dx)",
+  "terme_francais": "Ligament ulnocapital, côté droit",
+  "ta2_id": 1796,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ulna, côté droit et Os capitatum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_2001",
+   "moritomo_2008",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ulnocapitatum_sn",
+  "terme_latin": "Ligamentum ulnocapitatum (sn)",
+  "terme_francais": "Ligament ulnocapital, côté gauche",
+  "ta2_id": 1796,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ulna, côté gauche et Os capitatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_2001",
+   "moritomo_2008",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ulnolunatum_dx",
+  "terme_latin": "Ligamentum ulnolunatum (dx)",
+  "terme_francais": "Ligament ulnolunaire, côté droit",
+  "ta2_id": 1797,
   "hors_ta2": null,
   "parent": "ligamenta_manus",
   "statut": "extrapole",
@@ -18588,16 +20030,70 @@
   "relectures": []
  },
  {
-  "id": "ligamentum_ulnocarpeum_palmare_sn",
-  "terme_latin": "Ligamentum ulnocarpeum palmare (sn)",
-  "terme_francais": "Ligament ulnocarpien palmaire, côté gauche",
-  "ta2_id": 1795,
+  "id": "ligamentum_ulnolunatum_sn",
+  "terme_latin": "Ligamentum ulnolunatum (sn)",
+  "terme_francais": "Ligament ulnolunaire, côté gauche",
+  "ta2_id": 1797,
   "hors_ta2": null,
   "parent": "ligamenta_manus",
   "statut": "extrapole",
   "justification": "Ligament non visible sur les images du sujet. Insertions : Ulna, côté gauche et Os lunatum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
   "sources": [
    "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée à droite puis reportée à gauche par superposition de l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ulnotriquetrum_dx",
+  "terme_latin": "Ligamentum ulnotriquetrum (dx)",
+  "terme_francais": "Ligament ulnotriquétral, côté droit",
+  "ta2_id": 1798,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ulna, côté droit et Os triquétrum, côté droit, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_2001",
+   "moritomo_2008",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Bande ou membrane d’épaisseur constante, tendue au plus court entre deux insertions sans traverser les os",
+   "Fibres, faisceaux et fusion avec la capsule non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet ; insertion relevée sur l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "ligamentum_ulnotriquetrum_sn",
+  "terme_latin": "Ligamentum ulnotriquetrum (sn)",
+  "terme_francais": "Ligament ulnotriquétral, côté gauche",
+  "ta2_id": 1798,
+  "hors_ta2": null,
+  "parent": "ligamenta_manus",
+  "statut": "extrapole",
+  "justification": "Ligament non visible sur les images du sujet. Insertions : Ulna, côté gauche et Os triquétrum, côté gauche, d’après la description citée. Épaisseur choisie par le projet, sans mesure.",
+  "sources": [
+   "berger_2001",
+   "moritomo_2008",
    "nlm_vhp"
   ],
   "simplifications": [

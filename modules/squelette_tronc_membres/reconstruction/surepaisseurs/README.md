@@ -24,4 +24,6 @@ Aussi retouchés, de 0,2 cm³ au plus sauf l'humérus proximal (0,4) : fibula, p
 
 **Non contrôlés de cette façon** : os cuboïde, sacrum, ulna, radius, clavicules, sternum et les autres petits os.
 
+**Nodule du fémur gauche** : `nodule_femur.py` sépare du condyle latéral un nodule dense de 3 mm, soudé à tort.
+
 `corr.py`, `tous.py`, `tous2.py` appliquent la correction, `os_nouveaux.py` remplace les os, `cx.py` et `cx3.py` superposent les contours au scanner, `longueurs.py` compare avant et après.

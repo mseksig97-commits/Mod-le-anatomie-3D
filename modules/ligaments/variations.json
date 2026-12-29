@@ -1,5 +1,47 @@
 [
  {
+  "id": "meniscofemoraux_frequence",
+  "structures": [
+   "ligamentum_meniscofemorale_anterius_dx",
+   "ligamentum_meniscofemorale_anterius_sn",
+   "ligamentum_meniscofemorale_posterius_dx",
+   "ligamentum_meniscofemorale_posterius_sn"
+  ],
+  "description": "Un ou deux ligaments méniscofémoraux selon les genoux. Les deux sont modélisés, sans preuve qu’ils existent chez cette femme.",
+  "frequence": "Les deux 46 %, antérieur seul 23 %, postérieur seul 31 %, n = 26 ; en IRM, antérieur 55 % et postérieur 94 %, n = 49",
+  "population": "Genoux de cadavres ; patients en IRM",
+  "sources": [
+   "kusayama_1994",
+   "de_abreu_2007"
+  ]
+ },
+ {
+  "id": "transverse_genou_absent",
+  "structures": [
+   "ligamentum_transversum_genus_dx",
+   "ligamentum_transversum_genus_sn"
+  ],
+  "description": "Ligament transverse du genou parfois absent",
+  "frequence": "Présent dans 34 à 94 % des genoux selon les études",
+  "population": "Études citées par la source",
+  "sources": [
+   "tchekryguin_2025"
+  ]
+ },
+ {
+  "id": "scaphotriquetral_dorsal_attaches",
+  "structures": [
+   "ligamentum_scaphotriquetrum_dorsale_dx",
+   "ligamentum_scaphotriquetrum_dorsale_sn"
+  ],
+  "description": "Le ligament intercarpien dorsal s’attache aussi au lunatum et parfois au trapèze. Seule la bande vers le scaphoïde est modélisée.",
+  "frequence": "Scaphoïde 97 à 100 %, lunatum 75 à 90 %, trapèze 12,5 à 50 %",
+  "population": "Études citées par la source",
+  "sources": [
+   "fermin_2023"
+  ]
+ },
+ {
   "id": "ligament_calcaneocuboidien_absent",
   "structures": [
    "ligamentum_calcaneocuboideum_dx",

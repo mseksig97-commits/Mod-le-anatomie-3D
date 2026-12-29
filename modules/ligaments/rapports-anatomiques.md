@@ -1,6 +1,6 @@
 # Rapports anatomiques
 
-Insertions de chaque ligament, telles que modélisées. Source : Gray, 1918 (`gray_1918`). Les ligaments répétés d'un étage, d'une côte ou d'un doigt à l'autre sont résumés. Trajets vasculaires et nerveux, plans de dissection et rapports avec les muscles : à rédiger.
+Insertions de chaque ligament, telles que modélisées. Source : Gray, 1918 (`gray_1918`), et les publications citées dans `structures.json` pour les ligaments ajoutés au genou et au poignet. Les ligaments répétés d'un étage, d'une côte ou d'un doigt à l'autre sont résumés. Trajets vasculaires et nerveux, plans de dissection et rapports avec les muscles : à rédiger.
 
 ## Ligaments du rachis
 
@@ -136,8 +136,26 @@ Insertions de chaque ligament, telles que modélisées. Source : Gray, 1918 (`gr
 | Ligament trapéziotrapézoïdien palmaire | Os trapèze ; Os trapézoïde |
 | Ligament trapézoïdocapital dorsal | Os trapézoïde ; Os capitatum |
 | Ligament trapézoïdocapital palmaire | Os trapézoïde ; Os capitatum |
-| Ligament ulnocarpien palmaire | Ulna ; Os lunatum |
 | Rétinaculum des fléchisseurs de la main | Os pisiforme ; Os scaphoïde |
+| Ligament capitohamatal interosseux | Os capitatum ; Os hamatum |
+| Ligament lunotriquétral interosseux | Os lunatum ; Os triquétrum |
+| Ligament métacarpien interosseux, bases 2 et 3 | Deuxième métacarpien ; Troisième métacarpien |
+| Ligament métacarpien interosseux, bases 3 et 4 | Troisième métacarpien ; Quatrième métacarpien |
+| Ligament métacarpien interosseux, bases 4 et 5 | Quatrième métacarpien ; Cinquième métacarpien |
+| Ligament pisotriquétral, faisceau radial | Os pisiforme ; Os triquétrum |
+| Ligament pisotriquétral, faisceau ulnaire | Os pisiforme ; Os triquétrum |
+| Ligament radiolunaire court | Radius ; Os lunatum |
+| Ligament radioscapholunaire | Radius ; Os lunatum |
+| Ligament scapholunaire interosseux | Os scaphoïde ; Os lunatum |
+| Ligament scaphotrapéziotrapézoïdien, faisceau vers le trapèze | Os scaphoïde ; Os trapèze |
+| Ligament scaphotrapéziotrapézoïdien, faisceau vers le trapézoïde | Os scaphoïde ; Os trapézoïde |
+| Ligament scaphotriquétral dorsal | Os scaphoïde ; Os triquétrum |
+| Ligament trapéziotrapézoïdien interosseux | Os trapèze ; Os trapézoïde |
+| Ligament trapézoïdocapital interosseux | Os trapézoïde ; Os capitatum |
+| Ligament triquétrohamatal | Os triquétrum ; Os hamatum |
+| Ligament ulnocapital | Ulna ; Os capitatum |
+| Ligament ulnolunaire | Ulna ; Os lunatum |
+| Ligament ulnotriquétral | Ulna ; Os triquétrum |
 
 ## Ligaments du bassin et de la hanche
 
@@ -180,6 +198,15 @@ Insertions de chaque ligament, telles que modélisées. Source : Gray, 1918 (`gr
 | Membrane interosseuse de la jambe | Tibia ; Fibula |
 | Rétinaculum patellaire latéral | Patella ; Tibia |
 | Rétinaculum patellaire médial | Patella ; Tibia |
+| Ligament collatéral tibial du genou, partie profonde | Fémur ; Ménisque médial |
+| Ligament méniscofémoral antérieur | Ménisque latéral ; Fémur |
+| Ligament méniscofémoral postérieur | Ménisque latéral ; Fémur |
+| Ligament méniscopatellaire médial | Patella ; Ménisque médial |
+| Ligament méniscotibial latéral | Ménisque latéral ; Tibia |
+| Ligament méniscotibial médial | Ménisque médial ; Tibia |
+| Ligament patellofémoral médial | Fémur ; Patella |
+| Ligament patellotibial médial | Patella ; Tibia |
+| Ligament transverse du genou | Ménisque médial ; Ménisque latéral |
 
 ## Ligaments de la cheville et du pied
 
