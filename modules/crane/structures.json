@@ -833,5 +833,840 @@
   },
   "validation": "V2",
   "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_superior_dx",
+  "terme_latin": "Dens incisivus medialis superior (dx)",
+  "terme_francais": "Incisive centrale supérieure droite (dent 11, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 7.19,
+    "unite": "mm",
+    "dispersion": "ET 1.32",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 8.4
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_superior_dx",
+  "terme_latin": "Dens incisivus lateralis superior (dx)",
+  "terme_francais": "Incisive latérale supérieure droite (dent 12, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 6.8
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_superior_dx",
+  "terme_latin": "Dens caninus superior (dx)",
+  "terme_francais": "Canine supérieure droite (dent 13, ajoutée)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 6.91,
+    "unite": "mm",
+    "dispersion": "ET 0.79",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 8.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_superior_dx",
+  "terme_latin": "Dens premolaris primus superior (dx)",
+  "terme_francais": "Première prémolaire supérieure droite (dent 14, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.4
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_superior_dx",
+  "terme_latin": "Dens premolaris secundus superior (dx)",
+  "terme_francais": "Deuxième prémolaire supérieure droite (dent 15, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 6.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_superior_dx",
+  "terme_latin": "Dens molaris primus superior (dx)",
+  "terme_francais": "Première molaire supérieure droite (dent 16, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 8.75,
+    "unite": "mm",
+    "dispersion": "ET 1.4",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 10.7
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_superior_dx",
+  "terme_latin": "Dens molaris secundus superior (dx)",
+  "terme_francais": "Deuxième molaire supérieure droite (dent 17, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 9.8
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_superior_sn",
+  "terme_latin": "Dens incisivus medialis superior (sn)",
+  "terme_francais": "Incisive centrale supérieure gauche (dent 21, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 7.19,
+    "unite": "mm",
+    "dispersion": "ET 1.32",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 8.5
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_superior_sn",
+  "terme_latin": "Dens incisivus lateralis superior (sn)",
+  "terme_francais": "Incisive latérale supérieure gauche (dent 22, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_superior_sn",
+  "terme_latin": "Dens caninus superior (sn)",
+  "terme_francais": "Canine supérieure gauche (dent 23, ajoutée)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 6.91,
+    "unite": "mm",
+    "dispersion": "ET 0.79",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 7.5
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_superior_sn",
+  "terme_latin": "Dens premolaris primus superior (sn)",
+  "terme_francais": "Première prémolaire supérieure gauche (dent 24, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_superior_sn",
+  "terme_latin": "Dens premolaris secundus superior (sn)",
+  "terme_francais": "Deuxième prémolaire supérieure gauche (dent 25, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 6.9
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_superior_sn",
+  "terme_latin": "Dens molaris primus superior (sn)",
+  "terme_francais": "Première molaire supérieure gauche (dent 26, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 8.75,
+    "unite": "mm",
+    "dispersion": "ET 1.4",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 10.6
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_superior_sn",
+  "terme_latin": "Dens molaris secundus superior (sn)",
+  "terme_francais": "Deuxième molaire supérieure gauche (dent 27, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 9.3
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_inferior_sn",
+  "terme_latin": "Dens premolaris secundus inferior (sn)",
+  "terme_francais": "Deuxième prémolaire inférieure gauche (dent 35, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.3
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_inferior_sn",
+  "terme_latin": "Dens molaris primus inferior (sn)",
+  "terme_francais": "Première molaire inférieure gauche (dent 36, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 9.02,
+    "unite": "mm",
+    "dispersion": "ET 1.57",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 11.6
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_inferior_sn",
+  "terme_latin": "Dens molaris secundus inferior (sn)",
+  "terme_francais": "Deuxième molaire inférieure gauche (dent 37, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 11.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_inferior_dx",
+  "terme_latin": "Dens premolaris primus inferior (dx)",
+  "terme_francais": "Première prémolaire inférieure droite (dent 44, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_inferior_dx",
+  "terme_latin": "Dens premolaris secundus inferior (dx)",
+  "terme_francais": "Deuxième prémolaire inférieure droite (dent 45, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_inferior_dx",
+  "terme_latin": "Dens molaris primus inferior (dx)",
+  "terme_francais": "Première molaire inférieure droite (dent 46, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 9.02,
+    "unite": "mm",
+    "dispersion": "ET 1.57",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 11.5
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_inferior_dx",
+  "terme_latin": "Dens molaris secundus inferior (dx)",
+  "terme_francais": "Deuxième molaire inférieure droite (dent 47, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole : les deux maillages se recouvrent"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 11.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
  }
 ]

@@ -17,12 +17,15 @@ ALLEGEMENT = 0.3
 COULEURS = {"vertebra": (.78, .70, .55), "costa": (.86, .79, .65), "cartilago": (.45, .66, .78),
             "manubrium": (.85, .62, .45), "corpus": (.80, .52, .38), "processus": (.70, .42, .34)}
 
+NLM = "Courtesy of the U.S. National Library of Medicine"
+MENTIONS = {"sts_tooth": "Dents ajoutées : STS-Tooth, Wang et al. 2025, doi:10.5281/zenodo.10597292, CC BY 4.0, modifiées"}
+
 
 def objet(nom, v, t, comble):
     m = bpy.data.meshes.new(nom)
     m.from_pydata(v.tolist(), [], t.tolist())
     m.polygons.foreach_set("use_smooth", np.ones(len(t), bool))
-    m.materials.append(bpy.data.materials[nom.split("_")[0]])
+    m.materials.append(bpy.data.materials.get(nom) or bpy.data.materials[nom.split("_")[0]])
     # Traçabilité : sommets issus du comblement et du lissage local, visibles dans Blender.
     m.attributes.new("zone_comblee", "BOOLEAN", "POINT").data.foreach_set("value", comble)
     m.update()
@@ -82,7 +85,7 @@ def main(travail, structures, sortie, nom="thorax_squelette", couleurs=COULEURS)
             o.parent = objets[s["parent"]]
         o["terme_latin"], o["terme_francais"] = s["terme_latin"], s["terme_francais"]
         o["ta2_id"], o["validation"] = str(s["ta2_id"]), s.get("validation", "")
-        o["mention"] = "Courtesy of the U.S. National Library of Medicine"
+        o["mention"] = MENTIONS.get(s.get("geometrie", {}).get("source"), NLM)
 
     base = str(sortie / nom)
     bpy.context.preferences.filepaths.save_version = 0
@@ -110,7 +113,9 @@ def main(travail, structures, sortie, nom="thorax_squelette", couleurs=COULEURS)
         m.transform(__import__("mathutils").Matrix.Scale(0.001, 4))
         o.data = m
     bpy.ops.export_scene.gltf(filepath=base + ".glb", export_format="GLB", export_extras=True,
-                              export_copyright="Courtesy of the U.S. National Library of Medicine")
+                              export_copyright=NLM + "".join(
+                                  " ; " + m for k, m in MENTIONS.items()
+                                  if any(s.get("geometrie", {}).get("source") == k for s in arbre.values())))
     (sortie / "allegement.json").write_text(json.dumps(ecarts, indent=1) + "\n")
     print("ecart p95 le plus grand", max(e["p95_mm"] for e in ecarts.values()),
           "max", max(e["max_mm"] for e in ecarts.values()),

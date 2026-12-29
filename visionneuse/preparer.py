@@ -12,6 +12,7 @@ for m in('crane','thorax_squelette','squelette_tronc_membres'):
             for n in u['structures']:I.setdefault(n,[]).append(u['description'])
 CR={s['id'] for s in json.load(open(R+'crane/structures.json'))}
 def grp(n):
+    if n.startswith('dens') and S[n]['statut']=='extrapole':return 5
     if n in CR:return 0
     if n.startswith(('vertebra','os_sacrum','os_coccygis')):return 1
     if n.startswith(('costa','cartilago','manubrium','corpus','processus')):return 2
@@ -36,4 +37,4 @@ for n in noms:
         k.append(textes.index(x))
     out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k));off+=len(by);T+=len(f)
 open('p/squelette.bin','wb').write(b''.join(buf));json.dump(dict(taille=off,textes=textes,os=out),open('p/os.json','w'),ensure_ascii=False,separators=(',',':'))
-E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(5)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])
+E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(6)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])

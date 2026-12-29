@@ -35,3 +35,12 @@ Les références portent sur d'autres populations que celle du sujet. Points pla
 ## Conclusion
 
 Niveau **V2** pour les 28 pièces. Le modèle n'est pas validé : aucune relecture, et des incertitudes bloquantes sont ouvertes.
+
+## Dents ajoutées (2026-12-29)
+
+- 21 dents d'un donneur, statut « extrapolé », teinte bleutée, regroupées à part dans la visionneuse. Les 7 dents du sujet ne sont pas modifiées.
+- Maillages fermés ; contacts entre voisines réglés, sauf recouvrement résiduel mesuré à la pose.
+- Largeurs mésiodistales : au plus 1,7 écart type au-dessus de la moyenne des femmes (soundarya_2021).
+- Bouche fermée, chevauchement maximal de 2,0 mm (dents 24 et 34) : occlusion non réglée.
+- Part de la surface des racines située dans l'os : de 13 à 83 % selon la dent. Le reste est à découvert, à cause de la résorption.
+- Relecture par un anatomiste ou un dentiste : non faite.

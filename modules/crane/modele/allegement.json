@@ -9,6 +9,16 @@
   "p95_mm": 0.046,
   "max_mm": 0.065
  },
+ "dens_caninus_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.014,
+  "max_mm": 0.024
+ },
+ "dens_caninus_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.014,
+  "max_mm": 0.022
+ },
  "dens_incisivus_lateralis_inferior_dx": {
   "triangles": 664,
   "p95_mm": 0.036,
@@ -18,6 +28,16 @@
   "triangles": 624,
   "p95_mm": 0.042,
   "max_mm": 0.078
+ },
+ "dens_incisivus_lateralis_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.013,
+  "max_mm": 0.019
+ },
+ "dens_incisivus_lateralis_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.012,
+  "max_mm": 0.019
  },
  "dens_incisivus_medialis_inferior_dx": {
   "triangles": 562,
@@ -29,10 +49,95 @@
   "p95_mm": 0.039,
   "max_mm": 0.048
  },
+ "dens_incisivus_medialis_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.013,
+  "max_mm": 0.021
+ },
+ "dens_incisivus_medialis_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.014,
+  "max_mm": 0.024
+ },
+ "dens_molaris_primus_inferior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.022,
+  "max_mm": 0.034
+ },
+ "dens_molaris_primus_inferior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.024,
+  "max_mm": 0.037
+ },
+ "dens_molaris_primus_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.021,
+  "max_mm": 0.037
+ },
+ "dens_molaris_primus_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.021,
+  "max_mm": 0.032
+ },
+ "dens_molaris_secundus_inferior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.019,
+  "max_mm": 0.027
+ },
+ "dens_molaris_secundus_inferior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.019,
+  "max_mm": 0.029
+ },
+ "dens_molaris_secundus_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.019,
+  "max_mm": 0.029
+ },
+ "dens_molaris_secundus_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.016,
+  "max_mm": 0.023
+ },
+ "dens_premolaris_primus_inferior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.012,
+  "max_mm": 0.024
+ },
  "dens_premolaris_primus_inferior_sn": {
   "triangles": 742,
   "p95_mm": 0.039,
   "max_mm": 0.06
+ },
+ "dens_premolaris_primus_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.013,
+  "max_mm": 0.02
+ },
+ "dens_premolaris_primus_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.015,
+  "max_mm": 0.021
+ },
+ "dens_premolaris_secundus_inferior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.012,
+  "max_mm": 0.02
+ },
+ "dens_premolaris_secundus_inferior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.012,
+  "max_mm": 0.017
+ },
+ "dens_premolaris_secundus_superior_dx": {
+  "triangles": 2700,
+  "p95_mm": 0.014,
+  "max_mm": 0.023
+ },
+ "dens_premolaris_secundus_superior_sn": {
+  "triangles": 2700,
+  "p95_mm": 0.013,
+  "max_mm": 0.018
  },
  "mandibula": {
   "triangles": 39720,
