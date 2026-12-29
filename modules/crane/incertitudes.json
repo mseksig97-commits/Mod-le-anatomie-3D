@@ -50,7 +50,10 @@
    "dens_premolaris_primus_inferior_dx",
    "dens_premolaris_secundus_inferior_dx",
    "dens_molaris_primus_inferior_dx",
-   "dens_molaris_secundus_inferior_dx"
+   "dens_molaris_secundus_inferior_dx",
+   "processus_alveolaris_maxillae_dx",
+   "processus_alveolaris_maxillae_sn",
+   "pars_alveolaris_mandibulae"
   ],
   "description": "Aucun anatomiste ni autre rôle n’a relu le modèle.",
   "impact": "Les limites et la nomenclature n’ont été vues que par l’auteur du modèle.",
@@ -201,7 +204,7 @@
    "dens_molaris_primus_inferior_dx",
    "dens_molaris_secundus_inferior_dx"
   ],
-  "description": "Position reconstituée : l'os est très résorbé, donc une partie de la racine reste hors de l'os. Bouche fermée, certaines couronnes se chevauchent jusqu'à 2 mm.",
+  "description": "Position reconstituée : l'os d'origine est très résorbé et ne montre plus l'emplacement de cette dent. Bouche fermée, certaines couronnes se chevauchent jusqu'à 2 mm.",
   "impact": "L'occlusion, l'axe des racines et leur rapport avec le sinus maxillaire et le canal mandibulaire ne sont pas fiables.",
   "bloquante": true,
   "etat": "ouverte",
@@ -265,6 +268,32 @@
   ],
   "description": "Troisièmes molaires non ajoutées : 28 dents au lieu de 32. Dans l'essai de pose, une partie de la couronne des dents 38 et 48 entrait dans la branche de la mandibule.",
   "impact": "Denture sans dents de sagesse.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "os_alveolaire_reconstitue",
+  "structures": [
+   "processus_alveolaris_maxillae_dx",
+   "processus_alveolaris_maxillae_sn",
+   "pars_alveolaris_mandibulae"
+  ],
+  "description": "Os reconstitué : la crête de cette femme avait fondu après la perte de ses dents. Forme, hauteur et épaisseur calculées, sans mesure sur ce sujet.",
+  "impact": "Ne pas s'en servir pour mesurer la hauteur ou l'épaisseur d'os, ni pour planifier un implant. Masquer cette pièce pour voir l'os réel.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "ta2_alveolaire",
+  "structures": [
+   "processus_alveolaris_maxillae_dx",
+   "processus_alveolaris_maxillae_sn",
+   "pars_alveolaris_mandibulae"
+  ],
+  "description": "Numéros TA2 du processus alvéolaire et de la partie alvéolaire non relevés.",
+  "impact": "Numéros à compléter.",
   "bloquante": false,
   "etat": "ouverte",
   "resolution": null

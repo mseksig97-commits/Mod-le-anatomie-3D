@@ -239,6 +239,21 @@
   "p95_mm": 0.027,
   "max_mm": 0.061
  },
+ "pars_alveolaris_mandibulae": {
+  "triangles": 34070,
+  "p95_mm": 0.132,
+  "max_mm": 3.223
+ },
+ "processus_alveolaris_maxillae_dx": {
+  "triangles": 22608,
+  "p95_mm": 0.123,
+  "max_mm": 1.605
+ },
+ "processus_alveolaris_maxillae_sn": {
+  "triangles": 14284,
+  "p95_mm": 0.156,
+  "max_mm": 2.273
+ },
  "vomer": {
   "triangles": 3044,
   "p95_mm": 0.065,

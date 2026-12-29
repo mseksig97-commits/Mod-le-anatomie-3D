@@ -2,11 +2,11 @@
 
 ## Objet
 
-Os du crâne, mandibule, os hyoïde et sept dents présentes, chez le même sujet que les deux autres modules : femme du Visible Human. S'y ajoutent 21 dents d'un autre individu, à la demande du responsable du projet. Modèle **composite**. La bouche est ouverte, comme sur le scanner.
+Os du crâne, mandibule, os hyoïde et sept dents présentes, chez le même sujet que les deux autres modules : femme du Visible Human. S'y ajoutent 21 dents d'un autre individu, à la demande du responsable du projet. L'os alvéolaire disparu est reconstitué autour des racines, en pièces séparées. Modèle **composite**. La bouche est ouverte, comme sur le scanner.
 
 ## Structures attendues
 
-49 pièces : 6 os du neurocrâne en 8 pièces, les os de la face, la mandibule, l'os hyoïde, 7 dents du sujet et 21 dents ajoutées. Les noms et identifiants sont dans `structures.json`.
+52 pièces : 6 os du neurocrâne en 8 pièces, les os de la face, la mandibule, l'os hyoïde, 7 dents du sujet, 21 dents ajoutées et 3 pièces d'os alvéolaire reconstitué. Les noms et identifiants sont dans `structures.json`.
 
 Non modélisés, et déclarés : cornets nasaux inférieurs, osselets de l'ouïe, canaux nerveux de moins de 1 mm.
 

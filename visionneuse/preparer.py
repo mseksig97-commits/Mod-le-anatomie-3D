@@ -13,6 +13,7 @@ for m in('crane','thorax_squelette','squelette_tronc_membres'):
 CR={s['id'] for s in json.load(open(R+'crane/structures.json'))}
 def grp(n):
     if n.startswith('dens') and S[n]['statut']=='extrapole':return 5
+    if 'alveolaris' in n:return 5
     if n in CR:return 0
     if n.startswith(('vertebra','os_sacrum','os_coccygis')):return 1
     if n.startswith(('costa','cartilago','manubrium','corpus','processus')):return 2

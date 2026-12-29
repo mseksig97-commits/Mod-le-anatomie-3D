@@ -16,5 +16,6 @@ if __name__ == "__main__":
     exporter.__globals__["ALLEGEMENT"] = 0.15   # surfaces au pas de 0,49 mm, très denses
     # dents venues d'un autre individu : teinte bleutée, pour les distinguer de celles du sujet
     structures = json.loads(Path(sys.argv[2]).read_text())
-    COULEURS = {**{s["id"]: (.72, .82, .93) for s in structures if s["id"].startswith("dens") and s["statut"] == "extrapole"}, **COULEURS}
+    COULEURS = {**{s["id"]: (.72, .82, .93) for s in structures if s["id"].startswith("dens") and s["statut"] == "extrapole"},
+                "processus": (.93, .89, .80), "pars": (.93, .89, .80), **COULEURS}
     exporter(*sys.argv[1:4], nom="crane", couleurs=COULEURS)

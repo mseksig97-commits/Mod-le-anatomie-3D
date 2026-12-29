@@ -42,5 +42,7 @@ Niveau **V2** pour les 28 pièces. Le modèle n'est pas validé : aucune relectu
 - Maillages fermés ; contacts entre voisines réglés, sauf recouvrement résiduel mesuré à la pose.
 - Largeurs mésiodistales : au plus 1,7 écart type au-dessus de la moyenne des femmes (soundarya_2021).
 - Bouche fermée, chevauchement maximal de 2,0 mm (dents 24 et 34) : occlusion non réglée.
-- Part de la surface des racines située dans l'os : de 13 à 83 % selon la dent. Le reste est à découvert, à cause de la résorption.
+- Os alvéolaire reconstitué en trois pièces séparées, statut « extrapolé ». Les os du sujet ne sont pas modifiés.
+- Surface de racine visible, mesurée plus de 2,5 mm sous le collet : 0,5 % au plus. Couronnes couvertes par l'os : 0 à 3 %, sauf la dent 47 (26 %), qui entre dans la branche réelle de la mandibule.
+- Rien n'est ajouté dans les fosses nasales et les sinus, sauf une lame d'environ 0,9 mm autour des racines qui y pénètrent.
 - Relecture par un anatomiste ou un dentiste : non faite.
