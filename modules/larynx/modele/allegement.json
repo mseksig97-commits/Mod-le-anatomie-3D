@@ -55,108 +55,108 @@
   "max_mm": 0.029
  },
  "conus_elasticus_dx": {
-  "triangles": 488,
-  "p95_mm": 0.023,
-  "max_mm": 0.031
+  "triangles": 662,
+  "p95_mm": 0.027,
+  "max_mm": 0.039
  },
  "conus_elasticus_sn": {
-  "triangles": 604,
-  "p95_mm": 0.021,
-  "max_mm": 0.027
+  "triangles": 806,
+  "p95_mm": 0.027,
+  "max_mm": 0.057
  },
  "ligamentum_ceratocricoideum_dx": {
-  "triangles": 72,
-  "p95_mm": 0.055,
-  "max_mm": 0.063
+  "triangles": 108,
+  "p95_mm": 0.039,
+  "max_mm": 0.058
  },
  "ligamentum_ceratocricoideum_sn": {
-  "triangles": 72,
-  "p95_mm": 0.034,
-  "max_mm": 0.044
+  "triangles": 108,
+  "p95_mm": 0.033,
+  "max_mm": 0.043
  },
  "ligamentum_cricoarytenoideum_dx": {
-  "triangles": 72,
-  "p95_mm": 0.069,
-  "max_mm": 0.069
+  "triangles": 108,
+  "p95_mm": 0.044,
+  "max_mm": 0.056
  },
  "ligamentum_cricoarytenoideum_sn": {
-  "triangles": 72,
-  "p95_mm": 0.046,
-  "max_mm": 0.052
+  "triangles": 108,
+  "p95_mm": 0.031,
+  "max_mm": 0.038
  },
  "ligamentum_cricothyreoideum_medianum": {
-  "triangles": 200,
-  "p95_mm": 0.02,
-  "max_mm": 0.028
- },
- "ligamentum_hyoepiglotticum": {
-  "triangles": 496,
-  "p95_mm": 0.012,
-  "max_mm": 0.044
- },
- "ligamentum_thyreoepiglotticum": {
-  "triangles": 72,
-  "p95_mm": 0.059,
-  "max_mm": 0.081
- },
- "ligamentum_thyreohyoideum_laterale_dx": {
-  "triangles": 84,
-  "p95_mm": 0.057,
-  "max_mm": 0.071
- },
- "ligamentum_thyreohyoideum_laterale_pars_superior_sn": {
-  "triangles": 72,
-  "p95_mm": 0.041,
+  "triangles": 288,
+  "p95_mm": 0.031,
   "max_mm": 0.055
  },
- "ligamentum_thyreohyoideum_laterale_sn": {
-  "triangles": 126,
-  "p95_mm": 0.015,
-  "max_mm": 0.019
+ "ligamentum_hyoepiglotticum": {
+  "triangles": 662,
+  "p95_mm": 0.025,
+  "max_mm": 0.094
  },
- "ligamentum_thyreohyoideum_medianum": {
-  "triangles": 634,
-  "p95_mm": 0.013,
-  "max_mm": 0.019
- },
- "ligamentum_vestibulare_dx": {
-  "triangles": 138,
-  "p95_mm": 0.042,
-  "max_mm": 0.048
- },
- "ligamentum_vestibulare_sn": {
-  "triangles": 132,
-  "p95_mm": 0.041,
-  "max_mm": 0.052
- },
- "ligamentum_vocale_dx": {
+ "ligamentum_thyreoepiglotticum": {
   "triangles": 108,
-  "p95_mm": 0.021,
-  "max_mm": 0.031
+  "p95_mm": 0.055,
+  "max_mm": 0.064
  },
- "ligamentum_vocale_sn": {
+ "ligamentum_thyreohyoideum_laterale_dx": {
+  "triangles": 120,
+  "p95_mm": 0.04,
+  "max_mm": 0.067
+ },
+ "ligamentum_thyreohyoideum_laterale_pars_superior_sn": {
   "triangles": 108,
-  "p95_mm": 0.021,
+  "p95_mm": 0.026,
   "max_mm": 0.033
  },
+ "ligamentum_thyreohyoideum_laterale_sn": {
+  "triangles": 162,
+  "p95_mm": 0.025,
+  "max_mm": 0.043
+ },
+ "ligamentum_thyreohyoideum_medianum": {
+  "triangles": 828,
+  "p95_mm": 0.026,
+  "max_mm": 0.08
+ },
+ "ligamentum_vestibulare_dx": {
+  "triangles": 174,
+  "p95_mm": 0.041,
+  "max_mm": 0.081
+ },
+ "ligamentum_vestibulare_sn": {
+  "triangles": 168,
+  "p95_mm": 0.037,
+  "max_mm": 0.043
+ },
+ "ligamentum_vocale_dx": {
+  "triangles": 144,
+  "p95_mm": 0.027,
+  "max_mm": 0.037
+ },
+ "ligamentum_vocale_sn": {
+  "triangles": 144,
+  "p95_mm": 0.03,
+  "max_mm": 0.047
+ },
  "membrana_quadrangularis_dx": {
-  "triangles": 626,
-  "p95_mm": 0.008,
-  "max_mm": 0.014
+  "triangles": 834,
+  "p95_mm": 0.022,
+  "max_mm": 0.029
  },
  "membrana_quadrangularis_sn": {
-  "triangles": 590,
-  "p95_mm": 0.01,
-  "max_mm": 0.018
+  "triangles": 800,
+  "p95_mm": 0.024,
+  "max_mm": 0.045
  },
  "membrana_thyreohyoidea_dx": {
-  "triangles": 888,
-  "p95_mm": 0.021,
-  "max_mm": 0.032
+  "triangles": 1154,
+  "p95_mm": 0.029,
+  "max_mm": 0.045
  },
  "membrana_thyreohyoidea_sn": {
-  "triangles": 992,
-  "p95_mm": 0.015,
-  "max_mm": 0.023
+  "triangles": 1252,
+  "p95_mm": 0.021,
+  "max_mm": 0.031
  }
 }

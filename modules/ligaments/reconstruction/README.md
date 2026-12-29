@@ -9,7 +9,8 @@ Les ligaments sont calculés sur les os du modèle. Aucun n'est segmenté sur le
 4. `fiche.py <brut.pkl> <dépôt> <maillages.npz>` : noms, fiches, sources et incertitudes. `noms_ta2.py` donne le terme et le numéro officiels ; les scripts de construction gardent les noms de travail.
 Les ligaments longitudinaux sont ensuite déplacés autour des disques par `disques_menisques/reconstruction/contourner_disques.py`.
 5. `texture.py` dessine les textures de fibres (`textures/`), sans photo ni image d'un tiers. `aspect.py <maillages.npz> <sortie.npz>` retrouve la grille de chaque pièce (`det.py`), amincit ses bords et ses extrémités et pose les coordonnées de texture le long des fibres. Il sert aussi aux capsules, aux labrums, aux disques et au larynx.
-6. `exporter.py` : Blender et exports.
+6. `epouser.py <maillages.npz> <sortie.npz> [appuis.npz]` se lance entre `fiche.py` (ou les scripts des autres modules) et `aspect.py`. Il raccorde chaque extrémité à l'os : fibres rasantes prolongées sur la surface et amincies, fibres de face évasées, puis enfoncement d'environ 0,5 mm. `appuis.npz` contient les ménisques et cartilages qui reçoivent des ligaments.
+7. `exporter.py` : Blender et exports.
 
 Les scripts lisent les maillages osseux dans le fichier indiqué par la variable `MAILLAGES`. Il n'est pas versé dans le dépôt. Dépendances : numpy, scipy, Pillow ; bpy pour l'export.
 

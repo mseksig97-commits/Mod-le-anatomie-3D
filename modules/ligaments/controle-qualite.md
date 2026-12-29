@@ -61,6 +61,10 @@ Hors dispersion : la partie calcanéocuboïdienne du ligament bifurqué (+1,4 à
 
 Termes latins comparés un à un au PDF officiel de la TA2 : 754 pièces ont un numéro, 18 n'ont pas de terme propre. Les noms de travail qui différaient ont été corrigés, y compris dans les identifiants.
 
+## Raccord des insertions
+
+Le 30 décembre 2026, les extrémités ont été refaites pour épouser l'os et s'y enfoncer (`ligaments/reconstruction/epouser.py`). Mesure sur 757 pièces reliées à l'os (1 514 extrémités) : avant, le bord superficiel de l'extrémité dépassait l'os de 0,66 mm (médiane) et formait une marche. Après, il est sous la surface (médiane 0,39 mm) ; 6 extrémités dépassent encore l'os de plus de 0,2 mm, au plus 0,7 mm. À plus de 14 mm des extrémités, le trajet change de 0,6 mm au plus. Les extrémités posées sur un ménisque ou sur une capsule, et le bord libre du ligament nuchal, ne sont pas comptés. Surfaces toutes fermées. Exports refaits et rouverts (OBJ, FBX, USD, GLB). C'est un choix de forme, pas une donnée anatomique.
+
 ## Conclusion
 
 Niveau **V2** pour les 772 pièces, toutes « extrapolées ». Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.

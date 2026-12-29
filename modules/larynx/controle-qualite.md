@@ -52,6 +52,10 @@ Sans référence comparée : lame du cricoïde 22,2 mm, arc 7,0 mm ; aryténoïd
 
 Depuis le 29 décembre 2026, les pièces fibreuses portent une texture de fibres dessinée par calcul, sans valeur anatomique. Elle suit la direction générale de la pièce. Exports refaits et rouverts (OBJ, FBX, USD).
 
+## Raccord des insertions
+
+Le 30 décembre 2026, les extrémités ont été refaites pour épouser l'os et s'y enfoncer (`ligaments/reconstruction/epouser.py`). L'écart aux cartilages n'a pas été remesuré après le raccord. Surfaces toutes fermées. Exports refaits et rouverts (OBJ, FBX, USD, GLB). C'est un choix de forme, pas une donnée anatomique.
+
 ## Conclusion
 
 Niveau **V2** pour les 32 pièces. Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.

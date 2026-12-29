@@ -32,10 +32,17 @@ def grp(n):
     if 'pedis' in n or 'hallucis' in n or n.startswith(('femur','tibia','fibula','patella','os_coxae','talus','calcaneus','os_nav','os_cunei','os_cub','os_metatarsi')):return 4
     return 3
 import csv
-def bout(n,L):
-    """longueur d'effilochage aux extrémités (mm) : courte quand les fibres arrivent de face sur l'os"""
-    return min(.8 if any(x in n for x in('interosse','intertransv','interspin','flavum','nuchae','obturat','supraspin','atlanto','interclav')) else 3.,.12*L)
 LI={l['ligament']:sorted({grp(l['os_a']),grp(l['os_b'])}) for l in csv.DictReader(open(R+'ligaments/reconstruction/dimensions.csv'))}
+from scipy.spatial import cKDTree
+def _os():
+    P=[];N=[]
+    for k in np.load('/tmp/ep/lisse.npz').files:
+        if not k.endswith('/v'):continue
+        v,t=Z[k].astype(float),Z[k[:-2]+'/t'];c=np.cross(v[t[:,1]]-v[t[:,0]],v[t[:,2]]-v[t[:,0]]);n=np.stack([sum(np.bincount(t[:,j],c[:,i],len(v)) for j in range(3)) for i in range(3)],1);s=np.sign(np.einsum('ij,ij->',v[t[:,0]]-v[0],c));P.append(v);N.append(s*n/np.linalg.norm(n,axis=1)[:,None].clip(1e-9))
+    return cKDTree(np.concatenate(P)),np.concatenate(P),np.concatenate(N)
+KO,PO,NO=_os()
+def hauteur(q):                                                   # hauteur signée au-dessus de l'os le plus proche, 0 à 3 mm sur un octet
+    d,i=KO.query(q,k=4,distance_upper_bound=8);j=np.minimum(i,len(PO)-1);h=np.median(((q[:,None]-PO[j])*NO[j]).sum(2),1);h[~np.isfinite(d).all(1)]=9;return np.round(np.clip((h+.6)/3,0,1)*255).astype('u1')
 noms=sorted({k.split('/')[0] for k in Z});assert set(noms)<=set(S),set(noms)-set(S)
 B=float(sys.argv[1]);buf=[];off=0;out=[];E=[];T=0;textes=[]
 for n in noms:
@@ -55,10 +62,12 @@ for n in noms:
     bv=BVHTree.FromPolygons((Q/65535*e+lo).tolist(),f.tolist());p=v[::max(1,len(v)//1500)];d=np.array([bv.find_nearest(Vector(x))[3] for x in p.tolist()]);E.append((np.percentile(d,95),d.max(),n))
     by=Q.tobytes()
     if tex:tm=uv.min(0);te=np.maximum(np.ptp(uv,axis=0),1e-6);by+=np.round((uv-tm)/te*65535).astype('<u2').tobytes()
+    ht=tex and Z[n+'/tour'][3]>0 and max(Z[n+'/tour'][[4,6]])>0
+    if ht:by+=hauteur(q.astype(float)).tobytes();by+=b'\0'*(len(by)%2)
     by+=f.astype('<u2').tobytes();by+=b'\0'*(-len(by)%4);buf.append(by);s=S[n];k=[]
     for x in I.get(n,[]):
         if x not in textes:textes.append(x)
         k.append(textes.index(x))
-    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in(*Z[n+'/tour'][2:],bout(n,Z[n+'/tour'][3]))]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
+    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(h=1) if ht else {}),**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in Z[n+'/tour'][2:]]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
 open('p/squelette.bin','wb').write(b''.join(buf));json.dump(dict(taille=off,textes=textes,os=out),open('p/os.json','w'),ensure_ascii=False,separators=(',',':'))
 E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(10)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])
