@@ -140,16 +140,30 @@
   "resolution": null
  },
  {
-  "id": "menisques_trop_courts",
+  "id": "menisques_references_divergentes",
   "structures": [
    "meniscus_medialis_dx",
    "meniscus_medialis_sn",
    "meniscus_lateralis_dx",
    "meniscus_lateralis_sn"
   ],
-  "description": "Bord externe mesuré à 79 et 81 mm (ménisque médial) et à 72 et 84 mm (latéral), droite puis gauche, contre 111 ± 11 et 110 ± 13 mm dans une étude de 92 genoux.",
-  "impact": "Les cornes sont probablement incomplètes dans le modèle. À reprendre sur les coupes avant toute mesure.",
-  "bloquante": true,
+  "description": "Les deux études retenues donnent des longueurs de bord externe très différentes : environ 110 mm pour l’une, 66 à 74 mm chez des femmes pour l’autre. Le ménisque médial du modèle est proche de la première, le latéral de la seconde.",
+  "impact": "La longueur ne suffit pas à dire si les cornes sont complètes.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "cornes_posterieures",
+  "structures": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "description": "Les cornes postérieures s’arrêtent au bord de l’aire intercondylaire ; leurs dernières fibres vers le tibia n’ont pas été suivies.",
+  "impact": "Attache tibiale postérieure à quelques millimètres près.",
+  "bloquante": false,
   "etat": "ouverte",
   "resolution": null
  }

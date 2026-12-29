@@ -27,15 +27,24 @@ Tous à un écart type ou moins. Le modèle prend la médiane d'une zone, l'étu
 
 | | Médial droit / gauche | Latéral droit / gauche |
 |---|---|---|
-| Volume | 1,73 / 2,29 cm³ | 1,07 / 1,32 cm³ |
-| Hauteur au bord externe, médiane | 6,4 / 6,9 mm | 4,0 / 4,1 mm |
-| Largeur, médiane | 8,8 / 7,1 mm | 8,5 / 9,1 mm |
+| Volume | 2,09 / 2,54 cm³ | 1,11 / 1,29 cm³ |
+| Hauteur au bord externe, médiane | 6,6 / 7,2 mm | 3,9 / 4,1 mm |
+| Largeur, médiane | 5,5 / 6,5 mm | 8,2 / 11,0 mm |
+| **Longueur du bord externe** | **103 / 100 mm** | **78 / 83 mm** |
+| Référence `aggad_2022`, 12 femmes | 65,9 ± 8,8 / 74,2 ± 8,1 mm | 71,8 ± 9,5 / 65,8 ± 9,2 mm |
+| Référence `kohn_1994`, 92 genoux | 111 ± 11 mm | 110 ± 13 mm |
 
-Hauteurs et largeurs relevées avant l'écartement des os. **Longueur du bord externe : 79 et 81 mm au ménisque médial, 72 et 84 mm au latéral (droite, gauche), contre 111 ± 11 et 110 ± 13 mm dans une étude de 92 genoux (kohn_1994). Les ménisques du modèle sont trop courts : leurs cornes sont probablement incomplètes.** Écart médian entre l'os des cryosections et le modèle après recalage : 0,1 à 0,2 mm au fémur et au tibia, quartiles de -0,7 à +0,8 mm. La flexion diffère d'environ 4° entre les deux images.
+Hauteurs et largeurs relevées avant l'écartement des os, à intervalles réguliers le long du ménisque, cornes comprises.
+
+**Les deux références se contredisent**, sans doute parce qu'elles ne mesurent pas la même chose : `aggad_2022` mesure au fil des ménisques excisés, attaches coupées ; la méthode de `kohn_1994` n'est pas précisée dans son résumé. Le ménisque médial est à un écart type de `kohn_1994` et bien plus long que chez `aggad_2022` ; le latéral est à moins de deux écarts types d'`aggad_2022` et plus de deux sous `kohn_1994`. La longueur ne permet donc pas de conclure. Le contour a été vérifié par superposition sur les coupes axiales (`axv.py`).
+
+Écart médian entre l'os des cryosections et le modèle après recalage : 0,1 à 0,2 mm au fémur et au tibia, quartiles de -0,7 à +0,8 mm. La flexion diffère d'environ 4° entre les deux images.
+
+![Ménisques droits avant et après](modele/menisques-cornes.jpg)
 
 ## Contacts
 
-- Ménisques : écartés des os de 0,1 mm là où ils s'y enfonçaient (1,2 mm au plus). Reste 0,06 mm au plus au ménisque médial droit.
+- Ménisques : écartés des os de 0,1 mm là où ils s'y enfonçaient (1,5 mm au plus). Reste 0,2 mm au plus au ménisque médial droit.
 - Disques dans l'os : 3,3 % des points d'un disque au plus dépassent 0,3 mm. Maximum local de 2,6 mm (T12-L1), au bord.
 - Ligaments longitudinaux dans les disques : 1,3 % des points au plus dépassent 0,3 mm ; maximum 1,8 mm.
 - Ligaments radiés des têtes costales et intertransversaires : recouvrement local avec les disques non corrigé, 2,8 mm au plus lors du premier relevé.
@@ -47,6 +56,7 @@ Hauteurs et largeurs relevées avant l'écartement des os. **Longueur du bord ex
 | Disques C2-C3 et C3-C4 | Débord derrière l'uncus gauche | Contour coupé | Corrigé, bord approximatif |
 | Disque L6-S1 | Cornes postérolatérales sur le sacrum | Contour coupé | Corrigé, bord approximatif |
 | Disque L5-L6 et disques thoraciques | Bord remontant sur le pédicule | Marches locales exclues | Corrigé |
+| Ménisques | Cornes antérieures arrêtées trop tôt : 20 mm environ manquaient aux ménisques médiaux, 6 mm au latéral droit | Relevées sur les coupes axiales | Corrigé ; cornes postérieures non suivies jusqu'au tibia |
 | Tibias et fémurs | Os débordant de 1 à 5 mm dans le cartilage, découvert en plaçant les ménisques | Voir `squelette_tronc_membres/reconstruction/surepaisseurs` | Corrigé |
 
 ## Maillages et exports

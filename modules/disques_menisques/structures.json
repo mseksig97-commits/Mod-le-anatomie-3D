@@ -727,10 +727,37 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Contours tracés à la main sur des sections radiaires puis interpolés",
-   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+   "Contours tracés à la main sur des sections radiaires, et sur des coupes axiales pour les cornes antérieures, puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,5 mm au plus"
   ],
-  "mesures": [],
+  "mesures": [
+   {
+    "nom": "Longueur du bord externe, femmes, même côté",
+    "valeur": 65.9,
+    "unite": "mm",
+    "dispersion": "± 8,8",
+    "effectif": 12,
+    "statut": "extrapole",
+    "sources": [
+     "aggad_2022"
+    ],
+    "justification": "Valeur d’autres sujets ; mesure au fil, d’une pointe de corne à l’autre, sur ménisque excisé",
+    "valeur_modele": 103.1
+   },
+   {
+    "nom": "Longueur périphérique",
+    "valeur": 111,
+    "unite": "mm",
+    "dispersion": "± 11",
+    "effectif": 92,
+    "statut": "extrapole",
+    "sources": [
+     "kohn_1994"
+    ],
+    "justification": "Valeur d’autres sujets, étude lue en résumé",
+    "valeur_modele": 103.1
+   }
+  ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
@@ -753,10 +780,37 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Contours tracés à la main sur des sections radiaires puis interpolés",
-   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+   "Contours tracés à la main sur des sections radiaires, et sur des coupes axiales pour les cornes antérieures, puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,5 mm au plus"
   ],
-  "mesures": [],
+  "mesures": [
+   {
+    "nom": "Longueur du bord externe, femmes, même côté",
+    "valeur": 74.2,
+    "unite": "mm",
+    "dispersion": "± 8,1",
+    "effectif": 12,
+    "statut": "extrapole",
+    "sources": [
+     "aggad_2022"
+    ],
+    "justification": "Valeur d’autres sujets ; mesure au fil, d’une pointe de corne à l’autre, sur ménisque excisé",
+    "valeur_modele": 99.8
+   },
+   {
+    "nom": "Longueur périphérique",
+    "valeur": 111,
+    "unite": "mm",
+    "dispersion": "± 11",
+    "effectif": 92,
+    "statut": "extrapole",
+    "sources": [
+     "kohn_1994"
+    ],
+    "justification": "Valeur d’autres sujets, étude lue en résumé",
+    "valeur_modele": 99.8
+   }
+  ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
@@ -779,10 +833,37 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Contours tracés à la main sur des sections radiaires puis interpolés",
-   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+   "Contours tracés à la main sur des sections radiaires, et sur des coupes axiales pour les cornes antérieures, puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,5 mm au plus"
   ],
-  "mesures": [],
+  "mesures": [
+   {
+    "nom": "Longueur du bord externe, femmes, même côté",
+    "valeur": 71.8,
+    "unite": "mm",
+    "dispersion": "± 9,5",
+    "effectif": 12,
+    "statut": "extrapole",
+    "sources": [
+     "aggad_2022"
+    ],
+    "justification": "Valeur d’autres sujets ; mesure au fil, d’une pointe de corne à l’autre, sur ménisque excisé",
+    "valeur_modele": 77.5
+   },
+   {
+    "nom": "Longueur périphérique",
+    "valeur": 110,
+    "unite": "mm",
+    "dispersion": "± 13",
+    "effectif": 92,
+    "statut": "extrapole",
+    "sources": [
+     "kohn_1994"
+    ],
+    "justification": "Valeur d’autres sujets, étude lue en résumé",
+    "valeur_modele": 77.5
+   }
+  ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
@@ -805,10 +886,37 @@
    "nlm_vhp"
   ],
   "simplifications": [
-   "Contours tracés à la main sur des sections radiaires puis interpolés",
-   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,2 mm au plus"
+   "Contours tracés à la main sur des sections radiaires, et sur des coupes axiales pour les cornes antérieures, puis interpolés",
+   "Écarté de 0,1 mm des os là où il s’y enfonçait, 1,5 mm au plus"
   ],
-  "mesures": [],
+  "mesures": [
+   {
+    "nom": "Longueur du bord externe, femmes, même côté",
+    "valeur": 65.8,
+    "unite": "mm",
+    "dispersion": "± 9,2",
+    "effectif": 12,
+    "statut": "extrapole",
+    "sources": [
+     "aggad_2022"
+    ],
+    "justification": "Valeur d’autres sujets ; mesure au fil, d’une pointe de corne à l’autre, sur ménisque excisé",
+    "valeur_modele": 83.0
+   },
+   {
+    "nom": "Longueur périphérique",
+    "valeur": 110,
+    "unite": "mm",
+    "dispersion": "± 13",
+    "effectif": 92,
+    "statut": "extrapole",
+    "sources": [
+     "kohn_1994"
+    ],
+    "justification": "Valeur d’autres sujets, étude lue en résumé",
+    "valeur_modele": 83.0
+   }
+  ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",

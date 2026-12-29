@@ -2415,8 +2415,20 @@
    "ligamentum_transversum_genus_dx",
    "ligamentum_transversum_genus_sn"
   ],
-  "description": "Attaché à un ménisque dont les cornes sont probablement incomplètes dans le modèle.",
+  "description": "Attaché à un ménisque tracé à la main sur les coupes du sujet, non relu.",
   "impact": "L’extrémité méniscale peut être décalée.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "transverse_genou_court",
+  "structures": [
+   "ligamentum_transversum_genus_dx",
+   "ligamentum_transversum_genus_sn"
+  ],
+  "description": "Trajet repéré sur une bande visible entre les deux cornes antérieures sur les coupes axiales ; 23,5 et 21,2 mm (droite, gauche) contre 34 mm environ chez des femmes dans l’étude citée.",
+  "impact": "Identification de la bande non confirmée ; la part du ligament qui longe les ménisques n’est pas représentée.",
   "bloquante": false,
   "etat": "ouverte",
   "resolution": null

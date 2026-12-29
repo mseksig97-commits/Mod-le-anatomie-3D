@@ -37,6 +37,46 @@
   "cohorte": null
  },
  {
+  "id": "kohn_1994",
+  "reference": "Kohn D, Moreno B. [Meniscus insertion]. Orthopade 1994;23(2):98-101. Article en allemand.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/8190514/",
+  "doi": null,
+  "pmid": "8190514",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "donnees_exploitables": "Longueur périphérique : 111 ± 11 mm (médial) et 110 ± 13 mm (latéral)",
+  "limites": "92 genoux de 46 donneurs ; résumé seul ; méthode de mesure non précisée dans le résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "aggad_2022",
+  "reference": "Aggad WS, El-Aziz GSA, Hamdy RM, Saleh HA, Alyazidi AS. Comparative Morphological and Morphometric Study between Medial and Lateral Menisci in Aged Male and Female Human Cadavers. J Microsc Ultrastruct 2022;10(4):159-167.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9846920/",
+  "doi": "10.4103/jmau.jmau_91_21",
+  "pmid": "36687326",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "donnees_exploitables": "Longueur du bord externe chez les femmes : 65,9 ± 8,8 et 74,2 ± 8,1 mm (médial droit, gauche), 71,8 ± 9,5 et 65,8 ± 9,2 mm (latéral droit, gauche)",
+  "limites": "12 femmes de 62 à 72 ans, corps embaumés, attaches des cornes coupées ; unités du tableau incohérentes pour le volume et la surface",
+  "licence": "Non relevée ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": "12 hommes et 12 femmes, Arabie saoudite"
+ },
+ {
   "id": "bach_2019",
   "reference": "Bach K, Ford J, Foley R, Januszewski J, Murtagh R, Decker S, Uribe JS. Morphometric Analysis of Lumbar Intervertebral Disc Height: An Imaging Study. World Neurosurg 2019;124:e106-e118.",
   "acces": "https://pubmed.ncbi.nlm.nih.gov/30579030/",
@@ -54,24 +94,6 @@
   ],
   "donnees_exploitables": "Hauteur moyenne des disques de T12-L1 à L5-S1 chez 131 femmes, moyenne de trois mesures sur le plan médian",
   "limites": "Lue en résumé ; une seule étude ; cinq vertèbres lombales, alors que ce sujet en a six",
-  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
-  "reutilisation": "interdite",
-  "cohorte": null
- },
- {
-  "id": "kohn_1994",
-  "reference": "Kohn D, Moreno B. [Meniscus insertion]. Orthopade 1994;23(2):98-101. Article en allemand.",
-  "acces": "https://pubmed.ncbi.nlm.nih.gov/8190514/",
-  "doi": null,
-  "pmid": "8190514",
-  "lecture": "resume",
-  "fiabilite": "moyenne",
-  "structures_concernees": [
-   "Meniscus medialis",
-   "Meniscus lateralis"
-  ],
-  "donnees_exploitables": "Longueur périphérique : 111 ± 11 mm (médial) et 110 ± 13 mm (latéral)",
-  "limites": "92 genoux de 46 donneurs ; résumé seul ; méthode de mesure non précisée dans le résumé",
   "licence": "Droits réservés ; seules des valeurs numériques sont citées",
   "reutilisation": "interdite",
   "cohorte": null

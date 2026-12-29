@@ -1,6 +1,6 @@
 # Construction des disques et des ménisques
 
-**Ménisques** : `tel.py` télécharge les cryosections des genoux ; `vol.py` et `rad.py` en tirent des sections radiaires ; `profils.py` contient les contours tracés à la main ; `recal.py` recale fémur et tibia sur les coupes et `verif.py` mesure l'écart ; `meniscus.py` construit les surfaces ; `vue.py` les superpose aux coupes.
+**Ménisques** : `tel.py` télécharge les cryosections des genoux ; `vol.py` et `rad.py` en tirent des sections radiaires ; `profils.py` contient les contours tracés à la main, `cornes.py` ceux des cornes antérieures, relevés sur les coupes axiales (`axial.py`, `zoom.py`) ; `recal.py` recale fémur et tibia sur les coupes et `verif.py` mesure l'écart ; `meniscus.py` construit les surfaces ; `vue.py` et `axv.py` les superposent aux coupes ; `perimetre.py` mesure le bord externe.
 
 **Disques** : `disques.py` repère les deux plateaux, prend l'espace entre eux et le limite à leur contour commun ; `dv.py` superpose le résultat au scanner.
 

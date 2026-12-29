@@ -7,7 +7,8 @@ D={
 'ligamentum_collaterale_tibiale':dict(a=[(F,'L',17,-1251)],b=[(T,'L',6,-1343)],e=2.5,w=14,marge=1.9,obst=OBS),
 'ligamentum_meniscofemorale_anterius':dict(a=[(ML,'N',-85,31,-1279)],b=[(F,'N',-68,14,-1267)],via=[(-77,23,-1273)],e=1.9,w=4),
 'ligamentum_meniscofemorale_posterius':dict(a=[(ML,'N',-84,34,-1279)],b=[(F,'N',-66,31,-1255)],via=[(-75,42,-1269)],e=1.8,w=4),
-'ligamentum_transversum_genus':dict(a=[(MM,'N',-66,-11,-1285)],b=[(ML,'N',-97,10,-1287)],e=1.1,w=3),
+# trajet repéré sur les cryosections 2244-2245 : bande tendue entre les deux cornes antérieures, en avant des épines tibiales
+'ligamentum_transversum_genus':dict(a=[(MM,'N',-82,-7.6,-1283.9)],b=[(ML,'N',-95.9,9,-1285.9)],via=[(-88,.4,-1284.3)],e=1.1,w=3),
 'ligamentum_collaterale_tibiale_pars_profunda':dict(a=[(F,'L',14,-1259)],b=[(MM,'L',10,-1282),(MM,'L',18,-1282)],e=1.2,w=10,obst=OBS),
 'ligamentum_meniscotibiale_mediale':dict(a=[(MM,'L',y,-1286) for y in(-6,2,10,18,26)],b=[(T,'L',y,-1296) for y in(-3,4,11,18,25)],e=1.),
 'ligamentum_meniscotibiale_laterale':dict(a=[(ML,'P',x,-1283) for x in(-90,-96,-102)],b=[(T,'P',x,-1297) for x in(-86,-91,-96)],e=1.),
