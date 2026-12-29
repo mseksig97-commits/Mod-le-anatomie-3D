@@ -7,7 +7,8 @@ import sys
 from pathlib import Path
 
 THORAX = Path(__file__).resolve().parents[2] / "thorax_squelette" / "reconstruction" / "exporter.py"
-COULEURS = {"capsula": (.80, .55, .32)}
+COULEURS = {"capsula": (.84, .82, .80)}
+TEXTURES = {"capsula": "fibres"}
 
 if __name__ == "__main__":
-    runpy.run_path(str(THORAX))["main"](*sys.argv[1:4], nom="capsules_petites_articulations", couleurs=COULEURS)
+    runpy.run_path(str(THORAX))["main"](*sys.argv[1:4], nom="capsules_petites_articulations", couleurs=COULEURS, textures=TEXTURES)

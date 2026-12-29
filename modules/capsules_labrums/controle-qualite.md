@@ -50,6 +50,10 @@ Longueur médiane des capsules, sans référence comparée :
 
 16 surfaces fermées. OBJ, FBX, USD et GLB rouverts : 16 pièces. STL : fichiers écrits, non rouverts.
 
+## Aspect
+
+Depuis le 29 décembre 2026, les pièces fibreuses portent une texture de fibres dessinée par calcul, sans valeur anatomique. Elle suit la direction générale de la pièce. Exports refaits et rouverts (OBJ, FBX, USD).
+
 ## Conclusion
 
 Niveau **V2** pour les 16 pièces. Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.

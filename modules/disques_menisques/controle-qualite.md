@@ -42,11 +42,31 @@ Hauteurs et largeurs relevées avant l'écartement des os, à intervalles régul
 
 ![Ménisques droits avant et après](modele/menisques-cornes.jpg)
 
+## Disques articulaires et disque interpubien
+
+![Disques ajoutés](modele/disques-articulaires.jpg)
+
+| Disque | Étendue, mm | Épaisseur au centre, mm | Près du bord, mm | Entrée maximale dans l'os, mm |
+|---|---|---|---|---|
+| Disque de l’articulation temporomandibulaire, côté droit | 17,4 × 13,1 | 0,96 | 0,84 | 0,7 |
+| Disque de l’articulation sternoclaviculaire, côté droit | 24,5 × 21,8 | 1,41 | 1,99 | 0,0 |
+| Disque de l’articulation acromioclaviculaire, côté droit | 10,2 × 4,8 | 1,11 | 0,91 | 0,0 |
+| Disque de l’articulation radio-ulnaire distale, côté droit | 11,9 × 12,6 | 0,94 | 1,4 | 0,0 |
+| Disque de l’articulation temporomandibulaire, côté gauche | 20,0 × 11,9 | 0,95 | 0,78 | 1,27 |
+| Disque de l’articulation sternoclaviculaire, côté gauche | 17,1 × 15,6 | 1,41 | 1,99 | 0,0 |
+| Disque de l’articulation acromioclaviculaire, côté gauche | 9,6 × 4,1 | 1,11 | 0,91 | 0,0 |
+| Disque de l’articulation radio-ulnaire distale, côté gauche | 10,5 × 13,6 | 0,98 | 1,41 | 0,0 |
+| Disque interpubien | 32,1 × 24,4 | 3,57 | 3,14 | 0,32 |
+
+Coupes contrôlées dans deux plans par articulation, à droite et à gauche, **sur le modèle seulement**. Les images du sujet n'ont pas été examinées pour ces disques. Mâchoire : l'épaisseur au centre reprend la moyenne publiée, 0,94 ± 0,51 mm (`savignat_2025`), et n'est donc pas un contrôle indépendant.
+
+Recouvrement avec les ligaments : 1,0 mm au plus, au ligament sternoclaviculaire postérieur. Recouvrement avec les capsules : non mesuré.
+
 ## Contacts
 
 - Ménisques : écartés des os de 0,1 mm là où ils s'y enfonçaient (1,5 mm au plus). Reste 0,2 mm au plus au ménisque médial droit.
 - Disques dans l'os : 3,3 % des points d'un disque au plus dépassent 0,3 mm. Maximum local de 2,6 mm (T12-L1), au bord.
-- Ligaments longitudinaux dans les disques : 1,3 % des points au plus dépassent 0,3 mm ; maximum 1,8 mm.
+- Ligament longitudinal antérieur, élargi depuis : aucune entrée de plus de 0,3 mm dans les disques. Ligament postérieur : 1,8 mm au plus lors du contrôle précédent.
 - Ligaments radiés des têtes costales et intertransversaires : recouvrement local avec les disques non corrigé, 2,8 mm au plus lors du premier relevé.
 
 ## Erreurs et corrections
@@ -61,8 +81,8 @@ Hauteurs et largeurs relevées avant l'écartement des os, à intervalles régul
 
 ## Maillages et exports
 
-28 pièces. OBJ, FBX, USD et GLB rouverts : 28 pièces, dimensions identiques. STL : 28 fichiers écrits, non rouverts. Version allégée : écart maximal de 0,04 mm.
+37 pièces. OBJ, FBX, USD et GLB rouverts : 37 pièces, dimensions identiques. STL : 37 fichiers écrits, non rouverts. Version allégée : écart maximal de 0,04 mm.
 
 ## Conclusion
 
-Niveau **V2** pour les 28 pièces. Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.
+Niveau **V2** pour les 37 pièces. Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.

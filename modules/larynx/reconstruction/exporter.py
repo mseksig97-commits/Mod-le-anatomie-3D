@@ -7,7 +7,8 @@ import sys
 from pathlib import Path
 
 THORAX = Path(__file__).resolve().parents[2] / "thorax_squelette" / "reconstruction" / "exporter.py"
-COULEURS = {"cartilago": (.62, .74, .80), "ligamentum": (.72, .45, .20), "membrana": (.80, .62, .40), "conus": (.80, .62, .40)}
+COULEURS = {"cartilago": (.62, .74, .80), "ligamentum": (.88, .89, .88), "membrana": (.88, .89, .88), "conus": (.88, .89, .88)}
+TEXTURES = dict.fromkeys(("ligamentum", "membrana", "conus"), "fibres")
 
 if __name__ == "__main__":
-    runpy.run_path(str(THORAX))["main"](*sys.argv[1:4], nom="larynx", couleurs=COULEURS)
+    runpy.run_path(str(THORAX))["main"](*sys.argv[1:4], nom="larynx", couleurs=COULEURS, textures=TEXTURES)

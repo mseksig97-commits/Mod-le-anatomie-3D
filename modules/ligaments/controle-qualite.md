@@ -43,10 +43,19 @@ Hors dispersion : la partie calcanéocuboïdienne du ligament bifurqué (+1,4 à
 | Fémur gauche | Un nodule voisin de 3 mm était soudé au condyle latéral | Nodule séparé | Corrigé |
 | Hallux gauche | Plaque plantaire interphalangienne en travers | Report du relevé de droite | Corrigé |
 
+## Aspect et largeurs, 29 décembre 2026
+
+![Avant et après](modele/aspect.jpg)
+
+- Treize ligaments élargis pour couvrir la ligne d'insertion décrite : sacro-iliaques antérieurs (51 mm au lieu de 36), iliofémoraux, pubofémoraux, ischiofémoraux, iliolombaux, et le longitudinal antérieur (26 mm en médiane au lieu de 20). **Ces largeurs sont choisies**, sans mesure publiée lue. Les autres ligaments gardent leur largeur.
+- Le ligament longitudinal antérieur ne pénètre aucun disque de plus de 0,3 mm. L'axe du pubofémoral droit entre de 0,3 mm dans l'os à un endroit.
+- Bords et extrémités amincis sur toutes les pièces : le tracé et les insertions ne changent pas.
+- Les fibres visibles sont une texture dessinée, sans valeur anatomique.
+
 ## Maillages et exports
 
-- OBJ, FBX, USD, GLB : rouverts, 718 pièces. STL : 718 fichiers écrits, 80 rouverts.
-- Version allégée : 95 % des points à 0,2 mm ou moins de l'original ; maximum 0,25 mm.
+- OBJ, FBX, USD, GLB : rouverts, 772 pièces. STL : 772 fichiers écrits, non rouverts pour cette version.
+- Version allégée : 95 % des points à 0,22 mm ou moins de l'original ; maximum 0,24 mm.
 
 ## Nomenclature
 

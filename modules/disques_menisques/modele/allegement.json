@@ -1,4 +1,49 @@
 {
+ "discus_articulationis_acromioclavicularis_dx": {
+  "triangles": 3096,
+  "p95_mm": 0.002,
+  "max_mm": 0.003
+ },
+ "discus_articulationis_acromioclavicularis_sn": {
+  "triangles": 3096,
+  "p95_mm": 0.001,
+  "max_mm": 0.002
+ },
+ "discus_articulationis_radioulnaris_distalis_dx": {
+  "triangles": 3096,
+  "p95_mm": 0.003,
+  "max_mm": 0.005
+ },
+ "discus_articulationis_radioulnaris_distalis_sn": {
+  "triangles": 3096,
+  "p95_mm": 0.003,
+  "max_mm": 0.005
+ },
+ "discus_articulationis_sternoclavicularis_dx": {
+  "triangles": 3096,
+  "p95_mm": 0.005,
+  "max_mm": 0.01
+ },
+ "discus_articulationis_sternoclavicularis_sn": {
+  "triangles": 3096,
+  "p95_mm": 0.004,
+  "max_mm": 0.007
+ },
+ "discus_articulationis_temporomandibularis_dx": {
+  "triangles": 3096,
+  "p95_mm": 0.005,
+  "max_mm": 0.01
+ },
+ "discus_articulationis_temporomandibularis_sn": {
+  "triangles": 3096,
+  "p95_mm": 0.006,
+  "max_mm": 0.014
+ },
+ "discus_interpubicus": {
+  "triangles": 3096,
+  "p95_mm": 0.009,
+  "max_mm": 0.017
+ },
  "discus_intervertebralis_c2_c3": {
   "triangles": 3816,
   "p95_mm": 0.005,
@@ -121,22 +166,22 @@
  },
  "meniscus_lateralis_dx": {
   "triangles": 1728,
-  "p95_mm": 0.014,
+  "p95_mm": 0.015,
   "max_mm": 0.032
  },
  "meniscus_lateralis_sn": {
   "triangles": 1728,
   "p95_mm": 0.014,
-  "max_mm": 0.03
+  "max_mm": 0.021
  },
  "meniscus_medialis_dx": {
   "triangles": 1728,
-  "p95_mm": 0.017,
-  "max_mm": 0.027
+  "p95_mm": 0.016,
+  "max_mm": 0.025
  },
  "meniscus_medialis_sn": {
   "triangles": 1728,
-  "p95_mm": 0.015,
-  "max_mm": 0.028
+  "p95_mm": 0.016,
+  "max_mm": 0.026
  }
 }

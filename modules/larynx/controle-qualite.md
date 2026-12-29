@@ -48,6 +48,10 @@ Sans référence comparée : lame du cricoïde 22,2 mm, arc 7,0 mm ; aryténoïd
 
 32 pièces. OBJ, FBX, USD et GLB rouverts : 32 pièces. STL : fichiers écrits, non rouverts. Version allégée : écart maximal de 0,057 mm.
 
+## Aspect
+
+Depuis le 29 décembre 2026, les pièces fibreuses portent une texture de fibres dessinée par calcul, sans valeur anatomique. Elle suit la direction générale de la pièce. Exports refaits et rouverts (OBJ, FBX, USD).
+
 ## Conclusion
 
 Niveau **V2** pour les 32 pièces. Le module n'est pas validé et des incertitudes bloquantes sont ouvertes.

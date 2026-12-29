@@ -1,8 +1,8 @@
 [
  {
   "id": "disci_et_menisci",
-  "terme_latin": "Disci intervertebrales et menisci",
-  "terme_francais": "Disques intervertébraux et ménisques",
+  "terme_latin": "Disci et menisci",
+  "terme_francais": "Disques et ménisques",
   "ta2_id": null,
   "hors_ta2": "Regroupement propre au projet",
   "parent": null,
@@ -23,6 +23,16 @@
   "id": "menisci_genus",
   "terme_latin": "Menisci genus",
   "terme_francais": "Ménisques du genou",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "disci_et_menisci",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "disci_articulares",
+  "terme_latin": "Disci articulares et discus interpubicus",
+  "terme_francais": "Disques articulaires et disque interpubien",
   "ta2_id": null,
   "hors_ta2": "Regroupement propre au projet",
   "parent": "disci_et_menisci",
@@ -921,6 +931,274 @@
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
    "methode": "Contours relevés sur les cryosections à 0,33 mm du même sujet, placés sur le tibia du modèle par recalage rigide"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_temporomandibularis_dx",
+  "terme_latin": "Discus articulationis temporomandibularis (dx)",
+  "terme_francais": "Disque de l’articulation temporomandibulaire, côté droit",
+  "ta2_id": 1623,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Mandibule et Os temporal, côté droit. Forme : plaque ovale concave vers le bas, plus épaisse au bord qu’au centre (Gray). Épaisseurs moyennes de la bande postérieure, de la zone intermédiaire et de la bande antérieure prises dans Savignat 2025.",
+  "sources": [
+   "gray_1918",
+   "savignat_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [
+   {
+    "nom": "Épaisseur, zone intermédiaire",
+    "valeur": 0.94,
+    "unite": "mm",
+    "dispersion": "± 0,51",
+    "effectif": 44,
+    "statut": "extrapole",
+    "sources": [
+     "savignat_2025"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude",
+    "valeur_modele": 0.96
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_sternoclavicularis_dx",
+  "terme_latin": "Discus articulationis sternoclavicularis (dx)",
+  "terme_francais": "Disque de l’articulation sternoclaviculaire, côté droit",
+  "ta2_id": 1751,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Manubrium du sternum et Clavicule, côté droit. Forme : plaque presque circulaire, plus épaisse au bord, surtout en haut (Gray). Épaisseurs choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "van_tongel_2012",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_acromioclavicularis_dx",
+  "terme_latin": "Discus articulationis acromioclavicularis (dx)",
+  "terme_francais": "Disque de l’articulation acromioclaviculaire, côté droit",
+  "ta2_id": 1746,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Scapula, côté droit et Clavicule, côté droit. Forme : disque partiel dans la partie supérieure de l’articulation (Gray). Dimensions et épaisseurs choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "salter_1987",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_radioulnaris_distalis_dx",
+  "terme_latin": "Discus articulationis radioulnaris distalis (dx)",
+  "terme_francais": "Disque de l’articulation radio-ulnaire distale, côté droit",
+  "ta2_id": 1782,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Radius, côté droit et Ulna, côté droit. Forme : triangle, base au bord de l’incisure ulnaire du radius, sommet au pied du processus styloïde de l’ulna, plus épais au bord (Gray). Coins relevés sur les os ; épaisseurs choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_temporomandibularis_sn",
+  "terme_latin": "Discus articulationis temporomandibularis (sn)",
+  "terme_francais": "Disque de l’articulation temporomandibulaire, côté gauche",
+  "ta2_id": 1623,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Mandibule et Os temporal, côté gauche. Forme : plaque ovale concave vers le bas, plus épaisse au bord qu’au centre (Gray). Épaisseurs moyennes de la bande postérieure, de la zone intermédiaire et de la bande antérieure prises dans Savignat 2025.",
+  "sources": [
+   "gray_1918",
+   "savignat_2025",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [
+   {
+    "nom": "Épaisseur, zone intermédiaire",
+    "valeur": 0.94,
+    "unite": "mm",
+    "dispersion": "± 0,51",
+    "effectif": 44,
+    "statut": "extrapole",
+    "sources": [
+     "savignat_2025"
+    ],
+    "justification": "Valeur d’autres sujets, une seule étude",
+    "valeur_modele": 0.95
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_sternoclavicularis_sn",
+  "terme_latin": "Discus articulationis sternoclavicularis (sn)",
+  "terme_francais": "Disque de l’articulation sternoclaviculaire, côté gauche",
+  "ta2_id": 1751,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Manubrium du sternum et Clavicule, côté gauche. Forme : plaque presque circulaire, plus épaisse au bord, surtout en haut (Gray). Épaisseurs choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "van_tongel_2012",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_acromioclavicularis_sn",
+  "terme_latin": "Discus articulationis acromioclavicularis (sn)",
+  "terme_francais": "Disque de l’articulation acromioclaviculaire, côté gauche",
+  "ta2_id": 1746,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Scapula, côté gauche et Clavicule, côté gauche. Forme : disque partiel dans la partie supérieure de l’articulation (Gray). Dimensions et épaisseurs choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "salter_1987",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_articulationis_radioulnaris_distalis_sn",
+  "terme_latin": "Discus articulationis radioulnaris distalis (sn)",
+  "terme_francais": "Disque de l’articulation radio-ulnaire distale, côté gauche",
+  "ta2_id": 1782,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Radius, côté gauche et Ulna, côté gauche. Forme : triangle, base au bord de l’incisure ulnaire du radius, sommet au pied du processus styloïde de l’ulna, plus épais au bord (Gray). Coins relevés sur les os ; épaisseurs choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "discus_interpubicus",
+  "terme_latin": "Discus interpubicus",
+  "terme_francais": "Disque interpubien",
+  "ta2_id": 1856,
+  "hors_ta2": null,
+  "parent": "disci_articulares",
+  "statut": "extrapole",
+  "justification": "Disque non cherché sur les images du sujet. Os voisins : Os coxal, côté droit et Os coxal, côté gauche. Remplit l’espace entre les deux surfaces symphysaires du modèle ; contour déduit de leur étendue commune.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Perforations, attaches à la capsule et aux tendons non représentées",
+   "Texture de fibres dessinée par calcul, sans valeur anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul dans l’espace entre les os du sujet"
   },
   "validation": "V2",
   "relectures": []

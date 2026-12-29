@@ -36,7 +36,7 @@ def profil(av,e):
     """bande devant ou derrière les corps : enveloppe lissée des faces osseuses, qui saute les disques et comble les creux"""
     L=[vert(n) for n in VT[1:]];zc=np.array([(V['zt']+V['zb'])/2 for V in L]);xc=np.array([V['xm'] for V in L]);z=np.arange(L[0]['zb']+9,L[-1]['zt']-(24 if av else 16),-1.5);sg=1 if av else -1
     xm=nd.gaussian_filter1d(np.interp(-z,-zc,xc),6);pz=np.array([L[0]['zb'],L[6]['zb'],L[17]['zb'],L[-1]['zt'],z[-1]])
-    w=np.interp(-z,-pz,[9,16,22,22,16] if av else [13,13,11,11,6])
+    w=np.interp(-z,-pz,[11,20,28,32,30] if av else [13,13,11,11,6])
     if not av:                                                       # étroit derrière les corps, large derrière les disques
         dz=np.min([np.minimum(abs(z-V['zt']),abs(z-V['zb'])) for V in L],0);w=w*np.where(z<L[4]['zb'],np.clip(1.05-.05*dz,.55,1),1);w=nd.gaussian_filter1d(w,1.5)
     X=xm[:,None]+np.linspace(-.5,.5,7)*w[:,None];Y=np.full(X.shape,np.nan)
