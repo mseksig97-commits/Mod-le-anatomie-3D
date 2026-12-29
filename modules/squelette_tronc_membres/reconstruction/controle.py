@@ -19,7 +19,7 @@ sys.path.insert(0, str(THORAX))
 from controle import topologie, volume  # noqa: E402
 
 SEUIL_OS = 200
-TRONQUES = {f"{os}_{c}" for os in ("humerus", "radius", "ulna") for c in ("dx", "sn")}
+TRONQUES = set()
 LONGS = ("femur", "tibia", "fibula", "humerus", "radius", "ulna", "clavicula", "patella", "os_metacarpi",
          "os_metatarsi", "phalanx", "talus", "calcaneus", "os_coxae", "scapula")
 

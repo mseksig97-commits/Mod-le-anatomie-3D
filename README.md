@@ -2,7 +2,7 @@
 
 Modèles anatomiques humains en 3D destinés aux professionnels de santé, anatomistes et chirurgiens. Chaque modèle doit être anatomiquement justifiable, documenté et reproductible, et pas seulement réaliste.
 
-**État : squelette sans crâne, 208 pièces du même sujet, non validé. Deux modules : la [cage thoracique osseuse](modules/thorax_squelette/) (59 pièces) et le [tronc et les membres](modules/squelette_tronc_membres/) (149 pièces). Le crâne viendra ensuite. Région en cours : le [thorax](docs/thorax.md).**
+**État : squelette complet, 236 pièces du même sujet, non validé. Trois modules : la [cage thoracique osseuse](modules/thorax_squelette/) (59 pièces), le [tronc et les membres](modules/squelette_tronc_membres/) (149 pièces) et le [crâne](modules/crane/) (28 pièces, dents et os hyoïde compris).**
 
 | Où | Quoi |
 |---|---|

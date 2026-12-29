@@ -1,0 +1,809 @@
+[
+ {
+  "id": "cranium_mandibula_hyoideum",
+  "terme_latin": "Cranium, mandibula et os hyoideum",
+  "terme_francais": "Crâne, mandibule et os hyoïde",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "neurocranium",
+  "terme_latin": "Neurocranium",
+  "terme_francais": "Neurocrâne",
+  "ta2_id": null,
+  "hors_ta2": "Terme de la TA2 ; identifiant non relevé",
+  "parent": "cranium_mandibula_hyoideum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "viscerocranium",
+  "terme_latin": "Viscerocranium",
+  "terme_francais": "Viscérocrâne",
+  "ta2_id": null,
+  "hors_ta2": "Terme de la TA2 ; identifiant non relevé",
+  "parent": "cranium_mandibula_hyoideum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "dentes",
+  "terme_latin": "Dentes",
+  "terme_francais": "Dents",
+  "ta2_id": 901,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "os_frontale",
+  "terme_latin": "Os frontale",
+  "terme_francais": "Os frontal",
+  "ta2_id": 520,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur maximale du crâne, femmes",
+    "valeur": 170.4,
+    "unite": "mm",
+    "dispersion": "ET 6.5",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure portée par le frontal et l’occipital.",
+    "valeur_modele": 181.8
+   },
+   {
+    "nom": "hauteur basion-bregma, femmes",
+    "valeur": 136.8,
+    "unite": "mm",
+    "dispersion": "ET 5.2",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure portée par plusieurs os.",
+    "valeur_modele": 142.5
+   },
+   {
+    "nom": "longueur basion-nasion, femmes",
+    "valeur": 96.8,
+    "unite": "mm",
+    "dispersion": "ET 4.3",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure portée par plusieurs os.",
+    "valeur_modele": 100.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_parietale_dx",
+  "terme_latin": "Os parietale (dx)",
+  "terme_francais": "Os pariétal, côté droit",
+  "ta2_id": 504,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_parietale_sn",
+  "terme_latin": "Os parietale (sn)",
+  "terme_francais": "Os pariétal, côté gauche",
+  "ta2_id": 504,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_occipitale",
+  "terme_latin": "Os occipitale",
+  "terme_francais": "Os occipital",
+  "ta2_id": 552,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur du foramen magnum, femmes",
+    "valeur": 36.7,
+    "unite": "mm",
+    "dispersion": "ET 2.4",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet.",
+    "valeur_modele": 31.2
+   },
+   {
+    "nom": "diamètre transversal du foramen magnum, femmes",
+    "valeur": 28.87,
+    "unite": "mm",
+    "dispersion": "ET 2.70",
+    "effectif": 70,
+    "statut": "incertain",
+    "sources": [
+     "uthman_2024"
+    ],
+    "justification": "Patientes d’un hôpital dentaire, scanner à faisceau conique.",
+    "valeur_modele": 27.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sphenoideum",
+  "terme_latin": "Os sphenoideum",
+  "terme_francais": "Os sphénoïde",
+  "ta2_id": 584,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_temporale_dx",
+  "terme_latin": "Os temporale (dx)",
+  "terme_francais": "Os temporal, côté droit",
+  "ta2_id": 641,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Osselets de l’ouïe et labyrinthe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_temporale_sn",
+  "terme_latin": "Os temporale (sn)",
+  "terme_francais": "Os temporal, côté gauche",
+  "ta2_id": 641,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Osselets de l’ouïe et labyrinthe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_ethmoideum",
+  "terme_latin": "Os ethmoideum",
+  "terme_francais": "Os ethmoïde",
+  "ta2_id": 721,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Labyrinthe et cornets très incomplets : os plus mince que la résolution du scanner"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "maxilla_dx",
+  "terme_latin": "Maxilla (dx)",
+  "terme_francais": "Maxillaire, côté droit",
+  "ta2_id": 756,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Paroi du sinus maxillaire complétée là où elle est trop mince pour le scanner (sommets « zone_comblee »)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "maxilla_sn",
+  "terme_latin": "Maxilla (sn)",
+  "terme_francais": "Maxillaire, côté gauche",
+  "ta2_id": 756,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Paroi du sinus maxillaire complétée là où elle est trop mince pour le scanner (sommets « zone_comblee »)"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_zygomaticum_dx",
+  "terme_latin": "Os zygomaticum (dx)",
+  "terme_francais": "Os zygomatique, côté droit",
+  "ta2_id": 818,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur bizygomatique, femmes",
+    "valeur": 130.3,
+    "unite": "mm",
+    "dispersion": "ET 4.2",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure entre les deux arcades.",
+    "valeur_modele": 124.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_zygomaticum_sn",
+  "terme_latin": "Os zygomaticum (sn)",
+  "terme_francais": "Os zygomatique, côté gauche",
+  "ta2_id": 818,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_palatinum_dx",
+  "terme_latin": "Os palatinum (dx)",
+  "terme_francais": "Os palatin, côté droit",
+  "ta2_id": 798,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_palatinum_sn",
+  "terme_latin": "Os palatinum (sn)",
+  "terme_francais": "Os palatin, côté gauche",
+  "ta2_id": 798,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_nasale_dx",
+  "terme_latin": "Os nasale (dx)",
+  "terme_francais": "Os nasal, côté droit",
+  "ta2_id": 748,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_nasale_sn",
+  "terme_latin": "Os nasale (sn)",
+  "terme_francais": "Os nasal, côté gauche",
+  "ta2_id": 748,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_lacrimale_dx",
+  "terme_latin": "Os lacrimale (dx)",
+  "terme_francais": "Os lacrymal, côté droit",
+  "ta2_id": 744,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_lacrimale_sn",
+  "terme_latin": "Os lacrimale (sn)",
+  "terme_francais": "Os lacrymal, côté gauche",
+  "ta2_id": 744,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vomer",
+  "terme_latin": "Vomer",
+  "terme_francais": "Vomer",
+  "ta2_id": 751,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "mandibula",
+  "terme_latin": "Mandibula",
+  "terme_francais": "Mandibule",
+  "ta2_id": 835,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Canal mandibulaire non modélisé"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; os isolé par son interligne"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_hyoideum",
+  "terme_latin": "Os hyoideum",
+  "terme_francais": "Os hyoïde",
+  "ta2_id": 876,
+  "hors_ta2": null,
+  "parent": "cranium_mandibula_hyoideum",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Seuil abaissé à 130 UH ; petites et grandes cornes non séparées du corps"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; os isolé par son interligne"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_inferior_dx",
+  "terme_latin": "Dens caninus inferior (dx)",
+  "terme_francais": "Canine inférieure droite (dent 43)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_inferior_dx",
+  "terme_latin": "Dens incisivus lateralis inferior (dx)",
+  "terme_francais": "Incisive latérale inférieure droite (dent 42)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_inferior_dx",
+  "terme_latin": "Dens incisivus medialis inferior (dx)",
+  "terme_francais": "Incisive médiale inférieure droite (dent 41)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_inferior_sn",
+  "terme_latin": "Dens incisivus medialis inferior (sn)",
+  "terme_francais": "Incisive médiale inférieure gauche (dent 31)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_inferior_sn",
+  "terme_latin": "Dens incisivus lateralis inferior (sn)",
+  "terme_francais": "Incisive latérale inférieure gauche (dent 32)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_inferior_sn",
+  "terme_latin": "Dens caninus inferior (sn)",
+  "terme_francais": "Canine inférieure gauche (dent 33)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_inferior_sn",
+  "terme_latin": "Dens premolaris primus inferior (sn)",
+  "terme_francais": "Première prémolaire inférieure gauche (dent 34)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

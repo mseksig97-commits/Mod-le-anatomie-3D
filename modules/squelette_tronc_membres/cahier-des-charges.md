@@ -24,6 +24,6 @@ Celles du module `thorax_squelette`. Ce sont des propositions de projet, pas des
 ## Critères d'acceptation
 
 - Pièces nommées, du bon côté et dans le bon ordre.
-- Coudes complétés à partir d'une autre image du même sujet, ou déclarés incomplets.
+- Coudes complétés à partir des cryosections du même sujet, zones interpolées marquées.
 - Toute mesure hors de la dispersion publiée est expliquée.
 - Aucune incertitude bloquante ouverte.

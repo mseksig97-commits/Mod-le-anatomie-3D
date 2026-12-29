@@ -1,0 +1,127 @@
+[
+ {
+  "id": "aucune_relecture",
+  "structures": [
+   "os_frontale",
+   "os_parietale_dx",
+   "os_parietale_sn",
+   "os_occipitale",
+   "os_sphenoideum",
+   "os_temporale_dx",
+   "os_temporale_sn",
+   "os_ethmoideum",
+   "maxilla_dx",
+   "maxilla_sn",
+   "os_zygomaticum_dx",
+   "os_zygomaticum_sn",
+   "os_palatinum_dx",
+   "os_palatinum_sn",
+   "os_nasale_dx",
+   "os_nasale_sn",
+   "os_lacrimale_dx",
+   "os_lacrimale_sn",
+   "vomer",
+   "mandibula",
+   "os_hyoideum",
+   "dens_caninus_inferior_dx",
+   "dens_incisivus_lateralis_inferior_dx",
+   "dens_incisivus_medialis_inferior_dx",
+   "dens_incisivus_medialis_inferior_sn",
+   "dens_incisivus_lateralis_inferior_sn",
+   "dens_caninus_inferior_sn",
+   "dens_premolaris_primus_inferior_sn"
+  ],
+  "description": "Aucun anatomiste ni autre rôle n’a relu le modèle.",
+  "impact": "Les limites et la nomenclature n’ont été vues que par l’auteur du modèle.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "sutures_extrapolees",
+  "structures": [
+   "os_frontale",
+   "os_parietale_dx",
+   "os_parietale_sn",
+   "os_occipitale",
+   "os_sphenoideum",
+   "os_temporale_dx",
+   "os_temporale_sn",
+   "os_ethmoideum",
+   "maxilla_dx",
+   "maxilla_sn",
+   "os_zygomaticum_dx",
+   "os_zygomaticum_sn",
+   "os_palatinum_dx",
+   "os_palatinum_sn",
+   "os_nasale_dx",
+   "os_nasale_sn",
+   "os_lacrimale_dx",
+   "os_lacrimale_sn",
+   "vomer"
+  ],
+  "description": "35 des 59 limites tracées entre os ne sont pas visibles au scanner et sont placées d’après la disposition anatomique habituelle ; la limite entre sphénoïde et occipital, soudée chez l’adulte, est une convention.",
+  "impact": "Le tracé exact entre deux os du visage ou de la base ne doit pas être mesuré sur ce modèle. La surface externe d’ensemble n’est pas concernée.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "os_minces",
+  "structures": [
+   "os_ethmoideum",
+   "os_lacrimale_dx",
+   "os_lacrimale_sn",
+   "maxilla_dx",
+   "maxilla_sn",
+   "vomer",
+   "os_palatinum_dx",
+   "os_palatinum_sn"
+  ],
+  "description": "Lamelles plus minces que la résolution du scanner : ethmoïde, os lacrymaux, planchers des orbites, parois des sinus. Les cornets nasaux inférieurs ne sont pas identifiables et ne sont pas modélisés.",
+  "impact": "Paroi du sinus complétée par la limite de l’air, épaisseur non fiable ; ethmoïde et nez incomplets. Reprise possible sur les cryosections à 0,33 mm.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "foramen_magnum_court",
+  "structures": [
+   "os_occipitale"
+  ],
+  "description": "Longueur mesurée 31.2 mm, soit plus de deux écarts types sous la moyenne de hoshioka_2025.",
+  "impact": "Particularité du sujet ou point de mesure placé différemment : non tranché.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "numerotation_dentaire",
+  "structures": [
+   "dens_caninus_inferior_dx",
+   "dens_incisivus_lateralis_inferior_dx",
+   "dens_incisivus_medialis_inferior_dx",
+   "dens_incisivus_medialis_inferior_sn",
+   "dens_incisivus_lateralis_inferior_sn",
+   "dens_caninus_inferior_sn",
+   "dens_premolaris_primus_inferior_sn"
+  ],
+  "description": "Dents identifiées par leur forme et leur position ; les dents manquantes empêchent de vérifier le décompte.",
+  "impact": "Le numéro d’une dent pourrait être décalé.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "identifiants_ta2",
+  "structures": [
+   "neurocranium",
+   "viscerocranium"
+  ],
+  "description": "Identifiants TA2 des deux groupes non relevés.",
+  "impact": "Nomenclature incomplète pour ces deux groupes.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ }
+]

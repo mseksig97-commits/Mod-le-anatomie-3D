@@ -39,4 +39,6 @@ Versions : TotalSegmentator 2.18.0, nnU-Net 2.9.2, PyTorch 2.15.0 (processeur), 
 5. **Surface.** Isosurface à 200 UH, cavités médullaires comblées.
 6. **Comblement.** Voir le README du thorax. Le sacrum et les vertèbres cervicales en sont exclus, pour garder leurs foramens ouverts.
 
-Le fichier Blender détaillé (61 Mo) n'est pas versé dans le dépôt. SHA-256 : `9ca60f98c3eef74dfe83bce0927301136be5de94e02c9fab82e42d4ad16438c0`.
+7. **Coudes, atlas et axis.** Remplacés après coup : voir [`coudes/`](coudes/) et `crane/reconstruction/atlas.py`.
+
+Le fichier Blender détaillé (87 Mo) n'est pas versé dans le dépôt. SHA-256 : `3f2490eb28a93f2b389873a80f0ed1fb2623dd4a5b048ee279b65c6519c45cfb`.

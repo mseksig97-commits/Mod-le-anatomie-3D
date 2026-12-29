@@ -161,58 +161,58 @@
    "deplacement_pour_100_UH_mm": 0.39
   },
   "humerus_sn": {
-   "triangles": 92100,
+   "triangles": 310804,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 162.4,
+   "volume_cm3": 139.83,
    "centre_lps_mm": [
-    189.7,
-    35.1,
-    -420.8
+    189.2,
+    33.6,
+    -416.5
    ],
-   "longueur_visible_mm": 294.4,
-   "part_surface_au_seuil": 0.63,
-   "deplacement_pour_100_UH_mm": 0.39
+   "longueur_maximale_mm": 292.2,
+   "part_surface_au_seuil": 0.09,
+   "deplacement_pour_100_UH_mm": 1.06
   },
   "humerus_dx": {
-   "triangles": 99836,
+   "triangles": 315916,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 175.1,
+   "volume_cm3": 141.46,
    "centre_lps_mm": [
     -200.5,
-    33.4,
-    -435.8
+    30.9,
+    -431.5
    ],
-   "longueur_visible_mm": 299.1,
-   "part_surface_au_seuil": 0.52,
-   "deplacement_pour_100_UH_mm": 0.43
+   "longueur_maximale_mm": 296.8,
+   "part_surface_au_seuil": 0.1,
+   "deplacement_pour_100_UH_mm": 1.09
   },
   "vertebra_cervicalis_1": {
-   "triangles": 22700,
+   "triangles": 103460,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 19.64,
+   "volume_cm3": 18.37,
    "centre_lps_mm": [
-    -9.1,
-    -8.6,
-    -199.7
+    -7.7,
+    -9.5,
+    -199.0
    ],
-   "part_surface_au_seuil": 0.68,
-   "deplacement_pour_100_UH_mm": 0.39
+   "part_surface_au_seuil": 0.27,
+   "deplacement_pour_100_UH_mm": 0.53
   },
   "vertebra_cervicalis_2": {
-   "triangles": 20924,
+   "triangles": 82296,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 19.91,
+   "volume_cm3": 18.39,
    "centre_lps_mm": [
-    -10.1,
-    -7.2,
-    -216.3
+    -10.2,
+    -7.4,
+    -216.4
    ],
-   "part_surface_au_seuil": 0.77,
-   "deplacement_pour_100_UH_mm": 0.41
+   "part_surface_au_seuil": 0.25,
+   "deplacement_pour_100_UH_mm": 0.61
   },
   "vertebra_cervicalis_3": {
    "triangles": 15760,
@@ -336,60 +336,60 @@
    "deplacement_pour_100_UH_mm": 0.33
   },
   "ulna_sn": {
-   "triangles": 42876,
+   "triangles": 151248,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 43.52,
+   "volume_cm3": 41.02,
    "centre_lps_mm": [
-    211.3,
-    16.5,
-    -629.7
+    212.8,
+    19.4,
+    -626.6
    ],
-   "longueur_visible_mm": 236.2,
-   "part_surface_au_seuil": 0.76,
-   "deplacement_pour_100_UH_mm": 0.34
+   "longueur_maximale_mm": 234.8,
+   "part_surface_au_seuil": 0.04,
+   "deplacement_pour_100_UH_mm": 0.64
   },
   "radius_sn": {
-   "triangles": 39056,
+   "triangles": 134920,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 40.96,
+   "volume_cm3": 34.47,
    "centre_lps_mm": [
-    199.6,
-    -25.5,
-    -641.9
+    200.0,
+    -25.1,
+    -641.8
    ],
-   "longueur_visible_mm": 221.1,
-   "part_surface_au_seuil": 0.8,
-   "deplacement_pour_100_UH_mm": 0.35
+   "longueur_maximale_mm": 220.3,
+   "part_surface_au_seuil": 0.09,
+   "deplacement_pour_100_UH_mm": 0.96
   },
   "ulna_dx": {
-   "triangles": 33124,
-   "aretes_non_variete": 0,
-   "morceaux": 2,
-   "volume_cm3": 28.1,
-   "centre_lps_mm": [
-    -223.5,
-    6.5,
-    -663.5
-   ],
-   "longueur_visible_mm": 216.3,
-   "part_surface_au_seuil": 0.62,
-   "deplacement_pour_100_UH_mm": 0.37
-  },
-  "radius_dx": {
-   "triangles": 38048,
+   "triangles": 151748,
    "aretes_non_variete": 0,
    "morceaux": 1,
-   "volume_cm3": 39.48,
+   "volume_cm3": 41.35,
    "centre_lps_mm": [
-    -213.1,
-    -24.2,
-    -670.5
+    -230.6,
+    20.6,
+    -646.7
    ],
-   "longueur_visible_mm": 199.1,
-   "part_surface_au_seuil": 0.66,
-   "deplacement_pour_100_UH_mm": 0.37
+   "longueur_maximale_mm": 235.7,
+   "part_surface_au_seuil": 0.06,
+   "deplacement_pour_100_UH_mm": 0.89
+  },
+  "radius_dx": {
+   "triangles": 134000,
+   "aretes_non_variete": 0,
+   "morceaux": 1,
+   "volume_cm3": 34.39,
+   "centre_lps_mm": [
+    -215.7,
+    -21.3,
+    -666.2
+   ],
+   "longueur_maximale_mm": 220.1,
+   "part_surface_au_seuil": 0.08,
+   "deplacement_pour_100_UH_mm": 0.9
   },
   "patella_sn": {
    "triangles": 14524,
@@ -2046,6 +2046,10 @@
    "volume_dx_sur_sn": 0.99,
    "longueur_dx_moins_sn_mm": -1.6
   },
+  "humerus": {
+   "volume_dx_sur_sn": 1.01,
+   "longueur_dx_moins_sn_mm": 4.6
+  },
   "scapula": {
    "volume_dx_sur_sn": 1.05,
    "longueur_dx_moins_sn_mm": 2.4
@@ -2053,6 +2057,14 @@
   "clavicula": {
    "volume_dx_sur_sn": 1.15,
    "longueur_dx_moins_sn_mm": -4.3
+  },
+  "ulna": {
+   "volume_dx_sur_sn": 1.01,
+   "longueur_dx_moins_sn_mm": 0.9
+  },
+  "radius": {
+   "volume_dx_sur_sn": 1.0,
+   "longueur_dx_moins_sn_mm": -0.2
   },
   "patella": {
    "volume_dx_sur_sn": 1.0,

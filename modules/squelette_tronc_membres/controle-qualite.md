@@ -2,7 +2,7 @@
 
 ## Vérification multidirectionnelle
 
-Vues antérieure, latérale gauche et postérieure, vues rapprochées du bassin, des épaules, d'une main et des pieds, et plan propre de chaque doigt et orteil : 28 décembre 2026, examen par l'auteur du modèle seulement. **Aucune relecture par un autre rôle.**
+Vues antérieure, latérale gauche et postérieure, vues rapprochées du bassin, des épaules, d'une main et des pieds, et plan propre de chaque doigt et orteil : 28 et 29 décembre 2026, examen par l'auteur du modèle seulement. **Aucune relecture par un autre rôle.**
 
 ## Comparaison aux références (femmes)
 
@@ -27,12 +27,32 @@ Le modèle est mesuré par la plus grande distance entre deux points, ce qui peu
 | Phalanges des mains et des pieds | Limites décalées de quelques millimètres, longueurs invraisemblables | 36 interlignes relus dans le plan de chaque rayon (`interlignes.json`) | Corrigé |
 | Têtes des 4es métacarpien droit et métatarsiens | Fragment attribué à la phalange | Idem | Corrigé |
 | Bassin, scapulas, fémurs, petits os | Perforations là où la corticale est trop mince | Seuil local, fermeture, lissage | Corrigé, en partie extrapolé |
-| Coudes | Coupés par le bord du champ | Aucune | **Ouvert** |
+| Coudes | Coupés par le bord du champ | Reconstruits sur les cryosections du même sujet | Corrigé, position à 1 ou 2 mm près |
+| Humérus, radius, ulna | Diaphyses trop épaisses : seuil trop bas, aggravé par le bord du champ | Bord repris à mi-hauteur du signal | Corrigé |
+| Autres os longs | Même excès, 0,7 à 0,9 mm par face | Aucune | **Ouvert** |
+| Atlas et axis | Atlas tronqué en haut et empiétant de 2,7 mm sur l'occipital | Refaits sur le scanner de la tête à 0,49 mm | Corrigé |
+| Axis et troisième vertèbre cervicale | Chevauchement local allant jusqu'à 1,35 mm : l'axis vient du scanner de la tête, C3 du scanner du corps | À reprendre avec C3 sur le scanner de la tête | Ouvert |
 | Trapézoïde, trapèze, cunéiforme latéral | Volumes différents à droite et à gauche | Aucune | **Ouvert** |
+
+## Coudes
+
+Les deux coudes viennent des cryosections de la même femme, pas d'un autre sujet ni d'une symétrie.
+
+| Contrôle | Droite | Gauche |
+|---|---|---|
+| Écart médian entre coupes et scanner à la jonction, humérus / ulna / radius | 0,12 / 0,35 / 0,18 mm | 0,15 / 0,26 / 0,21 mm |
+| Même écart, 90e centile | 0,31 / 0,87 / 0,45 mm | 0,36 / 0,80 / 0,55 mm |
+| Interligne huméro-ulnaire le plus étroit, coupes puis modèle | 0,5 puis 0,1 mm | 1,5 puis 2,2 mm |
+| Interligne huméro-radial le plus étroit, coupes puis modèle | 2,2 puis 2,4 mm | 2,1 puis 2,1 mm |
+| Tête du radius, diamètres | 20,7 × 19,5 mm | 20,8 × 19,5 mm |
+| Largeur épicondylienne | 59,8 mm | 59,1 mm |
+| Longueur du radius | 220,1 mm | 220,3 mm |
+
+L'écart à la jonction est mesuré sur la diaphyse, là où les deux images voient l'os. Il ne mesure pas la précision de l'extrémité articulaire elle-même. À droite, l'ulna a été glissée de 0,9 mm et le radius de 1,9 mm le long de leur axe pour retrouver les interlignes des coupes : l'interligne huméro-radial droit n'est donc pas un contrôle indépendant.
 
 ## Maillages et exports
 
-- 149 pièces, surfaces fermées. Chacune est d'un seul tenant, sauf l'ulna droite, en deux fragments au coude.
+- 149 pièces, surfaces fermées. Chacune est d'un seul tenant.
 - Chevauchement entre pièces voisines, thorax compris : 0,45 mm au plus (C7 et T1, T12 et L1). La tolérance « aucune interpénétration » n'est pas tenue.
 - Version allégée : 95 % des points à 0,14 mm ou moins de l'original ; maximum 0,25 mm.
 - BLEND, GLB, OBJ, FBX, USD et STL rouverts : 149 objets et dimensions identiques.

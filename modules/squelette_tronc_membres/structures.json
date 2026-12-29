@@ -519,17 +519,20 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Partie du coude hors du champ du scanner, non reconstruite"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+   "methode": "Coude : contours sur les cryosections à 0,33 mm du même sujet, recalés os par os sur le scanner ; reste de l’os : scanner, bord à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -544,17 +547,20 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Partie du coude hors du champ du scanner, non reconstruite"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator, extrémité articulaire séparée par germes posés à la main"
+   "methode": "Coude : contours sur les cryosections à 0,33 mm du même sujet, recalés os par os sur le scanner ; reste de l’os : scanner, bord à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -578,7 +584,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Scanner de la tête à 0,49 mm, seuil 215 UH ; séparée des voisines par l’interligne"
   },
   "validation": "V2",
   "relectures": []
@@ -602,7 +608,7 @@
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator"
+   "methode": "Scanner de la tête à 0,49 mm, seuil 215 UH ; séparée des voisines par l’interligne"
   },
   "validation": "V2",
   "relectures": []
@@ -611,8 +617,8 @@
   "id": "vertebra_cervicalis_3",
   "terme_latin": "Vertebra cervicalis 3 (C3)",
   "terme_francais": "Vertèbre cervicale C3",
-  "ta2_id": null,
-  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "ta2_id": 1032,
+  "hors_ta2": null,
   "parent": "vertebrae_cervicales",
   "statut": "incertain",
   "justification": null,
@@ -635,8 +641,8 @@
   "id": "vertebra_cervicalis_4",
   "terme_latin": "Vertebra cervicalis 4 (C4)",
   "terme_francais": "Vertèbre cervicale C4",
-  "ta2_id": null,
-  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "ta2_id": 1032,
+  "hors_ta2": null,
   "parent": "vertebrae_cervicales",
   "statut": "incertain",
   "justification": null,
@@ -659,8 +665,8 @@
   "id": "vertebra_cervicalis_5",
   "terme_latin": "Vertebra cervicalis 5 (C5)",
   "terme_francais": "Vertèbre cervicale C5",
-  "ta2_id": null,
-  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "ta2_id": 1032,
+  "hors_ta2": null,
   "parent": "vertebrae_cervicales",
   "statut": "incertain",
   "justification": null,
@@ -683,8 +689,8 @@
   "id": "vertebra_cervicalis_6",
   "terme_latin": "Vertebra cervicalis 6 (C6)",
   "terme_francais": "Vertèbre cervicale C6",
-  "ta2_id": null,
-  "hors_ta2": "Identifiant TA2 non relevé pour une vertèbre cervicale isolée ; groupe : 1031",
+  "ta2_id": 1032,
+  "hors_ta2": null,
   "parent": "vertebrae_cervicales",
   "statut": "incertain",
   "justification": null,
@@ -835,17 +841,20 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Partie du coude hors du champ du scanner, non reconstruite"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Coude : contours sur les cryosections à 0,33 mm du même sujet, recalés os par os sur le scanner ; reste de l’os : scanner, bord à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -860,17 +869,60 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Partie du coude hors du champ du scanner, non reconstruite"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
   ],
-  "mesures": [],
+  "mesures": [
+   {
+    "nom": "diamètre maximal de la tête, deux sexes",
+    "valeur": 22.9,
+    "unite": "mm",
+    "dispersion": "ET 1.9",
+    "effectif": 51,
+    "statut": "incertain",
+    "sources": [
+     "popovic_2005"
+    ],
+    "justification": "Scanner, adultes sains.",
+    "valeur_modele": 20.8
+   },
+   {
+    "nom": "diamètre minimal de la tête, deux sexes",
+    "valeur": 21.9,
+    "unite": "mm",
+    "dispersion": "ET 1.9",
+    "effectif": 51,
+    "statut": "incertain",
+    "sources": [
+     "popovic_2005"
+    ],
+    "justification": "Scanner, adultes sains.",
+    "valeur_modele": 19.5
+   },
+   {
+    "nom": "diamètre moyen de la tête, deux sexes",
+    "valeur": 20.5,
+    "unite": "mm",
+    "dispersion": "ET 1.9",
+    "effectif": 40,
+    "statut": "incertain",
+    "sources": [
+     "mahaisavariya_2004"
+    ],
+    "justification": "Os secs, scanner.",
+    "valeur_modele": 20.1
+   }
+  ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Coude : contours sur les cryosections à 0,33 mm du même sujet, recalés os par os sur le scanner ; reste de l’os : scanner, bord à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -885,17 +937,20 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Partie du coude hors du champ du scanner, non reconstruite"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Coude : contours sur les cryosections à 0,33 mm du même sujet, recalés os par os sur le scanner ; reste de l’os : scanner, bord à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
@@ -910,17 +965,60 @@
   "statut": "incertain",
   "justification": null,
   "sources": [
-   "nlm_vhp"
+   "nlm_vhp",
+   "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Partie du coude hors du champ du scanner, non reconstruite"
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
+   "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender"
   ],
-  "mesures": [],
+  "mesures": [
+   {
+    "nom": "diamètre maximal de la tête, deux sexes",
+    "valeur": 22.9,
+    "unite": "mm",
+    "dispersion": "ET 1.9",
+    "effectif": 51,
+    "statut": "incertain",
+    "sources": [
+     "popovic_2005"
+    ],
+    "justification": "Scanner, adultes sains.",
+    "valeur_modele": 20.7
+   },
+   {
+    "nom": "diamètre minimal de la tête, deux sexes",
+    "valeur": 21.9,
+    "unite": "mm",
+    "dispersion": "ET 1.9",
+    "effectif": 51,
+    "statut": "incertain",
+    "sources": [
+     "popovic_2005"
+    ],
+    "justification": "Scanner, adultes sains.",
+    "valeur_modele": 19.5
+   },
+   {
+    "nom": "diamètre moyen de la tête, deux sexes",
+    "valeur": 20.5,
+    "unite": "mm",
+    "dispersion": "ET 1.9",
+    "effectif": 40,
+    "statut": "incertain",
+    "sources": [
+     "mahaisavariya_2004"
+    ],
+    "justification": "Os secs, scanner.",
+    "valeur_modele": 20.1
+   }
+  ],
   "geometrie": {
    "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main"
+   "methode": "Coude : contours sur les cryosections à 0,33 mm du même sujet, recalés os par os sur le scanner ; reste de l’os : scanner, bord à mi-hauteur du signal"
   },
   "validation": "V2",
   "relectures": []
