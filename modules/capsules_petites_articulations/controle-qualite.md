@@ -6,8 +6,8 @@ Contrôles du 29 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ## Contacts
 
-- **Axe de la nappe dans l'os** : aucun point pour 128 capsules sur 167. Au plus 2,4 mm (tête de la septième côte droite) et 3 % de la surface (C3-C4 à droite).
-- **Volume partagé avec les os** : 23 % en médiane, 40 % au plus (C4-C5 à droite). La face profonde de la nappe est posée sur l'os.
+- **Axe de la nappe dans l'os** : aucun point pour 109 capsules sur 167. Au plus 2,5 mm (tête de la huitième côte droite) et 14 % de la surface (C6-C7 à gauche).
+- **Volume partagé avec les os** : 22 % en médiane, 38 % au plus (C4-C5 à droite). La face profonde de la nappe est posée sur l'os.
 - **Os voisins** : sept capsules touchent un os qu'elles ne relient pas, 10 % de leur volume au plus. Il s'agit surtout des os sésamoïdes, qui sont en réalité pris dans la capsule.
 - **Ligaments voisins** : recouvrement non mesuré.
 
@@ -23,11 +23,11 @@ Aucune mesure publiée n'a servi de contrôle. Les deux distances de l'acromiocl
 | Temporomandibulaires | Méthode automatique inadaptée, bouche ouverte | Insertions placées à la main | Corrigé, échancrure latérale à gauche |
 | Têtes des côtes 1 et 2 | Nappe étalée sur le col | Recherche limitée à la tête | Corrigé |
 | Costotransversaires 1, T1-T2 à gauche | Surface articulaire non trouvée | Critère de recherche adapté | Corrigé |
-| Une quinzaine de capsules du rachis et des côtes | Nappe étirée par endroits | Non corrigé | Ouvert, voir `longueur_irreguliere` |
+| 27 capsules du rachis et des côtes | Nappe étirée par endroits à plus de trois fois sa longueur médiane, car l'insertion était placée en dedans du rebord articulaire | Insertion ramenée au rebord ; 53 capsules modifiées | Corrigé pour 26. Reste l'atlantooccipitale droite. L'axe entre davantage dans l'os, voir `axe_dans_os` |
 
 ## Maillages et exports
 
-167 surfaces fermées, allégées en gardant un point de grille sur deux : écart de 0,74 mm au plus et volume réduit de 6,5 % au plus. Le GLB est réduit une seconde fois (0,18 mm au plus). OBJ, FBX, USD et GLB rouverts : 167 pièces. STL : fichiers écrits, non rouverts.
+167 surfaces fermées, allégées en gardant un point de grille sur deux : écart de 0,63 mm au plus et volume réduit de 2,7 % au plus. Le GLB est réduit une seconde fois (0,10 mm au plus). OBJ, FBX, USD et GLB rouverts : 167 pièces. STL : fichiers écrits, non rouverts.
 
 ## Conclusion
 

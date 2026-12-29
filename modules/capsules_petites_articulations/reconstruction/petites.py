@@ -41,12 +41,30 @@ def anneau(p,n,ax,O,el,rec,L,mx=4):
     e=el if np.isscalar(el) else np.asarray(el)
     P=O+a*(H-rec)[:,None]+(R+e)[:,None]*(np.cos(PH)[:,None]*b+np.sin(PH)[:,None]*d)
     P=colle(L,P,mx);return nd.gaussian_filter1d(nd.median_filter(P,(9,1),mode='wrap'),4,axis=0,mode='wrap')
+def raccourcit(P,a,b,e,f=1.7,plus=2.5):
+    """Là où la nappe contourne un rebord osseux, l'insertion était en dedans du rebord : chaque méridien trop long est réduit
+    à sa partie la plus courte qui touche encore les deux os, puis ses bouts sont recollés sur l'os."""
+    m,n=P.shape[:2];d=lambda o:np.min([np.linalg.norm(snap(x,P.reshape(-1,3))[0]-P.reshape(-1,3),axis=1) for x in o],0).reshape(m,n)
+    da,db=d(a),d(b);S=np.concatenate([np.zeros((1,n)),np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=2),0)]);L=S[-1];lim=f*np.linalg.norm(P[-1]-P[0],axis=1)+plus;mal=L>lim
+    if not mal.any():return P
+    mal=nd.maximum_filter1d(mal,9,mode='wrap');u,v=np.zeros(n),L.copy();seuil=e/2+.6
+    for j in np.where(mal)[0]:
+        A=S[da[:,j]<seuil,j];B=S[db[:,j]<seuil,j];g=B[None]-A[:,None];g=np.where(g<2.5,99,g)
+        if g.size and g.min()<L[j]:i,k=np.unravel_index(g.argmin(),g.shape);u[j],v[j]=A[i],B[k]
+    lis=lambda x:nd.gaussian_filter1d(nd.median_filter(x,7,mode='wrap'),3,mode='wrap')
+    u,v=lis(u/L)*L,lis(v/L)*L;v=np.maximum(v,np.minimum(u+2.5,L));u=np.minimum(u,np.maximum(v-2.5,0));Q=np.empty_like(P)
+    for j in range(n):
+        x=np.linspace(u[j],v[j],m)
+        for c in range(3):Q[:,j,c]=np.interp(x,S[:,j],P[:,j,c])
+    for o,i,s in((a,0,1),(b,-1,-1)):
+        c=colle(o,Q[i],2.5);c=nd.gaussian_filter1d(c,1.5,axis=0,mode='wrap');D=(c-Q[i])*((u>.05*L)|(v<.95*L))[:,None];w=np.clip(1-np.arange(m)/6,0,1)[::s,None,None];Q=Q+w*nd.gaussian_filter1d(D,2,axis=0,mode='wrap')[None]
+    R=nd.gaussian_filter(Q,(1,1.5,0),mode=('nearest','wrap','nearest'));k=nd.gaussian_filter1d(mal.astype(float),3,mode='wrap')[None,:,None];return Q+(R-Q)*k
 def joint(nom,a,b,dm,e,el=1.5,ra=2.,rb=2.,choix=None,extra=(),cosi=-.5,plat=0):
     a=[a] if isinstance(a,str) else a;b=[b] if isinstance(b,str) else b;fa,fb=facette(a,b,dm,choix,cosi,plat),facette(b,a,dm,choix,cosi,plat)
     if fa is None or fb is None:print('SANS FACETTE',nom);return []
     ax=u1(fa[1].mean(0)-fb[1].mean(0));O=(fa[0].mean(0)+fb[0].mean(0))/2;A=anneau(*fa,ax,O,el,ra,a,max(4,ra+3));B=anneau(*fb,ax,O,el,-rb,b,max(4,rb+2))
     # au moins 1,5 mm entre les deux insertions, le long de l'axe
-    h=((B-A)*ax).sum(1);L=np.linalg.norm(B-A,axis=1);P,C=nappe(A,B,[*a,*b,*extra],e,marge=.15,it=40);r=fin(nom,P,C,e,[*a,*b])
+    h=((B-A)*ax).sum(1);L=np.linalg.norm(B-A,axis=1);P,C=nappe(A,B,[*a,*b,*extra],e,marge=.15,it=40);P=raccourcit(P,a,b,e) if any(x in nom for x in('zygapo','cost','atlanto')) else P;r=fin(nom,P,C,e,[*a,*b])
     r[1].update(axe=ax,centre=O,aire=float(np.pi*np.mean(np.linalg.norm(A-O-((A-O)@ax)[:,None]*ax,axis=1)**2)),inv=float((h<0).mean()),nf=(len(fa[0]),len(fb[0])));return [r]
 def atm(c):
     M='mandibula';T_='os_temporale_'+c
