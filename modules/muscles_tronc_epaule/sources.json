@@ -270,5 +270,31 @@
   "licence": "Droits réservés ; ni texte ni figure repris",
   "reutilisation": "interdite",
   "cohorte": null
+ },
+ {
+  "id": "ruggiero_2016",
+  "reference": "Ruggiero M, Cless D, Infantolino B. Upper and Lower Limb Muscle Architecture of a 104 Year-Old Cadaver. PLoS One. 2016;11(12):e0162963.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/28033339/",
+  "doi": "10.1371/journal.pone.0162963",
+  "pmid": "28033339",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "donnees_exploitables": "Angle de pennation et longueur des fascicules des muscles des membres (tableaux 2 et 3)",
+  "limites": "Un seul corps embaumé, femme de 104 ans, côté droit. Angle de 87,1° donné pour le petit fessier : invraisemblable, non repris. Partie moyenne du deltoïde donnée à 0°, alors que deux autres études la décrivent multipennée",
+  "structures_concernees": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "licence": "CC BY 4.0",
+  "reutilisation": "attribution",
+  "cohorte": null
  }
 ]

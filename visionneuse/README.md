@@ -5,3 +5,5 @@ Page web qui affiche le squelette complet, ses ligaments, le larynx et les muscl
 Chaque muscle est servi avec ses tendons. `preparer.py` joint à chaque point sa teinte (chair ou tendon) et la fibre à laquelle il appartient, calculées par `unites/`. La page en tire les stries, le passage du rouge au nacré et une membrane claire, plus dense de profil, que le bouton « Membrane des muscles » retire. Ce sont des effets d'affichage, sans valeur anatomique propre. Un fascia s'affiche comme une seule nappe translucide.
 
 Quand un os est isolé, la page liste ses reliefs, pose un numéro sur chacun et colore celui qu'on choisit. Les données viennent de `reliefs/reliefs.json`, à servir à côté de `index.html` ([méthode et limites](reliefs/README.md)).
+
+Quand un muscle est isolé, la page montre sa fiche (`fiches.json`, écrit par `fiches_standard.py`) et, pour quatre muscles, ses parties (`portions.json`, écrit par `preparer.py`). Dans la partie acromiale du deltoïde, les stries sont obliques entre quatre bandes : leur place et leur angle sont choisis.

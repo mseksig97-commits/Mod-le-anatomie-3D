@@ -25,6 +25,7 @@
 6. `paquet.py` et `retouches.py` : réunissent les pièces, refont la ligne blanche entre les deux aponévroses et sortent des os les pièces reportées à gauche.
 7. `rayons_u.py` : points situés dans un os, arêtes, volumes des deux côtés. `touche.py` : os touchés par chaque muscle, à droite et à gauche. `fidelite.py` : écart entre le relevé de droite et la surface finale.
 8. `modules_npz.py` : maillages allégés de chaque module, donnés à `exporter.py`. `fiches_unites.py` : met à jour `structures.json`, `incertitudes.json`, `sources.json` et `variations.json`. `vm.py` : vues.
+9. `portions.py` : portions du deltoïde, du trapèze, du grand pectoral et du sterno-cléido-mastoïdien, d'après l'os où s'attache chaque fibre calculée ; stries obliques de la partie acromiale. `fiches_standard.py` : écrit `fiches-muscles.json` dans chaque module.
 
 ## Limites
 

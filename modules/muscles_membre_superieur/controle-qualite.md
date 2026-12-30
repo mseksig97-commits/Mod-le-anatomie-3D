@@ -14,6 +14,7 @@ Les 96 muscles relevés de ce module sont maintenant d'une seule pièce avec leu
 - Volume gauche par rapport au droit : de −11 à 9 %, médiane −2 %. Le plus grand écart concerne : muscle extenseur de l’index. Il vient du report sur des os un peu différents, pas d'une observation.
 - L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
 - Le court abducteur du pouce gauche s'arrête à environ 6 mm de la phalange proximale ; il atteint les sésamoïdes.
+- Fiche standard de chaque muscle : [fiches-muscles.json](fiches-muscles.json), 97 fiches, dont 58 avec une architecture publiée. Mesures prises sur le modèle ; rubriques sans donnée à `null`.
 - Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
 
 ## Calage et limites

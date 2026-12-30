@@ -14,6 +14,7 @@ Les 16 muscles relevés de ce module sont maintenant d'une seule pièce avec leu
 - Volume gauche par rapport au droit : de −12 à 4 %, médiane −1 %. Le plus grand écart concerne : muscle petit pectoral. Il vient du report sur des os un peu différents, pas d'une observation.
 - L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
 - L'aponévrose du grand dorsal comprend la lame postérieure du fascia thoracolombaire. Elle garde deux petits trous près de la crête iliaque.
+- Fiche standard de chaque muscle : [fiches-muscles.json](fiches-muscles.json), 16 fiches, dont 10 avec une architecture publiée. Mesures prises sur le modèle ; rubriques sans donnée à `null`.
 - Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
 
 ## Calage et limites

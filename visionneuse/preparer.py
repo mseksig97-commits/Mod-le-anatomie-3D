@@ -97,6 +97,13 @@ _u=np.load('/tmp/mu/corps.npz');U={k:_u[k] for k in _u.files};FONDUS=set(json.lo
 for k in U:
     if k[-2:] in('/v','/t'):Z[k]=U[k]
 noms=sorted({k.split('/')[0] for k in Z}-FONDUS);assert set(noms)<=set(S),set(noms)-set(S)
+PRT=np.load('/tmp/mu/portions.npz');sys.path[:0]=['/tmp/mu'];import portions as _po,base64;PORT={};_T={c:_po.table(json.load(open('p/reliefs.json')),c) for c in('dx','sn')}
+for _n in('musculus_deltoideus_dx','musculus_deltoideus_sn'):U[_n+'/p']=_po.pennes(U[_n+'/v'].astype(float),U[_n+'/p'].astype(float),PRT[_n])   # stries obliques de la partie acromiale
+def portion(n,q,f):
+    V=U[n+'/v'];l=PRT[n][_K(V).query(q)[1]];w=np.zeros((len(q),3));N=np.cross(q[f[:,1]]-q[f[:,0]],q[f[:,2]]-q[f[:,0]]);[np.add.at(w,f[:,i],N) for i in range(3)];w/=np.linalg.norm(w,axis=1,keepdims=True)+1e-9;L=[]
+    for k,(ta,la,fr,at,_) in enumerate(_T[n[-2:]][n[9:-3]]):
+        i=np.where(l==k)[0];c=q[i].mean(0);d=c-[0,20,c[2]];c=c+45*d/np.linalg.norm(d);j=i[np.argmin(np.linalg.norm(q[i]-c,axis=1))];L.append(dict(la=la,fr=fr+' : '+at,ta=ta,g=k,e=[[round(float(x),2) for x in(*q[j],*w[j])]]))
+    PORT[n]=dict(z=base64.b64encode(l.tobytes()).decode(),l=L)
 B=float(sys.argv[1]);buf=[];off=0;out=[];E=[];T=0;textes=[]
 for n in noms:
     v,t=Z[n+'/v'].astype(np.float32),Z[n+'/t'].astype(np.int32)
@@ -113,6 +120,7 @@ for n in noms:
     lo,hi=q.min(0),q.max(0);e=np.maximum(hi-lo,1e-6);Q=np.round((q-lo)/e*65535).astype('<u2')
     # ecart : sommets detailles -> surface allegee
     bv=BVHTree.FromPolygons((Q/65535*e+lo).tolist(),f.tolist());p=v[::max(1,len(v)//1500)];d=np.array([bv.find_nearest(Vector(x))[3] for x in p.tolist()]);E.append((np.percentile(d,95),d.max(),n))
+    if n in PRT.files:portion(n,q.astype(float),f)
     by=Q.tobytes();fib=None
     if n+'/T' in U:
         d,i=_K(U[n+'/v']).query(q,k=3);w=1/(d+.05)**2;w/=w.sum(1,keepdims=True);P_=(U[n+'/p'][i]*w[...,None]).sum(1);pl=P_.min(0);pe=np.maximum(np.ptp(P_,axis=0),1e-6);fib=[round(float(x),2) for x in(*pl,*pe)]
@@ -128,5 +136,6 @@ for n in noms:
     out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(h=1) if ht or grp(n)==10 and fib is None else {}),**(dict(f=fib) if fib else {}),**(dict(r=rm(n)) if fib else dict(p=[round(x,1) for x in pole(n)],r=rm(n)) if grp(n) in(10,11) else dict(r=rm(n)) if grp(n)==12 else {}),**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in Z[n+'/tour'][2:]]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
 buf=b''.join(buf);M_=20_000_000;F=[f'squelette-{i+1}.bin' for i in range(-(-off//M_))]                    # 32 Mo au plus par fichier servi
 for i,f in enumerate(F):open('p/'+f,'wb').write(buf[i*M_:(i+1)*M_])
+json.dump(PORT,open('p/portions.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump(dict(taille=off,fichiers=F,textes=textes,os=out),open('p/os.json','w'),ensure_ascii=False,separators=(',',':'))
 E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(13)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])

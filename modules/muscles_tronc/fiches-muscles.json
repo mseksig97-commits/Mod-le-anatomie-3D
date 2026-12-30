@@ -1,0 +1,2750 @@
+[
+ {
+  "id": "musculi_transversospinales_dx",
+  "identification": {
+   "terme_latin": "Musculi transversospinales (dx)",
+   "terme_francais": "Muscles transversaires épineux, côté droit",
+   "ta2_id": 2275,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 217.4,
+   "encombrement_mm": [
+    593,
+    76,
+    45
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 6.6,
+    "vertebra_thoracica_02": 6.9,
+    "vertebra_thoracica_03": 7.1,
+    "vertebra_thoracica_04": 6.3,
+    "vertebra_thoracica_05": 8.4,
+    "vertebra_thoracica_06": 9.8,
+    "vertebra_thoracica_07": 10.6,
+    "vertebra_thoracica_08": 9.0,
+    "vertebra_thoracica_09": 6.0,
+    "vertebra_thoracica_10": 3.3,
+    "vertebra_thoracica_11": 3.6,
+    "vertebra_thoracica_12": 8.9,
+    "vertebra_lumbalis_1": 10.9,
+    "vertebra_lumbalis_2": 12.4,
+    "vertebra_lumbalis_3": 13.8,
+    "vertebra_lumbalis_4": 13.0,
+    "vertebra_lumbalis_5": 3.8,
+    "vertebra_lumbalis_6": 1.7,
+    "os_sacrum": 11.9,
+    "vertebra_cervicalis_2": 1.9,
+    "vertebra_cervicalis_3": 3.4,
+    "vertebra_cervicalis_4": 5.0,
+    "vertebra_cervicalis_5": 6.3,
+    "vertebra_cervicalis_6": 7.5,
+    "vertebra_cervicalis_7": 6.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 37,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longissimus_thoracis_dx": 14,
+    "musculus_latissimus_dorsi_dx": 13,
+    "musculi_transversospinales_sn": 7,
+    "musculus_semispinalis_capitis_dx": 5,
+    "musculus_spinalis_thoracis_dx": 2,
+    "musculus_trapezius_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculi_transversospinales_sn",
+  "identification": {
+   "terme_latin": "Musculi transversospinales (sn)",
+   "terme_francais": "Muscles transversaires épineux, côté gauche",
+   "ta2_id": 2275,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 216.2,
+   "encombrement_mm": [
+    593,
+    73,
+    45
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 7.1,
+    "vertebra_thoracica_02": 7.5,
+    "vertebra_thoracica_03": 7.0,
+    "vertebra_thoracica_04": 6.6,
+    "vertebra_thoracica_05": 8.5,
+    "vertebra_thoracica_06": 9.9,
+    "vertebra_thoracica_07": 10.1,
+    "vertebra_thoracica_08": 9.3,
+    "vertebra_thoracica_09": 6.7,
+    "vertebra_thoracica_10": 3.5,
+    "vertebra_thoracica_11": 3.4,
+    "vertebra_thoracica_12": 8.7,
+    "vertebra_lumbalis_1": 10.5,
+    "vertebra_lumbalis_2": 11.7,
+    "vertebra_lumbalis_3": 13.1,
+    "vertebra_lumbalis_4": 12.2,
+    "vertebra_lumbalis_5": 3.6,
+    "vertebra_lumbalis_6": 1.8,
+    "os_sacrum": 12.0,
+    "vertebra_cervicalis_2": 2.1,
+    "vertebra_cervicalis_3": 3.5,
+    "vertebra_cervicalis_4": 4.6,
+    "vertebra_cervicalis_5": 6.3,
+    "vertebra_cervicalis_6": 7.4,
+    "vertebra_cervicalis_7": 7.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 36,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longissimus_thoracis_sn": 14,
+    "musculus_latissimus_dorsi_sn": 13,
+    "musculi_transversospinales_dx": 7,
+    "musculus_semispinalis_capitis_sn": 5,
+    "musculus_spinalis_thoracis_sn": 3,
+    "musculus_trapezius_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_coccygeus_dx",
+  "identification": {
+   "terme_latin": "Musculus coccygeus (dx)",
+   "terme_francais": "Muscle coccygien, côté droit",
+   "ta2_id": 2412,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Pelvis",
+   "loge_ou_groupe": "plancher pelvien",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.9,
+   "encombrement_mm": [
+    76,
+    34,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’épine ischiatique au bord du coccyx et du bas du sacrum",
+   "surfaces_de_contact_cm2": {
+    "os_sacrum": 1.9,
+    "os_coccygis": 0.5,
+    "os_coxae_dx": 1.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 8,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_gluteus_maximus_dx": 5,
+    "musculus_obturatorius_internus_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_coccygeus_sn",
+  "identification": {
+   "terme_latin": "Musculus coccygeus (sn)",
+   "terme_francais": "Muscle coccygien, côté gauche",
+   "ta2_id": 2412,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Pelvis",
+   "loge_ou_groupe": "plancher pelvien",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.7,
+   "encombrement_mm": [
+    79,
+    31,
+    11
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’épine ischiatique au bord du coccyx et du bas du sacrum",
+   "surfaces_de_contact_cm2": {
+    "os_sacrum": 1.7,
+    "os_coccygis": 0.6,
+    "os_coxae_sn": 0.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 6,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_gluteus_maximus_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_iliocostalis_dx",
+  "identification": {
+   "terme_latin": "Musculi iliocostales (dx)",
+   "terme_francais": "Muscles iliocostaux, côté droit",
+   "ta2_id": 2257,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 129.2,
+   "encombrement_mm": [
+    410,
+    54,
+    45
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du sacrum et de la crête iliaque aux angles des côtes",
+   "surfaces_de_contact_cm2": {
+    "costa_04_dx": 0.7,
+    "costa_05_dx": 2.8,
+    "costa_06_dx": 3.7,
+    "costa_07_dx": 4.7,
+    "costa_08_dx": 5.6,
+    "costa_09_dx": 4.7,
+    "costa_10_dx": 5.5,
+    "costa_11_dx": 6.4,
+    "costa_12_dx": 1.7,
+    "vertebra_lumbalis_3": 0.2,
+    "vertebra_lumbalis_4": 0.3,
+    "os_coxae_dx": 6.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 15,
+   "compris": "aponévrose du muscle érecteur du rachis"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longissimus_thoracis_dx": 19,
+    "musculus_latissimus_dorsi_dx": 19,
+    "musculus_serratus_posterior_inferior_dx": 13,
+    "musculus_quadratus_lumborum_dx": 8,
+    "musculus_rhomboideus_major_et_minor_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_iliocostalis_sn",
+  "identification": {
+   "terme_latin": "Musculi iliocostales (sn)",
+   "terme_francais": "Muscles iliocostaux, côté gauche",
+   "ta2_id": 2257,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 130.1,
+   "encombrement_mm": [
+    419,
+    49,
+    44
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du sacrum et de la crête iliaque aux angles des côtes",
+   "surfaces_de_contact_cm2": {
+    "costa_05_sn": 2.9,
+    "costa_06_sn": 3.5,
+    "costa_07_sn": 5.3,
+    "costa_08_sn": 5.8,
+    "costa_09_sn": 5.1,
+    "costa_10_sn": 5.6,
+    "costa_11_sn": 6.9,
+    "costa_12_sn": 1.9,
+    "vertebra_lumbalis_3": 0.2,
+    "os_coxae_sn": 5.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 14,
+   "compris": "aponévrose du muscle érecteur du rachis"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_latissimus_dorsi_sn": 20,
+    "musculus_longissimus_thoracis_sn": 19,
+    "musculus_serratus_posterior_inferior_sn": 13,
+    "musculus_quadratus_lumborum_sn": 8,
+    "musculus_rhomboideus_major_et_minor_sn": 3,
+    "musculus_intercostalis_externus_07_sn": 2,
+    "musculus_intercostalis_externus_10_sn": 2,
+    "musculus_intercostalis_externus_11_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_01_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 1 (sn)",
+   "terme_francais": "Muscle intercostal externe du 1er espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.2,
+   "encombrement_mm": [
+    107,
+    61,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_01_sn": 6.9,
+    "costa_02_sn": 10.4,
+    "cartilago_costalis_01_sn": 0.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_01_sn": 68,
+    "musculus_serratus_anterior_sn": 26,
+    "musculus_pectoralis_minor_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_02_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 2 (sn)",
+   "terme_francais": "Muscle intercostal externe du 2e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.8,
+   "encombrement_mm": [
+    138,
+    102,
+    19
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_02_sn": 10.4,
+    "costa_03_sn": 10.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_02_sn": 78,
+    "musculus_serratus_anterior_sn": 18,
+    "musculus_pectoralis_minor_sn": 10
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_03_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 3 (sn)",
+   "terme_francais": "Muscle intercostal externe du 3e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.5,
+   "encombrement_mm": [
+    168,
+    96,
+    35
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_03_sn": 14.0,
+    "costa_04_sn": 13.0,
+    "cartilago_costalis_04_sn": 2.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_03_sn": 72,
+    "musculus_obliquus_externus_abdominis_sn": 16,
+    "musculus_subscapularis_sn": 12,
+    "musculus_serratus_anterior_sn": 9,
+    "musculus_pectoralis_major_sn": 8,
+    "musculus_pectoralis_minor_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_04_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 4 (sn)",
+   "terme_francais": "Muscle intercostal externe du 4e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.7,
+   "encombrement_mm": [
+    179,
+    80,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_04_sn": 16.1,
+    "costa_05_sn": 10.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_04_sn": 77,
+    "musculus_obliquus_externus_abdominis_sn": 24,
+    "musculus_serratus_anterior_sn": 23,
+    "musculus_subscapularis_sn": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_05_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 5 (sn)",
+   "terme_francais": "Muscle intercostal externe du 5e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.2,
+   "encombrement_mm": [
+    183,
+    79,
+    22
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_05_sn": 12.6,
+    "costa_06_sn": 10.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_05_sn": 76,
+    "musculus_serratus_anterior_sn": 33,
+    "musculus_obliquus_externus_abdominis_sn": 22,
+    "musculus_iliocostalis_sn": 5,
+    "musculus_longissimus_thoracis_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_06_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 6 (sn)",
+   "terme_francais": "Muscle intercostal externe du 6e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.3,
+   "encombrement_mm": [
+    193,
+    79,
+    27
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_06_sn": 10.9,
+    "costa_07_sn": 10.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_06_sn": 82,
+    "musculus_serratus_anterior_sn": 44,
+    "musculus_obliquus_externus_abdominis_sn": 19,
+    "musculus_iliocostalis_sn": 7,
+    "musculus_longissimus_thoracis_sn": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_07_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 7 (sn)",
+   "terme_francais": "Muscle intercostal externe du 7e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.2,
+   "encombrement_mm": [
+    202,
+    70,
+    29
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_07_sn": 12.9,
+    "costa_08_sn": 7.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_07_sn": 78,
+    "musculus_serratus_anterior_sn": 26,
+    "musculus_obliquus_externus_abdominis_sn": 14,
+    "musculus_iliocostalis_sn": 9,
+    "musculus_longissimus_thoracis_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_08_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 8 (sn)",
+   "terme_francais": "Muscle intercostal externe du 8e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.3,
+   "encombrement_mm": [
+    197,
+    77,
+    36
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_08_sn": 10.5,
+    "costa_09_sn": 6.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_08_sn": 77,
+    "musculus_obliquus_externus_abdominis_sn": 23,
+    "musculus_serratus_anterior_sn": 17,
+    "musculus_iliocostalis_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_09_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 9 (sn)",
+   "terme_francais": "Muscle intercostal externe du 9e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.7,
+   "encombrement_mm": [
+    195,
+    64,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_09_sn": 8.1,
+    "costa_10_sn": 8.4,
+    "cartilago_costalis_10_sn": 0.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_09_sn": 79,
+    "musculus_obliquus_externus_abdominis_sn": 19,
+    "musculus_serratus_posterior_inferior_sn": 11,
+    "musculus_iliocostalis_sn": 6,
+    "musculus_longissimus_thoracis_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_10_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 10 (sn)",
+   "terme_francais": "Muscle intercostal externe du 10e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.8,
+   "encombrement_mm": [
+    189,
+    62,
+    23
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_10_sn": 10.4,
+    "costa_11_sn": 4.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_10_sn": 81,
+    "musculus_serratus_posterior_inferior_sn": 14,
+    "musculus_iliocostalis_sn": 10,
+    "musculus_obliquus_externus_abdominis_sn": 8,
+    "musculus_obliquus_internus_abdominis_sn": 8,
+    "musculus_latissimus_dorsi_sn": 4,
+    "musculus_longissimus_thoracis_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_externus_11_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis externus 11 (sn)",
+   "terme_francais": "Muscle intercostal externe du 11e espace, côté gauche",
+   "ta2_id": 2311,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.3,
+   "encombrement_mm": [
+    122,
+    40,
+    22
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
+   "surfaces_de_contact_cm2": {
+    "costa_11_sn": 5.1,
+    "costa_12_sn": 4.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_internus_11_sn": 59,
+    "musculus_iliocostalis_sn": 18,
+    "musculus_longissimus_thoracis_sn": 5,
+    "musculus_serratus_posterior_inferior_sn": 5,
+    "musculus_latissimus_dorsi_sn": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_01_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 1 (sn)",
+   "terme_francais": "Muscle intercostal interne du 1er espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.9,
+   "encombrement_mm": [
+    99,
+    38,
+    8
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_01_sn": 7.3,
+    "costa_02_sn": 6.6,
+    "cartilago_costalis_01_sn": 1.6,
+    "cartilago_costalis_02_sn": 0.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_01_sn": 88,
+    "musculus_serratus_anterior_sn": 9,
+    "musculus_pectoralis_minor_sn": 6,
+    "musculus_pectoralis_major_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_02_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 2 (sn)",
+   "terme_francais": "Muscle intercostal interne du 2e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.7,
+   "encombrement_mm": [
+    151,
+    69,
+    18
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_02_sn": 15.6,
+    "costa_03_sn": 3.7,
+    "cartilago_costalis_02_sn": 3.0,
+    "cartilago_costalis_03_sn": 1.2,
+    "corpus_sterni": 1.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_02_sn": 76,
+    "musculus_pectoralis_major_sn": 13,
+    "musculus_serratus_anterior_sn": 10,
+    "musculus_pectoralis_minor_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_03_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 3 (sn)",
+   "terme_francais": "Muscle intercostal interne du 3e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.2,
+   "encombrement_mm": [
+    166,
+    77,
+    23
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_03_sn": 13.3,
+    "costa_04_sn": 7.4,
+    "cartilago_costalis_03_sn": 2.4,
+    "cartilago_costalis_04_sn": 2.6,
+    "corpus_sterni": 1.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_03_sn": 74,
+    "musculus_pectoralis_major_sn": 20,
+    "musculus_serratus_anterior_sn": 11,
+    "musculus_obliquus_externus_abdominis_sn": 9,
+    "musculus_subscapularis_sn": 5,
+    "musculus_pectoralis_minor_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_04_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 4 (sn)",
+   "terme_francais": "Muscle intercostal interne du 4e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.3,
+   "encombrement_mm": [
+    176,
+    80,
+    26
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_04_sn": 13.3,
+    "costa_05_sn": 7.7,
+    "cartilago_costalis_04_sn": 3.1,
+    "cartilago_costalis_05_sn": 2.5,
+    "corpus_sterni": 1.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_04_sn": 69,
+    "musculus_serratus_anterior_sn": 17,
+    "musculus_obliquus_externus_abdominis_sn": 10,
+    "musculus_pectoralis_major_sn": 9
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_05_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 5 (sn)",
+   "terme_francais": "Muscle intercostal interne du 5e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.9,
+   "encombrement_mm": [
+    177,
+    84,
+    34
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_05_sn": 11.7,
+    "costa_06_sn": 4.9,
+    "cartilago_costalis_05_sn": 3.1,
+    "cartilago_costalis_06_sn": 2.4,
+    "corpus_sterni": 0.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_05_sn": 67,
+    "musculus_serratus_anterior_sn": 28,
+    "musculus_obliquus_externus_abdominis_sn": 15
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_06_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 6 (sn)",
+   "terme_francais": "Muscle intercostal interne du 6e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.8,
+   "encombrement_mm": [
+    194,
+    64,
+    31
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_06_sn": 9.1,
+    "costa_07_sn": 7.0,
+    "cartilago_costalis_06_sn": 0.8,
+    "cartilago_costalis_07_sn": 2.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_06_sn": 76,
+    "musculus_serratus_anterior_sn": 29,
+    "musculus_obliquus_externus_abdominis_sn": 11,
+    "musculus_rectus_abdominis_sn": 4
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_07_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 7 (sn)",
+   "terme_francais": "Muscle intercostal interne du 7e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.7,
+   "encombrement_mm": [
+    201,
+    55,
+    24
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_07_sn": 8.1,
+    "costa_08_sn": 7.6,
+    "cartilago_costalis_07_sn": 1.1,
+    "cartilago_costalis_08_sn": 1.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_07_sn": 81,
+    "musculus_serratus_anterior_sn": 18,
+    "musculus_obliquus_externus_abdominis_sn": 6
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_08_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 8 (sn)",
+   "terme_francais": "Muscle intercostal interne du 8e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.8,
+   "encombrement_mm": [
+    197,
+    48,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_08_sn": 8.1,
+    "costa_09_sn": 5.7,
+    "cartilago_costalis_08_sn": 1.6,
+    "cartilago_costalis_09_sn": 1.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_08_sn": 77,
+    "musculus_obliquus_externus_abdominis_sn": 12,
+    "musculus_serratus_anterior_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_09_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 9 (sn)",
+   "terme_francais": "Muscle intercostal interne du 9e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.5,
+   "encombrement_mm": [
+    188,
+    45,
+    32
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_09_sn": 7.6,
+    "costa_10_sn": 6.5,
+    "cartilago_costalis_09_sn": 2.5,
+    "cartilago_costalis_10_sn": 2.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_09_sn": 81,
+    "musculus_obliquus_externus_abdominis_sn": 8,
+    "musculus_transversus_abdominis_sn": 8,
+    "musculus_serratus_posterior_inferior_sn": 7,
+    "musculus_obliquus_internus_abdominis_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_10_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 10 (sn)",
+   "terme_francais": "Muscle intercostal interne du 10e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.8,
+   "encombrement_mm": [
+    165,
+    37,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_10_sn": 6.2,
+    "costa_11_sn": 3.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_10_sn": 96,
+    "musculus_obliquus_internus_abdominis_sn": 10,
+    "musculus_serratus_posterior_inferior_sn": 8,
+    "musculus_iliocostalis_sn": 4,
+    "musculus_obliquus_externus_abdominis_sn": 4
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_intercostalis_internus_11_sn",
+  "identification": {
+   "terme_latin": "Musculus intercostalis internus 11 (sn)",
+   "terme_francais": "Muscle intercostal interne du 11e espace, côté gauche",
+   "ta2_id": 2312,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Thorax",
+   "loge_ou_groupe": "paroi thoracique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.2,
+   "encombrement_mm": [
+    83,
+    28,
+    6
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
+   "surfaces_de_contact_cm2": {
+    "costa_11_sn": 2.1,
+    "costa_12_sn": 2.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_intercostalis_externus_11_sn": 100,
+    "musculus_serratus_posterior_inferior_sn": 4
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_levator_ani_dx",
+  "identification": {
+   "terme_latin": "Levator ani (dx)",
+   "terme_francais": "Muscle élévateur de l’anus, côté droit",
+   "ta2_id": 2403,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Pelvis",
+   "loge_ou_groupe": "plancher pelvien",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 12.8,
+   "encombrement_mm": [
+    105,
+    50,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien",
+   "surfaces_de_contact_cm2": {
+    "os_coccygis": 0.9,
+    "os_coxae_dx": 4.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 7,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obturatorius_internus_dx": 6
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_levator_ani_sn",
+  "identification": {
+   "terme_latin": "Levator ani (sn)",
+   "terme_francais": "Muscle élévateur de l’anus, côté gauche",
+   "ta2_id": 2403,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Pelvis",
+   "loge_ou_groupe": "plancher pelvien",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 12.8,
+   "encombrement_mm": [
+    107,
+    51,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien",
+   "surfaces_de_contact_cm2": {
+    "os_coccygis": 0.6,
+    "os_coxae_sn": 4.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 6,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obturatorius_internus_sn": 6
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longissimus_thoracis_dx",
+  "identification": {
+   "terme_latin": "Musculus longissimus thoracis (dx)",
+   "terme_francais": "Muscle longissimus du thorax, côté droit",
+   "ta2_id": 2263,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 284.9,
+   "encombrement_mm": [
+    434,
+    55,
+    51
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_03": 2.6,
+    "vertebra_thoracica_04": 1.4,
+    "vertebra_thoracica_05": 1.5,
+    "vertebra_thoracica_06": 1.8,
+    "vertebra_thoracica_07": 2.1,
+    "vertebra_thoracica_08": 1.4,
+    "vertebra_thoracica_09": 0.9,
+    "vertebra_thoracica_10": 1.4,
+    "vertebra_thoracica_11": 0.6,
+    "vertebra_thoracica_12": 1.9,
+    "costa_03_dx": 1.7,
+    "costa_04_dx": 2.1,
+    "costa_05_dx": 2.5,
+    "costa_06_dx": 3.4,
+    "costa_07_dx": 4.3,
+    "costa_08_dx": 4.1,
+    "costa_09_dx": 3.7,
+    "costa_10_dx": 3.0,
+    "costa_11_dx": 7.2,
+    "costa_12_dx": 1.1,
+    "vertebra_lumbalis_1": 5.2,
+    "vertebra_lumbalis_2": 4.7,
+    "vertebra_lumbalis_3": 3.4,
+    "vertebra_lumbalis_4": 1.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 16,
+   "compris": "aponévrose du muscle érecteur du rachis"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_latissimus_dorsi_dx": 20,
+    "musculi_transversospinales_dx": 15,
+    "musculus_iliocostalis_dx": 13,
+    "musculus_serratus_posterior_inferior_dx": 5,
+    "musculus_rhomboideus_major_et_minor_dx": 5,
+    "musculus_trapezius_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longissimus_thoracis_sn",
+  "identification": {
+   "terme_latin": "Musculus longissimus thoracis (sn)",
+   "terme_francais": "Muscle longissimus du thorax, côté gauche",
+   "ta2_id": 2263,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 286.7,
+   "encombrement_mm": [
+    439,
+    52,
+    52
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_03": 2.6,
+    "vertebra_thoracica_04": 1.9,
+    "vertebra_thoracica_05": 1.5,
+    "vertebra_thoracica_06": 1.4,
+    "vertebra_thoracica_07": 1.9,
+    "vertebra_thoracica_08": 1.4,
+    "vertebra_thoracica_09": 1.1,
+    "vertebra_thoracica_10": 1.4,
+    "vertebra_thoracica_11": 0.9,
+    "vertebra_thoracica_12": 1.2,
+    "costa_03_sn": 2.3,
+    "costa_04_sn": 2.5,
+    "costa_05_sn": 2.9,
+    "costa_06_sn": 3.8,
+    "costa_07_sn": 4.6,
+    "costa_08_sn": 4.5,
+    "costa_09_sn": 3.7,
+    "costa_10_sn": 3.3,
+    "costa_11_sn": 6.4,
+    "costa_12_sn": 1.0,
+    "vertebra_lumbalis_1": 3.7,
+    "vertebra_lumbalis_2": 4.6,
+    "vertebra_lumbalis_3": 2.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 16,
+   "compris": "aponévrose du muscle érecteur du rachis"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_latissimus_dorsi_sn": 21,
+    "musculi_transversospinales_sn": 14,
+    "musculus_iliocostalis_sn": 13,
+    "musculus_serratus_posterior_inferior_sn": 5,
+    "musculus_rhomboideus_major_et_minor_sn": 5,
+    "musculus_trapezius_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_externus_abdominis_dx",
+  "identification": {
+   "terme_latin": "Musculus obliquus externus abdominis (dx)",
+   "terme_francais": "Muscle oblique externe de l’abdomen, côté droit",
+   "ta2_id": 2364,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 325.1,
+   "encombrement_mm": [
+    478,
+    197,
+    101
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des huit dernières côtes à la crête iliaque et à la ligne blanche",
+   "surfaces_de_contact_cm2": {
+    "costa_03_dx": 1.8,
+    "costa_04_dx": 11.6,
+    "costa_05_dx": 13.3,
+    "costa_06_dx": 11.8,
+    "costa_07_dx": 10.8,
+    "costa_08_dx": 14.5,
+    "costa_09_dx": 15.1,
+    "costa_10_dx": 5.9,
+    "costa_11_dx": 4.2,
+    "costa_12_dx": 0.4,
+    "cartilago_costalis_05_dx": 2.2,
+    "cartilago_costalis_06_dx": 0.8,
+    "cartilago_costalis_07_dx": 1.5,
+    "cartilago_costalis_08_dx": 7.0,
+    "cartilago_costalis_09_dx": 4.5,
+    "os_coxae_dx": 11.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 53,
+   "compris": "aponévrose du muscle oblique externe, lame antérieure de la gaine du muscle droit de l’abdomen"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_internus_abdominis_dx": 15,
+    "musculus_rectus_abdominis_dx": 13
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_externus_abdominis_sn",
+  "identification": {
+   "terme_latin": "Musculus obliquus externus abdominis (sn)",
+   "terme_francais": "Muscle oblique externe de l’abdomen, côté gauche",
+   "ta2_id": 2364,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 310.8,
+   "encombrement_mm": [
+    497,
+    195,
+    101
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des huit dernières côtes à la crête iliaque et à la ligne blanche",
+   "surfaces_de_contact_cm2": {
+    "costa_03_sn": 1.4,
+    "costa_04_sn": 14.9,
+    "costa_05_sn": 14.4,
+    "costa_06_sn": 10.9,
+    "costa_07_sn": 7.9,
+    "costa_08_sn": 14.2,
+    "costa_09_sn": 15.5,
+    "costa_10_sn": 5.0,
+    "costa_11_sn": 4.2,
+    "cartilago_costalis_05_sn": 2.3,
+    "cartilago_costalis_06_sn": 0.7,
+    "cartilago_costalis_07_sn": 1.4,
+    "cartilago_costalis_08_sn": 8.3,
+    "cartilago_costalis_09_sn": 5.1,
+    "os_coxae_sn": 10.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 50,
+   "compris": "aponévrose du muscle oblique externe, lame antérieure de la gaine du muscle droit de l’abdomen"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_internus_abdominis_sn": 16,
+    "musculus_rectus_abdominis_sn": 13
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_internus_abdominis_dx",
+  "identification": {
+   "terme_latin": "Musculus obliquus internus abdominis (dx)",
+   "terme_francais": "Muscle oblique interne de l’abdomen, côté droit",
+   "ta2_id": 2373,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 103.9,
+   "encombrement_mm": [
+    225,
+    148,
+    56
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche",
+   "surfaces_de_contact_cm2": {
+    "costa_10_dx": 3.2,
+    "costa_11_dx": 1.8,
+    "cartilago_costalis_10_dx": 5.0,
+    "os_coxae_dx": 4.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 31,
+   "compris": "aponévrose du muscle oblique interne"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_externus_abdominis_dx": 51,
+    "musculus_transversus_abdominis_dx": 37
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_internus_abdominis_sn",
+  "identification": {
+   "terme_latin": "Musculus obliquus internus abdominis (sn)",
+   "terme_francais": "Muscle oblique interne de l’abdomen, côté gauche",
+   "ta2_id": 2373,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 111.5,
+   "encombrement_mm": [
+    219,
+    148,
+    58
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche",
+   "surfaces_de_contact_cm2": {
+    "costa_10_sn": 0.8,
+    "costa_11_sn": 1.2,
+    "cartilago_costalis_09_sn": 0.3,
+    "cartilago_costalis_10_sn": 5.5,
+    "os_coxae_sn": 8.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 28,
+   "compris": "aponévrose du muscle oblique interne"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_externus_abdominis_sn": 48,
+    "musculus_transversus_abdominis_sn": 36
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_quadratus_lumborum_dx",
+  "identification": {
+   "terme_latin": "Musculus quadratus lumborum (dx)",
+   "terme_francais": "Muscle carré des lombes, côté droit",
+   "ta2_id": 2382,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi postérieure",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 46.9,
+   "encombrement_mm": [
+    162,
+    44,
+    27
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires",
+   "surfaces_de_contact_cm2": {
+    "vertebra_lumbalis_1": 1.3,
+    "vertebra_lumbalis_2": 1.8,
+    "vertebra_lumbalis_3": 3.3,
+    "vertebra_lumbalis_4": 1.1,
+    "os_coxae_dx": 2.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 6,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_iliocostalis_dx": 19,
+    "musculus_longissimus_thoracis_dx": 6,
+    "musculus_psoas_major_dx": 3,
+    "musculus_latissimus_dorsi_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_quadratus_lumborum_sn",
+  "identification": {
+   "terme_latin": "Musculus quadratus lumborum (sn)",
+   "terme_francais": "Muscle carré des lombes, côté gauche",
+   "ta2_id": 2382,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi postérieure",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 51.5,
+   "encombrement_mm": [
+    165,
+    46,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires",
+   "surfaces_de_contact_cm2": {
+    "vertebra_lumbalis_1": 0.3,
+    "vertebra_lumbalis_2": 2.2,
+    "vertebra_lumbalis_3": 3.3,
+    "vertebra_lumbalis_4": 1.3,
+    "os_coxae_sn": 2.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 6,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_iliocostalis_sn": 19,
+    "musculus_longissimus_thoracis_sn": 5,
+    "musculus_psoas_major_sn": 4,
+    "musculus_latissimus_dorsi_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_abdominis_dx",
+  "identification": {
+   "terme_latin": "Musculus rectus abdominis (dx)",
+   "terme_francais": "Muscle droit de l’abdomen, côté droit",
+   "ta2_id": 2357,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 130.1,
+   "encombrement_mm": [
+    388,
+    85,
+    63
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du pubis aux cartilages des côtes 5 à 7",
+   "surfaces_de_contact_cm2": {
+    "cartilago_costalis_07_dx": 12.3,
+    "cartilago_costalis_08_dx": 3.8,
+    "os_coxae_dx": 2.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 25,
+   "compris": "intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_externus_abdominis_dx": 47
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_abdominis_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus abdominis (sn)",
+   "terme_francais": "Muscle droit de l’abdomen, côté gauche",
+   "ta2_id": 2357,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 122.9,
+   "encombrement_mm": [
+    390,
+    73,
+    68
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du pubis aux cartilages des côtes 5 à 7",
+   "surfaces_de_contact_cm2": {
+    "cartilago_costalis_07_sn": 12.7,
+    "cartilago_costalis_08_sn": 3.2,
+    "os_coxae_sn": 1.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 26,
+   "compris": "intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_externus_abdominis_sn": 46
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_serratus_posterior_inferior_dx",
+  "identification": {
+   "terme_latin": "Musculus serratus posterior inferior (dx)",
+   "terme_francais": "Muscle dentelé postéro-inférieur, côté droit",
+   "ta2_id": 2235,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles extrinsèques, vers les côtes",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 29.8,
+   "encombrement_mm": [
+    162,
+    112,
+    27
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes",
+   "surfaces_de_contact_cm2": {
+    "costa_09_dx": 2.4,
+    "costa_10_dx": 9.1,
+    "costa_11_dx": 7.0,
+    "costa_12_dx": 0.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 63,
+   "compris": "aponévrose du muscle dentelé postéro-inférieur"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_latissimus_dorsi_dx": 54,
+    "musculus_iliocostalis_dx": 25,
+    "musculus_longissimus_thoracis_dx": 16
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_serratus_posterior_inferior_sn",
+  "identification": {
+   "terme_latin": "Musculus serratus posterior inferior (sn)",
+   "terme_francais": "Muscle dentelé postéro-inférieur, côté gauche",
+   "ta2_id": 2235,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles extrinsèques, vers les côtes",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 29.3,
+   "encombrement_mm": [
+    164,
+    85,
+    21
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes",
+   "surfaces_de_contact_cm2": {
+    "costa_09_sn": 2.4,
+    "costa_10_sn": 9.1,
+    "costa_11_sn": 7.7,
+    "costa_12_sn": 0.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 62,
+   "compris": "aponévrose du muscle dentelé postéro-inférieur"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_latissimus_dorsi_sn": 54,
+    "musculus_iliocostalis_sn": 26,
+    "musculus_longissimus_thoracis_sn": 17,
+    "musculus_intercostalis_externus_10_sn": 5,
+    "musculus_intercostalis_externus_09_sn": 4,
+    "musculus_intercostalis_internus_09_sn": 3,
+    "musculus_intercostalis_internus_10_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_spinalis_thoracis_dx",
+  "identification": {
+   "terme_latin": "Musculus spinalis thoracis (dx)",
+   "terme_francais": "Muscle épineux du thorax, côté droit",
+   "ta2_id": 2268,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.2,
+   "encombrement_mm": [
+    103,
+    14,
+    9
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des épines de T11 à L2 aux épines thoraciques hautes",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_09": 0.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 2,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_transversospinales_dx": 37,
+    "musculus_trapezius_dx": 34,
+    "musculus_latissimus_dorsi_dx": 15,
+    "musculus_longissimus_thoracis_dx": 10
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_spinalis_thoracis_sn",
+  "identification": {
+   "terme_latin": "Musculus spinalis thoracis (sn)",
+   "terme_francais": "Muscle épineux du thorax, côté gauche",
+   "ta2_id": 2268,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.6,
+   "encombrement_mm": [
+    110,
+    13,
+    10
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des épines de T11 à L2 aux épines thoraciques hautes",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_08": 0.3,
+    "vertebra_thoracica_09": 0.4,
+    "vertebra_thoracica_10": 0.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 1,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_transversospinales_sn": 37,
+    "musculus_trapezius_sn": 35,
+    "musculus_latissimus_dorsi_sn": 15,
+    "musculus_longissimus_thoracis_sn": 8
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_transversus_abdominis_dx",
+  "identification": {
+   "terme_latin": "Musculus transversus abdominis (dx)",
+   "terme_francais": "Muscle transverse de l’abdomen, côté droit",
+   "ta2_id": 2375,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 73.9,
+   "encombrement_mm": [
+    248,
+    133,
+    43
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche",
+   "surfaces_de_contact_cm2": {
+    "costa_11_dx": 2.1,
+    "cartilago_costalis_09_dx": 11.7,
+    "cartilago_costalis_10_dx": 4.4,
+    "os_coxae_dx": 2.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 44,
+   "compris": "aponévrose du muscle transverse de l’abdomen"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_internus_abdominis_dx": 41
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_transversus_abdominis_sn",
+  "identification": {
+   "terme_latin": "Musculus transversus abdominis (sn)",
+   "terme_francais": "Muscle transverse de l’abdomen, côté gauche",
+   "ta2_id": 2375,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Abdomen",
+   "loge_ou_groupe": "paroi antérolatérale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 70.9,
+   "encombrement_mm": [
+    233,
+    128,
+    40
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche",
+   "surfaces_de_contact_cm2": {
+    "cartilago_costalis_09_sn": 11.7,
+    "cartilago_costalis_10_sn": 6.7,
+    "os_coxae_sn": 8.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 42,
+   "compris": "aponévrose du muscle transverse de l’abdomen"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_internus_abdominis_sn": 44
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ }
+]

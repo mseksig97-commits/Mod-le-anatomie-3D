@@ -15,6 +15,7 @@ Les 46 muscles relevés de ce module sont maintenant d'une seule pièce avec leu
 - L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
 - Le mylo-hyoïdien droit a un point isolé compté dans l'os alvéolaire (7 mm au plus, un sommet sur mille). Non expliqué.
 - Le temporal gauche, incomplet au relevé, est remplacé par le report du droit.
+- Fiche standard de chaque muscle : [fiches-muscles.json](fiches-muscles.json), 57 fiches, dont 0 avec une architecture publiée. Mesures prises sur le modèle ; rubriques sans donnée à `null`.
 - Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
 
 ## Calage et limites

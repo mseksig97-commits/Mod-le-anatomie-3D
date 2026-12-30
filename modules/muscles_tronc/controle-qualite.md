@@ -17,6 +17,7 @@ Les 24 muscles relevés de ce module sont maintenant d'une seule pièce avec leu
 - L'aponévrose de l'oblique externe comprend la lame antérieure de la gaine du droit.
 - Droit de l'abdomen : quatre intersections, à la hauteur lue sur les coupes à droite. Bandes et zigzag dessinés.
 - Intercostaux et nappes de gauche : portés du côté droit, puis sortis des côtes par un déplacement de 2,8 mm au plus.
+- Fiche standard de chaque muscle : [fiches-muscles.json](fiches-muscles.json), 46 fiches, dont 0 avec une architecture publiée. Mesures prises sur le modèle ; rubriques sans donnée à `null`.
 - Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
 
 ## Calage et limites

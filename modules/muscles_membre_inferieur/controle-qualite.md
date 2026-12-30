@@ -14,6 +14,7 @@ Les 96 muscles relevés de ce module sont maintenant d'une seule pièce avec leu
 - Volume gauche par rapport au droit : de −8 à 17 %, médiane 0 %. Le plus grand écart concerne : muscle tenseur du fascia lata. Il vient du report sur des os un peu différents, pas d'une observation.
 - L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
 - Quadriceps, biceps fémoral et triceps sural : chaque chef garde le tendon commun jusqu'à l'os, donc leurs volumes ne s'additionnent pas.
+- Fiche standard de chaque muscle : [fiches-muscles.json](fiches-muscles.json), 96 fiches, dont 70 avec une architecture publiée. Mesures prises sur le modèle ; rubriques sans donnée à `null`.
 - Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
 
 ## Calage et limites

@@ -1,0 +1,3220 @@
+[
+ {
+  "id": "musculi_sternohyoideus_et_sternothyroideus_dx",
+  "identification": {
+   "terme_latin": "Musculus sternohyoideus et musculus sternothyreoideus (dx)",
+   "terme_francais": "Muscles sterno-hyoïdien et sterno-thyroïdien, côté droit",
+   "ta2_id": null,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 12.8,
+   "encombrement_mm": [
+    111,
+    35,
+    20
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du manubrium à l’os hyoïde et au cartilage thyroïde",
+   "surfaces_de_contact_cm2": {
+    "manubrium_sterni": 2.6,
+    "clavicula_dx": 1.7,
+    "os_hyoideum": 1.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 26,
+   "compris": "tendon des muscles sterno-hyoïdien et sterno-thyroïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_sternocleidomastoideus_dx": 8,
+    "musculus_thyrohyoideus_dx": 4,
+    "musculi_sternohyoideus_et_sternothyroideus_sn": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculi_sternohyoideus_et_sternothyroideus_sn",
+  "identification": {
+   "terme_latin": "Musculus sternohyoideus et musculus sternothyreoideus (sn)",
+   "terme_francais": "Muscles sterno-hyoïdien et sterno-thyroïdien, côté gauche",
+   "ta2_id": null,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 13.0,
+   "encombrement_mm": [
+    111,
+    34,
+    18
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du manubrium à l’os hyoïde et au cartilage thyroïde",
+   "surfaces_de_contact_cm2": {
+    "manubrium_sterni": 2.6,
+    "clavicula_sn": 0.7,
+    "os_hyoideum": 1.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 28,
+   "compris": "tendon des muscles sterno-hyoïdien et sterno-thyroïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_sternocleidomastoideus_sn": 8,
+    "musculus_thyrohyoideus_sn": 5,
+    "musculi_sternohyoideus_et_sternothyroideus_dx": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_buccinator_sn",
+  "identification": {
+   "terme_latin": "Bucinator (sn)",
+   "terme_francais": "Muscle buccinateur, côté gauche",
+   "ta2_id": 2086,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.4,
+   "encombrement_mm": [
+    33,
+    27,
+    9
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus alvéolaires, en regard des molaires, et du raphé ptérygomandibulaire à l’angle de la bouche",
+   "surfaces_de_contact_cm2": {
+    "maxilla_sn": 2.4,
+    "processus_alveolaris_maxillae_sn": 2.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_masseter_sn": 6,
+    "musculus_pterygoideus_medialis_sn": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_depressor_anguli_oris_sn",
+  "identification": {
+   "terme_latin": "Depressor anguli oris (sn)",
+   "terme_francais": "Muscle abaisseur de l’angle de la bouche, côté gauche",
+   "ta2_id": 2076,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.7,
+   "encombrement_mm": [
+    30,
+    18,
+    7
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la ligne oblique de la mandibule à l’angle de la bouche",
+   "surfaces_de_contact_cm2": {},
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_hyoglossus_dx",
+  "identification": {
+   "terme_latin": "Musculus hyoglossus (dx)",
+   "terme_francais": "Muscle hyo-glosse, côté droit",
+   "ta2_id": 2118,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la langue",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.1,
+   "encombrement_mm": [
+    35,
+    19,
+    9
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’os hyoïde au bord de la langue",
+   "surfaces_de_contact_cm2": {
+    "os_hyoideum": 2.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 46,
+   "compris": "tendon du muscle hyo-glosse"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_mylohyoideus_dx": 14,
+    "venter_posterior_musculi_digastrici_dx": 7,
+    "musculus_thyrohyoideus_dx": 6,
+    "venter_anterior_musculi_digastrici_dx": 4
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_hyoglossus_sn",
+  "identification": {
+   "terme_latin": "Musculus hyoglossus (sn)",
+   "terme_francais": "Muscle hyo-glosse, côté gauche",
+   "ta2_id": 2118,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la langue",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.9,
+   "encombrement_mm": [
+    32,
+    18,
+    8
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’os hyoïde au bord de la langue",
+   "surfaces_de_contact_cm2": {
+    "os_hyoideum": 3.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 50,
+   "compris": "tendon du muscle hyo-glosse"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_mylohyoideus_sn": 15,
+    "musculus_thyrohyoideus_sn": 7,
+    "venter_posterior_musculi_digastrici_sn": 7,
+    "venter_anterior_musculi_digastrici_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_levator_labii_superioris_sn",
+  "identification": {
+   "terme_latin": "Levator labii superioris (sn)",
+   "terme_francais": "Muscle élévateur de la lèvre supérieure, côté gauche",
+   "ta2_id": 2081,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.5,
+   "encombrement_mm": [
+    34,
+    22,
+    8
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord inférieur de l’orbite à la lèvre supérieure",
+   "surfaces_de_contact_cm2": {
+    "maxilla_sn": 1.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longissimus_capitis_et_cervicis_dx",
+  "identification": {
+   "terme_latin": "Musculus longissimus capitis et musculus longissimus colli (dx)",
+   "terme_francais": "Muscles longissimus de la tête et du cou, côté droit",
+   "ta2_id": null,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 11.3,
+   "encombrement_mm": [
+    148,
+    40,
+    21
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus transverses thoraciques hauts au processus mastoïde et aux processus transverses de C2 à C6",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 0.2,
+    "vertebra_cervicalis_2": 0.4,
+    "vertebra_cervicalis_3": 0.8,
+    "vertebra_cervicalis_4": 1.4,
+    "vertebra_cervicalis_5": 0.9,
+    "vertebra_cervicalis_6": 0.7,
+    "os_occipitale": 0.3,
+    "os_temporale_dx": 4.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 50,
+   "compris": "tendon des muscles longissimus de la tête et du cou"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_splenius_capitis_et_cervicis_dx": 25,
+    "musculus_semispinalis_capitis_dx": 12,
+    "musculus_levator_scapulae_dx": 11,
+    "musculus_sternocleidomastoideus_dx": 6,
+    "venter_posterior_musculi_digastrici_dx": 6,
+    "musculus_scalenus_medius_et_posterior_dx": 5,
+    "musculus_obliquus_capitis_superior_dx": 4,
+    "musculi_transversospinales_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longissimus_capitis_et_cervicis_sn",
+  "identification": {
+   "terme_latin": "Musculus longissimus capitis et musculus longissimus colli (sn)",
+   "terme_francais": "Muscles longissimus de la tête et du cou, côté gauche",
+   "ta2_id": null,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 10.8,
+   "encombrement_mm": [
+    141,
+    42,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus transverses thoraciques hauts au processus mastoïde et aux processus transverses de C2 à C6",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_2": 0.2,
+    "vertebra_cervicalis_3": 1.3,
+    "vertebra_cervicalis_4": 1.3,
+    "vertebra_cervicalis_5": 1.1,
+    "vertebra_cervicalis_6": 0.8,
+    "os_occipitale": 0.4,
+    "os_temporale_sn": 3.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 48,
+   "compris": "tendon des muscles longissimus de la tête et du cou"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_splenius_capitis_et_cervicis_sn": 26,
+    "musculus_semispinalis_capitis_sn": 14,
+    "musculus_levator_scapulae_sn": 7,
+    "venter_posterior_musculi_digastrici_sn": 6,
+    "musculus_scalenus_medius_et_posterior_sn": 5,
+    "musculus_sternocleidomastoideus_sn": 5,
+    "musculus_obliquus_capitis_superior_sn": 4,
+    "musculi_transversospinales_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longus_capitis_dx",
+  "identification": {
+   "terme_latin": "Musculus longus capitis (dx)",
+   "terme_francais": "Muscle long de la tête, côté droit",
+   "ta2_id": 2149,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles prévertébraux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.2,
+   "encombrement_mm": [
+    101,
+    21,
+    16
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la partie basilaire de l’os occipital",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 3.4,
+    "vertebra_cervicalis_2": 1.9,
+    "vertebra_cervicalis_3": 2.1,
+    "vertebra_cervicalis_4": 2.5,
+    "vertebra_cervicalis_5": 1.3,
+    "os_occipitale": 2.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 46,
+   "compris": "tendon du muscle long de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_medius_et_posterior_dx": 5,
+    "musculus_longus_capitis_sn": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longus_capitis_sn",
+  "identification": {
+   "terme_latin": "Musculus longus capitis (sn)",
+   "terme_francais": "Muscle long de la tête, côté gauche",
+   "ta2_id": 2149,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles prévertébraux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.0,
+   "encombrement_mm": [
+    95,
+    21,
+    15
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la partie basilaire de l’os occipital",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 3.6,
+    "vertebra_cervicalis_2": 1.8,
+    "vertebra_cervicalis_3": 1.5,
+    "vertebra_cervicalis_4": 2.4,
+    "vertebra_cervicalis_5": 1.2,
+    "os_occipitale": 2.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 48,
+   "compris": "tendon du muscle long de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longus_capitis_dx": 3,
+    "musculus_scalenus_medius_et_posterior_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longus_colli_dx",
+  "identification": {
+   "terme_latin": "Musculus longus colli (dx)",
+   "terme_francais": "Muscle long du cou, côté droit",
+   "ta2_id": 2148,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles prévertébraux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 5.0,
+   "encombrement_mm": [
+    47,
+    19,
+    13
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Devant les corps vertébraux, de l’atlas à T3",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_5": 2.7,
+    "vertebra_cervicalis_6": 3.1,
+    "vertebra_cervicalis_7": 2.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 29,
+   "compris": "tendon du muscle long du cou"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_anterior_dx": 10,
+    "musculus_longus_capitis_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_longus_colli_sn",
+  "identification": {
+   "terme_latin": "Musculus longus colli (sn)",
+   "terme_francais": "Muscle long du cou, côté gauche",
+   "ta2_id": 2148,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles prévertébraux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.6,
+   "encombrement_mm": [
+    47,
+    19,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Devant les corps vertébraux, de l’atlas à T3",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_5": 2.2,
+    "vertebra_cervicalis_6": 4.5,
+    "vertebra_cervicalis_7": 2.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 29,
+   "compris": "tendon du muscle long du cou"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_anterior_sn": 9,
+    "musculus_longus_capitis_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_masseter_dx",
+  "identification": {
+   "terme_latin": "Masseter (dx)",
+   "terme_francais": "Muscle masséter, côté droit",
+   "ta2_id": 2105,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 26.1,
+   "encombrement_mm": [
+    72,
+    44,
+    22
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’arcade zygomatique à la face latérale de la branche et à l’angle de la mandibule",
+   "surfaces_de_contact_cm2": {
+    "os_temporale_dx": 0.3,
+    "os_zygomaticum_dx": 3.3,
+    "mandibula": 21.9,
+    "dens_molaris_secundus_inferior_dx": 0.2,
+    "pars_alveolaris_mandibulae": 5.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 46,
+   "compris": "tendon du masséter"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_temporalis_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_masseter_sn",
+  "identification": {
+   "terme_latin": "Masseter (sn)",
+   "terme_francais": "Muscle masséter, côté gauche",
+   "ta2_id": 2105,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 26.0,
+   "encombrement_mm": [
+    74,
+    46,
+    22
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’arcade zygomatique à la face latérale de la branche et à l’angle de la mandibule",
+   "surfaces_de_contact_cm2": {
+    "os_temporale_sn": 0.3,
+    "os_zygomaticum_sn": 3.4,
+    "mandibula": 22.9,
+    "pars_alveolaris_mandibulae": 4.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 44,
+   "compris": "tendon du masséter"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_temporalis_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_mentalis_sn",
+  "identification": {
+   "terme_latin": "Musculus mentalis (sn)",
+   "terme_francais": "Muscle mentonnier, côté gauche",
+   "ta2_id": 2087,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.0,
+   "encombrement_mm": [
+    29,
+    15,
+    8
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse incisive de la mandibule à la peau du menton",
+   "surfaces_de_contact_cm2": {
+    "mandibula": 3.2,
+    "dens_caninus_inferior_sn": 0.5,
+    "dens_premolaris_primus_inferior_sn": 0.4,
+    "pars_alveolaris_mandibulae": 3.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_mylohyoideus_dx",
+  "identification": {
+   "terme_latin": "Musculus mylohyoideus (dx)",
+   "terme_francais": "Muscle mylo-hyoïdien, côté droit",
+   "ta2_id": 2165,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.3,
+   "encombrement_mm": [
+    36,
+    27,
+    17
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la ligne mylo-hyoïdienne de la mandibule à l’os hyoïde et au raphé médian",
+   "surfaces_de_contact_cm2": {
+    "mandibula": 4.4,
+    "os_hyoideum": 1.4,
+    "pars_alveolaris_mandibulae": 4.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 29,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "venter_anterior_musculi_digastrici_dx": 12,
+    "musculus_hyoglossus_dx": 10,
+    "musculi_sternohyoideus_et_sternothyroideus_dx": 5,
+    "musculus_thyrohyoideus_dx": 4
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_mylohyoideus_sn",
+  "identification": {
+   "terme_latin": "Musculus mylohyoideus (sn)",
+   "terme_francais": "Muscle mylo-hyoïdien, côté gauche",
+   "ta2_id": 2165,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.1,
+   "encombrement_mm": [
+    35,
+    27,
+    16
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la ligne mylo-hyoïdienne de la mandibule à l’os hyoïde et au raphé médian",
+   "surfaces_de_contact_cm2": {
+    "mandibula": 4.7,
+    "os_hyoideum": 1.4,
+    "dens_molaris_secundus_inferior_sn": 0.6,
+    "pars_alveolaris_mandibulae": 4.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 28,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "venter_anterior_musculi_digastrici_sn": 12,
+    "musculus_hyoglossus_sn": 10,
+    "musculi_sternohyoideus_et_sternothyroideus_sn": 5,
+    "musculus_thyrohyoideus_sn": 4
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_capitis_inferior_dx",
+  "identification": {
+   "terme_latin": "Musculus obliquus inferior capitis (dx)",
+   "terme_francais": "Muscle oblique inférieur de la tête, côté droit",
+   "ta2_id": 2252,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.6,
+   "encombrement_mm": [
+    53,
+    17,
+    17
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’épine de l’axis au processus transverse de l’atlas",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 3.3,
+    "vertebra_cervicalis_2": 1.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 37,
+   "compris": "tendon du muscle oblique inférieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_capitis_posterior_major_dx": 9,
+    "musculus_obliquus_capitis_superior_dx": 6,
+    "musculus_rectus_capitis_posterior_major_sn": 6,
+    "musculus_obliquus_capitis_inferior_sn": 5,
+    "musculi_transversospinales_dx": 5,
+    "musculus_levator_scapulae_dx": 3,
+    "venter_posterior_musculi_digastrici_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_capitis_inferior_sn",
+  "identification": {
+   "terme_latin": "Musculus obliquus inferior capitis (sn)",
+   "terme_francais": "Muscle oblique inférieur de la tête, côté gauche",
+   "ta2_id": 2252,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 6.3,
+   "encombrement_mm": [
+    55,
+    17,
+    16
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’épine de l’axis au processus transverse de l’atlas",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 3.3,
+    "vertebra_cervicalis_2": 2.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 34,
+   "compris": "tendon du muscle oblique inférieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_capitis_posterior_major_sn": 10,
+    "musculus_rectus_capitis_posterior_major_dx": 6,
+    "musculus_obliquus_capitis_superior_sn": 5,
+    "musculus_obliquus_capitis_inferior_dx": 4,
+    "musculus_levator_scapulae_sn": 4,
+    "venter_posterior_musculi_digastrici_sn": 3,
+    "musculi_transversospinales_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_capitis_superior_dx",
+  "identification": {
+   "terme_latin": "Musculus obliquus superior capitis (dx)",
+   "terme_francais": "Muscle oblique supérieur de la tête, côté droit",
+   "ta2_id": 2251,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.0,
+   "encombrement_mm": [
+    45,
+    15,
+    15
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du processus transverse de l’atlas à l’os occipital, entre les lignes nuchales",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 1.2,
+    "os_occipitale": 6.5,
+    "os_temporale_dx": 0.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 53,
+   "compris": "tendon du muscle oblique supérieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longissimus_capitis_et_cervicis_dx": 11,
+    "venter_posterior_musculi_digastrici_dx": 10,
+    "musculus_rectus_capitis_posterior_major_dx": 8,
+    "musculus_obliquus_capitis_inferior_dx": 6,
+    "musculus_splenius_capitis_et_cervicis_dx": 6
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_obliquus_capitis_superior_sn",
+  "identification": {
+   "terme_latin": "Musculus obliquus superior capitis (sn)",
+   "terme_francais": "Muscle oblique supérieur de la tête, côté gauche",
+   "ta2_id": 2251,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.1,
+   "encombrement_mm": [
+    45,
+    17,
+    16
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du processus transverse de l’atlas à l’os occipital, entre les lignes nuchales",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 1.3,
+    "os_occipitale": 6.8,
+    "os_temporale_sn": 0.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 52,
+   "compris": "tendon du muscle oblique supérieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "venter_posterior_musculi_digastrici_sn": 14,
+    "musculus_longissimus_capitis_et_cervicis_sn": 12,
+    "musculus_obliquus_capitis_inferior_sn": 9,
+    "musculus_splenius_capitis_et_cervicis_sn": 8,
+    "musculus_rectus_capitis_posterior_major_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_orbicularis_oculi_sn",
+  "identification": {
+   "terme_latin": "Musculus orbicularis oculi (sn)",
+   "terme_francais": "Muscle orbiculaire de l’œil, côté gauche",
+   "ta2_id": 2066,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.1,
+   "encombrement_mm": [
+    53,
+    40,
+    13
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Anneau autour de la fente des paupières, attaché en dedans à l’os frontal et au maxillaire",
+   "surfaces_de_contact_cm2": {
+    "os_frontale": 2.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_pterygoideus_lateralis_dx",
+  "identification": {
+   "terme_latin": "Musculus pterygoideus lateralis (dx)",
+   "terme_francais": "Muscle ptérygoïdien latéral, côté droit",
+   "ta2_id": 2109,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.4,
+   "encombrement_mm": [
+    43,
+    24,
+    17
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la grande aile du sphénoïde et de la lame latérale du processus ptérygoïde au col de la mandibule",
+   "surfaces_de_contact_cm2": {
+    "os_sphenoideum": 5.2,
+    "os_temporale_dx": 0.9,
+    "maxilla_dx": 0.8,
+    "os_palatinum_dx": 0.2,
+    "mandibula": 3.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 49,
+   "compris": "tendon du muscle ptérygoïdien latéral"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_pterygoideus_medialis_dx": 16
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_pterygoideus_lateralis_sn",
+  "identification": {
+   "terme_latin": "Musculus pterygoideus lateralis (sn)",
+   "terme_francais": "Muscle ptérygoïdien latéral, côté gauche",
+   "ta2_id": 2109,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 7.8,
+   "encombrement_mm": [
+    42,
+    23,
+    17
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la grande aile du sphénoïde et de la lame latérale du processus ptérygoïde au col de la mandibule",
+   "surfaces_de_contact_cm2": {
+    "os_sphenoideum": 5.6,
+    "os_temporale_sn": 0.8,
+    "maxilla_sn": 0.2,
+    "mandibula": 2.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 44,
+   "compris": "tendon du muscle ptérygoïdien latéral"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_pterygoideus_medialis_sn": 17,
+    "musculus_temporalis_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_pterygoideus_medialis_dx",
+  "identification": {
+   "terme_latin": "Musculus pterygoideus medialis (dx)",
+   "terme_francais": "Muscle ptérygoïdien médial, côté droit",
+   "ta2_id": 2113,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 11.9,
+   "encombrement_mm": [
+    54,
+    34,
+    22
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse ptérygoïde à la face médiale de l’angle de la mandibule",
+   "surfaces_de_contact_cm2": {
+    "os_sphenoideum": 4.0,
+    "maxilla_dx": 5.7,
+    "os_palatinum_dx": 0.7,
+    "mandibula": 9.3,
+    "processus_alveolaris_maxillae_dx": 3.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 37,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_pterygoideus_lateralis_dx": 9,
+    "musculus_masseter_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_pterygoideus_medialis_sn",
+  "identification": {
+   "terme_latin": "Musculus pterygoideus medialis (sn)",
+   "terme_francais": "Muscle ptérygoïdien médial, côté gauche",
+   "ta2_id": 2113,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 11.5,
+   "encombrement_mm": [
+    53,
+    34,
+    21
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse ptérygoïde à la face médiale de l’angle de la mandibule",
+   "surfaces_de_contact_cm2": {
+    "os_sphenoideum": 5.1,
+    "maxilla_sn": 4.5,
+    "os_palatinum_sn": 1.1,
+    "mandibula": 10.8,
+    "processus_alveolaris_maxillae_sn": 3.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 38,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_pterygoideus_lateralis_sn": 9,
+    "musculus_masseter_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_capitis_posterior_major_dx",
+  "identification": {
+   "terme_latin": "Musculus rectus posterior major capitis (dx)",
+   "terme_francais": "Muscle grand droit postérieur de la tête, côté droit",
+   "ta2_id": 2249,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.9,
+   "encombrement_mm": [
+    48,
+    23,
+    13
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’épine de l’axis à la partie latérale de la ligne nuchale inférieure",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_2": 1.1,
+    "os_occipitale": 1.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 52,
+   "compris": "tendon du muscle grand droit postérieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_obliquus_capitis_inferior_dx": 12,
+    "musculus_rectus_capitis_posterior_minor_dx": 12,
+    "musculus_semispinalis_capitis_dx": 12,
+    "musculus_obliquus_capitis_inferior_sn": 9,
+    "musculus_rectus_capitis_posterior_major_sn": 9,
+    "musculus_obliquus_capitis_superior_dx": 7
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_capitis_posterior_major_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus posterior major capitis (sn)",
+   "terme_francais": "Muscle grand droit postérieur de la tête, côté gauche",
+   "ta2_id": 2249,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.7,
+   "encombrement_mm": [
+    53,
+    21,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’épine de l’axis à la partie latérale de la ligne nuchale inférieure",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_2": 1.0,
+    "os_occipitale": 2.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 48,
+   "compris": "tendon du muscle grand droit postérieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_capitis_posterior_minor_sn": 15,
+    "musculus_obliquus_capitis_inferior_sn": 13,
+    "musculus_semispinalis_capitis_sn": 10,
+    "musculus_rectus_capitis_posterior_major_dx": 9,
+    "musculus_obliquus_capitis_superior_sn": 8,
+    "musculus_obliquus_capitis_inferior_dx": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_capitis_posterior_minor_dx",
+  "identification": {
+   "terme_latin": "Musculus rectus posterior minor capitis (dx)",
+   "terme_francais": "Muscle petit droit postérieur de la tête, côté droit",
+   "ta2_id": 2250,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.5,
+   "encombrement_mm": [
+    36,
+    29,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du tubercule postérieur de l’atlas à la partie médiale de la ligne nuchale inférieure",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 0.8,
+    "os_occipitale": 7.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 61,
+   "compris": "tendon du muscle petit droit postérieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_capitis_posterior_minor_sn": 13,
+    "musculus_rectus_capitis_posterior_major_dx": 12,
+    "musculus_semispinalis_capitis_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_capitis_posterior_minor_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus posterior minor capitis (sn)",
+   "terme_francais": "Muscle petit droit postérieur de la tête, côté gauche",
+   "ta2_id": 2250,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles suboccipitaux",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.5,
+   "encombrement_mm": [
+    38,
+    31,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du tubercule postérieur de l’atlas à la partie médiale de la ligne nuchale inférieure",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 0.9,
+    "os_occipitale": 8.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 55,
+   "compris": "tendon du muscle petit droit postérieur de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_capitis_posterior_major_sn": 14,
+    "musculus_rectus_capitis_posterior_minor_dx": 12
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_inferior_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus inferior (sn)",
+   "terme_francais": "Muscle droit inférieur de l’œil, côté gauche",
+   "ta2_id": 2043,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de l’orbite",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 0.3,
+   "encombrement_mm": [
+    16,
+    9,
+    6
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’anneau tendineux commun au bas du globe",
+   "surfaces_de_contact_cm2": {
+    "os_ethmoideum": 0.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_medialis_sn": 7
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_lateralis_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus lateralis bulbi (sn)",
+   "terme_francais": "Muscle droit latéral de l’œil, côté gauche",
+   "ta2_id": 2045,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de l’orbite",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 0.3,
+   "encombrement_mm": [
+    18,
+    8,
+    5
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’anneau tendineux commun au bord temporal du globe",
+   "surfaces_de_contact_cm2": {
+    "os_sphenoideum": 0.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_medialis_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus medialis (sn)",
+   "terme_francais": "Muscle droit médial de l’œil, côté gauche",
+   "ta2_id": 2044,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de l’orbite",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 0.4,
+   "encombrement_mm": [
+    20,
+    12,
+    5
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’anneau tendineux commun au bord nasal du globe",
+   "surfaces_de_contact_cm2": {
+    "os_frontale": 1.0,
+    "os_ethmoideum": 1.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rectus_inferior_sn": 6
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_rectus_superior_sn",
+  "identification": {
+   "terme_latin": "Musculus rectus superior (sn)",
+   "terme_francais": "Muscle droit supérieur de l’œil, côté gauche",
+   "ta2_id": 2042,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de l’orbite",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 0.3,
+   "encombrement_mm": [
+    16,
+    8,
+    7
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’anneau tendineux commun au haut du globe",
+   "surfaces_de_contact_cm2": {
+    "os_frontale": 1.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_scalenus_anterior_dx",
+  "identification": {
+   "terme_latin": "Musculus scalenus anterior (dx)",
+   "terme_francais": "Muscle scalène antérieur, côté droit",
+   "ta2_id": 2152,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles scalènes",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 12.0,
+   "encombrement_mm": [
+    69,
+    27,
+    23
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la première côte",
+   "surfaces_de_contact_cm2": {
+    "costa_01_dx": 4.0,
+    "vertebra_cervicalis_5": 0.2,
+    "vertebra_cervicalis_6": 0.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 49,
+   "compris": "tendon du muscle scalène antérieur"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_medius_et_posterior_dx": 11,
+    "musculus_longus_colli_dx": 5
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_scalenus_anterior_sn",
+  "identification": {
+   "terme_latin": "Musculus scalenus anterior (sn)",
+   "terme_francais": "Muscle scalène antérieur, côté gauche",
+   "ta2_id": 2152,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles scalènes",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 12.0,
+   "encombrement_mm": [
+    67,
+    26,
+    24
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la première côte",
+   "surfaces_de_contact_cm2": {
+    "costa_01_sn": 4.0,
+    "vertebra_cervicalis_5": 0.3,
+    "vertebra_cervicalis_6": 0.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 48,
+   "compris": "tendon du muscle scalène antérieur"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_medius_et_posterior_sn": 12,
+    "musculus_longus_colli_sn": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_scalenus_medius_et_posterior_dx",
+  "identification": {
+   "terme_latin": "Musculus scalenus medius et musculus scalenus posterior (dx)",
+   "terme_francais": "Muscles scalènes moyen et postérieur, côté droit",
+   "ta2_id": null,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles scalènes",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 12.1,
+   "encombrement_mm": [
+    84,
+    26,
+    21
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des tubercules postérieurs des processus transverses aux deux premières côtes",
+   "surfaces_de_contact_cm2": {
+    "costa_01_dx": 4.2,
+    "vertebra_cervicalis_3": 0.7,
+    "vertebra_cervicalis_4": 1.0,
+    "vertebra_cervicalis_5": 1.0,
+    "vertebra_cervicalis_6": 0.7,
+    "vertebra_cervicalis_7": 0.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 53,
+   "compris": "tendon des muscles scalènes moyen et postérieur"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_anterior_dx": 10,
+    "musculus_longissimus_capitis_et_cervicis_dx": 7,
+    "musculus_levator_scapulae_dx": 5,
+    "musculus_longus_capitis_dx": 4
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_scalenus_medius_et_posterior_sn",
+  "identification": {
+   "terme_latin": "Musculus scalenus medius et musculus scalenus posterior (sn)",
+   "terme_francais": "Muscles scalènes moyen et postérieur, côté gauche",
+   "ta2_id": null,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles scalènes",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 11.9,
+   "encombrement_mm": [
+    81,
+    26,
+    22
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des tubercules postérieurs des processus transverses aux deux premières côtes",
+   "surfaces_de_contact_cm2": {
+    "costa_01_sn": 3.9,
+    "vertebra_cervicalis_3": 0.8,
+    "vertebra_cervicalis_4": 1.2,
+    "vertebra_cervicalis_5": 1.3,
+    "vertebra_cervicalis_6": 0.7,
+    "vertebra_cervicalis_7": 1.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 53,
+   "compris": "tendon des muscles scalènes moyen et postérieur"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_scalenus_anterior_sn": 10,
+    "musculus_longissimus_capitis_et_cervicis_sn": 7,
+    "musculus_levator_scapulae_sn": 7,
+    "musculus_longus_capitis_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_semispinalis_capitis_dx",
+  "identification": {
+   "terme_latin": "Musculus semispinalis capitis (dx)",
+   "terme_francais": "Muscle semi-épineux de la tête, côté droit",
+   "ta2_id": 2283,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 46.7,
+   "encombrement_mm": [
+    159,
+    65,
+    28
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus transverses thoraciques hauts et des processus articulaires du cou à l’os occipital, entre les lignes nuchales",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 1.3,
+    "vertebra_thoracica_02": 0.5,
+    "vertebra_cervicalis_4": 0.8,
+    "vertebra_cervicalis_5": 0.5,
+    "vertebra_cervicalis_7": 0.5,
+    "os_occipitale": 3.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 12,
+   "compris": "tendon du muscle semi-épineux de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_splenius_capitis_et_cervicis_dx": 25,
+    "musculi_transversospinales_dx": 16,
+    "musculus_trapezius_dx": 7,
+    "musculus_longissimus_capitis_et_cervicis_dx": 5,
+    "musculus_semispinalis_capitis_sn": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_semispinalis_capitis_sn",
+  "identification": {
+   "terme_latin": "Musculus semispinalis capitis (sn)",
+   "terme_francais": "Muscle semi-épineux de la tête, côté gauche",
+   "ta2_id": 2283,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 46.7,
+   "encombrement_mm": [
+    157,
+    60,
+    33
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des processus transverses thoraciques hauts et des processus articulaires du cou à l’os occipital, entre les lignes nuchales",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 2.3,
+    "vertebra_thoracica_02": 0.7,
+    "vertebra_cervicalis_4": 0.7,
+    "vertebra_cervicalis_5": 0.5,
+    "vertebra_cervicalis_7": 0.7,
+    "os_occipitale": 3.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 11,
+   "compris": "tendon du muscle semi-épineux de la tête"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_splenius_capitis_et_cervicis_sn": 24,
+    "musculi_transversospinales_sn": 16,
+    "musculus_trapezius_sn": 7,
+    "musculus_longissimus_capitis_et_cervicis_sn": 5,
+    "musculus_semispinalis_capitis_dx": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_splenius_capitis_et_cervicis_dx",
+  "identification": {
+   "terme_latin": "Musculi splenii (dx)",
+   "terme_francais": "Muscles splénius de la tête et du cou, côté droit",
+   "ta2_id": 2272,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 36.1,
+   "encombrement_mm": [
+    151,
+    56,
+    25
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du ligament nuchal et des épines thoraciques hautes au processus mastoïde, à l’os occipital et aux premières vertèbres du cou",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 1.0,
+    "vertebra_thoracica_02": 1.6,
+    "costa_02_dx": 0.4,
+    "os_temporale_dx": 5.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 15,
+   "compris": "tendon des muscles splénius"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_semispinalis_capitis_dx": 27,
+    "musculus_trapezius_dx": 15,
+    "musculus_longissimus_capitis_et_cervicis_dx": 13,
+    "musculus_levator_scapulae_dx": 5,
+    "musculus_sternocleidomastoideus_dx": 4
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_splenius_capitis_et_cervicis_sn",
+  "identification": {
+   "terme_latin": "Musculi splenii (sn)",
+   "terme_francais": "Muscles splénius de la tête et du cou, côté gauche",
+   "ta2_id": 2272,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles intrinsèques",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 35.0,
+   "encombrement_mm": [
+    144,
+    57,
+    26
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du ligament nuchal et des épines thoraciques hautes au processus mastoïde, à l’os occipital et aux premières vertèbres du cou",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 1.0,
+    "vertebra_thoracica_02": 1.7,
+    "costa_02_sn": 0.5,
+    "os_temporale_sn": 4.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 15,
+   "compris": "tendon des muscles splénius"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_semispinalis_capitis_sn": 27,
+    "musculus_trapezius_sn": 16,
+    "musculus_longissimus_capitis_et_cervicis_sn": 13,
+    "musculus_sternocleidomastoideus_sn": 3,
+    "musculus_levator_scapulae_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_sternocleidomastoideus_dx",
+  "identification": {
+   "terme_latin": "Musculus sternocleidomastoideus (dx)",
+   "terme_francais": "Muscle sterno-cléido-mastoïdien, côté droit",
+   "ta2_id": 2156,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "plan superficiel",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 55.9,
+   "encombrement_mm": [
+    186,
+    42,
+    39
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": [
+   {
+    "ta2_id": 2157,
+    "terme_latin": "Caput sternale",
+    "terme_francais": "Chef sternal",
+    "attache_decisive": "manubrium du sternum"
+   },
+   {
+    "ta2_id": 2158,
+    "terme_latin": "Caput claviculare",
+    "terme_francais": "Chef claviculaire",
+    "attache_decisive": "clavicule"
+   }
+  ],
+  "origine_et_terminaison": {
+   "texte": "Du manubrium et du tiers médial de la clavicule au processus mastoïde",
+   "surfaces_de_contact_cm2": {
+    "manubrium_sterni": 3.3,
+    "clavicula_dx": 2.4,
+    "os_temporale_dx": 6.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 30,
+   "compris": "tendon du muscle sterno-cléido-mastoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_sternohyoideus_et_sternothyroideus_dx": 3,
+    "musculus_longissimus_capitis_et_cervicis_dx": 3,
+    "musculus_splenius_capitis_et_cervicis_dx": 3,
+    "venter_inferior_musculi_omohyoidei_dx": 2,
+    "musculus_pectoralis_major_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_sternocleidomastoideus_sn",
+  "identification": {
+   "terme_latin": "Musculus sternocleidomastoideus (sn)",
+   "terme_francais": "Muscle sterno-cléido-mastoïdien, côté gauche",
+   "ta2_id": 2156,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "plan superficiel",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 54.0,
+   "encombrement_mm": [
+    183,
+    39,
+    44
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": [
+   {
+    "ta2_id": 2157,
+    "terme_latin": "Caput sternale",
+    "terme_francais": "Chef sternal",
+    "attache_decisive": "manubrium du sternum"
+   },
+   {
+    "ta2_id": 2158,
+    "terme_latin": "Caput claviculare",
+    "terme_francais": "Chef claviculaire",
+    "attache_decisive": "clavicule"
+   }
+  ],
+  "origine_et_terminaison": {
+   "texte": "Du manubrium et du tiers médial de la clavicule au processus mastoïde",
+   "surfaces_de_contact_cm2": {
+    "manubrium_sterni": 2.7,
+    "clavicula_sn": 1.6,
+    "os_temporale_sn": 5.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 32,
+   "compris": "tendon du muscle sterno-cléido-mastoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_sternohyoideus_et_sternothyroideus_sn": 3,
+    "musculus_splenius_capitis_et_cervicis_sn": 3,
+    "musculus_pectoralis_major_sn": 2
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_temporalis_dx",
+  "identification": {
+   "terme_latin": "Musculus temporalis (dx)",
+   "terme_francais": "Muscle temporal, côté droit",
+   "ta2_id": 2108,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 37.5,
+   "encombrement_mm": [
+    101,
+    79,
+    27
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse temporale au processus coronoïde",
+   "surfaces_de_contact_cm2": {
+    "os_frontale": 24.7,
+    "os_parietale_dx": 18.3,
+    "os_sphenoideum": 27.7,
+    "os_temporale_dx": 38.2,
+    "maxilla_dx": 1.7,
+    "os_zygomaticum_dx": 3.4,
+    "mandibula": 1.7
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 55,
+   "compris": "tendon du muscle temporal"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_temporalis_sn",
+  "identification": {
+   "terme_latin": "Musculus temporalis (sn)",
+   "terme_francais": "Muscle temporal, côté gauche",
+   "ta2_id": 2108,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles masticateurs",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 34.0,
+   "encombrement_mm": [
+    102,
+    78,
+    28
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse temporale au processus coronoïde",
+   "surfaces_de_contact_cm2": {
+    "os_frontale": 20.4,
+    "os_parietale_sn": 15.3,
+    "os_sphenoideum": 23.9,
+    "os_temporale_sn": 28.9,
+    "maxilla_sn": 1.3,
+    "os_zygomaticum_sn": 3.2,
+    "mandibula": 2.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 51,
+   "compris": "tendon du muscle temporal"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_thyrohyoideus_dx",
+  "identification": {
+   "terme_latin": "Musculus thyreohyoideus (dx)",
+   "terme_francais": "Muscle thyro-hyoïdien, côté droit",
+   "ta2_id": 2174,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.2,
+   "encombrement_mm": [
+    24,
+    17,
+    9
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la ligne oblique du cartilage thyroïde à la grande corne de l’os hyoïde",
+   "surfaces_de_contact_cm2": {
+    "os_hyoideum": 1.8
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 51,
+   "compris": "tendon du muscle thyro-hyoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_sternohyoideus_et_sternothyroideus_dx": 24,
+    "musculus_hyoglossus_dx": 8,
+    "musculus_mylohyoideus_dx": 8
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_thyrohyoideus_sn",
+  "identification": {
+   "terme_latin": "Musculus thyreohyoideus (sn)",
+   "terme_francais": "Muscle thyro-hyoïdien, côté gauche",
+   "ta2_id": 2174,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.2,
+   "encombrement_mm": [
+    24,
+    20,
+    9
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la ligne oblique du cartilage thyroïde à la grande corne de l’os hyoïde",
+   "surfaces_de_contact_cm2": {
+    "os_hyoideum": 1.9
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 45,
+   "compris": "tendon du muscle thyro-hyoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_sternohyoideus_et_sternothyroideus_sn": 25,
+    "musculus_hyoglossus_sn": 8,
+    "musculus_mylohyoideus_sn": 8
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_zygomaticus_major_sn",
+  "identification": {
+   "terme_latin": "Musculus zygomaticus major (sn)",
+   "terme_francais": "Muscle grand zygomatique, côté gauche",
+   "ta2_id": 2079,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 0.9,
+   "encombrement_mm": [
+    46,
+    12,
+    7
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’os zygomatique à l’angle de la bouche",
+   "surfaces_de_contact_cm2": {
+    "os_zygomaticum_sn": 0.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_anterior_musculi_digastrici_dx",
+  "identification": {
+   "terme_latin": "Venter anterior musculi digastrici (dx)",
+   "terme_francais": "Ventre antérieur du muscle digastrique, côté droit",
+   "ta2_id": 2161,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.3,
+   "encombrement_mm": [
+    47,
+    15,
+    14
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse digastrique de la mandibule au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "mandibula": 1.6,
+    "pars_alveolaris_mandibulae": 1.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 77,
+   "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre antérieur du muscle digastrique"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_mylohyoideus_dx": 19,
+    "musculus_hyoglossus_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_anterior_musculi_digastrici_sn",
+  "identification": {
+   "terme_latin": "Venter anterior musculi digastrici (sn)",
+   "terme_francais": "Ventre antérieur du muscle digastrique, côté gauche",
+   "ta2_id": 2161,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.0,
+   "encombrement_mm": [
+    45,
+    15,
+    13
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse digastrique de la mandibule au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "mandibula": 1.8,
+    "pars_alveolaris_mandibulae": 1.5
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 77,
+   "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre antérieur du muscle digastrique"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_mylohyoideus_sn": 19
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_frontalis_musculi_occipitofrontalis_sn",
+  "identification": {
+   "terme_latin": "Venter frontalis musculi occipitofrontalis (sn)",
+   "terme_francais": "Ventre frontal du muscle occipito-frontal, côté gauche",
+   "ta2_id": 2056,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Tête",
+   "loge_ou_groupe": "muscles de la mimique",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.3,
+   "encombrement_mm": [
+    47,
+    21,
+    7
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Des sourcils à la galéa aponévrotique, sans attache à l’os",
+   "surfaces_de_contact_cm2": {
+    "os_frontale": 12.1
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": null,
+   "compris": null
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {}
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_inferior_musculi_omohyoidei_dx",
+  "identification": {
+   "terme_latin": "Venter inferior musculi omohyoidei (dx)",
+   "terme_francais": "Ventre inférieur du muscle omo-hyoïdien, côté droit",
+   "ta2_id": 2172,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 3.3,
+   "encombrement_mm": [
+    107,
+    17,
+    11
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord supérieur de la scapula au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "scapula_dx": 1.3,
+    "clavicula_dx": 0.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 40,
+   "compris": "tendon intermédiaire du muscle omo-hyoïdien, tendon du ventre inférieur du muscle omo-hyoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_supraspinatus_dx": 14,
+    "musculus_sternocleidomastoideus_dx": 12,
+    "musculus_subscapularis_dx": 10,
+    "musculi_sternohyoideus_et_sternothyroideus_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_inferior_musculi_omohyoidei_sn",
+  "identification": {
+   "terme_latin": "Venter inferior musculi omohyoidei (sn)",
+   "terme_francais": "Ventre inférieur du muscle omo-hyoïdien, côté gauche",
+   "ta2_id": 2172,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.6,
+   "encombrement_mm": [
+    103,
+    15,
+    8
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "Du bord supérieur de la scapula au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "scapula_sn": 1.0,
+    "clavicula_sn": 0.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 41,
+   "compris": "tendon intermédiaire du muscle omo-hyoïdien, tendon du ventre inférieur du muscle omo-hyoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_supraspinatus_sn": 16,
+    "musculus_subscapularis_sn": 13,
+    "musculus_sternocleidomastoideus_sn": 5
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_posterior_musculi_digastrici_dx",
+  "identification": {
+   "terme_latin": "Venter posterior musculi digastrici (dx)",
+   "terme_francais": "Ventre postérieur du muscle digastrique, côté droit",
+   "ta2_id": 2163,
+   "synonymes": null,
+   "lateralite": "droit"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.1,
+   "encombrement_mm": [
+    82,
+    15,
+    10
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’incisure mastoïdienne au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 0.9,
+    "os_occipitale": 0.3,
+    "os_temporale_dx": 3.0
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 48,
+   "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre postérieur du muscle digastrique"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longissimus_capitis_et_cervicis_dx": 14,
+    "musculus_splenius_capitis_et_cervicis_dx": 11,
+    "musculus_obliquus_capitis_superior_dx": 9,
+    "musculus_sternocleidomastoideus_dx": 7,
+    "musculus_levator_scapulae_dx": 6,
+    "musculus_hyoglossus_dx": 3,
+    "musculus_obliquus_capitis_inferior_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_posterior_musculi_digastrici_sn",
+  "identification": {
+   "terme_latin": "Venter posterior musculi digastrici (sn)",
+   "terme_francais": "Ventre postérieur du muscle digastrique, côté gauche",
+   "ta2_id": 2163,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 4.2,
+   "encombrement_mm": [
+    81,
+    16,
+    11
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De l’incisure mastoïdienne au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "vertebra_cervicalis_1": 0.7,
+    "os_occipitale": 0.5,
+    "os_temporale_sn": 3.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 45,
+   "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre postérieur du muscle digastrique"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_longissimus_capitis_et_cervicis_sn": 14,
+    "musculus_obliquus_capitis_superior_sn": 13,
+    "musculus_splenius_capitis_et_cervicis_sn": 9,
+    "musculus_levator_scapulae_sn": 7,
+    "musculus_sternocleidomastoideus_sn": 6,
+    "musculus_obliquus_capitis_inferior_sn": 4,
+    "musculus_hyoglossus_sn": 3
+   }
+  },
+  "statut": "extrapole",
+  "validation": "V2"
+ }
+]

@@ -254,5 +254,81 @@
   "bloquante": false,
   "etat": "ouverte",
   "resolution": null
+ },
+ {
+  "id": "architecture_non_documentee",
+  "structures": [
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn"
+  ],
+  "description": "Angle de pennation et longueur des fascicules non trouvés : null dans fiches-muscles.json.",
+  "impact": "Architecture interne inconnue pour ces muscles.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "architecture_une_personne",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Angle de pennation et longueur des fascicules cités d’après une seule personne de 104 ans.",
+  "impact": "Ne valent pas pour ce sujet ni pour un adulte jeune ; les stries dessinées ne suivent pas ces angles.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "rubriques_vides",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Synonymes, plan, forme et trajet non renseignés dans fiches-muscles.json. La région et la loge sont un classement du projet, sans source relevée.",
+  "impact": "Fiches incomplètes.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "portions_calculees",
+  "structures": [
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Portions délimitées par calcul, d’après l’attache de chaque fibre calculée ; non lues sur les coupes. Pour le trapèze, limite entre parties transverse et ascendante fixée entre T3 et T4, par choix.",
+  "impact": "Limites indicatives.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
  }
 ]
