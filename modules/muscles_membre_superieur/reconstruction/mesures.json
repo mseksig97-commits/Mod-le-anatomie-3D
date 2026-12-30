@@ -1,0 +1,362 @@
+{
+ "musculus_deltoideus_dx": {
+  "volume_cm3": 305.1,
+  "triangles": 130820,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.18
+ },
+ "musculus_deltoideus_sn": {
+  "volume_cm3": 305.1,
+  "triangles": 151000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.09
+ },
+ "musculus_supraspinatus_dx": {
+  "volume_cm3": 40.5,
+  "triangles": 24634,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.94
+ },
+ "musculus_supraspinatus_sn": {
+  "volume_cm3": 38.9,
+  "triangles": 23340,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.1
+ },
+ "musculus_infraspinatus_dx": {
+  "volume_cm3": 99.0,
+  "triangles": 62542,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.11
+ },
+ "musculus_infraspinatus_sn": {
+  "volume_cm3": 99.4,
+  "triangles": 66750,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.3
+ },
+ "musculus_teres_minor_dx": {
+  "volume_cm3": 16.0,
+  "triangles": 19558,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.06
+ },
+ "musculus_teres_minor_sn": {
+  "volume_cm3": 24.6,
+  "triangles": 28002,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.06
+ },
+ "musculus_teres_major_dx": {
+  "volume_cm3": 82.4,
+  "triangles": 49806,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.67
+ },
+ "musculus_teres_major_sn": {
+  "volume_cm3": 94.2,
+  "triangles": 49500,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.4
+ },
+ "musculus_subscapularis_dx": {
+  "volume_cm3": 139.9,
+  "triangles": 67490,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.09
+ },
+ "musculus_subscapularis_sn": {
+  "volume_cm3": 118.0,
+  "triangles": 66216,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.13
+ },
+ "musculus_coracobrachialis_dx": {
+  "volume_cm3": 22.4,
+  "triangles": 25540,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.94
+ },
+ "musculus_coracobrachialis_sn": {
+  "volume_cm3": 22.1,
+  "triangles": 27734,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92
+ },
+ "musculus_biceps_brachii_dx": {
+  "volume_cm3": 121.8,
+  "triangles": 54898,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.24
+ },
+ "musculus_biceps_brachii_sn": {
+  "volume_cm3": 102.4,
+  "triangles": 56142,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.26
+ },
+ "musculus_brachialis_dx": {
+  "volume_cm3": 127.9,
+  "triangles": 60578,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.27
+ },
+ "musculus_brachialis_sn": {
+  "volume_cm3": 120.9,
+  "triangles": 61970,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.28
+ },
+ "musculus_triceps_brachii_caput_longum_dx": {
+  "volume_cm3": 118.0,
+  "triangles": 64926,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.13
+ },
+ "musculus_triceps_brachii_caput_longum_sn": {
+  "volume_cm3": 134.8,
+  "triangles": 75558,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.19
+ },
+ "musculus_triceps_brachii_caput_laterale_dx": {
+  "volume_cm3": 102.1,
+  "triangles": 53906,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.45
+ },
+ "musculus_triceps_brachii_caput_laterale_sn": {
+  "volume_cm3": 110.1,
+  "triangles": 61828,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.27
+ },
+ "musculus_triceps_brachii_caput_mediale_dx": {
+  "volume_cm3": 33.5,
+  "triangles": 38434,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.25
+ },
+ "musculus_triceps_brachii_caput_mediale_sn": {
+  "volume_cm3": 45.0,
+  "triangles": 51706,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.21
+ },
+ "musculus_anconeus_dx": {
+  "volume_cm3": 13.3,
+  "triangles": 15788,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.06
+ },
+ "musculus_anconeus_sn": {
+  "volume_cm3": 9.4,
+  "triangles": 16002,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.12
+ },
+ "tendo_supraspinatus_dx": {
+  "volume_cm3": 4.4,
+  "triangles": 16184,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.95
+ },
+ "tendo_infraspinatus_dx": {
+  "volume_cm3": 3.3,
+  "triangles": 13208,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.73
+ },
+ "tendo_teres_minor_dx": {
+  "volume_cm3": 1.5,
+  "triangles": 6722,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.62
+ },
+ "tendo_subscapularis_dx": {
+  "volume_cm3": 4.8,
+  "triangles": 18530,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.8
+ },
+ "tendo_teres_major_dx": {
+  "volume_cm3": 4.1,
+  "triangles": 15744,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.75
+ },
+ "tendo_biceps_brachii_caput_longum_dx": {
+  "volume_cm3": 2.3,
+  "triangles": 17960,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.73
+ },
+ "tendo_biceps_brachii_caput_breve_dx": {
+  "volume_cm3": 2.2,
+  "triangles": 7422,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.68
+ },
+ "tendo_biceps_brachii_distalis_dx": {
+  "volume_cm3": 4.6,
+  "triangles": 14884,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.77
+ },
+ "tendo_triceps_brachii_dx": {
+  "volume_cm3": 9.9,
+  "triangles": 21376,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.74
+ },
+ "tendo_triceps_brachii_caput_longum_dx": {
+  "volume_cm3": 2.2,
+  "triangles": 8316,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.54
+ },
+ "tendo_anconeus_dx": {
+  "volume_cm3": 1.1,
+  "triangles": 6042,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.58
+ },
+ "tendo_coracobrachialis_dx": {
+  "volume_cm3": 1.2,
+  "triangles": 4814,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93
+ },
+ "tendo_supraspinatus_sn": {
+  "volume_cm3": 4.5,
+  "triangles": 16380,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.85
+ },
+ "tendo_infraspinatus_sn": {
+  "volume_cm3": 4.1,
+  "triangles": 17086,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.75
+ },
+ "tendo_teres_minor_sn": {
+  "volume_cm3": 1.8,
+  "triangles": 6812,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.65
+ },
+ "tendo_subscapularis_sn": {
+  "volume_cm3": 7.0,
+  "triangles": 19474,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.89
+ },
+ "tendo_teres_major_sn": {
+  "volume_cm3": 4.3,
+  "triangles": 15816,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.7
+ },
+ "tendo_biceps_brachii_caput_longum_sn": {
+  "volume_cm3": 2.9,
+  "triangles": 18750,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.7
+ },
+ "tendo_biceps_brachii_caput_breve_sn": {
+  "volume_cm3": 2.1,
+  "triangles": 7088,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0
+ },
+ "tendo_biceps_brachii_distalis_sn": {
+  "volume_cm3": 4.3,
+  "triangles": 15378,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.65
+ },
+ "tendo_triceps_brachii_sn": {
+  "volume_cm3": 10.2,
+  "triangles": 21318,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.96
+ },
+ "tendo_triceps_brachii_caput_longum_sn": {
+  "volume_cm3": 2.0,
+  "triangles": 9758,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.68
+ },
+ "tendo_anconeus_sn": {
+  "volume_cm3": 1.3,
+  "triangles": 6038,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.59
+ },
+ "tendo_coracobrachialis_sn": {
+  "volume_cm3": 1.3,
+  "triangles": 5280,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.61
+ },
+ "fascia_brachii_dx": {
+  "volume_cm3": 28.5,
+  "triangles": 123940,
+  "aretes_non_manifold": 0
+ },
+ "fascia_brachii_sn": {
+  "volume_cm3": 28.2,
+  "triangles": 116320,
+  "aretes_non_manifold": 0
+ },
+ "septum_intermusculare_laterale_brachii_dx": {
+  "volume_cm3": 2.3,
+  "triangles": 15804,
+  "aretes_non_manifold": 5
+ },
+ "septum_intermusculare_laterale_brachii_sn": {
+  "volume_cm3": 2.3,
+  "triangles": 9608,
+  "aretes_non_manifold": 1
+ },
+ "septum_intermusculare_mediale_brachii_dx": {
+  "volume_cm3": 0.8,
+  "triangles": 7280,
+  "aretes_non_manifold": 4
+ },
+ "septum_intermusculare_mediale_brachii_sn": {
+  "volume_cm3": 1.0,
+  "triangles": 7112,
+  "aretes_non_manifold": 3
+ },
+ "fascia_deltoidea_dx": {
+  "volume_cm3": 17.2,
+  "triangles": 129348,
+  "aretes_non_manifold": 44
+ },
+ "fascia_deltoidea_sn": {
+  "volume_cm3": 17.7,
+  "triangles": 134016,
+  "aretes_non_manifold": 97
+ },
+ "fascia_infraspinata_dx": {
+  "volume_cm3": 6.1,
+  "triangles": 57932,
+  "aretes_non_manifold": 7
+ },
+ "fascia_infraspinata_sn": {
+  "volume_cm3": 6.3,
+  "triangles": 59888,
+  "aretes_non_manifold": 12
+ },
+ "fascia_supraspinata_dx": {
+  "volume_cm3": 2.7,
+  "triangles": 24032,
+  "aretes_non_manifold": 4
+ },
+ "fascia_supraspinata_sn": {
+  "volume_cm3": 2.7,
+  "triangles": 23188,
+  "aretes_non_manifold": 4
+ }
+}

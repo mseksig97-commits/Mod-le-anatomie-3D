@@ -1,0 +1,2088 @@
+[
+ {
+  "id": "musculi_tendines_fasciae_membri_superioris",
+  "terme_latin": "Musculi, tendines et fasciae membri superioris",
+  "terme_francais": "Muscles, tendons et fascias du membre supérieur",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "musculi_membri_superioris_pars",
+  "terme_latin": "Musculi",
+  "terme_francais": "Muscles",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_tendines_fasciae_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "tendines_membri_superioris",
+  "terme_latin": "Tendines",
+  "terme_francais": "Tendons",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_tendines_fasciae_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "fasciae_membri_superioris",
+  "terme_latin": "Fasciae membri superioris",
+  "terme_francais": "Fascias du membre supérieur",
+  "ta2_id": 2536,
+  "hors_ta2": null,
+  "parent": "musculi_tendines_fasciae_membri_superioris",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "fascia_brachii_dx",
+  "terme_latin": "Fascia brachii (dx)",
+  "terme_francais": "Fascia brachial, côté droit",
+  "ta2_id": 2541,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Gaine tendue autour des muscles du bras. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Limitée en haut au bord inférieur du deltoïde et en bas au coude ; continuité avec les fascias voisins non représentée",
+   "Percée par l’os aux épicondyles sur quelques millimètres"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_brachii_sn",
+  "terme_latin": "Fascia brachii (sn)",
+  "terme_francais": "Fascia brachial, côté gauche",
+  "ta2_id": 2541,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Gaine tendue autour des muscles du bras. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Limitée en haut au bord inférieur du deltoïde et en bas au coude ; continuité avec les fascias voisins non représentée",
+   "Percée par l’os aux épicondyles sur quelques millimètres"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_deltoidea_dx",
+  "terme_latin": "Fascia deltoidea (dx)",
+  "terme_francais": "Fascia deltoïdien, côté droit",
+  "ta2_id": 2540,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face superficielle du deltoïde. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Cloisons entre les faisceaux du muscle non représentées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_deltoidea_sn",
+  "terme_latin": "Fascia deltoidea (sn)",
+  "terme_francais": "Fascia deltoïdien, côté gauche",
+  "ta2_id": 2540,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face superficielle du deltoïde. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Cloisons entre les faisceaux du muscle non représentées"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_infraspinata_dx",
+  "terme_latin": "Fascia infraspinata (dx)",
+  "terme_francais": "Fascia infra-épineux, côté droit",
+  "ta2_id": 2539,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face postérieure du muscle infra-épineux. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Fixation au pourtour de la fosse non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_infraspinata_sn",
+  "terme_latin": "Fascia infraspinata (sn)",
+  "terme_francais": "Fascia infra-épineux, côté gauche",
+  "ta2_id": 2539,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face postérieure du muscle infra-épineux. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Fixation au pourtour de la fosse non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_supraspinata_dx",
+  "terme_latin": "Fascia supraspinata (dx)",
+  "terme_francais": "Fascia supra-épineux, côté droit",
+  "ta2_id": 2538,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face supérieure du muscle supra-épineux. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Fixation au pourtour de la fosse non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_supraspinata_sn",
+  "terme_latin": "Fascia supraspinata (sn)",
+  "terme_francais": "Fascia supra-épineux, côté gauche",
+  "ta2_id": 2538,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face supérieure du muscle supra-épineux. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Fixation au pourtour de la fosse non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_anconeus_dx",
+  "terme_latin": "Musculus anconeus (dx)",
+  "terme_francais": "Muscle anconé, côté droit",
+  "ta2_id": 2510,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De l’épicondyle latéral à l’olécrâne et au quart supérieur de la face postérieure de l’ulna. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 13.3,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 13.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_anconeus_sn",
+  "terme_latin": "Musculus anconeus (sn)",
+  "terme_francais": "Muscle anconé, côté gauche",
+  "ta2_id": 2510,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De l’épicondyle latéral à l’olécrâne et au quart supérieur de la face postérieure de l’ulna. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 9.4,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 9.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_biceps_brachii_dx",
+  "terme_latin": "Musculus biceps brachii (dx)",
+  "terme_francais": "Muscle biceps brachial, côté droit",
+  "ta2_id": 2464,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Chef court depuis le processus coracoïde, chef long depuis le tubercule supraglénoïdal ; terminaison sur la tubérosité du radius. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Deux chefs réunis en une seule pièce",
+   "Expansion aponévrotique (aponeurosis bicipitalis) non représentée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 121.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 121.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_biceps_brachii_sn",
+  "terme_latin": "Musculus biceps brachii (sn)",
+  "terme_francais": "Muscle biceps brachial, côté gauche",
+  "ta2_id": 2464,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Chef court depuis le processus coracoïde, chef long depuis le tubercule supraglénoïdal ; terminaison sur la tubérosité du radius. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Deux chefs réunis en une seule pièce",
+   "Expansion aponévrotique (aponeurosis bicipitalis) non représentée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 102.4,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 102.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_brachialis_dx",
+  "terme_latin": "Musculus brachialis (dx)",
+  "terme_francais": "Muscle brachial, côté droit",
+  "ta2_id": 2469,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la moitié distale de la face antérieure de l’humérus à la tubérosité de l’ulna. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Tendon non séparé du ventre"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 127.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 127.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_brachialis_sn",
+  "terme_latin": "Musculus brachialis (sn)",
+  "terme_francais": "Muscle brachial, côté gauche",
+  "ta2_id": 2469,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la moitié distale de la face antérieure de l’humérus à la tubérosité de l’ulna. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Tendon non séparé du ventre"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 120.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 120.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_coracobrachialis_dx",
+  "terme_latin": "Musculus coracobrachialis (dx)",
+  "terme_francais": "Muscle coracobrachial, côté droit",
+  "ta2_id": 2468,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la pointe du processus coracoïde au bord médial de l’humérus, à mi-diaphyse. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 22.4,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 22.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_coracobrachialis_sn",
+  "terme_latin": "Musculus coracobrachialis (sn)",
+  "terme_francais": "Muscle coracobrachial, côté gauche",
+  "ta2_id": 2468,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la pointe du processus coracoïde au bord médial de l’humérus, à mi-diaphyse. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 22.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 22.1
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_deltoideus_dx",
+  "terme_latin": "Musculus deltoideus (dx)",
+  "terme_francais": "Muscle deltoïde, côté droit",
+  "ta2_id": 2452,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Du tiers latéral de la clavicule, de l’acromion et de l’épine de la scapula à la tubérosité deltoïdienne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Trois parties non séparées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 305.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 305.1
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_deltoideus_sn",
+  "terme_latin": "Musculus deltoideus (sn)",
+  "terme_francais": "Muscle deltoïde, côté gauche",
+  "ta2_id": 2452,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Du tiers latéral de la clavicule, de l’acromion et de l’épine de la scapula à la tubérosité deltoïdienne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Trois parties non séparées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 305.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 305.1
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_infraspinatus_dx",
+  "terme_latin": "Musculus infraspinatus (dx)",
+  "terme_francais": "Muscle infra-épineux, côté droit",
+  "ta2_id": 2458,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la fosse infra-épineuse au tubercule majeur, facette moyenne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 99.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 99.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_infraspinatus_sn",
+  "terme_latin": "Musculus infraspinatus (sn)",
+  "terme_francais": "Muscle infra-épineux, côté gauche",
+  "ta2_id": 2458,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la fosse infra-épineuse au tubercule majeur, facette moyenne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 99.4,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 99.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_subscapularis_dx",
+  "terme_latin": "Musculus subscapularis (dx)",
+  "terme_francais": "Muscle subscapulaire, côté droit",
+  "ta2_id": 2460,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la fosse subscapulaire au tubercule mineur. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 139.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 139.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_subscapularis_sn",
+  "terme_latin": "Musculus subscapularis (sn)",
+  "terme_francais": "Muscle subscapulaire, côté gauche",
+  "ta2_id": 2460,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la fosse subscapulaire au tubercule mineur. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 118.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 118.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_supraspinatus_dx",
+  "terme_latin": "Musculus supraspinatus (dx)",
+  "terme_francais": "Muscle supra-épineux, côté droit",
+  "ta2_id": 2457,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la fosse supra-épineuse au tubercule majeur, facette la plus haute. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 40.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 40.5
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_supraspinatus_sn",
+  "terme_latin": "Musculus supraspinatus (sn)",
+  "terme_francais": "Muscle supra-épineux, côté gauche",
+  "ta2_id": 2457,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la fosse supra-épineuse au tubercule majeur, facette la plus haute. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 38.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 38.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_teres_major_dx",
+  "terme_latin": "Musculus teres major (dx)",
+  "terme_francais": "Muscle grand rond, côté droit",
+  "ta2_id": 2462,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De l’angle inférieur de la scapula à la crête du tubercule mineur. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Extrémité inférieure coupée net contre le grand dorsal, non modélisé"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 82.4,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 82.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_teres_major_sn",
+  "terme_latin": "Musculus teres major (sn)",
+  "terme_francais": "Muscle grand rond, côté gauche",
+  "ta2_id": 2462,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De l’angle inférieur de la scapula à la crête du tubercule mineur. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
+   "Extrémité inférieure coupée net contre le grand dorsal, non modélisé"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 94.2,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 94.2
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_teres_minor_dx",
+  "terme_latin": "Musculus teres minor (dx)",
+  "terme_francais": "Muscle petit rond, côté droit",
+  "ta2_id": 2459,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Du bord latéral de la scapula au tubercule majeur, facette la plus basse. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 16.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 16.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_teres_minor_sn",
+  "terme_latin": "Musculus teres minor (sn)",
+  "terme_francais": "Muscle petit rond, côté gauche",
+  "ta2_id": 2459,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Du bord latéral de la scapula au tubercule majeur, facette la plus basse. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 24.6,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 24.6
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_triceps_brachii_caput_laterale_dx",
+  "terme_latin": "Caput laterale musculi tricipitis brachii (dx)",
+  "terme_francais": "Triceps brachial, chef latéral, côté droit",
+  "ta2_id": 2473,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 102.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 102.1
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_triceps_brachii_caput_laterale_sn",
+  "terme_latin": "Caput laterale musculi tricipitis brachii (sn)",
+  "terme_francais": "Triceps brachial, chef latéral, côté gauche",
+  "ta2_id": 2473,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 110.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 110.1
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_triceps_brachii_caput_longum_dx",
+  "terme_latin": "Caput longum musculi tricipitis brachii (dx)",
+  "terme_francais": "Triceps brachial, chef long, côté droit",
+  "ta2_id": 2472,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Du tubercule infraglénoïdal à l’olécrâne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 118.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 118.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_triceps_brachii_caput_longum_sn",
+  "terme_latin": "Caput longum musculi tricipitis brachii (sn)",
+  "terme_francais": "Triceps brachial, chef long, côté gauche",
+  "ta2_id": 2472,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "Du tubercule infraglénoïdal à l’olécrâne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 134.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 134.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_triceps_brachii_caput_mediale_dx",
+  "terme_latin": "Caput mediale musculi tricipitis brachii (dx)",
+  "terme_francais": "Triceps brachial, chef médial, côté droit",
+  "ta2_id": 2474,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la face postérieure de l’humérus, sous le sillon du nerf radial, à l’olécrâne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 33.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 33.5
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_triceps_brachii_caput_mediale_sn",
+  "terme_latin": "Caput mediale musculi tricipitis brachii (sn)",
+  "terme_francais": "Triceps brachial, chef médial, côté gauche",
+  "ta2_id": 2474,
+  "hors_ta2": null,
+  "parent": "musculi_membri_superioris_pars",
+  "statut": "incertain",
+  "justification": "De la face postérieure de l’humérus, sous le sillon du nerf radial, à l’olécrâne. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 45.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 45.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique sur les cryosections du même sujet (pixels de 0,66 mm, coupes de 1 mm), replacée sur ses os par recalage rigide os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "septum_intermusculare_laterale_brachii_dx",
+  "terme_latin": "Septum intermusculare laterale brachii (dx)",
+  "terme_francais": "Septum intermusculaire latéral du bras, côté droit",
+  "ta2_id": 2543,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Cloison entre les muscles antérieurs et postérieurs, du côté latéral de l’humérus.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "tubbs_2009"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Passage du nerf radial non représenté"
+  ],
+  "mesures": [
+   {
+    "nom": "Épaisseur moyenne",
+    "valeur": 1.0,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": 50,
+    "statut": "extrapole",
+    "sources": [
+     "tubbs_2009"
+    ],
+    "justification": "Valeur d’autres sujets (50 côtés, 25 corps), reprise pour construire la pièce : ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 1.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "septum_intermusculare_laterale_brachii_sn",
+  "terme_latin": "Septum intermusculare laterale brachii (sn)",
+  "terme_francais": "Septum intermusculaire latéral du bras, côté gauche",
+  "ta2_id": 2543,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Cloison entre les muscles antérieurs et postérieurs, du côté latéral de l’humérus.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "tubbs_2009"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Passage du nerf radial non représenté"
+  ],
+  "mesures": [
+   {
+    "nom": "Épaisseur moyenne",
+    "valeur": 1.0,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": 50,
+    "statut": "extrapole",
+    "sources": [
+     "tubbs_2009"
+    ],
+    "justification": "Valeur d’autres sujets (50 côtés, 25 corps), reprise pour construire la pièce : ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 1.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "septum_intermusculare_mediale_brachii_dx",
+  "terme_latin": "Septum intermusculare mediale brachii (dx)",
+  "terme_francais": "Septum intermusculaire médial du bras, côté droit",
+  "ta2_id": 2542,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Cloison entre les muscles antérieurs et postérieurs, du côté médial de l’humérus. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Passage du nerf ulnaire non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "septum_intermusculare_mediale_brachii_sn",
+  "terme_latin": "Septum intermusculare mediale brachii (sn)",
+  "terme_francais": "Septum intermusculaire médial du bras, côté gauche",
+  "ta2_id": 2542,
+  "hors_ta2": null,
+  "parent": "fasciae_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Cloison entre les muscles antérieurs et postérieurs, du côté médial de l’humérus. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, posée par calcul sur les muscles relevés",
+   "Passage du nerf ulnaire non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur l’enveloppe ou à la limite des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_anconeus_dx",
+  "terme_latin": "Tendo musculi anconei (dx)",
+  "terme_francais": "Tendon de l’anconé, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Épicondyle latéral. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_anconeus_sn",
+  "terme_latin": "Tendo musculi anconei (sn)",
+  "terme_francais": "Tendon de l’anconé, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Épicondyle latéral. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_biceps_brachii_caput_breve_dx",
+  "terme_latin": "Tendo capitis brevis musculi bicipitis brachii (dx)",
+  "terme_francais": "Tendon du chef court du biceps, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Pointe du processus coracoïde. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_biceps_brachii_caput_breve_sn",
+  "terme_latin": "Tendo capitis brevis musculi bicipitis brachii (sn)",
+  "terme_francais": "Tendon du chef court du biceps, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Pointe du processus coracoïde. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_biceps_brachii_caput_longum_dx",
+  "terme_latin": "Tendo capitis longi musculi bicipitis brachii (dx)",
+  "terme_francais": "Tendon du chef long du biceps, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubercule supraglénoïdal, après passage dans le sillon intertuberculaire. Points de passage repérés sur les coupes anatomiques du côté droit, reportés à gauche par l’os.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_biceps_brachii_caput_longum_sn",
+  "terme_latin": "Tendo capitis longi musculi bicipitis brachii (sn)",
+  "terme_francais": "Tendon du chef long du biceps, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubercule supraglénoïdal, après passage dans le sillon intertuberculaire. Points de passage repérés sur les coupes anatomiques du côté droit, reportés à gauche par l’os.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_biceps_brachii_distalis_dx",
+  "terme_latin": "Tendo distalis musculi bicipitis brachii (dx)",
+  "terme_francais": "Tendon distal du biceps, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubérosité du radius. Points de passage repérés sur les coupes anatomiques du côté droit, reportés à gauche par l’os.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_biceps_brachii_distalis_sn",
+  "terme_latin": "Tendo distalis musculi bicipitis brachii (sn)",
+  "terme_francais": "Tendon distal du biceps, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubérosité du radius. Points de passage repérés sur les coupes anatomiques du côté droit, reportés à gauche par l’os.",
+  "sources": [
+   "gray_1918",
+   "cours_2017",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_coracobrachialis_dx",
+  "terme_latin": "Tendo musculi coracobrachialis (dx)",
+  "terme_francais": "Tendon du coracobrachial, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Pointe du processus coracoïde. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_coracobrachialis_sn",
+  "terme_latin": "Tendo musculi coracobrachialis (sn)",
+  "terme_francais": "Tendon du coracobrachial, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Pointe du processus coracoïde. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_infraspinatus_dx",
+  "terme_latin": "Tendo musculi infraspinati (dx)",
+  "terme_francais": "Tendon de l’infra-épineux, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Facette moyenne du tubercule majeur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_infraspinatus_sn",
+  "terme_latin": "Tendo musculi infraspinati (sn)",
+  "terme_francais": "Tendon de l’infra-épineux, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Facette moyenne du tubercule majeur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_subscapularis_dx",
+  "terme_latin": "Tendo musculi subscapularis (dx)",
+  "terme_francais": "Tendon du subscapulaire, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubercule mineur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_subscapularis_sn",
+  "terme_latin": "Tendo musculi subscapularis (sn)",
+  "terme_francais": "Tendon du subscapulaire, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubercule mineur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_supraspinatus_dx",
+  "terme_latin": "Tendo musculi supraspinati (dx)",
+  "terme_francais": "Tendon du supra-épineux, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Facette la plus haute du tubercule majeur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "ruotolo_2004"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [
+   {
+    "nom": "Largeur antéropostérieure de l’insertion",
+    "valeur": 25,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": 17,
+    "statut": "extrapole",
+    "sources": [
+     "ruotolo_2004"
+    ],
+    "justification": "Valeur d’autres sujets, âge moyen 70 ans ; étude lue en résumé. Largeur du modèle choisie",
+    "valeur_modele": 22
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_supraspinatus_sn",
+  "terme_latin": "Tendo musculi supraspinati (sn)",
+  "terme_francais": "Tendon du supra-épineux, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Facette la plus haute du tubercule majeur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "ruotolo_2004"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [
+   {
+    "nom": "Largeur antéropostérieure de l’insertion",
+    "valeur": 25,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": 17,
+    "statut": "extrapole",
+    "sources": [
+     "ruotolo_2004"
+    ],
+    "justification": "Valeur d’autres sujets, âge moyen 70 ans ; étude lue en résumé. Largeur du modèle choisie",
+    "valeur_modele": 22
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_teres_major_dx",
+  "terme_latin": "Tendo musculi teretis majoris (dx)",
+  "terme_francais": "Tendon du grand rond, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Crête du tubercule mineur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_teres_major_sn",
+  "terme_latin": "Tendo musculi teretis majoris (sn)",
+  "terme_francais": "Tendon du grand rond, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Crête du tubercule mineur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_teres_minor_dx",
+  "terme_latin": "Tendo musculi teretis minoris (dx)",
+  "terme_francais": "Tendon du petit rond, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Facette la plus basse du tubercule majeur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_teres_minor_sn",
+  "terme_latin": "Tendo musculi teretis minoris (sn)",
+  "terme_francais": "Tendon du petit rond, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Facette la plus basse du tubercule majeur. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_triceps_brachii_caput_longum_dx",
+  "terme_latin": "Tendo capitis longi musculi tricipitis brachii (dx)",
+  "terme_francais": "Tendon du chef long du triceps, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubercule infraglénoïdal. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_triceps_brachii_caput_longum_sn",
+  "terme_latin": "Tendo capitis longi musculi tricipitis brachii (sn)",
+  "terme_francais": "Tendon du chef long du triceps, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Tubercule infraglénoïdal. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_triceps_brachii_dx",
+  "terme_latin": "Tendo musculi tricipitis brachii (dx)",
+  "terme_francais": "Tendon du triceps, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Partie postérieure de la face supérieure de l’olécrâne. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_triceps_brachii_sn",
+  "terme_latin": "Tendo musculi tricipitis brachii (sn)",
+  "terme_francais": "Tendon du triceps, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_membri_superioris",
+  "statut": "extrapole",
+  "justification": "Partie postérieure de la face supérieure de l’olécrâne. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite.",
+  "sources": [
+   "gray_1918",
+   "cours_2017"
+  ],
+  "simplifications": [
+   "Section et épaisseur choisies",
+   "Partie intramusculaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Faisceau construit par calcul entre le ventre relevé et l’os, écarté des os"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

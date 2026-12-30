@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Squelette et ligaments en 3D</title>
-<meta name="claude:search" content="Visionneuse 3D interactive d'un squelette humain complet et de ses ligaments, pièce par pièce. On le fait tourner et on zoome avec les doigts, on touche un os ou un ligament pour lire son nom latin et français, on l'isole pour voir ses reliefs numérotés (tubercules, crêtes, foramens), on le masque ou on rend le reste transparent. Os ivoire et ligaments blanc nacré sur fond bordeaux. Autres noms : atlas d'anatomie 3D, modèle osseux, skeleton viewer.">
+<meta name="claude:search" content="Visionneuse 3D interactive d'un squelette humain complet, de ses ligaments et des muscles, tendons et fascias de l'épaule et du bras, pièce par pièce. On le fait tourner et on zoome avec les doigts, on touche un os ou un ligament pour lire son nom latin et français, on l'isole pour voir ses reliefs numérotés (tubercules, crêtes, foramens), on le masque ou on rend le reste transparent. Os ivoire et ligaments blanc nacré sur fond bordeaux. Autres noms : atlas d'anatomie 3D, modèle osseux, skeleton viewer.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#3b1015;--haut:#521a20;--ink:#fbf0dc;--doux:#dcbfae;--vif:#5fe0cf}
@@ -43,35 +43,35 @@ details ul{margin:4px 0;padding-left:18px;max-height:24vh;overflow:auto}
 #reperes button.ici{background:var(--vif);color:#0c2f2b;z-index:1;margin-top:-48px}
 #reperes .ici::after{content:'';position:absolute;left:13px;top:29px;width:2px;height:16px;background:var(--ink)}
 #note{margin:4px 0;font-size:14px;color:var(--doux)}
-@media(min-width:900px){footer{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}#fiche{grid-row:1/3}#reliefs{grid-column:1/3}#lr{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));column-gap:16px}.rang{justify-content:flex-end}details{grid-column:1/3}}
+@media(min-width:900px){footer{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,3fr);align-items:center}#fiche{grid-row:1/3}#reliefs{grid-column:1/3}#lr{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));column-gap:16px}.rang{justify-content:flex-end;flex-wrap:wrap}details{grid-column:1/3}}
 </style></head><body>
-<header><div><h1>Squelette et ligaments</h1><p>Modèle non validé par un anatomiste</p></div><button id="chercher">Chercher</button></header>
+<header><div><h1>Squelette, ligaments et muscles</h1><p>Modèle non validé par un anatomiste</p></div><button id="chercher">Chercher</button></header>
 <main>
- <canvas id="vue" tabindex="0" aria-label="Squelette en 3D. Flèches pour tourner, plus et moins pour zoomer."></canvas>
+ <canvas id="vue" tabindex="0" aria-label="Modèle en 3D. Flèches pour tourner, plus et moins pour zoomer."></canvas>
  <div id="reperes" aria-hidden="true"></div>
  <div id="attente" role="status"><span id="etat">Chargement du modèle</span><div id="barre"><i></i></div></div>
  <section id="liste" hidden aria-label="Recherche d'une pièce"><div><input id="q" type="search" placeholder="Fémur, croisé, C3…" aria-label="Nom latin ou français" autocomplete="off"><button id="fermer">Fermer</button></div><ul id="res"></ul></section>
 </main>
 <footer>
- <div id="fiche" aria-live="polite"><p id="la">Touchez un os ou un ligament</p><p id="fr">Un doigt pour tourner, deux pour zoomer et déplacer</p></div>
+ <div id="fiche" aria-live="polite"><p id="la">Touchez une pièce</p><p id="fr">Un doigt pour tourner, deux pour zoomer et déplacer</p></div>
  <div class="rang" id="actions"><button id="isoler" disabled aria-pressed="false">Isoler</button><button id="fantome" disabled aria-pressed="false">Reste transparent</button><button id="masquer" disabled>Masquer</button><button id="tout">Tout afficher</button></div>
  <section id="reliefs" hidden aria-label="Reliefs de l'os"><p id="nr"></p><ul id="lr"></ul></section>
  <div class="rang" id="vues"></div>
  <div class="rang" id="regions" aria-label="Régions affichées"></div>
  <details id="doute" hidden><summary id="nd"></summary><ul id="ld"></ul></details>
- <details id="origine"><summary>Origine et limites du modèle</summary><p id="note">Version allégée. Os et 7 dents : une seule femme (Visible Human). Courtesy of the U.S. National Library of Medicine. Ses ostéophytes et petites excroissances ont été effacés pour un aspect jeune : la forme de ces os n’est plus exactement la sienne. 21 dents ajoutées, en bleu : autre personne, STS-Tooth (Wang et al. 2025), CC BY 4.0, modifiées. Os reconstitué autour des racines, en ivoire clair. Ligaments et capsules, en blanc nacré : construits par calcul d'après des descriptions, surtout Gray, 1918, pas vus sur les images de cette femme. Leurs fibres sont une texture dessinée : elles suivent la direction générale du ligament, sans plus. Disques, en gris-bleu : entre les vertèbres, hauteur mesurée et contour déduit ; à la mâchoire, aux clavicules, au poignet et au pubis, construits par calcul. Ménisques, même couleur : relevés sur ses coupes anatomiques. Cartilages du larynx : relevés sur ses coupes. Reliefs des os (tubercules, crêtes, foramens) : placés à l'œil et par calcul sur la forme de l'os, étendue approximative, non relus ; ceux que le modèle ne montre pas sont absents de la liste. Les capsules cachent les articulations et les disques : le bouton « Capsules et labrums » les masque.</p></details>
+ <details id="origine"><summary>Origine et limites du modèle</summary><p id="note">Version allégée. Os et 7 dents : une seule femme (Visible Human). Courtesy of the U.S. National Library of Medicine. Ses ostéophytes et petites excroissances ont été effacés pour un aspect jeune : la forme de ces os n’est plus exactement la sienne. 21 dents ajoutées, en bleu : autre personne, STS-Tooth (Wang et al. 2025), CC BY 4.0, modifiées. Os reconstitué autour des racines, en ivoire clair. Ligaments et capsules, en blanc nacré : construits par calcul d'après des descriptions, surtout Gray, 1918, pas vus sur les images de cette femme. Leurs fibres sont une texture dessinée : elles suivent la direction générale du ligament, sans plus. Disques, en gris-bleu : entre les vertèbres, hauteur mesurée et contour déduit ; à la mâchoire, aux clavicules, au poignet et au pubis, construits par calcul. Ménisques, même couleur : relevés sur ses coupes anatomiques. Cartilages du larynx : relevés sur ses coupes. Muscles de l’épaule et du bras : relevés sur ses coupes anatomiques, limites tracées à l'œil ; les autres muscles ne sont pas encore faits. Leurs tendons sont construits jusqu’à l’os et leurs fascias posés par calcul. Les fibres rouges sont un dessin, pas une mesure. Les fascias sont masqués au départ. Reliefs des os (tubercules, crêtes, foramens) : placés à l'œil et par calcul sur la forme de l'os, étendue approximative, non relus ; ceux que le modèle ne montre pas sont absents de la liste. Les capsules cachent les articulations et les disques : le bouton « Capsules et labrums » les masque.</p></details>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),toile=$('vue');
-const REGIONS=['Crâne','Rachis','Thorax','Membres supérieurs','Bassin et membres inférieurs','Dents et os ajoutés','Ligaments','Disques et ménisques','Larynx','Capsules et labrums'];
+const REGIONS=['Crâne','Rachis','Thorax','Membres supérieurs','Bassin et membres inférieurs','Dents et os ajoutés','Ligaments','Disques et ménisques','Larynx','Capsules et labrums','Muscles','Tendons','Fascias'];
 const VUES={'De face':[0,-1,0],'De dos':[0,1,0],'Côté droit':[-1,0,0],'Côté gauche':[1,0,0],'Dessus':[0,-.01,1]};
-const IVOIRE=0xe6d5b4,CARTILAGE=0x9fbfca,DENT=0xfffaf0,AJOUT=0xb4cfee,OSREC=0xf1e8d6,LIGAMENT=0xfafcff,CAPSULE=0xeee9e6,DISQUE=0xf2fbff,VIF=0x5fe0cf;
+const IVOIRE=0xe6d5b4,CARTILAGE=0x9fbfca,DENT=0xfffaf0,AJOUT=0xb4cfee,OSREC=0xf1e8d6,LIGAMENT=0xfafcff,CAPSULE=0xeee9e6,DISQUE=0xf2fbff,MUSCLE=0x86302a,TENDON=0xf3ecdf,FASCIA=0xe9ecee,VIF=0x5fe0cf;
 const erreur=m=>{$('attente').hidden=false;$('barre').hidden=true;$('etat').textContent=m};
 let rendu,scene,cam,ctl,os=[],textes=[],choix=null,isole=false,fantome=false,demande=0,RE={},relief=null,mr=null,repos=0,vol=0;
-const caches=new Set(),regions=new Set([0,1,2,3,4,5,6,7,8,9]);
+const caches=new Set(),regions=new Set([0,1,2,3,4,5,6,7,8,9,10,11]);// fascias masqués au départ
 
 function dessiner(){if(!demande)demande=requestAnimationFrame(()=>{demande=0;if(ctl.update())dessiner();rendu.render(scene,cam);poser()})}
 function taille(){const w=toile.clientWidth,h=toile.clientHeight;if(!w||!h)return;rendu.setPixelRatio(Math.min(devicePixelRatio,2));rendu.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();dessiner()}
@@ -98,7 +98,7 @@ function dans(x,q,n){if(x.s){const[a,b,c,d,e,f,h]=x.s;return Math.abs((q.x-a)*d+
   for(let i=0;i<x.p.length/4;i++){const[a,b,c,r]=x.p.slice(i*4,i*4+4);if(Math.hypot(q.x-a,q.y-b,q.z-c)<r&&(!x.n||!(x.n[i*3]||x.n[i*3+1]||x.n[i*3+2])||x.n[i*3]*n.x+x.n[i*3+1]*n.y+x.n[i*3+2]*n.z>-20))return true}return false}
 const etendue=x=>{if(x.s)return x.s[6]*1.3;const e=x.e[0];let m=0;for(let i=0;i<x.p.length;i+=4){const d=Math.hypot(x.p[i]-e[0],x.p[i+1]-e[1],x.p[i+2]-e[2]);if(x.e.length<2||d<Math.hypot(x.p[i]-x.e[1][0],x.p[i+1]-x.e[1][1],x.p[i+2]-x.e[1][2]))m=Math.max(m,d+x.p[i+3])}return m};
 function remplir(){const l=listeR();relief=null;$('reliefs').hidden=!isole||!choix;$('regions').hidden=$('origine').hidden=isole&&!!choix;$('reperes').replaceChildren();if(!isole||!choix)return;
-  $('nr').textContent=l.length?(l.length>1?l.length+' reliefs repérés':'1 relief repéré')+', emplacements approximatifs. Touchez un nom ou un numéro.':'Aucun relief repéré sur cette pièce.';
+  $('nr').textContent=l.length?(l.length>1?l.length+' reliefs repérés':'1 relief repéré')+', emplacements approximatifs. Touchez un nom ou un numéro.':choix.g>5?'':'Aucun relief repéré sur cette pièce.';
   $('lr').replaceChildren(...l.map((x,k)=>{const a=document.createElement('li'),b=document.createElement('button'),n=document.createElement('b'),s=document.createElement('span'),i=document.createElement('i');n.textContent=k+1;s.append(x.fr[0].toUpperCase()+x.fr.slice(1));if(x.la){i.textContent=x.la;s.append(document.createElement('br'),i)}b.append(n,s);b.setAttribute('aria-pressed',false);b.onclick=()=>prendre(relief===x?null:x,true);a.append(b);return a}));$('lr').scrollTop=0;
   l.forEach((x,k)=>x.e.forEach(e=>{const b=document.createElement('button');b.textContent=k+1;b.tabIndex=-1;b.style.visibility='hidden';b.onclick=()=>prendre(x,false);b.e=e;b.r=x;$('reperes').append(b)}))}
 function prendre(x,bouge){relief=x;colorer(x);const l=listeR();[...$('lr').children].forEach((a,k)=>{const b=a.firstChild,c=l[k]===x;b.setAttribute('aria-pressed',c);if(c&&!bouge){const u=$('lr');u.scrollTop+=a.getBoundingClientRect().top-u.getBoundingClientRect().top-8}});
@@ -121,10 +121,10 @@ function trier(){if(!isole||!choix)return;const pris=[],w=toile.clientWidth,h=to
 function appliquer(){
   if(mr)for(const o of os)if(o.m.material===mr)o.m.material=o.mat;
   for(const o of os){const f=fantome&&choix&&o!==choix;o.m.visible=visible(o);
-    const m=o.m.material;m.transparent=f||!!o.x;m.opacity=f?.14:o.a;m.depthWrite=!f;m.color.setHex(o===choix?VIF:o.c);m.needsUpdate=true}
+    const m=o.m.material;m.transparent=f||!!o.x||o.a<1;m.opacity=f?.14:o.a;m.depthWrite=!f&&o.g!==12;m.color.setHex(o===choix&&!isole?VIF:o.c);m.needsUpdate=true}
   if(isole&&choix&&RE[choix.id]){mr=mr||matiereRelief();choix.m.material=mr;mr.color.setHex(choix.c);colorer(null)}
   remplir();const nb=choix&&RE[choix.id]?RE[choix.id].length:0;$('isoler').textContent=isole&&choix?'Revenir au squelette':nb?`Isoler et voir ses ${nb} reliefs`:'Isoler';
-  $('la').textContent=choix?choix.la:'Touchez un os ou un ligament';$('fr').textContent=choix?choix.fr:'Un doigt pour tourner, deux pour zoomer et déplacer';
+  $('la').textContent=choix?choix.la:'Touchez une pièce';$('fr').textContent=choix?choix.fr:'Un doigt pour tourner, deux pour zoomer et déplacer';
   for(const i of['isoler','fantome','masquer'])$(i).disabled=!choix;
   $('isoler').setAttribute('aria-pressed',isole);$('fantome').setAttribute('aria-pressed',fantome);
   $('doute').hidden=!choix||!choix.i.length;
@@ -133,7 +133,7 @@ function appliquer(){
 function choisir(o){choix=o;$('doute').open=false;if(!o){isole=fantome=false}appliquer()}
 
 $('vues').innerHTML=Object.keys(VUES).map(v=>`<button data-v="${v}">${v}</button>`).join('');
-$('regions').innerHTML=[6,9,7,0,8,1,2,3,4,5].map(i=>`<button data-r="${i}" aria-pressed="true">${REGIONS[i]}</button>`).join('');
+$('regions').innerHTML=[10,11,12,6,9,7,0,8,1,2,3,4,5].map(i=>`<button data-r="${i}" aria-pressed="true">${REGIONS[i]}</button>`).join('');
 $('vues').onclick=e=>{const v=e.target.dataset.v;if(v&&os.length)cadrer(VUES[v])};
 $('regions').onclick=e=>{const r=e.target.dataset.r;if(r===undefined||!os.length)return;const n=+r;regions.has(n)?regions.delete(n):regions.add(n);isole=false;if(choix&&!fantome&&!visible(choix)){choix=null;fantome=false}appliquer()};
 let avant=null;
@@ -155,7 +155,19 @@ toile.onkeydown=e=>{const p=cam.position.clone().sub(ctl.target),s=new THREE.Sph
 // matière fibreuse : photo de fibres dessinée par calcul, extrémités effilochées dans l'os
 const T={};
 function textures(){const l=new THREE.TextureLoader(),a=Math.min(4,rendu.capabilities.getMaxAnisotropy());for(const n of['fibres','lamelles'])for(const s of['couleur','relief']){const t=l.load(`${n}_${s}.jpg`,dessiner);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=a;T[n+s]=t}}
+// muscles et tendons : fibres dessinées par calcul, tendues vers un pôle ; le rouge passe au nacré près du tendon
+function matiereFibres(o){const m=new THREE.MeshStandardMaterial({color:o.c,roughness:o.g===10?.55:.45,metalness:0});
+  m.onBeforeCompile=s=>{s.uniforms.uPole={value:new THREE.Vector4(...o.p)};s.uniforms.uT={value:new THREE.Color(TENDON)};s.uniforms.uB={value:new THREE.Color(o.c)};
+    s.vertexShader='varying vec3 vP;'+(o.h?'attribute float haut;varying float vHaut;':'')+'\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=position;'+(o.h?'vHaut=haut;':''));
+    s.fragmentShader='varying vec3 vP;uniform vec4 uPole;uniform vec3 uT;uniform vec3 uB;'+(o.h?'varying float vHaut;':'')+`
+float hs(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float br(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}
+`+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+{vec3 d=vP-uPole.xyz;float l=length(d);vec3 q=d/max(l,.001)*uPole.w;float pas=length(fwidth(vP)),n=br(q*.45+l*.01)*.6+mix(br(q*1.5+l*.03),.5,smoothstep(.25,.6,pas))*.4;
+bool nu=distance(diffuse,uB)<.02;`+(o.h?`if(nu)diffuseColor.rgb=mix(uT,diffuseColor.rgb,smoothstep(.06,.5,vHaut+(n-.5)*.55));`:'')+`diffuseColor.rgb*=`+(o.g===10?'.72+.56*n':'.86+.24*n')+`;}`)};return m}
 function matiere(o){
+  if(o.p)return matiereFibres(o);
+  if(o.g===12)return new THREE.MeshStandardMaterial({color:o.c,transparent:true,opacity:o.a,roughness:.35,metalness:0,side:THREE.DoubleSide,depthWrite:false});
   if(!o.x)return new THREE.MeshStandardMaterial({color:o.c,roughness:.62,metalness:0});
   const g=o.g===7||o.id.startsWith('labrum')?'lamelles':'fibres',m=new THREE.MeshStandardMaterial({color:o.c,transparent:true,opacity:o.a,roughness:.5,metalness:0,map:T[g+'couleur'],normalMap:T[g+'relief'],normalScale:new THREE.Vector2(.55,.55)}),[b,L,f0,x0,f1,x1]=o.b;
   if(L>0){m.onBeforeCompile=s=>{s.uniforms.uBout={value:new THREE.Vector4(b,L,f0,f1)};s.uniforms.uAncre={value:new THREE.Vector2(x0,x1)};s.uniforms.uOs={value:new THREE.Color(IVOIRE)};
@@ -177,10 +189,10 @@ async function demarrer(){
     if(o.x){const s=new Uint16Array(buf,o.o+k,o.v*2),w=new Float32Array(o.v*2);for(let i=0;i<w.length;i++)w[i]=s[i]/65535*o.x[2+i%2]+o.x[i%2];g.setAttribute('uv',new THREE.BufferAttribute(w,2));k+=o.v*4}
     if(o.h){g.setAttribute('haut',new THREE.BufferAttribute(new Uint8Array(buf,o.o+k,o.v),1,true));k+=o.v+o.v%2}
     g.setIndex(new THREE.BufferAttribute(new Uint16Array(buf,o.o+k,o.t*3),1));g.computeVertexNormals();
-    o.c=o.g===9?(o.id.startsWith('labrum')?DISQUE:o.id.startsWith('zona')?LIGAMENT:CAPSULE):o.g===6?LIGAMENT:o.g===7?DISQUE:o.id.startsWith('cartilago')?CARTILAGE:o.g===5?(o.id.startsWith('dens')?AJOUT:OSREC):o.id.startsWith('dens')?DENT:IVOIRE;o.a=o.x?(o.id.startsWith('capsula')?.82:o.g===7||o.g===9?1:.93):1;o.cle=net(o.la+' '+o.fr);
+    o.c=o.g===10?MUSCLE:o.g===11?TENDON:o.g===12?FASCIA:o.g===9?(o.id.startsWith('labrum')?DISQUE:o.id.startsWith('zona')?LIGAMENT:CAPSULE):o.g===6?LIGAMENT:o.g===7?DISQUE:o.id.startsWith('cartilago')?CARTILAGE:o.g===5?(o.id.startsWith('dens')?AJOUT:OSREC):o.id.startsWith('dens')?DENT:IVOIRE;o.a=o.g===12?.42:o.x?(o.id.startsWith('capsula')?.82:o.g===7||o.g===9?1:.93):1;o.cle=net(o.la+' '+o.fr);
     o.mat=matiere(o);o.m=new THREE.Mesh(g,o.mat);o.m.userData.o=o;scene.add(o.m);os.push(o)}
   os.sort((a,b)=>a.g-b.g||a.fr.localeCompare(b.fr,'fr',{numeric:true}));
-  new ResizeObserver(taille).observe(toile);taille();cadrer([0,-1,0]);$('attente').hidden=true;
+  new ResizeObserver(taille).observe(toile);taille();cadrer([0,-1,0]);$('attente').hidden=true;appliquer();
   let x0,y0,t0,n=0;const rayon=new THREE.Raycaster();
   toile.addEventListener('pointerdown',e=>{n=e.isPrimary?1:2;x0=e.clientX;y0=e.clientY;t0=e.timeStamp});
   toile.addEventListener('pointerup',e=>{if(n!==1||Math.hypot(e.clientX-x0,e.clientY-y0)>8||e.timeStamp-t0>500)return;
