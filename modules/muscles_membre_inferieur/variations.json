@@ -1,0 +1,73 @@
+[
+ {
+  "id": "absence_plantaire",
+  "structures": [
+   "musculus_plantaris_dx",
+   "musculus_plantaris_sn",
+   "tendo_plantaris_dx",
+   "tendo_plantaris_proximalis_dx",
+   "tendo_plantaris_proximalis_sn",
+   "tendo_plantaris_sn"
+  ],
+  "description": "Absence du muscle plantaire",
+  "frequence": "9,4 % (complément de la prévalence brute de 90,6 %)",
+  "population": "Méta-analyse de 41 études, 10 062 jambes",
+  "sources": [
+   "yammine_2019"
+  ]
+ },
+ {
+  "id": "court_flechisseur_cinquieme",
+  "structures": [
+   "musculus_flexor_digitorum_brevis_dx",
+   "musculus_flexor_digitorum_brevis_sn",
+   "tendo_flexor_digitorum_brevis_dx",
+   "tendo_flexor_digitorum_brevis_sn"
+  ],
+  "description": "Absence du tendon du court fléchisseur destiné au cinquième orteil",
+  "frequence": "23 %",
+  "population": "Non précisée par le traité",
+  "sources": [
+   "gray_1918_pied"
+  ]
+ },
+ {
+  "id": "quatrieme_fibulaire",
+  "structures": [
+   "musculus_fibularis_brevis_dx",
+   "musculus_fibularis_brevis_sn"
+  ],
+  "description": "Muscle quatrième fibulaire surnuméraire",
+  "frequence": "Environ 13 % (Gruber, cité par Gray)",
+  "population": "Non précisée par le traité",
+  "sources": [
+   "gray_1918_jambe"
+  ]
+ },
+ {
+  "id": "psoas_mineur",
+  "structures": [
+   "musculus_psoas_major_dx",
+   "musculus_psoas_major_sn"
+  ],
+  "description": "Muscle petit psoas souvent absent ; non recherché chez ce sujet",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_iliaque"
+  ]
+ },
+ {
+  "id": "absence_piriforme",
+  "structures": [
+   "musculus_piriformis_dx",
+   "musculus_piriformis_sn"
+  ],
+  "description": "Piriforme traversé par le nerf fibulaire commun, ou absent",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_cuisse"
+  ]
+ }
+]

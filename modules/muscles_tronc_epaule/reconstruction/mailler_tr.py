@@ -15,13 +15,17 @@ def modele2(p,c,os_):
         if n not in _K:v=transf(n,VO[n].astype(float));_K[n]=cKDTree(v[::3])
         D.append(_K[n].query(p)[0]);Q.append(inverse(n,p))
     w=1/(np.stack(D,1)+4)**3;w/=w.sum(1,keepdims=True);return sum(w[:,i:i+1]*q for i,q in enumerate(Q))
-E_=(1,.66,.66)
+E_=(1,.66,.66);ABIM=[]
 def champ(m,sig,z=0,r=1.6):
     d=nd.distance_transform_edt(~m,sampling=E_)<r;m=(nd.distance_transform_edt(d,sampling=E_)>r)|m
     f=np.where(m,nd.distance_transform_edt(m,sampling=E_),-nd.distance_transform_edt(~m,sampling=E_)).astype('f4');
     if z<1487 and z+len(f)>1500:
         i,j=1487-z,1500-z
         for q in range(i+1,j):f[q]=f[i]*(j-q)/(j-i)+f[j]*(q-i)/(j-i)
+    for i0,j0 in ABIM:
+        if z<i0 and z+len(f)>j0:
+            i,j=i0-z,j0-z
+            for q in range(i+1,j):f[q]=f[i]*(j-q)/(j-i)+f[j]*(q-i)/(j-i)
     vol=(f>0).sum();f=nd.gaussian_filter(np.clip(f,-6,6),sig);return f,np.partition(f.ravel(),-vol)[-vol]
 def vers(v,o,c,k):
     v=v+o;return modele2(np.stack([(2*(v[:,2]+.25)-1024)*.33,(568-2*(v[:,1]+.25))*.33,963-v[:,0]],1),c,OSM[k])

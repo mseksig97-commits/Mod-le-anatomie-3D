@@ -1,0 +1,1092 @@
+{
+ "aponeurosis_glutea_dx": {
+  "triangles": 12696,
+  "p95_mm": 0.04,
+  "max_mm": 0.261
+ },
+ "aponeurosis_glutea_sn": {
+  "triangles": 11206,
+  "p95_mm": 0.03,
+  "max_mm": 0.269
+ },
+ "aponeurosis_plantaris_dx": {
+  "triangles": 4698,
+  "p95_mm": 0.031,
+  "max_mm": 0.098
+ },
+ "aponeurosis_plantaris_sn": {
+  "triangles": 4556,
+  "p95_mm": 0.03,
+  "max_mm": 0.056
+ },
+ "fascia_cruris_dx": {
+  "triangles": 15882,
+  "p95_mm": 0.038,
+  "max_mm": 0.231
+ },
+ "fascia_cruris_lamina_profunda_dx": {
+  "triangles": 13932,
+  "p95_mm": 0.031,
+  "max_mm": 0.169
+ },
+ "fascia_cruris_lamina_profunda_sn": {
+  "triangles": 18258,
+  "p95_mm": 0.046,
+  "max_mm": 0.21
+ },
+ "fascia_cruris_sn": {
+  "triangles": 17526,
+  "p95_mm": 0.05,
+  "max_mm": 0.236
+ },
+ "fascia_lata_dx": {
+  "triangles": 21442,
+  "p95_mm": 0.051,
+  "max_mm": 0.271
+ },
+ "fascia_lata_sn": {
+  "triangles": 31060,
+  "p95_mm": 0.268,
+  "max_mm": 0.637
+ },
+ "musculi_gemelli_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.035,
+  "max_mm": 0.062
+ },
+ "musculi_gemelli_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.045,
+  "max_mm": 0.07
+ },
+ "musculi_interossei_pedis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.117,
+  "max_mm": 0.161
+ },
+ "musculi_interossei_pedis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.09,
+  "max_mm": 0.131
+ },
+ "musculi_lumbricales_pedis_dx": {
+  "triangles": 1392,
+  "p95_mm": 0.033,
+  "max_mm": 0.047
+ },
+ "musculi_lumbricales_pedis_sn": {
+  "triangles": 726,
+  "p95_mm": 0.037,
+  "max_mm": 0.042
+ },
+ "musculus_abductor_digiti_minimi_pedis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.073,
+  "max_mm": 0.106
+ },
+ "musculus_abductor_digiti_minimi_pedis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.051,
+  "max_mm": 0.088
+ },
+ "musculus_abductor_hallucis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.084,
+  "max_mm": 0.127
+ },
+ "musculus_abductor_hallucis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.059,
+  "max_mm": 0.086
+ },
+ "musculus_adductor_brevis_dx": {
+  "triangles": 2968,
+  "p95_mm": 0.095,
+  "max_mm": 0.134
+ },
+ "musculus_adductor_brevis_sn": {
+  "triangles": 3046,
+  "p95_mm": 0.096,
+  "max_mm": 0.152
+ },
+ "musculus_adductor_hallucis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.06,
+  "max_mm": 0.085
+ },
+ "musculus_adductor_hallucis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.061,
+  "max_mm": 0.083
+ },
+ "musculus_adductor_longus_dx": {
+  "triangles": 3574,
+  "p95_mm": 0.081,
+  "max_mm": 0.155
+ },
+ "musculus_adductor_longus_sn": {
+  "triangles": 3162,
+  "p95_mm": 0.064,
+  "max_mm": 0.102
+ },
+ "musculus_adductor_magnus_dx": {
+  "triangles": 8094,
+  "p95_mm": 0.084,
+  "max_mm": 0.151
+ },
+ "musculus_adductor_magnus_sn": {
+  "triangles": 8440,
+  "p95_mm": 0.083,
+  "max_mm": 0.165
+ },
+ "musculus_biceps_femoris_caput_breve_dx": {
+  "triangles": 2432,
+  "p95_mm": 0.055,
+  "max_mm": 0.09
+ },
+ "musculus_biceps_femoris_caput_breve_sn": {
+  "triangles": 2102,
+  "p95_mm": 0.072,
+  "max_mm": 0.124
+ },
+ "musculus_biceps_femoris_caput_longum_dx": {
+  "triangles": 4060,
+  "p95_mm": 0.049,
+  "max_mm": 0.102
+ },
+ "musculus_biceps_femoris_caput_longum_sn": {
+  "triangles": 4164,
+  "p95_mm": 0.051,
+  "max_mm": 0.086
+ },
+ "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.041,
+  "max_mm": 0.067
+ },
+ "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.037,
+  "max_mm": 0.061
+ },
+ "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": {
+  "triangles": 2480,
+  "p95_mm": 0.103,
+  "max_mm": 0.173
+ },
+ "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": {
+  "triangles": 2552,
+  "p95_mm": 0.092,
+  "max_mm": 0.137
+ },
+ "musculus_extensor_hallucis_longus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.058,
+  "max_mm": 0.078
+ },
+ "musculus_extensor_hallucis_longus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.059,
+  "max_mm": 0.08
+ },
+ "musculus_fibularis_brevis_dx": {
+  "triangles": 2574,
+  "p95_mm": 0.073,
+  "max_mm": 0.128
+ },
+ "musculus_fibularis_brevis_sn": {
+  "triangles": 2510,
+  "p95_mm": 0.075,
+  "max_mm": 0.134
+ },
+ "musculus_fibularis_longus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.061,
+  "max_mm": 0.1
+ },
+ "musculus_fibularis_longus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.064,
+  "max_mm": 0.107
+ },
+ "musculus_flexor_digiti_minimi_brevis_pedis_dx": {
+  "triangles": 1604,
+  "p95_mm": 0.025,
+  "max_mm": 0.042
+ },
+ "musculus_flexor_digiti_minimi_brevis_pedis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.025,
+  "max_mm": 0.043
+ },
+ "musculus_flexor_digitorum_brevis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.071,
+  "max_mm": 0.113
+ },
+ "musculus_flexor_digitorum_brevis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.074,
+  "max_mm": 0.106
+ },
+ "musculus_flexor_digitorum_longus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.084,
+  "max_mm": 0.137
+ },
+ "musculus_flexor_digitorum_longus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.11,
+  "max_mm": 0.165
+ },
+ "musculus_flexor_hallucis_brevis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.061,
+  "max_mm": 0.09
+ },
+ "musculus_flexor_hallucis_brevis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.058,
+  "max_mm": 0.08
+ },
+ "musculus_flexor_hallucis_longus_dx": {
+  "triangles": 3176,
+  "p95_mm": 0.077,
+  "max_mm": 0.137
+ },
+ "musculus_flexor_hallucis_longus_sn": {
+  "triangles": 3058,
+  "p95_mm": 0.092,
+  "max_mm": 0.158
+ },
+ "musculus_gastrocnemius_caput_laterale_dx": {
+  "triangles": 2792,
+  "p95_mm": 0.065,
+  "max_mm": 0.106
+ },
+ "musculus_gastrocnemius_caput_laterale_sn": {
+  "triangles": 2706,
+  "p95_mm": 0.069,
+  "max_mm": 0.104
+ },
+ "musculus_gastrocnemius_caput_mediale_dx": {
+  "triangles": 4484,
+  "p95_mm": 0.047,
+  "max_mm": 0.072
+ },
+ "musculus_gastrocnemius_caput_mediale_sn": {
+  "triangles": 5046,
+  "p95_mm": 0.059,
+  "max_mm": 0.081
+ },
+ "musculus_gluteus_maximus_dx": {
+  "triangles": 11404,
+  "p95_mm": 0.073,
+  "max_mm": 0.137
+ },
+ "musculus_gluteus_maximus_sn": {
+  "triangles": 11216,
+  "p95_mm": 0.07,
+  "max_mm": 0.123
+ },
+ "musculus_gluteus_medius_dx": {
+  "triangles": 7192,
+  "p95_mm": 0.069,
+  "max_mm": 0.112
+ },
+ "musculus_gluteus_medius_sn": {
+  "triangles": 7774,
+  "p95_mm": 0.064,
+  "max_mm": 0.124
+ },
+ "musculus_gluteus_minimus_dx": {
+  "triangles": 2914,
+  "p95_mm": 0.076,
+  "max_mm": 0.123
+ },
+ "musculus_gluteus_minimus_sn": {
+  "triangles": 3032,
+  "p95_mm": 0.079,
+  "max_mm": 0.122
+ },
+ "musculus_gracilis_dx": {
+  "triangles": 2820,
+  "p95_mm": 0.052,
+  "max_mm": 0.086
+ },
+ "musculus_gracilis_sn": {
+  "triangles": 2780,
+  "p95_mm": 0.055,
+  "max_mm": 0.093
+ },
+ "musculus_iliacus_dx": {
+  "triangles": 5554,
+  "p95_mm": 0.056,
+  "max_mm": 0.099
+ },
+ "musculus_iliacus_sn": {
+  "triangles": 5440,
+  "p95_mm": 0.062,
+  "max_mm": 0.099
+ },
+ "musculus_obturatorius_externus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.076,
+  "max_mm": 0.139
+ },
+ "musculus_obturatorius_externus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.081,
+  "max_mm": 0.122
+ },
+ "musculus_obturatorius_internus_dx": {
+  "triangles": 2062,
+  "p95_mm": 0.091,
+  "max_mm": 0.17
+ },
+ "musculus_obturatorius_internus_sn": {
+  "triangles": 1816,
+  "p95_mm": 0.092,
+  "max_mm": 0.135
+ },
+ "musculus_pectineus_dx": {
+  "triangles": 1818,
+  "p95_mm": 0.109,
+  "max_mm": 0.183
+ },
+ "musculus_pectineus_sn": {
+  "triangles": 1822,
+  "p95_mm": 0.076,
+  "max_mm": 0.136
+ },
+ "musculus_piriformis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.07,
+  "max_mm": 0.102
+ },
+ "musculus_piriformis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.083,
+  "max_mm": 0.114
+ },
+ "musculus_plantaris_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.049,
+  "max_mm": 0.079
+ },
+ "musculus_plantaris_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.054,
+  "max_mm": 0.078
+ },
+ "musculus_popliteus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.046,
+  "max_mm": 0.065
+ },
+ "musculus_popliteus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.048,
+  "max_mm": 0.077
+ },
+ "musculus_psoas_major_dx": {
+  "triangles": 5806,
+  "p95_mm": 0.106,
+  "max_mm": 0.219
+ },
+ "musculus_psoas_major_sn": {
+  "triangles": 5260,
+  "p95_mm": 0.099,
+  "max_mm": 0.169
+ },
+ "musculus_quadratus_femoris_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.058,
+  "max_mm": 0.091
+ },
+ "musculus_quadratus_femoris_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.066,
+  "max_mm": 0.089
+ },
+ "musculus_quadratus_plantae_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.068,
+  "max_mm": 0.1
+ },
+ "musculus_quadratus_plantae_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.063,
+  "max_mm": 0.109
+ },
+ "musculus_rectus_femoris_dx": {
+  "triangles": 3324,
+  "p95_mm": 0.048,
+  "max_mm": 0.08
+ },
+ "musculus_rectus_femoris_sn": {
+  "triangles": 3398,
+  "p95_mm": 0.046,
+  "max_mm": 0.087
+ },
+ "musculus_sartorius_dx": {
+  "triangles": 4726,
+  "p95_mm": 0.065,
+  "max_mm": 0.104
+ },
+ "musculus_sartorius_sn": {
+  "triangles": 4184,
+  "p95_mm": 0.065,
+  "max_mm": 0.119
+ },
+ "musculus_semimembranosus_dx": {
+  "triangles": 4488,
+  "p95_mm": 0.054,
+  "max_mm": 0.09
+ },
+ "musculus_semimembranosus_sn": {
+  "triangles": 4798,
+  "p95_mm": 0.059,
+  "max_mm": 0.099
+ },
+ "musculus_semitendinosus_dx": {
+  "triangles": 3004,
+  "p95_mm": 0.065,
+  "max_mm": 0.103
+ },
+ "musculus_semitendinosus_sn": {
+  "triangles": 3056,
+  "p95_mm": 0.074,
+  "max_mm": 0.115
+ },
+ "musculus_soleus_dx": {
+  "triangles": 7260,
+  "p95_mm": 0.066,
+  "max_mm": 0.106
+ },
+ "musculus_soleus_sn": {
+  "triangles": 7138,
+  "p95_mm": 0.078,
+  "max_mm": 0.122
+ },
+ "musculus_tensor_fasciae_latae_dx": {
+  "triangles": 2212,
+  "p95_mm": 0.06,
+  "max_mm": 0.104
+ },
+ "musculus_tensor_fasciae_latae_sn": {
+  "triangles": 2244,
+  "p95_mm": 0.086,
+  "max_mm": 0.137
+ },
+ "musculus_tibialis_anterior_dx": {
+  "triangles": 2850,
+  "p95_mm": 0.056,
+  "max_mm": 0.096
+ },
+ "musculus_tibialis_anterior_sn": {
+  "triangles": 2794,
+  "p95_mm": 0.063,
+  "max_mm": 0.1
+ },
+ "musculus_tibialis_posterior_dx": {
+  "triangles": 2726,
+  "p95_mm": 0.09,
+  "max_mm": 0.142
+ },
+ "musculus_tibialis_posterior_sn": {
+  "triangles": 2514,
+  "p95_mm": 0.101,
+  "max_mm": 0.162
+ },
+ "musculus_vastus_intermedius_dx": {
+  "triangles": 5464,
+  "p95_mm": 0.064,
+  "max_mm": 0.115
+ },
+ "musculus_vastus_intermedius_sn": {
+  "triangles": 5940,
+  "p95_mm": 0.072,
+  "max_mm": 0.129
+ },
+ "musculus_vastus_lateralis_dx": {
+  "triangles": 11034,
+  "p95_mm": 0.056,
+  "max_mm": 0.101
+ },
+ "musculus_vastus_lateralis_sn": {
+  "triangles": 11028,
+  "p95_mm": 0.055,
+  "max_mm": 0.098
+ },
+ "musculus_vastus_medialis_dx": {
+  "triangles": 5486,
+  "p95_mm": 0.054,
+  "max_mm": 0.096
+ },
+ "musculus_vastus_medialis_sn": {
+  "triangles": 5672,
+  "p95_mm": 0.052,
+  "max_mm": 0.102
+ },
+ "retinaculum_extensorum_inferius_pedis_dx": {
+  "triangles": 1052,
+  "p95_mm": 0.019,
+  "max_mm": 0.032
+ },
+ "retinaculum_extensorum_inferius_pedis_sn": {
+  "triangles": 1016,
+  "p95_mm": 0.019,
+  "max_mm": 0.032
+ },
+ "retinaculum_extensorum_superius_pedis_dx": {
+  "triangles": 2726,
+  "p95_mm": 0.014,
+  "max_mm": 0.024
+ },
+ "retinaculum_extensorum_superius_pedis_sn": {
+  "triangles": 2802,
+  "p95_mm": 0.013,
+  "max_mm": 0.017
+ },
+ "retinaculum_fibularium_inferius_dx": {
+  "triangles": 458,
+  "p95_mm": 0.024,
+  "max_mm": 0.038
+ },
+ "retinaculum_fibularium_inferius_sn": {
+  "triangles": 466,
+  "p95_mm": 0.029,
+  "max_mm": 0.04
+ },
+ "retinaculum_fibularium_superius_dx": {
+  "triangles": 764,
+  "p95_mm": 0.022,
+  "max_mm": 0.031
+ },
+ "retinaculum_fibularium_superius_sn": {
+  "triangles": 780,
+  "p95_mm": 0.025,
+  "max_mm": 0.042
+ },
+ "retinaculum_flexorum_pedis_dx": {
+  "triangles": 1866,
+  "p95_mm": 0.019,
+  "max_mm": 0.027
+ },
+ "retinaculum_flexorum_pedis_sn": {
+  "triangles": 1734,
+  "p95_mm": 0.019,
+  "max_mm": 0.041
+ },
+ "septum_intermusculare_cruris_anterius_dx": {
+  "triangles": 5070,
+  "p95_mm": 0.037,
+  "max_mm": 0.075
+ },
+ "septum_intermusculare_cruris_anterius_sn": {
+  "triangles": 5400,
+  "p95_mm": 0.028,
+  "max_mm": 0.043
+ },
+ "septum_intermusculare_cruris_posterius_dx": {
+  "triangles": 6892,
+  "p95_mm": 0.034,
+  "max_mm": 0.07
+ },
+ "septum_intermusculare_cruris_posterius_sn": {
+  "triangles": 6968,
+  "p95_mm": 0.052,
+  "max_mm": 0.269
+ },
+ "septum_intermusculare_femoris_laterale_dx": {
+  "triangles": 3924,
+  "p95_mm": 0.026,
+  "max_mm": 0.266
+ },
+ "septum_intermusculare_femoris_laterale_sn": {
+  "triangles": 5900,
+  "p95_mm": 0.044,
+  "max_mm": 0.268
+ },
+ "septum_intermusculare_femoris_mediale_dx": {
+  "triangles": 8748,
+  "p95_mm": 0.032,
+  "max_mm": 0.156
+ },
+ "septum_intermusculare_femoris_mediale_sn": {
+  "triangles": 10338,
+  "p95_mm": 0.249,
+  "max_mm": 0.396
+ },
+ "tendo_abductor_digiti_minimi_pedis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.016,
+  "max_mm": 0.02
+ },
+ "tendo_abductor_digiti_minimi_pedis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.017,
+  "max_mm": 0.032
+ },
+ "tendo_abductor_hallucis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.018,
+  "max_mm": 0.026
+ },
+ "tendo_abductor_hallucis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.023,
+  "max_mm": 0.043
+ },
+ "tendo_adductor_brevis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.026,
+  "max_mm": 0.041
+ },
+ "tendo_adductor_brevis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.031,
+  "max_mm": 0.052
+ },
+ "tendo_adductor_hallucis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.02,
+  "max_mm": 0.038
+ },
+ "tendo_adductor_hallucis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.021,
+  "max_mm": 0.033
+ },
+ "tendo_adductor_longus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.033,
+  "max_mm": 0.05
+ },
+ "tendo_adductor_longus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.029,
+  "max_mm": 0.047
+ },
+ "tendo_adductor_magnus_distalis_dx": {
+  "triangles": 3134,
+  "p95_mm": 0.03,
+  "max_mm": 0.056
+ },
+ "tendo_adductor_magnus_distalis_sn": {
+  "triangles": 3698,
+  "p95_mm": 0.027,
+  "max_mm": 0.046
+ },
+ "tendo_adductor_magnus_dx": {
+  "triangles": 2534,
+  "p95_mm": 0.027,
+  "max_mm": 0.037
+ },
+ "tendo_adductor_magnus_sn": {
+  "triangles": 2262,
+  "p95_mm": 0.031,
+  "max_mm": 0.049
+ },
+ "tendo_biceps_femoris_dx": {
+  "triangles": 3582,
+  "p95_mm": 0.034,
+  "max_mm": 0.053
+ },
+ "tendo_biceps_femoris_sn": {
+  "triangles": 3644,
+  "p95_mm": 0.033,
+  "max_mm": 0.063
+ },
+ "tendo_calcaneus_dx": {
+  "triangles": 16270,
+  "p95_mm": 0.019,
+  "max_mm": 0.038
+ },
+ "tendo_calcaneus_sn": {
+  "triangles": 16182,
+  "p95_mm": 0.019,
+  "max_mm": 0.043
+ },
+ "tendo_extensor_digitorum_brevis_et_hallucis_brevis_dx": {
+  "triangles": 3516,
+  "p95_mm": 0.045,
+  "max_mm": 0.088
+ },
+ "tendo_extensor_digitorum_brevis_et_hallucis_brevis_sn": {
+  "triangles": 3624,
+  "p95_mm": 0.047,
+  "max_mm": 0.087
+ },
+ "tendo_extensor_digitorum_longus_et_fibularis_tertius_dx": {
+  "triangles": 7798,
+  "p95_mm": 0.038,
+  "max_mm": 0.074
+ },
+ "tendo_extensor_digitorum_longus_et_fibularis_tertius_sn": {
+  "triangles": 8034,
+  "p95_mm": 0.038,
+  "max_mm": 0.064
+ },
+ "tendo_extensor_hallucis_longus_dx": {
+  "triangles": 3374,
+  "p95_mm": 0.036,
+  "max_mm": 0.052
+ },
+ "tendo_extensor_hallucis_longus_sn": {
+  "triangles": 3482,
+  "p95_mm": 0.034,
+  "max_mm": 0.064
+ },
+ "tendo_fibularis_brevis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.038,
+  "max_mm": 0.06
+ },
+ "tendo_fibularis_brevis_sn": {
+  "triangles": 1848,
+  "p95_mm": 0.037,
+  "max_mm": 0.054
+ },
+ "tendo_fibularis_longus_dx": {
+  "triangles": 5334,
+  "p95_mm": 0.031,
+  "max_mm": 0.061
+ },
+ "tendo_fibularis_longus_sn": {
+  "triangles": 5408,
+  "p95_mm": 0.032,
+  "max_mm": 0.05
+ },
+ "tendo_flexor_digiti_minimi_brevis_pedis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.019,
+  "max_mm": 0.026
+ },
+ "tendo_flexor_digiti_minimi_brevis_pedis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.019,
+  "max_mm": 0.032
+ },
+ "tendo_flexor_digitorum_brevis_dx": {
+  "triangles": 4272,
+  "p95_mm": 0.05,
+  "max_mm": 0.08
+ },
+ "tendo_flexor_digitorum_brevis_sn": {
+  "triangles": 4228,
+  "p95_mm": 0.043,
+  "max_mm": 0.076
+ },
+ "tendo_flexor_digitorum_longus_dx": {
+  "triangles": 7690,
+  "p95_mm": 0.039,
+  "max_mm": 0.062
+ },
+ "tendo_flexor_digitorum_longus_sn": {
+  "triangles": 7600,
+  "p95_mm": 0.037,
+  "max_mm": 0.062
+ },
+ "tendo_flexor_hallucis_brevis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.032,
+  "max_mm": 0.058
+ },
+ "tendo_flexor_hallucis_brevis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.035,
+  "max_mm": 0.055
+ },
+ "tendo_flexor_hallucis_longus_dx": {
+  "triangles": 4866,
+  "p95_mm": 0.034,
+  "max_mm": 0.062
+ },
+ "tendo_flexor_hallucis_longus_sn": {
+  "triangles": 5048,
+  "p95_mm": 0.036,
+  "max_mm": 0.068
+ },
+ "tendo_gastrocnemius_dx": {
+  "triangles": 3114,
+  "p95_mm": 0.03,
+  "max_mm": 0.051
+ },
+ "tendo_gastrocnemius_sn": {
+  "triangles": 3486,
+  "p95_mm": 0.03,
+  "max_mm": 0.044
+ },
+ "tendo_gemelli_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.016,
+  "max_mm": 0.03
+ },
+ "tendo_gemelli_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.017,
+  "max_mm": 0.025
+ },
+ "tendo_gluteus_maximus_dx": {
+  "triangles": 2572,
+  "p95_mm": 0.036,
+  "max_mm": 0.054
+ },
+ "tendo_gluteus_maximus_sn": {
+  "triangles": 2150,
+  "p95_mm": 0.031,
+  "max_mm": 0.048
+ },
+ "tendo_gluteus_medius_dx": {
+  "triangles": 2032,
+  "p95_mm": 0.041,
+  "max_mm": 0.066
+ },
+ "tendo_gluteus_medius_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.039,
+  "max_mm": 0.056
+ },
+ "tendo_gluteus_minimus_dx": {
+  "triangles": 2322,
+  "p95_mm": 0.035,
+  "max_mm": 0.063
+ },
+ "tendo_gluteus_minimus_sn": {
+  "triangles": 2044,
+  "p95_mm": 0.036,
+  "max_mm": 0.06
+ },
+ "tendo_gracilis_distalis_dx": {
+  "triangles": 3446,
+  "p95_mm": 0.027,
+  "max_mm": 0.055
+ },
+ "tendo_gracilis_distalis_sn": {
+  "triangles": 3518,
+  "p95_mm": 0.029,
+  "max_mm": 0.051
+ },
+ "tendo_gracilis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.03,
+  "max_mm": 0.043
+ },
+ "tendo_gracilis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.03,
+  "max_mm": 0.043
+ },
+ "tendo_iliopsoas_dx": {
+  "triangles": 5412,
+  "p95_mm": 0.033,
+  "max_mm": 0.059
+ },
+ "tendo_iliopsoas_sn": {
+  "triangles": 4544,
+  "p95_mm": 0.028,
+  "max_mm": 0.057
+ },
+ "tendo_interossei_pedis_dx": {
+  "triangles": 3662,
+  "p95_mm": 0.041,
+  "max_mm": 0.093
+ },
+ "tendo_interossei_pedis_sn": {
+  "triangles": 3742,
+  "p95_mm": 0.043,
+  "max_mm": 0.062
+ },
+ "tendo_ischiocrurales_dx": {
+  "triangles": 7686,
+  "p95_mm": 0.027,
+  "max_mm": 0.053
+ },
+ "tendo_ischiocrurales_sn": {
+  "triangles": 7938,
+  "p95_mm": 0.026,
+  "max_mm": 0.049
+ },
+ "tendo_lumbricales_pedis_dx": {
+  "triangles": 1820,
+  "p95_mm": 0.048,
+  "max_mm": 0.07
+ },
+ "tendo_lumbricales_pedis_sn": {
+  "triangles": 2144,
+  "p95_mm": 0.043,
+  "max_mm": 0.071
+ },
+ "tendo_obturatorius_externus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.026,
+  "max_mm": 0.04
+ },
+ "tendo_obturatorius_externus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.027,
+  "max_mm": 0.04
+ },
+ "tendo_obturatorius_internus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.039,
+  "max_mm": 0.052
+ },
+ "tendo_obturatorius_internus_sn": {
+  "triangles": 2108,
+  "p95_mm": 0.033,
+  "max_mm": 0.059
+ },
+ "tendo_pectineus_dx": {
+  "triangles": 2902,
+  "p95_mm": 0.038,
+  "max_mm": 0.072
+ },
+ "tendo_pectineus_sn": {
+  "triangles": 2464,
+  "p95_mm": 0.035,
+  "max_mm": 0.051
+ },
+ "tendo_piriformis_dx": {
+  "triangles": 2370,
+  "p95_mm": 0.036,
+  "max_mm": 0.062
+ },
+ "tendo_piriformis_sn": {
+  "triangles": 4386,
+  "p95_mm": 0.033,
+  "max_mm": 0.061
+ },
+ "tendo_plantaris_dx": {
+  "triangles": 3612,
+  "p95_mm": 0.037,
+  "max_mm": 0.074
+ },
+ "tendo_plantaris_proximalis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.026,
+  "max_mm": 0.044
+ },
+ "tendo_plantaris_proximalis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.027,
+  "max_mm": 0.045
+ },
+ "tendo_plantaris_sn": {
+  "triangles": 3504,
+  "p95_mm": 0.036,
+  "max_mm": 0.052
+ },
+ "tendo_popliteus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.037,
+  "max_mm": 0.056
+ },
+ "tendo_popliteus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.029,
+  "max_mm": 0.054
+ },
+ "tendo_quadriceps_femoris_dx": {
+  "triangles": 10746,
+  "p95_mm": 0.023,
+  "max_mm": 0.055
+ },
+ "tendo_quadriceps_femoris_sn": {
+  "triangles": 11782,
+  "p95_mm": 0.026,
+  "max_mm": 0.044
+ },
+ "tendo_rectus_femoris_proximalis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.027,
+  "max_mm": 0.039
+ },
+ "tendo_rectus_femoris_proximalis_sn": {
+  "triangles": 1900,
+  "p95_mm": 0.033,
+  "max_mm": 0.062
+ },
+ "tendo_sartorius_distalis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.033,
+  "max_mm": 0.051
+ },
+ "tendo_sartorius_distalis_sn": {
+  "triangles": 2090,
+  "p95_mm": 0.031,
+  "max_mm": 0.069
+ },
+ "tendo_sartorius_proximalis_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.024,
+  "max_mm": 0.04
+ },
+ "tendo_sartorius_proximalis_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.022,
+  "max_mm": 0.033
+ },
+ "tendo_semimembranosus_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.022,
+  "max_mm": 0.037
+ },
+ "tendo_semimembranosus_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.023,
+  "max_mm": 0.04
+ },
+ "tendo_semitendinosus_distalis_dx": {
+  "triangles": 3650,
+  "p95_mm": 0.028,
+  "max_mm": 0.05
+ },
+ "tendo_semitendinosus_distalis_sn": {
+  "triangles": 3752,
+  "p95_mm": 0.03,
+  "max_mm": 0.054
+ },
+ "tendo_tensor_fasciae_latae_dx": {
+  "triangles": 1800,
+  "p95_mm": 0.02,
+  "max_mm": 0.032
+ },
+ "tendo_tensor_fasciae_latae_sn": {
+  "triangles": 1800,
+  "p95_mm": 0.024,
+  "max_mm": 0.036
+ },
+ "tendo_tibialis_anterior_dx": {
+  "triangles": 4678,
+  "p95_mm": 0.028,
+  "max_mm": 0.059
+ },
+ "tendo_tibialis_anterior_sn": {
+  "triangles": 4724,
+  "p95_mm": 0.029,
+  "max_mm": 0.05
+ },
+ "tendo_tibialis_posterior_dx": {
+  "triangles": 4068,
+  "p95_mm": 0.037,
+  "max_mm": 0.059
+ },
+ "tendo_tibialis_posterior_sn": {
+  "triangles": 3890,
+  "p95_mm": 0.035,
+  "max_mm": 0.06
+ },
+ "tractus_iliotibialis_dx": {
+  "triangles": 2182,
+  "p95_mm": 0.033,
+  "max_mm": 0.067
+ },
+ "tractus_iliotibialis_sn": {
+  "triangles": 2182,
+  "p95_mm": 0.032,
+  "max_mm": 0.058
+ }
+}
