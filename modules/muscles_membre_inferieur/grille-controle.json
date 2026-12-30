@@ -2239,7 +2239,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 3
+    "ecart_volume_gauche_droite_pct": 2
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2278,12 +2278,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 347.9,
+    "cm3": 347.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 3
+    "ecart_volume_gauche_droite_pct": 2
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2498,12 +2498,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 215.3,
+    "cm3": 212.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 4
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2511,7 +2511,18 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_obliquus_internus_abdominis_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_obliquus_externus_abdominis_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2542,12 +2553,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 223.5,
+    "cm3": 219.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 4
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2555,7 +2566,18 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_obliquus_externus_abdominis_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_transversus_abdominis_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {

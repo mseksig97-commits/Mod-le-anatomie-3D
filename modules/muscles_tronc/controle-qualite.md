@@ -4,6 +4,18 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles du tronc, de face, de dos et de côté](modele/apercu.jpg)
 
+## Paroi de l’abdomen refaite (30 décembre 2026, nuit)
+
+À la demande du responsable du projet, qui jugeait la paroi mal faite (muscles discontinus, mal superposés). Constat : l’oblique interne et le transverse relevés ne couvraient qu’un lambeau du flanc, l’oblique externe était troué vers les côtes.
+
+- Oblique externe, oblique interne et transverse sont refaits en trois nappes continues, superposées dans cet ordre, à 0,5 mm l’une de l’autre ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md), `larges.py`). **Leurs limites sont calculées sur les os du modèle et d’après des descriptions, elles ne sont plus relevées sur les coupes.** Des planches d’atlas ont été regardées, aucune n’a été décalquée.
+- Oblique externe : digitations schématiques sur les côtes 5 à 12. Contact vérifié avec les côtes 5 à 10, la crête iliaque ; non établi avec les côtes 11 et 12.
+- Oblique interne et transverse : s’arrêtent à la ligne semi-lunaire. La partie charnue du transverse derrière le muscle droit et le dédoublement de l’aponévrose de l’oblique interne ne sont pas modélisés.
+- Épaisseurs : médiane de chaque pièce relevée (oblique externe 4,9 mm sur le flanc, oblique interne 8,7 mm, transverse 5,4 mm à droite). Les volumes de ces muscles changent donc fortement ; ceux des sections suivantes ne valent plus.
+- Dentelé postéro-inférieur : trous comblés dans son contour ; son contact avec la 12e côte est perdu.
+- Fascia transversalis reculé derrière le transverse, de 31 mm au plus.
+- Non validé : limite entre chair et aponévrose, direction des fibres, étendue en arrière.
+
 ## Forme idéalisée d’un homme musclé (30 décembre 2026)
 
 24 muscles de ce module ont été lissés le long de leurs fibres et agrandis ou déplacés ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les volumes et écarts donnés dans les sections suivantes sont ceux d’avant cette étape.** Détail par muscle : [grille-controle.json](grille-controle.json) et [parametres-muscles.json](parametres-muscles.json).

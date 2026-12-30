@@ -62,7 +62,7 @@
    },
    "facteur_de_volume_vise": 1.6,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 205.1,
+   "volume_final_cm3": 204.1,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -75,7 +75,7 @@
    },
    "facteur_de_volume_vise": 1.6,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 204.2,
+   "volume_final_cm3": 203.2,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -114,7 +114,7 @@
    },
    "facteur_de_volume_vise": 1.6,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 436.4,
+   "volume_final_cm3": 434.8,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -127,59 +127,43 @@
    },
    "facteur_de_volume_vise": 1.6,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 443.4,
+   "volume_final_cm3": 441.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
    "id": "musculus_obliquus_externus_abdominis_dx",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.6,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 550.2,
+   "famille": "nappe refaite",
+   "construction": "larges.py : limites calculées sur les os et d’après des descriptions, épaisseur égale à la médiane du relevé",
+   "facteur_de_volume_vise": null,
+   "volume_final_cm3": 211.8,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
    "id": "musculus_obliquus_externus_abdominis_sn",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.6,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 540.2,
+   "famille": "nappe refaite",
+   "construction": "larges.py : limites calculées sur les os et d’après des descriptions, épaisseur égale à la médiane du relevé",
+   "facteur_de_volume_vise": null,
+   "volume_final_cm3": 220.4,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
    "id": "musculus_obliquus_internus_abdominis_dx",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.35,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 98.2,
+   "famille": "nappe refaite",
+   "construction": "larges.py : limites calculées sur les os et d’après des descriptions, épaisseur égale à la médiane du relevé",
+   "facteur_de_volume_vise": null,
+   "volume_final_cm3": 208.3,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
    "id": "musculus_obliquus_internus_abdominis_sn",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.35,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 110.2,
+   "famille": "nappe refaite",
+   "construction": "larges.py : limites calculées sur les os et d’après des descriptions, épaisseur égale à la médiane du relevé",
+   "facteur_de_volume_vise": null,
+   "volume_final_cm3": 208.3,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -192,7 +176,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 47.7,
+   "volume_final_cm3": 47.4,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -205,7 +189,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 53.3,
+   "volume_final_cm3": 53.0,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -218,7 +202,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "épaisseur",
-   "volume_final_cm3": 272.5,
+   "volume_final_cm3": 271.3,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -231,7 +215,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "épaisseur",
-   "volume_final_cm3": 252.6,
+   "volume_final_cm3": 252.1,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -244,7 +228,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 38.4,
+   "volume_final_cm3": 32.4,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -257,7 +241,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 36.1,
+   "volume_final_cm3": 31.0,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -289,27 +273,19 @@
   },
   {
    "id": "musculus_transversus_abdominis_dx",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 60.8,
+   "famille": "nappe refaite",
+   "construction": "larges.py : limites calculées sur les os et d’après des descriptions, épaisseur égale à la médiane du relevé",
+   "facteur_de_volume_vise": null,
+   "volume_final_cm3": 129.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
    "id": "musculus_transversus_abdominis_sn",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 57.9,
+   "famille": "nappe refaite",
+   "construction": "larges.py : limites calculées sur les os et d’après des descriptions, épaisseur égale à la médiane du relevé",
+   "facteur_de_volume_vise": null,
+   "volume_final_cm3": 136.0,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   }

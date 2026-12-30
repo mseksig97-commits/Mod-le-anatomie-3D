@@ -610,6 +610,24 @@
   "resolution": null
  },
  {
+  "id": "muscles_larges_refaits",
+  "structures": [
+   "musculus_obliquus_externus_abdominis_dx",
+   "musculus_obliquus_externus_abdominis_sn",
+   "musculus_obliquus_internus_abdominis_dx",
+   "musculus_obliquus_internus_abdominis_sn",
+   "musculus_transversus_abdominis_dx",
+   "musculus_transversus_abdominis_sn",
+   "musculus_serratus_posterior_inferior_dx",
+   "musculus_serratus_posterior_inferior_sn"
+  ],
+  "description": "Oblique externe, oblique interne et transverse de l’abdomen refaits en trois nappes continues et superposées. Leurs limites sont calculées à partir des os du modèle (côtes, crête iliaque, épine iliaque antéro-supérieure, tubercule pubien) et de descriptions ; des planches d’atlas ont été regardées, non décalquées. Le relevé sur les coupes du sujet ne sert plus qu’à la face externe de l’oblique externe et aux épaisseurs. Le transverse et l’oblique interne s’arrêtent à la ligne semi-lunaire : la partie charnue du transverse derrière le muscle droit et le dédoublement de l’aponévrose de l’oblique interne ne sont pas modélisés. Dentelé postéro-inférieur : trous comblés.",
+  "impact": "Étendue, digitations, limite entre chair et aponévrose et direction des fibres non observées. Ne pas y lire l’anatomie du sujet.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
   "id": "masse_idealisee",
   "structures": [
    "musculi_transversospinales_dx",
@@ -663,7 +681,7 @@
   "structures": [
    "linea_alba"
   ],
-  "description": "Largeur choisie, de 4 à 9 mm. Le relevé du sujet donnait de 9 à 48 mm. Les études lues donnent en moyenne 7 à 13 mm chez des femmes jeunes sans grossesse (beer_2009) et des médianes de 3 à 25 mm chez des adultes des deux sexes (kaufmann_2022).",
+  "description": "Largeur choisie, de 6 à 8 mm. Le relevé du sujet donnait de 9 à 48 mm. Les études lues donnent en moyenne 7 à 13 mm chez des femmes jeunes sans grossesse (beer_2009) et des médianes de 3 à 25 mm chez des adultes des deux sexes (kaufmann_2022).",
   "impact": "Ne pas prendre cette largeur pour une mesure.",
   "bloquante": true,
   "etat": "ouverte",

@@ -42,6 +42,7 @@ Ajoutée le 30 décembre 2026, à la demande du responsable du projet. Le squele
 | 7 | `suivre_u.py`, `gaines.py`, `assembler.py` | Reposent fascias et intercostaux, refont la ligne blanche, réunissent les pièces |
 | 8 | `tendons.py`, `restituer.py` | Cherchent les morceaux de tendon perdus pendant l'agrandissement et les réunissent au muscle par union de solides |
 | 9 | `ecarter.py`, `appliquer.py` | Écartent les voisins qui se chevauchent encore, la chair cédant plus que les tendons et les attaches, et réparent les faces qui se recoupent, de 0,8 mm au plus par retouche ; puis `gaines.py` et `assembler.py` à nouveau |
+| 9 bis | `larges.py`, `integrer.py` | Refont en nappes continues et superposées l'oblique externe, l'oblique interne et le transverse de l'abdomen ; prolongent le dentelé antérieur, comblent le dentelé postéro-inférieur, reculent le fascia transversalis ; puis `ecarter.py` sur le tronc |
 | 10 | `grille.py`, `grille_modules.py`, `declarer_masse.py` | Contrôlent les maillages sans rendu ; écrivent `grille-controle.json`, `parametres-muscles.json` et les déclarations |
 
 Volumes visés : pour les fessiers, la cuisse et une partie de la jambe, moyennes de 31 sprinteurs (Miller 2024, doi:10.1152/japplphysiol.00009.2023), par groupe, multipliées par (1,70 / 1,78)³. Pour tous les autres muscles, facteurs choisis, de 1,15 à 1,9. Creux aux intersections tendineuses du droit de l'abdomen : profondeur choisie, hauteur lue sur les coupes. Des planches d'atlas ont été regardées pour l'aspect général ; aucune n'a été décalquée ni versée ici.

@@ -65,7 +65,7 @@ if __name__=='__main__':
     with ProcessPoolExecutor(4) as X:MO=dict(X.map(mobil,N,chunksize=4))
     C0={n:C[n+'/v'] for n in N}
     if len(sys.argv)>4:C.update({k:x for k,x in np.load(sys.argv[4]).items()})
-    print('mobilité',round(time.time()-t0),flush=True);TR=int(sys.argv[3]) if len(sys.argv)>3 else 8;act=N
+    print('mobilité',round(time.time()-t0),flush=True);TR=int(sys.argv[3]) if len(sys.argv)>3 else 8;import os;act=[n for n in N if re.search(os.environ.get('ACT','.'),n)]
     for r in range(TR):
         FIN=r>=TR-3 or r==0
         with ProcessPoolExecutor(4) as X:R=list(X.map(un,act,chunksize=1))

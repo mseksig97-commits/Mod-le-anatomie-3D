@@ -4,6 +4,10 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles du tronc et des membres supérieurs, de face, de dos et de côté](modele/apercu.jpg)
 
+## Dentelé antérieur prolongé (30 décembre 2026, nuit)
+
+- Le dentelé antérieur relevé s’arrêtait vers la 6e côte. Des digitations basses sont ajoutées par calcul, des côtes 5 à 9 vers l’angle inférieur de la scapula, en face de celles de l’oblique externe, puis réunies à la pièce relevée. Place, forme et épaisseur (7 mm, médiane du relevé) non observées.
+
 ## Forme idéalisée d’un homme musclé (30 décembre 2026)
 
 16 muscles de ce module ont été lissés le long de leurs fibres et agrandis ou déplacés ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les volumes et écarts donnés dans les sections suivantes sont ceux d’avant cette étape.** Détail par muscle : [grille-controle.json](grille-controle.json) et [parametres-muscles.json](parametres-muscles.json).

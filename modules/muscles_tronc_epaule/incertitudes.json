@@ -332,6 +332,30 @@
   "resolution": null
  },
  {
+  "id": "trous_combles",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Trous du relevé de l’aponévrose du grand dorsal comblés par calcul.",
+  "impact": "Étendue réelle de l’aponévrose non observée à ces endroits.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "dentele_anterieur_prolonge",
+  "structures": [
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn"
+  ],
+  "description": "Le dentelé antérieur relevé s’arrêtait vers la 6e côte. Des digitations basses, jusqu’à la 9e côte, sont ajoutées par calcul en face de celles de l’oblique externe.",
+  "impact": "Place, forme et épaisseur de ces digitations non observées.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
   "id": "masse_idealisee",
   "structures": [
    "musculus_latissimus_dorsi_dx",
@@ -367,18 +391,6 @@
   ],
   "description": "Pièces déplacées avec les muscles agrandis, puis repoussées hors d’eux par calcul. Les cloisons profondes et les fascias de la scapula restent en partie traversés par les muscles.",
   "impact": "Contact entre fascia et muscle non fiable.",
-  "bloquante": true,
-  "etat": "ouverte",
-  "resolution": null
- },
- {
-  "id": "trous_combles",
-  "structures": [
-   "musculus_latissimus_dorsi_dx",
-   "musculus_latissimus_dorsi_sn"
-  ],
-  "description": "Trous du relevé de l’aponévrose du grand dorsal comblés par calcul.",
-  "impact": "Étendue réelle de l’aponévrose non observée à ces endroits.",
   "bloquante": true,
   "etat": "ouverte",
   "resolution": null

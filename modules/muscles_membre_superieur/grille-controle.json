@@ -508,7 +508,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 221.7,
+    "cm3": 221.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -524,7 +524,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_coracobrachialis_sn",
-      "profondeur_mm": 1.8,
+      "profondeur_mm": 1.4,
       "points_pct": 0.0
      }
     ],
@@ -739,7 +739,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -7
+    "ecart_volume_gauche_droite_pct": -8
    },
    "collisions_os": {
     "statut": "mesure",
@@ -778,12 +778,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 20.3,
+    "cm3": 20.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -7
+    "ecart_volume_gauche_droite_pct": -8
    },
    "collisions_os": {
     "statut": "mesure",
@@ -794,8 +794,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_biceps_brachii_sn",
-      "profondeur_mm": 1.6,
-      "points_pct": 0.2
+      "profondeur_mm": 1.3,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -3660,7 +3660,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 153.9,
+    "cm3": 153.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3880,7 +3880,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 127.5,
+    "cm3": 127.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3896,8 +3896,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_latissimus_dorsi_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
