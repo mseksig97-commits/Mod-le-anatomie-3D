@@ -2,7 +2,7 @@ import bpy
 import json,re,numpy as np,fast_simplification as fs,sys
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
-R='/home/user/Mod-le-anatomie-3D/modules/';Z={**np.load('/tmp/ep/lisse.npz'),**np.load('/tmp/fb/a5/maillages.npz'),**np.load('/tmp/fb/a6/maillages.npz'),**np.load('/tmp/fb/a7/maillages.npz'),**np.load('/tmp/fb/a8/maillages.npz'),**np.load('/tmp/fb/a9/maillages.npz'),**np.load('/tmp/mus/a10/maillages.npz')};S={};I={}
+R='/home/user/Mod-le-anatomie-3D/modules/';Z={**np.load('/tmp/ep/lisse.npz'),**np.load('/tmp/fb/a5/maillages.npz'),**np.load('/tmp/fb/a6/maillages.npz'),**np.load('/tmp/fb/a7/maillages.npz'),**np.load('/tmp/fb/a8/maillages.npz'),**np.load('/tmp/fb/a9/maillages.npz'),**np.load('/tmp/mus/a11/maillages.npz')};S={};I={}
 for m in('crane','thorax_squelette','squelette_tronc_membres','ligaments','disques_menisques','larynx','capsules_labrums','capsules_petites_articulations','muscles_membre_superieur'):
     for s in json.load(open(R+m+'/structures.json')):
         if not s.get('groupe'):S[s['id']]=s
@@ -19,7 +19,7 @@ def reg(n):
     return 0 if 'temporo' in n else {'capsulae_columnae':1,'capsulae_costarum':2,'capsulae_membri_superioris':3}.get(PET[n],4)
 LAR={s['id'] for s in json.load(open(R+'larynx/structures.json'))};LAL={n for n in LAR if n.startswith(('lig','mem','con'))}
 # fascias : une seule nappe suffit à l'écran ; muscles : pôle vers lequel convergent les fibres dessinées, distance au tendon
-for k,x in np.load('/tmp/mus/nappes.npz').items():Z[k]=x
+for k,x in np.load('/tmp/mus/nappes11.npz').items():Z[k]=x
 from scipy.spatial import cKDTree as _K
 def pole(n):
     v=Z[n+'/v'].astype(float);c=v.mean(0);b,s=n[:-3].split('_',1)[1],n[-2:]
@@ -27,11 +27,11 @@ def pole(n):
     if b in('supraspinatus','infraspinatus','teres_minor','teres_major','subscapularis'):p=Z[f'tendo_{b}_{s}/v'].mean(0);return [*p.astype(float),float(np.linalg.norm(c-p))]
     a=np.linalg.svd((v-c)[::7],full_matrices=False)[2][0];L=np.ptp((v-c)@a);a=a if a[2]<0 else -a;p=c+a*L*2;return [*p,float(L*2)]
 def fondu(n,q):
-    t=[Z[k] for k in Z if k.startswith('tendo') and k.endswith(n[-2:]+'/v') and n[9:-3].split('_caput')[0] in k];return np.round(np.clip(_K(np.concatenate(t)).query(q)[0]/14,0,1)*255).astype('u1') if t else np.full(len(q),255,'u1')
+    t=[Z[k] for k in Z if k.startswith('tendo') and k.endswith(n[-2:]+'/v') and any(b in k for b in n[9:-3].split('_caput')[0].split('_et_'))];return np.round(np.clip(_K(np.concatenate(t)).query(q)[0]/14,0,1)*255).astype('u1') if t else np.full(len(q),255,'u1')
 def grp(n):
     if n.startswith('musculus'):return 10
     if n.startswith('tendo_'):return 11
-    if n.startswith(('fascia','septum_inter')):return 12
+    if n.startswith(('fascia','septum_inter','aponeurosis','retinaculum_extensorium')):return 12
     if n.startswith(('capsula','labrum','zona')):return 9
     if n in LAL:return 6
     if n in LAR:return 8

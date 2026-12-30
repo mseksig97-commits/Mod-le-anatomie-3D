@@ -358,5 +358,1151 @@
   "volume_cm3": 2.7,
   "triangles": 23188,
   "aretes_non_manifold": 4
+ },
+ "musculus_pronator_teres_dx": {
+  "volume_cm3": 27.49,
+  "triangles": 21046,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.08,
+  "ecart_p95": 0.65
+ },
+ "musculus_pronator_teres_sn": {
+  "volume_cm3": 24.25,
+  "triangles": 21948,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.96,
+  "ecart_p95": 0.63
+ },
+ "musculus_flexor_carpi_radialis_dx": {
+  "volume_cm3": 19.63,
+  "triangles": 14804,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.53,
+  "ecart_p95": 0.77
+ },
+ "musculus_flexor_carpi_radialis_sn": {
+  "volume_cm3": 21.07,
+  "triangles": 17388,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.2,
+  "ecart_p95": 0.67
+ },
+ "musculus_flexor_carpi_ulnaris_dx": {
+  "volume_cm3": 35.95,
+  "triangles": 32440,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.2,
+  "ecart_p95": 0.71
+ },
+ "musculus_flexor_carpi_ulnaris_sn": {
+  "volume_cm3": 28.0,
+  "triangles": 34174,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.05,
+  "ecart_p95": 0.66
+ },
+ "musculus_flexor_digitorum_superficialis_dx": {
+  "volume_cm3": 79.48,
+  "triangles": 45420,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.3,
+  "ecart_p95": 0.74
+ },
+ "musculus_flexor_digitorum_superficialis_sn": {
+  "volume_cm3": 71.94,
+  "triangles": 46852,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.25,
+  "ecart_p95": 0.69
+ },
+ "musculus_flexor_digitorum_profundus_dx": {
+  "volume_cm3": 62.79,
+  "triangles": 35410,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.28,
+  "ecart_p95": 0.73
+ },
+ "musculus_flexor_digitorum_profundus_sn": {
+  "volume_cm3": 64.6,
+  "triangles": 39006,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.25,
+  "ecart_p95": 0.68
+ },
+ "musculus_flexor_pollicis_longus_dx": {
+  "volume_cm3": 16.6,
+  "triangles": 16958,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.08,
+  "ecart_p95": 0.68
+ },
+ "musculus_flexor_pollicis_longus_sn": {
+  "volume_cm3": 16.97,
+  "triangles": 16912,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.02,
+  "ecart_p95": 0.67
+ },
+ "musculus_pronator_quadratus_dx": {
+  "volume_cm3": 7.56,
+  "triangles": 8778,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.98,
+  "ecart_p95": 0.64
+ },
+ "musculus_pronator_quadratus_sn": {
+  "volume_cm3": 5.44,
+  "triangles": 7322,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.91,
+  "ecart_p95": 0.61
+ },
+ "musculus_brachioradialis_dx": {
+  "volume_cm3": 43.9,
+  "triangles": 35342,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.54,
+  "ecart_p95": 0.7
+ },
+ "musculus_brachioradialis_sn": {
+  "volume_cm3": 40.87,
+  "triangles": 36356,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.12,
+  "ecart_p95": 0.66
+ },
+ "musculus_extensor_carpi_radialis_longus_dx": {
+  "volume_cm3": 27.54,
+  "triangles": 25066,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.17,
+  "ecart_p95": 0.65
+ },
+ "musculus_extensor_carpi_radialis_longus_sn": {
+  "volume_cm3": 21.13,
+  "triangles": 26322,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.06,
+  "ecart_p95": 0.62
+ },
+ "musculus_extensor_carpi_radialis_brevis_dx": {
+  "volume_cm3": 22.45,
+  "triangles": 25020,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.19,
+  "ecart_p95": 0.67
+ },
+ "musculus_extensor_carpi_radialis_brevis_sn": {
+  "volume_cm3": 19.03,
+  "triangles": 20352,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.06,
+  "ecart_p95": 0.63
+ },
+ "musculus_extensor_digitorum_dx": {
+  "volume_cm3": 31.09,
+  "triangles": 25348,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.42,
+  "ecart_p95": 0.75
+ },
+ "musculus_extensor_digitorum_sn": {
+  "volume_cm3": 23.56,
+  "triangles": 24386,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.22,
+  "ecart_p95": 0.72
+ },
+ "musculus_extensor_digiti_minimi_dx": {
+  "volume_cm3": 8.06,
+  "triangles": 13282,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.07,
+  "ecart_p95": 0.64
+ },
+ "musculus_extensor_digiti_minimi_sn": {
+  "volume_cm3": 8.33,
+  "triangles": 15924,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.07,
+  "ecart_p95": 0.58
+ },
+ "musculus_extensor_carpi_ulnaris_dx": {
+  "volume_cm3": 14.26,
+  "triangles": 17246,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.59,
+  "ecart_p95": 0.75
+ },
+ "musculus_extensor_carpi_ulnaris_sn": {
+  "volume_cm3": 13.38,
+  "triangles": 18452,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.04,
+  "ecart_p95": 0.65
+ },
+ "musculus_supinator_dx": {
+  "volume_cm3": 18.71,
+  "triangles": 21640,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.13,
+  "ecart_p95": 0.66
+ },
+ "musculus_supinator_sn": {
+  "volume_cm3": 17.67,
+  "triangles": 23448,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.99,
+  "ecart_p95": 0.64
+ },
+ "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx": {
+  "volume_cm3": 22.27,
+  "triangles": 20660,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.22,
+  "ecart_p95": 0.7
+ },
+ "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn": {
+  "volume_cm3": 17.56,
+  "triangles": 19206,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.1,
+  "ecart_p95": 0.66
+ },
+ "musculus_extensor_pollicis_longus_dx": {
+  "volume_cm3": 6.08,
+  "triangles": 11548,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0,
+  "ecart_p95": 0.6
+ },
+ "musculus_extensor_pollicis_longus_sn": {
+  "volume_cm3": 5.17,
+  "triangles": 11024,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.95,
+  "ecart_p95": 0.57
+ },
+ "musculus_extensor_indicis_dx": {
+  "volume_cm3": 2.06,
+  "triangles": 5360,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.71,
+  "ecart_p95": 0.51
+ },
+ "musculus_extensor_indicis_sn": {
+  "volume_cm3": 1.08,
+  "triangles": 4034,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.67,
+  "ecart_p95": 0.52
+ },
+ "musculus_abductor_pollicis_brevis_dx": {
+  "volume_cm3": 7.12,
+  "triangles": 11500,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.82,
+  "ecart_p95": 0.53
+ },
+ "musculus_abductor_pollicis_brevis_sn": {
+  "volume_cm3": 7.63,
+  "triangles": 11038,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.95,
+  "ecart_p95": 0.55
+ },
+ "musculus_flexor_pollicis_brevis_dx": {
+  "volume_cm3": 4.28,
+  "triangles": 8746,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.73,
+  "ecart_p95": 0.47
+ },
+ "musculus_flexor_pollicis_brevis_sn": {
+  "volume_cm3": 3.97,
+  "triangles": 8134,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.76,
+  "ecart_p95": 0.44
+ },
+ "musculus_opponens_pollicis_dx": {
+  "volume_cm3": 2.53,
+  "triangles": 6544,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.82,
+  "ecart_p95": 0.49
+ },
+ "musculus_opponens_pollicis_sn": {
+  "volume_cm3": 2.48,
+  "triangles": 6206,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.89,
+  "ecart_p95": 0.5
+ },
+ "musculus_adductor_pollicis_dx": {
+  "volume_cm3": 13.7,
+  "triangles": 15964,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.84,
+  "ecart_p95": 0.49
+ },
+ "musculus_adductor_pollicis_sn": {
+  "volume_cm3": 13.92,
+  "triangles": 16628,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.74,
+  "ecart_p95": 0.48
+ },
+ "musculus_abductor_digiti_minimi_manus_dx": {
+  "volume_cm3": 3.52,
+  "triangles": 6720,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.51
+ },
+ "musculus_abductor_digiti_minimi_manus_sn": {
+  "volume_cm3": 3.85,
+  "triangles": 7124,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.87,
+  "ecart_p95": 0.5
+ },
+ "musculus_flexor_digiti_minimi_brevis_manus_dx": {
+  "volume_cm3": 3.65,
+  "triangles": 7392,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.88,
+  "ecart_p95": 0.47
+ },
+ "musculus_flexor_digiti_minimi_brevis_manus_sn": {
+  "volume_cm3": 2.69,
+  "triangles": 6448,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.78,
+  "ecart_p95": 0.47
+ },
+ "musculus_opponens_digiti_minimi_manus_dx": {
+  "volume_cm3": 3.98,
+  "triangles": 6848,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.11,
+  "ecart_p95": 0.48
+ },
+ "musculus_opponens_digiti_minimi_manus_sn": {
+  "volume_cm3": 4.46,
+  "triangles": 7894,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.79,
+  "ecart_p95": 0.49
+ },
+ "musculus_palmaris_brevis_dx": {
+  "volume_cm3": 0.17,
+  "triangles": 1930,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.42,
+  "ecart_p95": 0.37
+ },
+ "musculus_palmaris_brevis_sn": {
+  "volume_cm3": 0.17,
+  "triangles": 1542,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.51,
+  "ecart_p95": 0.37
+ },
+ "musculus_lumbricalis_manus_1_dx": {
+  "volume_cm3": 1.04,
+  "triangles": 4026,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.52,
+  "ecart_p95": 0.39
+ },
+ "musculus_lumbricalis_manus_1_sn": {
+  "volume_cm3": 0.87,
+  "triangles": 3294,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.56,
+  "ecart_p95": 0.4
+ },
+ "musculus_lumbricalis_manus_2_dx": {
+  "volume_cm3": 0.97,
+  "triangles": 3806,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.55,
+  "ecart_p95": 0.38
+ },
+ "musculus_lumbricalis_manus_2_sn": {
+  "volume_cm3": 0.69,
+  "triangles": 3520,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.73,
+  "ecart_p95": 0.36
+ },
+ "musculus_lumbricalis_manus_3_dx": {
+  "volume_cm3": 0.54,
+  "triangles": 2654,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.69,
+  "ecart_p95": 0.46
+ },
+ "musculus_lumbricalis_manus_3_sn": {
+  "volume_cm3": 0.38,
+  "triangles": 2122,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.51,
+  "ecart_p95": 0.34
+ },
+ "musculus_lumbricalis_manus_4_dx": {
+  "volume_cm3": 0.18,
+  "triangles": 1048,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.47,
+  "ecart_p95": 0.43
+ },
+ "musculus_lumbricalis_manus_4_sn": {
+  "volume_cm3": 0.25,
+  "triangles": 1444,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.55,
+  "ecart_p95": 0.46
+ },
+ "musculus_interosseus_dorsalis_manus_1_dx": {
+  "volume_cm3": 8.56,
+  "triangles": 9850,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.56
+ },
+ "musculus_interosseus_dorsalis_manus_1_sn": {
+  "volume_cm3": 8.45,
+  "triangles": 10310,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.72,
+  "ecart_p95": 0.51
+ },
+ "musculus_interosseus_dorsalis_manus_2_dx": {
+  "volume_cm3": 4.38,
+  "triangles": 7472,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.07,
+  "ecart_p95": 0.76
+ },
+ "musculus_interosseus_dorsalis_manus_2_sn": {
+  "volume_cm3": 4.46,
+  "triangles": 8026,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.19,
+  "ecart_p95": 0.77
+ },
+ "musculus_interosseus_dorsalis_manus_3_dx": {
+  "volume_cm3": 2.58,
+  "triangles": 5698,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.04,
+  "ecart_p95": 0.66
+ },
+ "musculus_interosseus_dorsalis_manus_3_sn": {
+  "volume_cm3": 2.31,
+  "triangles": 5346,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.02,
+  "ecart_p95": 0.69
+ },
+ "musculus_interosseus_dorsalis_manus_4_dx": {
+  "volume_cm3": 1.35,
+  "triangles": 3862,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.71,
+  "ecart_p95": 0.53
+ },
+ "musculus_interosseus_dorsalis_manus_4_sn": {
+  "volume_cm3": 1.25,
+  "triangles": 3884,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.76,
+  "ecart_p95": 0.47
+ },
+ "musculus_interosseus_palmaris_1_dx": {
+  "volume_cm3": 1.93,
+  "triangles": 4728,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.63,
+  "ecart_p95": 0.46
+ },
+ "musculus_interosseus_palmaris_1_sn": {
+  "volume_cm3": 1.7,
+  "triangles": 4558,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.68,
+  "ecart_p95": 0.47
+ },
+ "musculus_interosseus_palmaris_2_dx": {
+  "volume_cm3": 2.43,
+  "triangles": 4760,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.94,
+  "ecart_p95": 0.6
+ },
+ "musculus_interosseus_palmaris_2_sn": {
+  "volume_cm3": 2.42,
+  "triangles": 4720,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.9,
+  "ecart_p95": 0.5
+ },
+ "musculus_interosseus_palmaris_3_dx": {
+  "volume_cm3": 3.22,
+  "triangles": 6118,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.83,
+  "ecart_p95": 0.6
+ },
+ "musculus_interosseus_palmaris_3_sn": {
+  "volume_cm3": 3.64,
+  "triangles": 6122,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.99,
+  "ecart_p95": 0.58
+ },
+ "tendo_flexor_carpi_ulnaris_dx": {
+  "volume_cm3": 1.19,
+  "triangles": 11508,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.05,
+  "ecart_p95": 0.43
+ },
+ "tendo_flexor_carpi_radialis_dx": {
+  "volume_cm3": 2.16,
+  "triangles": 24084,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.09,
+  "ecart_p95": 0.57
+ },
+ "tendo_flexor_pollicis_longus_dx": {
+  "volume_cm3": 2.1,
+  "triangles": 22856,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.98,
+  "ecart_p95": 0.33
+ },
+ "tendo_brachioradialis_dx": {
+  "volume_cm3": 2.01,
+  "triangles": 21696,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.11,
+  "ecart_p95": 0.48
+ },
+ "tendo_extensor_carpi_radialis_longus_dx": {
+  "volume_cm3": 2.63,
+  "triangles": 28268,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.98,
+  "ecart_p95": 0.38
+ },
+ "tendo_extensor_carpi_radialis_brevis_dx": {
+  "volume_cm3": 2.2,
+  "triangles": 24354,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.59,
+  "ecart_p95": 0.64
+ },
+ "tendo_extensor_carpi_ulnaris_dx": {
+  "volume_cm3": 1.32,
+  "triangles": 14242,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.98,
+  "ecart_p95": 0.35
+ },
+ "tendo_extensor_digiti_minimi_dx": {
+  "volume_cm3": 1.23,
+  "triangles": 18170,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.99,
+  "ecart_p95": 0.34
+ },
+ "tendo_extensor_indicis_dx": {
+  "volume_cm3": 1.29,
+  "triangles": 20824,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.5,
+  "ecart_p95": 0.29
+ },
+ "tendo_extensor_pollicis_longus_dx": {
+  "volume_cm3": 1.76,
+  "triangles": 25676,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.91,
+  "ecart_p95": 0.33
+ },
+ "tendo_extensor_pollicis_brevis_dx": {
+  "volume_cm3": 1.28,
+  "triangles": 23020,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.97,
+  "ecart_p95": 0.32
+ },
+ "tendo_abductor_pollicis_longus_dx": {
+  "volume_cm3": 1.42,
+  "triangles": 18576,
+  "aretes_non_manifold": 0,
+  "ecart_max": 4.04,
+  "ecart_p95": 1.49
+ },
+ "tendo_pronator_teres_dx": {
+  "volume_cm3": 0.99,
+  "triangles": 9602,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0,
+  "ecart_p95": 0.77
+ },
+ "tendo_flexorius_communis_dx": {
+  "volume_cm3": 3.39,
+  "triangles": 29326,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.37,
+  "ecart_p95": 0.41
+ },
+ "tendo_extensorius_communis_dx": {
+  "volume_cm3": 2.03,
+  "triangles": 18206,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.69,
+  "ecart_p95": 0.7
+ },
+ "tendo_flexor_digitorum_profundus_2_dx": {
+  "volume_cm3": 3.25,
+  "triangles": 33610,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.33
+ },
+ "tendo_flexor_digitorum_profundus_3_dx": {
+  "volume_cm3": 3.21,
+  "triangles": 32742,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.88,
+  "ecart_p95": 0.33
+ },
+ "tendo_flexor_digitorum_profundus_4_dx": {
+  "volume_cm3": 3.17,
+  "triangles": 30494,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.04,
+  "ecart_p95": 0.37
+ },
+ "tendo_flexor_digitorum_profundus_5_dx": {
+  "volume_cm3": 2.41,
+  "triangles": 28428,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.01,
+  "ecart_p95": 0.32
+ },
+ "tendo_flexor_digitorum_superficialis_2_dx": {
+  "volume_cm3": 2.79,
+  "triangles": 32534,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.97,
+  "ecart_p95": 0.34
+ },
+ "tendo_flexor_digitorum_superficialis_3_dx": {
+  "volume_cm3": 2.63,
+  "triangles": 32182,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.95,
+  "ecart_p95": 0.34
+ },
+ "tendo_flexor_digitorum_superficialis_4_dx": {
+  "volume_cm3": 2.62,
+  "triangles": 30454,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.88,
+  "ecart_p95": 0.36
+ },
+ "tendo_flexor_digitorum_superficialis_5_dx": {
+  "volume_cm3": 2.11,
+  "triangles": 28390,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.94,
+  "ecart_p95": 0.33
+ },
+ "tendo_extensor_digitorum_2_dx": {
+  "volume_cm3": 2.8,
+  "triangles": 34034,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.37
+ },
+ "tendo_extensor_digitorum_3_dx": {
+  "volume_cm3": 2.94,
+  "triangles": 35198,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.96,
+  "ecart_p95": 0.39
+ },
+ "tendo_extensor_digitorum_4_dx": {
+  "volume_cm3": 2.92,
+  "triangles": 31846,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.99,
+  "ecart_p95": 0.45
+ },
+ "tendo_extensor_digitorum_5_dx": {
+  "volume_cm3": 2.23,
+  "triangles": 28442,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.12,
+  "ecart_p95": 0.43
+ },
+ "tendo_abductor_pollicis_brevis_dx": {
+  "volume_cm3": 0.25,
+  "triangles": 4664,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.96,
+  "ecart_p95": 0.71
+ },
+ "tendo_flexor_pollicis_brevis_dx": {
+  "volume_cm3": 0.35,
+  "triangles": 5668,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.59
+ },
+ "tendo_adductor_pollicis_dx": {
+  "volume_cm3": 0.27,
+  "triangles": 4006,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.53
+ },
+ "tendo_abductor_digiti_minimi_manus_dx": {
+  "volume_cm3": 0.26,
+  "triangles": 3818,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.02,
+  "ecart_p95": 0.4
+ },
+ "tendo_flexor_digiti_minimi_brevis_manus_dx": {
+  "volume_cm3": 0.23,
+  "triangles": 3544,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.07,
+  "ecart_p95": 0.61
+ },
+ "tendo_interosseus_dorsalis_manus_1_dx": {
+  "volume_cm3": 0.46,
+  "triangles": 7106,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.97,
+  "ecart_p95": 0.37
+ },
+ "tendo_interosseus_dorsalis_manus_2_dx": {
+  "volume_cm3": 0.46,
+  "triangles": 6258,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.39
+ },
+ "tendo_interosseus_dorsalis_manus_3_dx": {
+  "volume_cm3": 0.41,
+  "triangles": 6202,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.86,
+  "ecart_p95": 0.46
+ },
+ "tendo_interosseus_dorsalis_manus_4_dx": {
+  "volume_cm3": 0.4,
+  "triangles": 5760,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.85,
+  "ecart_p95": 0.41
+ },
+ "tendo_interosseus_palmaris_1_dx": {
+  "volume_cm3": 0.33,
+  "triangles": 5310,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.89,
+  "ecart_p95": 0.32
+ },
+ "tendo_interosseus_palmaris_2_dx": {
+  "volume_cm3": 0.38,
+  "triangles": 5180,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0,
+  "ecart_p95": 0.44
+ },
+ "tendo_interosseus_palmaris_3_dx": {
+  "volume_cm3": 0.33,
+  "triangles": 4704,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.99,
+  "ecart_p95": 0.36
+ },
+ "tendo_lumbricalis_manus_1_dx": {
+  "volume_cm3": 0.26,
+  "triangles": 5450,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.54,
+  "ecart_p95": 0.34
+ },
+ "tendo_lumbricalis_manus_2_dx": {
+  "volume_cm3": 0.24,
+  "triangles": 4572,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.52,
+  "ecart_p95": 0.39
+ },
+ "tendo_lumbricalis_manus_3_dx": {
+  "volume_cm3": 0.21,
+  "triangles": 4090,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.68,
+  "ecart_p95": 0.44
+ },
+ "tendo_lumbricalis_manus_4_dx": {
+  "volume_cm3": 0.19,
+  "triangles": 3696,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.46,
+  "ecart_p95": 0.29
+ },
+ "tendo_flexor_carpi_ulnaris_sn": {
+  "volume_cm3": 1.22,
+  "triangles": 12452,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.1,
+  "ecart_p95": 0.43
+ },
+ "tendo_flexor_carpi_radialis_sn": {
+  "volume_cm3": 2.13,
+  "triangles": 23230,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.37
+ },
+ "tendo_flexor_pollicis_longus_sn": {
+  "volume_cm3": 2.13,
+  "triangles": 23434,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0,
+  "ecart_p95": 0.33
+ },
+ "tendo_brachioradialis_sn": {
+  "volume_cm3": 2.01,
+  "triangles": 21864,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0,
+  "ecart_p95": 0.46
+ },
+ "tendo_extensor_carpi_radialis_longus_sn": {
+  "volume_cm3": 2.65,
+  "triangles": 30082,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.89,
+  "ecart_p95": 0.36
+ },
+ "tendo_extensor_carpi_radialis_brevis_sn": {
+  "volume_cm3": 2.08,
+  "triangles": 23642,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.14,
+  "ecart_p95": 0.42
+ },
+ "tendo_extensor_carpi_ulnaris_sn": {
+  "volume_cm3": 1.38,
+  "triangles": 15200,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.97,
+  "ecart_p95": 0.32
+ },
+ "tendo_extensor_digiti_minimi_sn": {
+  "volume_cm3": 1.25,
+  "triangles": 19578,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.52,
+  "ecart_p95": 0.3
+ },
+ "tendo_extensor_indicis_sn": {
+  "volume_cm3": 1.29,
+  "triangles": 21850,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.54,
+  "ecart_p95": 0.3
+ },
+ "tendo_extensor_pollicis_longus_sn": {
+  "volume_cm3": 1.85,
+  "triangles": 27010,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.23,
+  "ecart_p95": 0.36
+ },
+ "tendo_extensor_pollicis_brevis_sn": {
+  "volume_cm3": 1.32,
+  "triangles": 22658,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.91,
+  "ecart_p95": 0.31
+ },
+ "tendo_abductor_pollicis_longus_sn": {
+  "volume_cm3": 1.48,
+  "triangles": 17268,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.02,
+  "ecart_p95": 0.36
+ },
+ "tendo_pronator_teres_sn": {
+  "volume_cm3": 1.05,
+  "triangles": 9842,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.74
+ },
+ "tendo_flexorius_communis_sn": {
+  "volume_cm3": 3.32,
+  "triangles": 29056,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.27,
+  "ecart_p95": 0.43
+ },
+ "tendo_extensorius_communis_sn": {
+  "volume_cm3": 2.36,
+  "triangles": 20366,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.26,
+  "ecart_p95": 0.49
+ },
+ "tendo_flexor_digitorum_profundus_2_sn": {
+  "volume_cm3": 3.27,
+  "triangles": 33824,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.79,
+  "ecart_p95": 0.34
+ },
+ "tendo_flexor_digitorum_profundus_3_sn": {
+  "volume_cm3": 3.34,
+  "triangles": 34548,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.34
+ },
+ "tendo_flexor_digitorum_profundus_4_sn": {
+  "volume_cm3": 3.32,
+  "triangles": 34104,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.9,
+  "ecart_p95": 0.33
+ },
+ "tendo_flexor_digitorum_profundus_5_sn": {
+  "volume_cm3": 2.48,
+  "triangles": 30050,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.33
+ },
+ "tendo_flexor_digitorum_superficialis_2_sn": {
+  "volume_cm3": 2.75,
+  "triangles": 33136,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.97,
+  "ecart_p95": 0.34
+ },
+ "tendo_flexor_digitorum_superficialis_3_sn": {
+  "volume_cm3": 2.69,
+  "triangles": 33738,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.91,
+  "ecart_p95": 0.35
+ },
+ "tendo_flexor_digitorum_superficialis_4_sn": {
+  "volume_cm3": 2.7,
+  "triangles": 32934,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.0,
+  "ecart_p95": 0.34
+ },
+ "tendo_flexor_digitorum_superficialis_5_sn": {
+  "volume_cm3": 2.06,
+  "triangles": 29504,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.33
+ },
+ "tendo_extensor_digitorum_2_sn": {
+  "volume_cm3": 2.75,
+  "triangles": 34010,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.94,
+  "ecart_p95": 0.38
+ },
+ "tendo_extensor_digitorum_3_sn": {
+  "volume_cm3": 2.91,
+  "triangles": 35174,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.91,
+  "ecart_p95": 0.38
+ },
+ "tendo_extensor_digitorum_4_sn": {
+  "volume_cm3": 2.86,
+  "triangles": 33304,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.95,
+  "ecart_p95": 0.38
+ },
+ "tendo_extensor_digitorum_5_sn": {
+  "volume_cm3": 2.31,
+  "triangles": 29862,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.38
+ },
+ "tendo_abductor_pollicis_brevis_sn": {
+  "volume_cm3": 0.32,
+  "triangles": 5134,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.06,
+  "ecart_p95": 0.7
+ },
+ "tendo_flexor_pollicis_brevis_sn": {
+  "volume_cm3": 0.47,
+  "triangles": 6574,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.96,
+  "ecart_p95": 0.37
+ },
+ "tendo_adductor_pollicis_sn": {
+  "volume_cm3": 0.37,
+  "triangles": 5848,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.94,
+  "ecart_p95": 0.64
+ },
+ "tendo_abductor_digiti_minimi_manus_sn": {
+  "volume_cm3": 0.23,
+  "triangles": 3610,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.95,
+  "ecart_p95": 0.65
+ },
+ "tendo_flexor_digiti_minimi_brevis_manus_sn": {
+  "volume_cm3": 0.24,
+  "triangles": 3530,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.63
+ },
+ "tendo_interosseus_dorsalis_manus_1_sn": {
+  "volume_cm3": 0.45,
+  "triangles": 6598,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.01,
+  "ecart_p95": 0.36
+ },
+ "tendo_interosseus_dorsalis_manus_2_sn": {
+  "volume_cm3": 0.43,
+  "triangles": 6248,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.38
+ },
+ "tendo_interosseus_dorsalis_manus_3_sn": {
+  "volume_cm3": 0.46,
+  "triangles": 7270,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.93,
+  "ecart_p95": 0.39
+ },
+ "tendo_interosseus_dorsalis_manus_4_sn": {
+  "volume_cm3": 0.43,
+  "triangles": 6558,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.92,
+  "ecart_p95": 0.4
+ },
+ "tendo_interosseus_palmaris_1_sn": {
+  "volume_cm3": 0.33,
+  "triangles": 5510,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.01,
+  "ecart_p95": 0.38
+ },
+ "tendo_interosseus_palmaris_2_sn": {
+  "volume_cm3": 0.38,
+  "triangles": 5436,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.02,
+  "ecart_p95": 0.41
+ },
+ "tendo_interosseus_palmaris_3_sn": {
+  "volume_cm3": 0.32,
+  "triangles": 4920,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.98,
+  "ecart_p95": 0.37
+ },
+ "tendo_lumbricalis_manus_1_sn": {
+  "volume_cm3": 0.24,
+  "triangles": 4898,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.56,
+  "ecart_p95": 0.32
+ },
+ "tendo_lumbricalis_manus_2_sn": {
+  "volume_cm3": 0.22,
+  "triangles": 4418,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.6,
+  "ecart_p95": 0.38
+ },
+ "tendo_lumbricalis_manus_3_sn": {
+  "volume_cm3": 0.2,
+  "triangles": 3786,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.57,
+  "ecart_p95": 0.34
+ },
+ "tendo_lumbricalis_manus_4_sn": {
+  "volume_cm3": 0.15,
+  "triangles": 3188,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.4,
+  "ecart_p95": 0.29
+ },
+ "fascia_antebrachii_dx": {
+  "volume_cm3": 24.14,
+  "triangles": 89800,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_bicipitalis_dx": {
+  "volume_cm3": 0.37,
+  "triangles": 5756,
+  "aretes_non_manifold": 0
+ },
+ "fascia_antebrachii_sn": {
+  "volume_cm3": 23.62,
+  "triangles": 96152,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_bicipitalis_sn": {
+  "volume_cm3": 0.34,
+  "triangles": 5756,
+  "aretes_non_manifold": 0
+ },
+ "retinaculum_extensorium_manus_dx": {
+  "volume_cm3": 1.84,
+  "triangles": 6036,
+  "aretes_non_manifold": 0
+ },
+ "retinaculum_extensorium_manus_sn": {
+  "volume_cm3": 1.76,
+  "triangles": 5548,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_palmaris_dx": {
+  "volume_cm3": 2.15,
+  "triangles": 10932,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_palmaris_sn": {
+  "volume_cm3": 2.17,
+  "triangles": 11100,
+  "aretes_non_manifold": 1
  }
 }

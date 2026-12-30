@@ -6,6 +6,7 @@
 4. `mailler.py` donne les ventres dans le repère du modèle ; les coupes abîmées sont comblées depuis leurs voisines.
 5. `tendons.py` construit les tendons, `fascias.py` les nappes.
 6. `assembler.py` lisse, allège, nomme et mesure ; `controle.py` vérifie l'écart et les contacts avec l'os.
-7. `fiche.py` écrit les fiches, `exporter.py` les exports ; `voir.py`, `ovl.py`, `vs.py` et `vues*.py` donnent les vues de contrôle.
+7. Avant-bras et main : `reperes/avantbras_*.txt` et `reperes/main_*.txt` ; `recal_main.py` et `repli.py` calent les os de la main, `vote.py` régularise les limites, `mailler_av.py` et `mailler_ma.py` donnent les ventres, `tendons_ma.py` les tendons, `fascias_av.py` les nappes, `assembler_av.py` l'ensemble de 228 pièces. `controle_av.py` compte les morceaux ; `rayons.py` cherche les points situés dans un os.
+8. `fiche.py` écrit les fiches, `exporter.py` les exports ; `voir.py`, `ovl.py`, `vs.py`, `vam.py`, `zoom.py` et `vues*.py` donnent les vues de contrôle.
 
 Les scripts gardent les chemins de travail de l'auteur (`/tmp/...`) et importent `vue.py` du module `ligaments`.

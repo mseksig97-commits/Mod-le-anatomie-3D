@@ -2,17 +2,22 @@
 
 Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune relecture par un anatomiste.**
 
-![Muscles de l'épaule et du bras](modele/apercu.jpg)
+![Muscles et tendons de l'avant-bras et de la main](modele/apercu.jpg)
 
 ## Calage et limites
 
 - Les os du modèle, placés sur les coupes anatomiques par recalage rigide os par os, suivent les os visibles, à l'œil.
 - Contours des muscles regardés sur une trentaine de coupes par côté : ils suivent les cloisons visibles, sauf aux endroits déclarés dans `incertitudes.json`.
-- Le lissage final éloigne la surface de 0,6 à 0,7 mm au plus sur 95 % des points, 2,4 mm au maximum (grand rond droit).
+- Avant-bras et main : contours regardés sur les coupes des deux côtés ; les os du carpe et les métacarpiens suivent les os visibles.
+- À l'épaule et au bras, le lissage final éloigne la surface de 0,6 à 0,7 mm au plus sur 95 % des points, 2,4 mm au maximum (grand rond droit). À l'avant-bras et à la main, il l'éloigne de 1,5 mm au plus sur 95 % des points et de 4,0 mm au maximum (tendon du long abducteur du pouce droit, repoussé hors du trapèze).
 
 ## Contacts avec l'os
 
-Aucun ventre n'entre de plus de 0,9 mm dans un os (subscapulaire droit). Les tendons y entrent de 1 à 3 mm à leur insertion, volontairement. Ailleurs, le tendon du subscapulaire gauche a d'abord traversé la tête de l'humérus ; il a été dévié devant elle. Le fascia brachial est percé par les épicondyles sur 3 mm au plus.
+Aucun ventre n'entre de plus de 0,9 mm dans un os (subscapulaire droit). Les tendons y entrent de 1 à 3 mm à leur insertion, volontairement. Ailleurs, le tendon du subscapulaire gauche a d'abord traversé la tête de l'humérus ; il a été dévié devant elle. 
+
+À l'avant-bras et à la main, un lancer de rayons sur un point sur trois ne trouve aucune nouvelle pièce à plus de 1 mm dans un os.
+
+Le fascia de l'avant-bras a été écarté pour passer par-dessus les tendons superficiels. Le fascia brachial est percé par les épicondyles sur 3 mm au plus.
 
 ## Volumes des ventres, en cm³
 
@@ -31,11 +36,61 @@ Aucun ventre n'entre de plus de 0,9 mm dans un os (subscapulaire droit). Les ten
 | Triceps, chef latéral | 102,1 | 110,1 |
 | Triceps, chef médial | 33,5 | 45,0 |
 | Anconé | 13,3 | 9,4 |
+| Rond pronateur | 27,5 | 24,2 |
+| Fléchisseur radial du carpe | 19,6 | 21,1 |
+| Fléchisseur ulnaire du carpe | 36,0 | 28,0 |
+| Fléchisseur superficiel des doigts | 79,5 | 71,9 |
+| Fléchisseur profond des doigts | 62,8 | 64,6 |
+| Long fléchisseur du pouce | 16,6 | 17,0 |
+| Carré pronateur | 7,6 | 5,4 |
+| Brachioradial | 43,9 | 40,9 |
+| Long extenseur radial du carpe | 27,5 | 21,1 |
+| Court extenseur radial du carpe | 22,4 | 19,0 |
+| Extenseur des doigts | 31,1 | 23,6 |
+| Extenseur du petit doigt | 8,1 | 8,3 |
+| Extenseur ulnaire du carpe | 14,3 | 13,4 |
+| Supinateur | 18,7 | 17,7 |
+| Long abducteur et court extenseur du pouce | 22,3 | 17,6 |
+| Long extenseur du pouce | 6,1 | 5,2 |
+| Extenseur de l’index | 2,1 | 1,1 |
+| Court abducteur du pouce | 7,1 | 7,6 |
+| Court fléchisseur du pouce | 4,3 | 4,0 |
+| Opposant du pouce | 2,5 | 2,5 |
+| Adducteur du pouce | 13,7 | 13,9 |
+| Abducteur du petit doigt | 3,5 | 3,9 |
+| Court fléchisseur du petit doigt | 3,6 | 2,7 |
+| Opposant du petit doigt | 4,0 | 4,5 |
+| Court palmaire | 0,17 | 0,17 |
+| Premier muscle lombrical de la main | 1,0 | 0,87 |
+| Deuxième muscle lombrical de la main | 0,97 | 0,69 |
+| Troisième muscle lombrical de la main | 0,54 | 0,38 |
+| Quatrième muscle lombrical de la main | 0,18 | 0,25 |
+| Premier muscle interosseux dorsal de la main | 8,6 | 8,4 |
+| Deuxième muscle interosseux dorsal de la main | 4,4 | 4,5 |
+| Troisième muscle interosseux dorsal de la main | 2,6 | 2,3 |
+| Quatrième muscle interosseux dorsal de la main | 1,4 | 1,2 |
+| Premier muscle interosseux palmaire | 1,9 | 1,7 |
+| Deuxième muscle interosseux palmaire | 2,4 | 2,4 |
+| Troisième muscle interosseux palmaire | 3,2 | 3,6 |
 
-Aucune valeur publiée par muscle n'a pu être lue en entier, donc ces volumes ne sont pas contrôlés. Le résumé de `holzbaur_2007` donne la part du deltoïde dans le volume total (15,2 ± 1 %) ; la comparaison attend les muscles de l'avant-bras et ceux du tronc.
+Aucune valeur publiée par muscle n'a pu être lue en entier, donc ces volumes ne sont pas contrôlés. Le résumé de `holzbaur_2007` donne la part du deltoïde dans le volume total (15,2 ± 1 %) ; la comparaison attend les muscles du tronc.
+
+Les volumes sous 1 cm³ (lombricaux, court palmaire) approchent la résolution des images et sont peu sûrs.
+
+## Mesures comparées à des études
+
+| Pièce | Modèle, droite et gauche | Étude |
+|---|---|---|
+| Aponévrose bicipitale, largeur moyenne | 11,5 et 10,9 mm | 11,17 ± 5,84 mm, 50 coudes (`blasi_2019`) |
+| Aponévrose bicipitale, épaisseur | 0,85 mm | 0,85 ± 0,28 mm (`blasi_2019`) |
+| Rétinaculum des extenseurs, largeur | 14 mm | 13,56 mm, 10 membres (`massaki_2013`) |
+| Rétinaculum des extenseurs, épaisseur | 1,7 mm | 1,67 mm (`massaki_2013`) |
+
+Ces valeurs ont servi à construire les pièces. Leur accord ne prouve donc rien.
 
 ## Non contrôlé
 
+- Trajet de chaque tendon des doigts sur les coupes.
 - Recouvrement entre muscles voisins, et entre tendons, ligaments et capsules.
 - Reproductibilité du tracé.
 - Direction des fibres : celle qu'on voit sur la page web est un dessin.

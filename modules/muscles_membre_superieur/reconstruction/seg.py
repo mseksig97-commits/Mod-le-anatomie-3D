@@ -22,7 +22,7 @@ def reech(p,n=9):
     d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))];s=np.linspace(0,d[-1],n);return np.stack([np.interp(s,d,p[:,i]) for i in(0,1)],1)
 def nom(n):
     n=n.lstrip('!');return NOMS.get(n,n)
-NOMS={'D2':'D','D3':'D','D4':'D','BRAb':'BRA','LDb':'LD','TRb':'TRA','SA2':'SA','SScb':'SSc','TLob':'TLo','BBd':'BB','BBc':'BB','LDc':'LD'}
+NOMS={'ADPb':'ADP','IOD2b':'IOD2','LU1b':'LU1','ODMb':'ODM','TENb':'TEN','FPLt':'TEN','APLd':'APL','FDSd':'FDS','SUPc':'SUP','FDPc':'FDP','FDPd':'FDP','FCUb':'FCU','SUPb':'SUP','APLb':'APL','APLc':'APL','FDPb':'FDP','FDSb':'FDS','FDSc':'FDS','PQb':'PQ','D2':'D','D3':'D','D4':'D','BRAb':'BRA','LDb':'LD','TRb':'TRA','SA2':'SA','SScb':'SSc','TLob':'TLo','BBd':'BB','BBc':'BB','LDc':'LD'}
 def os_masque(noms,x0,x1,y0,y1,z0,z1):
     Z=np.load('/tmp/ep/lisse.npz');O=np.zeros((z1-z0,y1-y0,x1-x0),bool)
     for n in noms:

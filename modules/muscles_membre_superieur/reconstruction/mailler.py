@@ -10,7 +10,7 @@ from ovl import transf
 NOMS=dict(D='deltoideus',SS='supraspinatus',IS='infraspinatus',TMi='teres_minor',TMa='teres_major',SSc='subscapularis',CB='coracobrachialis',BB='biceps_brachii',BRA='brachialis',TLo='triceps_brachii_caput_longum',TLa='triceps_brachii_caput_laterale',TMe='triceps_brachii_caput_mediale',ANC='anconeus')
 LIM={'dx':dict(TMa=(1315,1390),ANC=(1528,1590),SS=(1240,1286),SSc=(1268,1375)),'sn':dict(TMa=(1300,1381),ANC=(1516,1575),SS=(1232,1276),SSc=(1258,1366),BRA=(1335,1560),BB=(1285,1530))}
 OSM={'D':('scapula','clavicula','humerus'),'ANC':('ulna','humerus')}
-Z=np.load('/tmp/ep/lisse.npz')
+_zf=np.load('/tmp/ep/lisse.npz');Z={k:_zf[k] for k in _zf.files if k[-5:] in('_dx/v','_sn/v')}
 def inverse(n,p):
     r=json.load(open(f'/tmp/mus/rec_{n}.json'));c=np.array(r['c']);return (p-c-r['t'])@Ro.from_rotvec(r['r']).as_matrix()+c
 def modele(p,c,os=('scapula','clavicula','humerus','ulna','radius')):

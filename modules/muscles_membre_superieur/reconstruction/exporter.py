@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 THORAX = Path(__file__).resolve().parents[2] / "thorax_squelette" / "reconstruction" / "exporter.py"
-COULEURS = {"musculus": (.52, .12, .09), "tendo": (.86, .84, .78), "fascia": (.80, .78, .74), "septum": (.84, .82, .78)}
+COULEURS = {"musculus": (.52, .12, .09), "tendo": (.86, .84, .78), "fascia": (.80, .78, .74), "septum": (.84, .82, .78), "aponeurosis": (.86, .84, .78), "retinaculum": (.86, .84, .78)}
 
 if __name__ == "__main__":
     runpy.run_path(str(THORAX))["main"](*sys.argv[1:4], nom="muscles_membre_superieur", couleurs=COULEURS)
