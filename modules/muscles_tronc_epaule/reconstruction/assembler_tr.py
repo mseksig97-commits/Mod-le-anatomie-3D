@@ -6,7 +6,7 @@ from assembler_av import vol,grand
 from tendons_ma import os_
 from scipy.spatial import cKDTree
 from concurrent.futures import ProcessPoolExecutor
-_z=np.load('/tmp/ep/lisse.npz');_L={k:_z[k] for k in _z.files};B=[k[:-2] for k in _L if k.endswith('/v') and (k.split('_')[0] in('costa','vertebra','scapula','clavicula','humerus','manubrium','corpus') or k.startswith(('os_sacrum','os_coxae','os_occipitale')))]
+_z=np.load('/tmp/ep/lisse.npz');_L={k:_z[k] for k in _z.files};B=[k[:-2] for k in _L if k.endswith('/v') and (k.split('_')[0] in('costa','cartilago','vertebra','scapula','clavicula','humerus','manubrium','corpus') or k.startswith(('os_sacrum','os_coxae','os_occipitale')))]
 EPT=dict(fascia_thoracolumbalis=1.0,fascia_pectoralis=.6,fascia_clavipectoralis=.6,aponeurosis=.9,tendo_trapezii=1.0)
 OS={}
 def oss(n):
@@ -34,7 +34,7 @@ def un(a):
     if ty=='nappe':
         v,_=lisse_o(sortir(v.astype(float),.5),t,4)
         if len(t)>20000:v,t=fs.simplify(np.ascontiguousarray(v,np.float32),np.ascontiguousarray(t,np.int32),target_reduction=.65,agg=3);v=lisse_o(np.asarray(v).astype(float),np.asarray(t),4)[0];t=np.asarray(t)
-        v,t=noeuds(v,t);w,u=epaissir(v,t,next(EPT[k] for k in EPT if n.startswith(k)))
+        v,t=noeuds(v,t);v=sortir(np.asarray(v).astype(float),.55,9);w,u=epaissir(v,t,next(EPT[k] for k in EPT if n.startswith(k)))
     else:
         if ty=='v':v,t=grand(v,t)
         big=len(t)>150000;w,u=fs.simplify(np.ascontiguousarray(v,np.float32),np.ascontiguousarray(t,np.int32),target_reduction={'v':.82 if big else .7,'t':.72}[ty],agg=3);u=np.asarray(u);w=np.asarray(w).astype(float)

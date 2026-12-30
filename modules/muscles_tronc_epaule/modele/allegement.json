@@ -1,53 +1,53 @@
 {
  "aponeurosis_musculi_trapezii_dx": {
   "triangles": 3006,
-  "p95_mm": 0.017,
-  "max_mm": 0.039
+  "p95_mm": 0.018,
+  "max_mm": 0.042
  },
  "aponeurosis_musculi_trapezii_sn": {
   "triangles": 2988,
-  "p95_mm": 0.018,
-  "max_mm": 0.045
+  "p95_mm": 0.021,
+  "max_mm": 0.037
  },
  "fascia_clavipectoralis_dx": {
   "triangles": 1222,
-  "p95_mm": 0.021,
-  "max_mm": 0.031
+  "p95_mm": 0.018,
+  "max_mm": 0.043
  },
  "fascia_clavipectoralis_sn": {
   "triangles": 1222,
-  "p95_mm": 0.023,
+  "p95_mm": 0.024,
   "max_mm": 0.048
  },
  "fascia_pectoralis_dx": {
-  "triangles": 19404,
-  "p95_mm": 0.029,
-  "max_mm": 0.112
+  "triangles": 18570,
+  "p95_mm": 0.03,
+  "max_mm": 0.075
  },
  "fascia_pectoralis_sn": {
-  "triangles": 20878,
-  "p95_mm": 0.029,
-  "max_mm": 0.201
+  "triangles": 20678,
+  "p95_mm": 0.03,
+  "max_mm": 0.205
  },
  "fascia_thoracolumbalis_dx": {
   "triangles": 9214,
-  "p95_mm": 0.041,
-  "max_mm": 0.074
+  "p95_mm": 0.04,
+  "max_mm": 0.076
  },
  "fascia_thoracolumbalis_sn": {
   "triangles": 9214,
-  "p95_mm": 0.038,
-  "max_mm": 0.086
+  "p95_mm": 0.04,
+  "max_mm": 0.085
  },
  "musculus_latissimus_dorsi_dx": {
-  "triangles": 41700,
-  "p95_mm": 0.02,
+  "triangles": 41800,
+  "p95_mm": 0.023,
   "max_mm": 0.046
  },
  "musculus_latissimus_dorsi_sn": {
-  "triangles": 38680,
-  "p95_mm": 0.02,
-  "max_mm": 0.042
+  "triangles": 42416,
+  "p95_mm": 0.021,
+  "max_mm": 0.04
  },
  "musculus_levator_scapulae_dx": {
   "triangles": 8002,
@@ -60,43 +60,43 @@
   "max_mm": 0.047
  },
  "musculus_pectoralis_major_dx": {
-  "triangles": 38390,
+  "triangles": 36156,
   "p95_mm": 0.021,
-  "max_mm": 0.038
+  "max_mm": 0.04
  },
  "musculus_pectoralis_major_sn": {
-  "triangles": 37192,
+  "triangles": 36930,
   "p95_mm": 0.021,
   "max_mm": 0.041
  },
  "musculus_pectoralis_minor_dx": {
-  "triangles": 8668,
+  "triangles": 8678,
   "p95_mm": 0.023,
   "max_mm": 0.038
  },
  "musculus_pectoralis_minor_sn": {
-  "triangles": 8742,
-  "p95_mm": 0.022,
+  "triangles": 8746,
+  "p95_mm": 0.023,
   "max_mm": 0.04
  },
  "musculus_rhomboideus_major_et_minor_dx": {
-  "triangles": 13084,
-  "p95_mm": 0.024,
+  "triangles": 13214,
+  "p95_mm": 0.023,
   "max_mm": 0.042
  },
  "musculus_rhomboideus_major_et_minor_sn": {
-  "triangles": 16020,
-  "p95_mm": 0.024,
-  "max_mm": 0.046
+  "triangles": 15888,
+  "p95_mm": 0.025,
+  "max_mm": 0.047
  },
  "musculus_serratus_anterior_dx": {
-  "triangles": 37450,
-  "p95_mm": 0.02,
-  "max_mm": 0.045
+  "triangles": 37316,
+  "p95_mm": 0.021,
+  "max_mm": 0.04
  },
  "musculus_serratus_anterior_sn": {
-  "triangles": 46302,
-  "p95_mm": 0.023,
+  "triangles": 46290,
+  "p95_mm": 0.022,
   "max_mm": 0.044
  },
  "musculus_subclavius_dx": {
@@ -110,24 +110,24 @@
   "max_mm": 0.047
  },
  "musculus_trapezius_dx": {
-  "triangles": 29606,
+  "triangles": 29586,
   "p95_mm": 0.021,
-  "max_mm": 0.042
+  "max_mm": 0.04
  },
  "musculus_trapezius_sn": {
-  "triangles": 33902,
+  "triangles": 33936,
   "p95_mm": 0.022,
-  "max_mm": 0.043
+  "max_mm": 0.044
  },
  "tendo_latissimus_dorsi_dx": {
-  "triangles": 9612,
-  "p95_mm": 0.017,
-  "max_mm": 0.03
+  "triangles": 9628,
+  "p95_mm": 0.016,
+  "max_mm": 0.031
  },
  "tendo_latissimus_dorsi_sn": {
-  "triangles": 8828,
+  "triangles": 9276,
   "p95_mm": 0.016,
-  "max_mm": 0.035
+  "max_mm": 0.027
  },
  "tendo_levator_scapulae_dx": {
   "triangles": 6352,
@@ -140,43 +140,43 @@
   "max_mm": 0.038
  },
  "tendo_pectoralis_major_dx": {
-  "triangles": 10042,
+  "triangles": 10464,
   "p95_mm": 0.016,
-  "max_mm": 0.029
+  "max_mm": 0.027
  },
  "tendo_pectoralis_major_sn": {
-  "triangles": 9782,
+  "triangles": 9500,
   "p95_mm": 0.016,
-  "max_mm": 0.035
+  "max_mm": 0.038
  },
  "tendo_pectoralis_minor_dx": {
-  "triangles": 2286,
-  "p95_mm": 0.02,
-  "max_mm": 0.027
+  "triangles": 2296,
+  "p95_mm": 0.019,
+  "max_mm": 0.031
  },
  "tendo_pectoralis_minor_sn": {
-  "triangles": 1984,
+  "triangles": 2004,
   "p95_mm": 0.02,
-  "max_mm": 0.027
+  "max_mm": 0.033
  },
  "tendo_subclavius_dx": {
   "triangles": 2516,
-  "p95_mm": 0.02,
-  "max_mm": 0.031
+  "p95_mm": 0.025,
+  "max_mm": 0.041
  },
  "tendo_subclavius_sn": {
   "triangles": 2688,
-  "p95_mm": 0.019,
-  "max_mm": 0.032
+  "p95_mm": 0.023,
+  "max_mm": 0.05
  },
  "tendo_trapezii_pars_descendens_dx": {
   "triangles": 1798,
   "p95_mm": 0.002,
-  "max_mm": 0.004
+  "max_mm": 0.003
  },
  "tendo_trapezii_pars_descendens_sn": {
   "triangles": 1798,
   "p95_mm": 0.003,
-  "max_mm": 0.006
+  "max_mm": 0.005
  }
 }

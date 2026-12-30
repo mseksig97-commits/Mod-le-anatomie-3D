@@ -1,0 +1,2872 @@
+[
+ {
+  "id": "musculi_trunci_et_fasciae",
+  "terme_latin": "Musculi et fasciae trunci",
+  "terme_francais": "Muscles, tendons et fascias du tronc",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "musculi_abdominis_module",
+  "terme_latin": "Musculi abdominis",
+  "terme_francais": "Muscles de l’abdomen",
+  "ta2_id": 2356,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_et_fasciae",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "musculi_dorsi_module",
+  "terme_latin": "Musculi dorsi proprii",
+  "terme_francais": "Muscles profonds du dos",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_trunci_et_fasciae",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "musculi_intercostales_module",
+  "terme_latin": "Musculi intercostales",
+  "terme_francais": "Muscles intercostaux",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_trunci_et_fasciae",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "diaphragma_module",
+  "terme_latin": "Diaphragma et centrum tendineum",
+  "terme_francais": "Diaphragme et centre tendineux",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_trunci_et_fasciae",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "diaphragma_pelvis_module",
+  "terme_latin": "Diaphragma pelvis",
+  "terme_francais": "Diaphragme pelvien",
+  "ta2_id": 2402,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_et_fasciae",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "aponeuroses_trunci",
+  "terme_latin": "Aponeuroses et fasciae",
+  "terme_francais": "Tendons, aponévroses et fascias",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_trunci_et_fasciae",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "aponeurosis_erectoris_spinae_dx",
+  "terme_latin": "Aponeurosis erectoris spinae (dx)",
+  "terme_francais": "Aponévrose du muscle érecteur du rachis, côté droit",
+  "ta2_id": 2255,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Lame tendineuse à l’arrière des muscles lombaires, attachée au sacrum et aux épines. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_dos"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Étendue choisie"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_erectoris_spinae_sn",
+  "terme_latin": "Aponeurosis erectoris spinae (sn)",
+  "terme_francais": "Aponévrose du muscle érecteur du rachis, côté gauche",
+  "ta2_id": 2255,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Lame tendineuse à l’arrière des muscles lombaires, attachée au sacrum et aux épines. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_dos"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Étendue choisie"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_obliqui_externi_abdominis_dx",
+  "terme_latin": "Aponeurosis musculi obliqui externi abdominis (dx)",
+  "terme_francais": "Aponévrose du muscle oblique externe, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle et du ligament inguinal à la gaine du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Anneau inguinal superficiel non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_obliqui_externi_abdominis_sn",
+  "terme_latin": "Aponeurosis musculi obliqui externi abdominis (sn)",
+  "terme_francais": "Aponévrose du muscle oblique externe, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle et du ligament inguinal à la gaine du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Anneau inguinal superficiel non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_obliqui_interni_abdominis_dx",
+  "terme_latin": "Aponeurosis musculi obliqui interni abdominis (dx)",
+  "terme_francais": "Aponévrose du muscle oblique interne, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Dédoublement autour du muscle droit confondu avec la gaine"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_obliqui_interni_abdominis_sn",
+  "terme_latin": "Aponeurosis musculi obliqui interni abdominis (sn)",
+  "terme_francais": "Aponévrose du muscle oblique interne, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Dédoublement autour du muscle droit confondu avec la gaine"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_serrati_posterioris_inferioris_dx",
+  "terme_latin": "Aponeurosis musculi serrati posterioris inferioris (dx)",
+  "terme_francais": "Aponévrose du muscle dentelé postéro-inférieur, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle aux épines de T11 à L2 ou L3. Épaisseur de 0,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_thorax"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Fusion avec le fascia thoracolombaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_serrati_posterioris_inferioris_sn",
+  "terme_latin": "Aponeurosis musculi serrati posterioris inferioris (sn)",
+  "terme_francais": "Aponévrose du muscle dentelé postéro-inférieur, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle aux épines de T11 à L2 ou L3. Épaisseur de 0,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_thorax"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Fusion avec le fascia thoracolombaire non représentée"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_transversi_abdominis_dx",
+  "terme_latin": "Aponeurosis musculi transversi abdominis (dx)",
+  "terme_francais": "Aponévrose du muscle transverse de l’abdomen, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Passage devant le muscle droit sous la ligne arquée non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_musculi_transversi_abdominis_sn",
+  "terme_latin": "Aponeurosis musculi transversi abdominis (sn)",
+  "terme_francais": "Aponévrose du muscle transverse de l’abdomen, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "Terme absent de la TA2",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Passage devant le muscle droit sous la ligne arquée non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "centrum_tendineum_diaphragmatis",
+  "terme_latin": "Centrum tendineum diaphragmatis",
+  "terme_francais": "Centre tendineux du diaphragme",
+  "ta2_id": 2340,
+  "hors_ta2": null,
+  "parent": "diaphragma_module",
+  "statut": "extrapole",
+  "justification": "Lame fibreuse en trèfle au sommet du diaphragme.",
+  "sources": [
+   "gray_1918_thorax"
+  ],
+  "simplifications": [
+   "Contour en trois folioles dessiné, non lu sur les coupes"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Partie haute de la surface du diaphragme, contour choisi"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "diaphragma",
+  "terme_latin": "Diaphragma",
+  "terme_francais": "Diaphragme",
+  "ta2_id": 2327,
+  "hors_ta2": null,
+  "parent": "diaphragma_module",
+  "statut": "incertain",
+  "justification": "Du processus xiphoïde, des six derniers cartilages costaux et des vertèbres lombaires au centre tendineux. Coupoles et piliers lus sur les coupes du sujet.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Épaisseur constante de 2,8 mm choisie pour les coupoles",
+   "Ligne d’attache aux côtes choisie",
+   "Ouvertures de la veine cave et de l’œsophage taillées en ellipse à la hauteur lue sur les coupes",
+   "Paroi glissée en dedans des côtes, de 3 mm en moyenne et 7 mm au plus",
+   "Ligaments arqués non représentés"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Contours lus à l’œil sur 14 coupes, surface calculée entre eux, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_transversalis_dx",
+  "terme_latin": "Fascia transversalis (dx)",
+  "terme_francais": "Fascia transversalis, côté droit",
+  "ta2_id": 2389,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Face profonde de la paroi du ventre. Épaisseur de 0,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
+   "Anneau inguinal profond non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_transversalis_sn",
+  "terme_latin": "Fascia transversalis (sn)",
+  "terme_francais": "Fascia transversalis, côté gauche",
+  "ta2_id": 2389,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Face profonde de la paroi du ventre. Épaisseur de 0,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
+   "Anneau inguinal profond non représenté"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "intersectiones_tendineae_musculi_recti_abdominis_dx",
+  "terme_latin": "Intersectiones tendineae musculi recti abdominis (dx)",
+  "terme_francais": "Intersections tendineuses du muscle droit de l’abdomen, côté droit",
+  "ta2_id": 2358,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Bandes fibreuses entre les segments charnus. Placées là où le muscle s’interrompt sur les coupes.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Remplissage par calcul de l’intervalle entre deux segments"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Intervalle entre les segments charnus relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "intersectiones_tendineae_musculi_recti_abdominis_sn",
+  "terme_latin": "Intersectiones tendineae musculi recti abdominis (sn)",
+  "terme_francais": "Intersections tendineuses du muscle droit de l’abdomen, côté gauche",
+  "ta2_id": 2358,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Bandes fibreuses entre les segments charnus. Placées là où le muscle s’interrompt sur les coupes.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Remplissage par calcul de l’intervalle entre deux segments"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Intervalle entre les segments charnus relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "lamina_anterior_vaginae_musculi_recti_abdominis_dx",
+  "terme_latin": "Lamina anterior vaginae musculi recti abdominis (dx)",
+  "terme_francais": "Lame antérieure de la gaine du muscle droit de l’abdomen, côté droit",
+  "ta2_id": 2360,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Devant le muscle, du pubis aux cartilages costaux. Épaisseur de 0,7 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "lamina_anterior_vaginae_musculi_recti_abdominis_sn",
+  "terme_latin": "Lamina anterior vaginae musculi recti abdominis (sn)",
+  "terme_francais": "Lame antérieure de la gaine du muscle droit de l’abdomen, côté gauche",
+  "ta2_id": 2360,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Devant le muscle, du pubis aux cartilages costaux. Épaisseur de 0,7 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "lamina_posterior_vaginae_musculi_recti_abdominis_dx",
+  "terme_latin": "Lamina posterior vaginae musculi recti abdominis (dx)",
+  "terme_francais": "Lame postérieure de la gaine du muscle droit de l’abdomen, côté droit",
+  "ta2_id": 2361,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Derrière le muscle, de la ligne arquée au rebord costal. Épaisseur de 0,7 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Ligne arquée placée à une hauteur choisie, bord droit"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur de la ligne arquée, en part de la distance de la symphyse à l’ombilic",
+    "valeur": 70.2,
+    "unite": "%",
+    "dispersion": "67,3 à 75,2",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "loukas_2008"
+    ],
+    "justification": "Autres sujets ; étude lue en résumé. Valeur utilisée pour placer la ligne",
+    "valeur_modele": 70
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "lamina_posterior_vaginae_musculi_recti_abdominis_sn",
+  "terme_latin": "Lamina posterior vaginae musculi recti abdominis (sn)",
+  "terme_francais": "Lame postérieure de la gaine du muscle droit de l’abdomen, côté gauche",
+  "ta2_id": 2361,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Derrière le muscle, de la ligne arquée au rebord costal. Épaisseur de 0,7 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Ligne arquée placée à une hauteur choisie, bord droit"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur de la ligne arquée, en part de la distance de la symphyse à l’ombilic",
+    "valeur": 70.2,
+    "unite": "%",
+    "dispersion": "67,3 à 75,2",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "loukas_2008"
+    ],
+    "justification": "Autres sujets ; étude lue en résumé. Valeur utilisée pour placer la ligne",
+    "valeur_modele": 70
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "linea_alba",
+  "terme_latin": "Linea alba",
+  "terme_francais": "Ligne blanche",
+  "ta2_id": 2377,
+  "hors_ta2": null,
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Entre les deux muscles droits, du processus xiphoïde à la symphyse pubienne. Épaisseur de 1,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Ombilic non représenté",
+   "Décalée à droite sous l’ombilic, comme les muscles sur les coupes"
+  ],
+  "mesures": [
+   {
+    "nom": "Largeur 3 cm au-dessus de l’ombilic",
+    "valeur": 13,
+    "unite": "mm",
+    "dispersion": "± 7, nature non précisée dans le résumé",
+    "effectif": 150,
+    "statut": "extrapole",
+    "sources": [
+     "beer_2009"
+    ],
+    "justification": "Femmes nullipares de 20 à 45 ans, autres sujets, échographie ; étude lue en résumé",
+    "valeur_modele": 38.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculi_transversospinales_dx",
+  "terme_latin": "Musculi transversospinales (dx)",
+  "terme_francais": "Muscles transversaires épineux, côté droit",
+  "ta2_id": 2275,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Trois couches réunies en une pièce",
+   "Muscles interépineux et intertransversaires non séparés",
+   "Coupés en haut vers T2"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 167.45,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 167.45
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculi_transversospinales_sn",
+  "terme_latin": "Musculi transversospinales (sn)",
+  "terme_francais": "Muscles transversaires épineux, côté gauche",
+  "ta2_id": 2275,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Trois couches réunies en une pièce",
+   "Muscles interépineux et intertransversaires non séparés",
+   "Coupés en haut vers T2"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 155.24,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 155.24
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_coccygeus_dx",
+  "terme_latin": "Musculus coccygeus (dx)",
+  "terme_francais": "Muscle coccygien, côté droit",
+  "ta2_id": 2412,
+  "hors_ta2": null,
+  "parent": "diaphragma_pelvis_module",
+  "statut": "incertain",
+  "justification": "De l’épine ischiatique au bord du coccyx et du bas du sacrum. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_bassin",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Trait médian lu à l’œil sur des coupes espacées, épaissi par calcul",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Épaisseur réglée à l’œil sur les coupes",
+   "Extrémités arrondies par calcul"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 4.53,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 4.53
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_coccygeus_sn",
+  "terme_latin": "Musculus coccygeus (sn)",
+  "terme_francais": "Muscle coccygien, côté gauche",
+  "ta2_id": 2412,
+  "hors_ta2": null,
+  "parent": "diaphragma_pelvis_module",
+  "statut": "incertain",
+  "justification": "De l’épine ischiatique au bord du coccyx et du bas du sacrum. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_bassin",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Trait médian lu à l’œil sur des coupes espacées, épaissi par calcul",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Épaisseur réglée à l’œil sur les coupes",
+   "Extrémités arrondies par calcul"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 4.86,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 4.86
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_iliocostalis_dx",
+  "terme_latin": "Musculi iliocostales (dx)",
+  "terme_francais": "Muscles iliocostaux, côté droit",
+  "ta2_id": 2257,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Du sacrum et de la crête iliaque aux angles des côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Parties lombaire et thoracique réunies",
+   "Limite avec le longissimus en partie choisie dans la région lombaire",
+   "Coupé en haut vers T2"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 124.61,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 124.61
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_iliocostalis_sn",
+  "terme_latin": "Musculi iliocostales (sn)",
+  "terme_francais": "Muscles iliocostaux, côté gauche",
+  "ta2_id": 2257,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Du sacrum et de la crête iliaque aux angles des côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Parties lombaire et thoracique réunies",
+   "Limite avec le longissimus en partie choisie dans la région lombaire",
+   "Coupé en haut vers T2"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 117.27,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 117.27
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_01_dx",
+  "terme_latin": "Musculus intercostalis externus 1 (dx)",
+  "terme_francais": "Muscle intercostal externe du 1er espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_01_sn",
+  "terme_latin": "Musculus intercostalis externus 1 (sn)",
+  "terme_francais": "Muscle intercostal externe du 1er espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_02_dx",
+  "terme_latin": "Musculus intercostalis externus 2 (dx)",
+  "terme_francais": "Muscle intercostal externe du 2e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_02_sn",
+  "terme_latin": "Musculus intercostalis externus 2 (sn)",
+  "terme_francais": "Muscle intercostal externe du 2e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_03_dx",
+  "terme_latin": "Musculus intercostalis externus 3 (dx)",
+  "terme_francais": "Muscle intercostal externe du 3e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_03_sn",
+  "terme_latin": "Musculus intercostalis externus 3 (sn)",
+  "terme_francais": "Muscle intercostal externe du 3e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_04_dx",
+  "terme_latin": "Musculus intercostalis externus 4 (dx)",
+  "terme_francais": "Muscle intercostal externe du 4e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_04_sn",
+  "terme_latin": "Musculus intercostalis externus 4 (sn)",
+  "terme_francais": "Muscle intercostal externe du 4e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_05_dx",
+  "terme_latin": "Musculus intercostalis externus 5 (dx)",
+  "terme_francais": "Muscle intercostal externe du 5e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_05_sn",
+  "terme_latin": "Musculus intercostalis externus 5 (sn)",
+  "terme_francais": "Muscle intercostal externe du 5e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_06_dx",
+  "terme_latin": "Musculus intercostalis externus 6 (dx)",
+  "terme_francais": "Muscle intercostal externe du 6e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_06_sn",
+  "terme_latin": "Musculus intercostalis externus 6 (sn)",
+  "terme_francais": "Muscle intercostal externe du 6e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_07_dx",
+  "terme_latin": "Musculus intercostalis externus 7 (dx)",
+  "terme_francais": "Muscle intercostal externe du 7e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_07_sn",
+  "terme_latin": "Musculus intercostalis externus 7 (sn)",
+  "terme_francais": "Muscle intercostal externe du 7e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_08_dx",
+  "terme_latin": "Musculus intercostalis externus 8 (dx)",
+  "terme_francais": "Muscle intercostal externe du 8e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_08_sn",
+  "terme_latin": "Musculus intercostalis externus 8 (sn)",
+  "terme_francais": "Muscle intercostal externe du 8e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_09_dx",
+  "terme_latin": "Musculus intercostalis externus 9 (dx)",
+  "terme_francais": "Muscle intercostal externe du 9e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_09_sn",
+  "terme_latin": "Musculus intercostalis externus 9 (sn)",
+  "terme_francais": "Muscle intercostal externe du 9e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_10_dx",
+  "terme_latin": "Musculus intercostalis externus 10 (dx)",
+  "terme_francais": "Muscle intercostal externe du 10e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_10_sn",
+  "terme_latin": "Musculus intercostalis externus 10 (sn)",
+  "terme_francais": "Muscle intercostal externe du 10e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_11_dx",
+  "terme_latin": "Musculus intercostalis externus 11 (dx)",
+  "terme_francais": "Muscle intercostal externe du 11e espace, côté droit",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_externus_11_sn",
+  "terme_latin": "Musculus intercostalis externus 11 (sn)",
+  "terme_francais": "Muscle intercostal externe du 11e espace, côté gauche",
+  "ta2_id": 2311,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_01_dx",
+  "terme_latin": "Musculus intercostalis internus 1 (dx)",
+  "terme_francais": "Muscle intercostal interne du 1er espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_01_sn",
+  "terme_latin": "Musculus intercostalis internus 1 (sn)",
+  "terme_francais": "Muscle intercostal interne du 1er espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_02_dx",
+  "terme_latin": "Musculus intercostalis internus 2 (dx)",
+  "terme_francais": "Muscle intercostal interne du 2e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_02_sn",
+  "terme_latin": "Musculus intercostalis internus 2 (sn)",
+  "terme_francais": "Muscle intercostal interne du 2e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_03_dx",
+  "terme_latin": "Musculus intercostalis internus 3 (dx)",
+  "terme_francais": "Muscle intercostal interne du 3e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_03_sn",
+  "terme_latin": "Musculus intercostalis internus 3 (sn)",
+  "terme_francais": "Muscle intercostal interne du 3e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_04_dx",
+  "terme_latin": "Musculus intercostalis internus 4 (dx)",
+  "terme_francais": "Muscle intercostal interne du 4e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_04_sn",
+  "terme_latin": "Musculus intercostalis internus 4 (sn)",
+  "terme_francais": "Muscle intercostal interne du 4e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_05_dx",
+  "terme_latin": "Musculus intercostalis internus 5 (dx)",
+  "terme_francais": "Muscle intercostal interne du 5e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_05_sn",
+  "terme_latin": "Musculus intercostalis internus 5 (sn)",
+  "terme_francais": "Muscle intercostal interne du 5e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_06_dx",
+  "terme_latin": "Musculus intercostalis internus 6 (dx)",
+  "terme_francais": "Muscle intercostal interne du 6e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_06_sn",
+  "terme_latin": "Musculus intercostalis internus 6 (sn)",
+  "terme_francais": "Muscle intercostal interne du 6e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_07_dx",
+  "terme_latin": "Musculus intercostalis internus 7 (dx)",
+  "terme_francais": "Muscle intercostal interne du 7e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_07_sn",
+  "terme_latin": "Musculus intercostalis internus 7 (sn)",
+  "terme_francais": "Muscle intercostal interne du 7e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_08_dx",
+  "terme_latin": "Musculus intercostalis internus 8 (dx)",
+  "terme_francais": "Muscle intercostal interne du 8e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_08_sn",
+  "terme_latin": "Musculus intercostalis internus 8 (sn)",
+  "terme_francais": "Muscle intercostal interne du 8e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_09_dx",
+  "terme_latin": "Musculus intercostalis internus 9 (dx)",
+  "terme_francais": "Muscle intercostal interne du 9e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_09_sn",
+  "terme_latin": "Musculus intercostalis internus 9 (sn)",
+  "terme_francais": "Muscle intercostal interne du 9e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_10_dx",
+  "terme_latin": "Musculus intercostalis internus 10 (dx)",
+  "terme_francais": "Muscle intercostal interne du 10e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_10_sn",
+  "terme_latin": "Musculus intercostalis internus 10 (sn)",
+  "terme_francais": "Muscle intercostal interne du 10e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_11_dx",
+  "terme_latin": "Musculus intercostalis internus 11 (dx)",
+  "terme_francais": "Muscle intercostal interne du 11e espace, côté droit",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_intercostalis_internus_11_sn",
+  "terme_latin": "Musculus intercostalis internus 11 (sn)",
+  "terme_francais": "Muscle intercostal interne du 11e espace, côté gauche",
+  "ta2_id": 2312,
+  "hors_ta2": null,
+  "parent": "musculi_intercostales_module",
+  "statut": "extrapole",
+  "justification": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum. Construit par calcul entre les deux côtes ; épaisseur de 2,2 mm choisie.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe tendue entre deux côtes, non segmentée",
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Muscle intercostal intime compris dans la pièce"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée entre deux côtes voisines"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_levator_ani_dx",
+  "terme_latin": "Levator ani (dx)",
+  "terme_francais": "Muscle élévateur de l’anus, côté droit",
+  "ta2_id": 2403,
+  "hors_ta2": null,
+  "parent": "diaphragma_pelvis_module",
+  "statut": "incertain",
+  "justification": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_bassin",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Trait médian lu à l’œil sur des coupes espacées, épaissi par calcul",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Parties puborectale, pubococcygienne et iliococcygienne réunies",
+   "Épaisseur réglée à l’œil sur les coupes",
+   "Arc tendineux non représenté : le muscle ne touche pas la paroi du bassin partout"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 11.76,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 11.76
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_levator_ani_sn",
+  "terme_latin": "Levator ani (sn)",
+  "terme_francais": "Muscle élévateur de l’anus, côté gauche",
+  "ta2_id": 2403,
+  "hors_ta2": null,
+  "parent": "diaphragma_pelvis_module",
+  "statut": "incertain",
+  "justification": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_bassin",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Trait médian lu à l’œil sur des coupes espacées, épaissi par calcul",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Parties puborectale, pubococcygienne et iliococcygienne réunies",
+   "Épaisseur réglée à l’œil sur les coupes",
+   "Arc tendineux non représenté : le muscle ne touche pas la paroi du bassin partout"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 11.04,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 11.04
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_longissimus_thoracis_dx",
+  "terme_latin": "Musculus longissimus thoracis (dx)",
+  "terme_francais": "Muscle longissimus du thorax, côté droit",
+  "ta2_id": 2263,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Limite avec l’iliocostal en partie choisie dans la région lombaire",
+   "Coupé en haut vers T2"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 277.73,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 277.73
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_longissimus_thoracis_sn",
+  "terme_latin": "Musculus longissimus thoracis (sn)",
+  "terme_francais": "Muscle longissimus du thorax, côté gauche",
+  "ta2_id": 2263,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Limite avec l’iliocostal en partie choisie dans la région lombaire",
+   "Coupé en haut vers T2"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 272.87,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 272.87
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_obliquus_externus_abdominis_dx",
+  "terme_latin": "Musculus obliquus externus abdominis (dx)",
+  "terme_francais": "Muscle oblique externe de l’abdomen, côté droit",
+  "ta2_id": 2364,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "Des huit dernières côtes à la crête iliaque et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Languettes costales réunies en une lame",
+   "Limite avec les intercostaux posée par calcul"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 189.71,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 189.71
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_obliquus_externus_abdominis_sn",
+  "terme_latin": "Musculus obliquus externus abdominis (sn)",
+  "terme_francais": "Muscle oblique externe de l’abdomen, côté gauche",
+  "ta2_id": 2364,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "Des huit dernières côtes à la crête iliaque et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Languettes costales réunies en une lame",
+   "Limite avec les intercostaux posée par calcul"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 178.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 178.5
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_obliquus_internus_abdominis_dx",
+  "terme_latin": "Musculus obliquus internus abdominis (dx)",
+  "terme_francais": "Muscle oblique interne de l’abdomen, côté droit",
+  "ta2_id": 2373,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Attaches costales non détaillées",
+   "Muscle crémaster non recherché"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 94.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 94.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_obliquus_internus_abdominis_sn",
+  "terme_latin": "Musculus obliquus internus abdominis (sn)",
+  "terme_francais": "Muscle oblique interne de l’abdomen, côté gauche",
+  "ta2_id": 2373,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Attaches costales non détaillées",
+   "Muscle crémaster non recherché"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 107.22,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 107.22
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_quadratus_lumborum_dx",
+  "terme_latin": "Musculus quadratus lumborum (dx)",
+  "terme_francais": "Muscle carré des lombes, côté droit",
+  "ta2_id": 2382,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Languettes vertébrales non séparées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 43.78,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 43.78
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_quadratus_lumborum_sn",
+  "terme_latin": "Musculus quadratus lumborum (sn)",
+  "terme_francais": "Muscle carré des lombes, côté gauche",
+  "ta2_id": 2382,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Languettes vertébrales non séparées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 41.29,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 41.29
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_rectus_abdominis_dx",
+  "terme_latin": "Musculus rectus abdominis (dx)",
+  "terme_francais": "Muscle droit de l’abdomen, côté droit",
+  "ta2_id": 2357,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Bord supérieur coupé à la coupe 1472 : attaches aux cartilages costaux non détaillées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 121.41,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 121.41
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_rectus_abdominis_sn",
+  "terme_latin": "Musculus rectus abdominis (sn)",
+  "terme_francais": "Muscle droit de l’abdomen, côté gauche",
+  "ta2_id": 2357,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Bord supérieur coupé à la coupe 1472 : attaches aux cartilages costaux non détaillées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 115.25,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 115.25
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_serratus_posterior_inferior_dx",
+  "terme_latin": "Musculus serratus posterior inferior (dx)",
+  "terme_francais": "Muscle dentelé postéro-inférieur, côté droit",
+  "ta2_id": 2235,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Quatre languettes réunies",
+   "Extrémité haute lue 40 mm plus haut à droite qu’à gauche : limite avec les tissus voisins peu nette"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 21.19,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 21.19
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_serratus_posterior_inferior_sn",
+  "terme_latin": "Musculus serratus posterior inferior (sn)",
+  "terme_francais": "Muscle dentelé postéro-inférieur, côté gauche",
+  "ta2_id": 2235,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Quatre languettes réunies",
+   "Extrémité haute lue 40 mm plus haut à droite qu’à gauche : limite avec les tissus voisins peu nette"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 18.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 18.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_spinalis_thoracis_dx",
+  "terme_latin": "Musculus spinalis thoracis (dx)",
+  "terme_francais": "Muscle épineux du thorax, côté droit",
+  "ta2_id": 2268,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Des épines de T11 à L2 aux épines thoraciques hautes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Vu seulement de la coupe 1360 à la coupe 1487 ; attaches non représentées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 7.49,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 7.49
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_spinalis_thoracis_sn",
+  "terme_latin": "Musculus spinalis thoracis (sn)",
+  "terme_francais": "Muscle épineux du thorax, côté gauche",
+  "ta2_id": 2268,
+  "hors_ta2": null,
+  "parent": "musculi_dorsi_module",
+  "statut": "incertain",
+  "justification": "Des épines de T11 à L2 aux épines thoraciques hautes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Vu seulement de la coupe 1360 à la coupe 1487 ; attaches non représentées"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 8.58,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 8.58
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_transversus_abdominis_dx",
+  "terme_latin": "Musculus transversus abdominis (dx)",
+  "terme_francais": "Muscle transverse de l’abdomen, côté droit",
+  "ta2_id": 2375,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Partie haute, sous les cartilages, absente au-dessus de la coupe 1550",
+   "Faux inguinale non représentée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 58.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 58.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_transversus_abdominis_sn",
+  "terme_latin": "Musculus transversus abdominis (sn)",
+  "terme_francais": "Muscle transverse de l’abdomen, côté gauche",
+  "ta2_id": 2375,
+  "hors_ta2": null,
+  "parent": "musculi_abdominis_module",
+  "statut": "incertain",
+  "justification": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_abdomen",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Partie haute, sous les cartilages, absente au-dessus de la coupe 1550",
+   "Faux inguinale non représentée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre",
+    "valeur": 48.64,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": 48.64
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_musculi_recti_abdominis_dx",
+  "terme_latin": "Tendo musculi recti abdominis (dx)",
+  "terme_francais": "Tendon du muscle droit de l’abdomen, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Attache au pubis.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Deux chefs réunis"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre le ventre relevé et l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_musculi_recti_abdominis_sn",
+  "terme_latin": "Tendo musculi recti abdominis (sn)",
+  "terme_francais": "Tendon du muscle droit de l’abdomen, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "aponeuroses_trunci",
+  "statut": "extrapole",
+  "justification": "Attache au pubis.",
+  "sources": [
+   "gray_1918_abdomen"
+  ],
+  "simplifications": [
+   "Deux chefs réunis"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul entre le ventre relevé et l’os"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

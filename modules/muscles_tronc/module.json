@@ -1,0 +1,19 @@
+{
+ "id": "muscles_tronc",
+ "titre": "Muscles, tendons et fascias du tronc",
+ "type_modele": "individuel",
+ "individus": [
+  {
+   "id": "vh_femme",
+   "sexe": "femme",
+   "age": null,
+   "source": "nlm_vhp"
+  }
+ ],
+ "population_et_methode": null,
+ "recalage": null,
+ "usage_commercial": null,
+ "unite": "mm",
+ "repere": "LPS",
+ "fichier_glb": "modele/muscles_tronc.glb"
+}

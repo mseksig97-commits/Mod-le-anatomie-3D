@@ -73,7 +73,7 @@ def descendens(c):
     C=nd.gaussian_filter1d(np.array(C),2,axis=0);s=np.linspace(0,1,50)[:,None,None];G=B[None]*(1-s)+C[None]*s;G[...,1]+=4*np.sin(np.pi*s[...,0])*0
     v,t=grille(G);return ecarter(v,t,['os_occipitale']+['vertebra_cervicalis_%d'%i for i in range(1,8)],.7,8),t
 def pectoralis(c):
-    A=np.load(f'/tmp/mus/l_tr{c}.npz');N=list(A['noms']);x0,x1,y0,y1,z0,z1=map(int,A['zone']);m=A['W']==N.index('PMA')+1;s=boite(m);m=lisse_m(m[s],1.4);o=np.array([z0,y0,x0],float)+[q.start for q in s]
+    A=np.load(f'/tmp/mus/n_co{c}.npz');N=list(A['noms']);x0,x1,y0,y1,z0,z1=map(int,A['zone']);m=A['W']==N.index('PMA')+1;s=boite(m);m=lisse_m(m[s],1.4);o=np.array([z0,y0,x0],float)+[q.start for q in s]
     h=nd.gaussian_filter(np.pad(m,8).astype('f4'),(3,3,3))[8:-8,8:-8,8:-8]>.38;f=DI(h);sh=(f>.2)&(f<1.6)&(np.cumsum(h[:,::-1],axis=1)[:,::-1]==0)
     F0.modele=lambda p,c:modele2(p,c,['humerus','clavicula','manubrium_sterni','corpus_sterni']+RIB(2,7));v,t=maille(sh,o,c,nd.gaussian_filter(f-DI(~h),1),.85,mini=1500,n=30);return v.astype(float),t
 def clavipectoralis(c):
