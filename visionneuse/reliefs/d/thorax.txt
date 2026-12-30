@@ -1,0 +1,37 @@
+[manubrium_sterni]
+1131|Incisure claviculaire|J clavicula_dx; J clavicula_sn|4
+1132|Incisure jugulaire|A 40,81 60,81|4
+1133|Angle sternal|J corpus_sterni|4
+1136|Incisures costales (première côte)|J cartilago_costalis_01_dx; J cartilago_costalis_01_sn|4
+[corpus_sterni]
+1133|Angle sternal|J manubrium_sterni|4
+1136|Incisures costales|J cartilago_costalis_03_dx; J cartilago_costalis_03_sn; J cartilago_costalis_04_dx; J cartilago_costalis_04_sn; J cartilago_costalis_05_dx; J cartilago_costalis_05_sn; J cartilago_costalis_06_dx; J cartilago_costalis_06_sn; J cartilago_costalis_07_dx; J cartilago_costalis_07_sn|3
+-|Jonction avec le processus xiphoïde|J processus_xiphoideus|4
+[processus_xiphoideus]
+-|Jonction avec le corps du sternum|J corpus_sterni|3
+-|Extrémité libre du processus xiphoïde|C 0 14|3
+[costa_01]
+1119|Tête de la côte|S 86,27|5
+1122|Col de la côte|S 77,20 70,18|4
+1125|Tubercule de la côte|S 57,8|5
+1124|Corps de la côte|N S 40,11 22,20 18,35 22,50 32,68 42,80|12
+-|Extrémité sternale|S 57,92|6
+[costa_02]
+1119|Tête de la côte|S 90,26|5
+1122|Col de la côte|S 83,17 79,14|4
+1125|Tubercule de la côte|S 73,8|5
+1124|Corps de la côte|N S 60,7 40,9 22,22 12,38 14,56 25,74 42,87 58,93|10
+1112|Tubérosité du muscle dentelé antérieur|D 38,52|6
+[costa_06]
+1119|Tête de la côte|S 86,24; G 78,86|6
+1122|Col de la côte|S 82,17 78,13|5
+1125|Tubercule de la côte|P 26,85|5
+1127|Angle de la côte|P 60,85|7
+1124|Corps de la côte|N S 65,7 45,6 28,18 15,40 12,60 20,82 38,94|11
+1128|Sillon de la côte|I 60,94 45,94 28,83 19,70 14,55|3.5
+[costa_11]
+1119|Tête de la côte|B P 10,90|6
+1124|Corps de la côte|N P 25,80 50,60 75,35|10
+[costa_12]
+1119|Tête de la côte|P 16,92|6
+1124|Corps de la côte|N P 25,82 40,66 55,47 70,28 80,14|10
