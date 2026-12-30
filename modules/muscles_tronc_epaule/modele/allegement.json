@@ -1,13 +1,13 @@
 {
  "aponeurosis_musculi_trapezii_dx": {
-  "triangles": 3006,
+  "triangles": 3206,
   "p95_mm": 0.018,
   "max_mm": 0.042
  },
  "aponeurosis_musculi_trapezii_sn": {
-  "triangles": 2988,
-  "p95_mm": 0.021,
-  "max_mm": 0.037
+  "triangles": 3072,
+  "p95_mm": 0.019,
+  "max_mm": 0.044
  },
  "fascia_clavipectoralis_dx": {
   "triangles": 1222,
@@ -50,14 +50,14 @@
   "max_mm": 0.04
  },
  "musculus_levator_scapulae_dx": {
-  "triangles": 8002,
-  "p95_mm": 0.025,
-  "max_mm": 0.04
+  "triangles": 1800,
+  "p95_mm": 0.105,
+  "max_mm": 0.164
  },
  "musculus_levator_scapulae_sn": {
-  "triangles": 11506,
-  "p95_mm": 0.027,
-  "max_mm": 0.047
+  "triangles": 1814,
+  "p95_mm": 0.11,
+  "max_mm": 0.176
  },
  "musculus_pectoralis_major_dx": {
   "triangles": 36156,
@@ -80,14 +80,14 @@
   "max_mm": 0.04
  },
  "musculus_rhomboideus_major_et_minor_dx": {
-  "triangles": 13214,
-  "p95_mm": 0.023,
-  "max_mm": 0.042
+  "triangles": 2818,
+  "p95_mm": 0.09,
+  "max_mm": 0.145
  },
  "musculus_rhomboideus_major_et_minor_sn": {
-  "triangles": 15888,
-  "p95_mm": 0.025,
-  "max_mm": 0.047
+  "triangles": 3252,
+  "p95_mm": 0.102,
+  "max_mm": 0.182
  },
  "musculus_serratus_anterior_dx": {
   "triangles": 37316,
@@ -110,14 +110,14 @@
   "max_mm": 0.047
  },
  "musculus_trapezius_dx": {
-  "triangles": 29586,
-  "p95_mm": 0.021,
-  "max_mm": 0.04
+  "triangles": 6856,
+  "p95_mm": 0.068,
+  "max_mm": 0.106
  },
  "musculus_trapezius_sn": {
-  "triangles": 33936,
-  "p95_mm": 0.022,
-  "max_mm": 0.044
+  "triangles": 7320,
+  "p95_mm": 0.07,
+  "max_mm": 0.124
  },
  "tendo_latissimus_dorsi_dx": {
   "triangles": 9628,
@@ -130,14 +130,14 @@
   "max_mm": 0.027
  },
  "tendo_levator_scapulae_dx": {
-  "triangles": 6352,
-  "p95_mm": 0.022,
-  "max_mm": 0.032
+  "triangles": 1800,
+  "p95_mm": 0.039,
+  "max_mm": 0.066
  },
  "tendo_levator_scapulae_sn": {
-  "triangles": 5568,
-  "p95_mm": 0.023,
-  "max_mm": 0.038
+  "triangles": 1800,
+  "p95_mm": 0.037,
+  "max_mm": 0.058
  },
  "tendo_pectoralis_major_dx": {
   "triangles": 10464,
@@ -172,11 +172,11 @@
  "tendo_trapezii_pars_descendens_dx": {
   "triangles": 1798,
   "p95_mm": 0.002,
-  "max_mm": 0.003
+  "max_mm": 0.004
  },
  "tendo_trapezii_pars_descendens_sn": {
   "triangles": 1798,
-  "p95_mm": 0.003,
-  "max_mm": 0.005
+  "p95_mm": 0.002,
+  "max_mm": 0.003
  }
 }

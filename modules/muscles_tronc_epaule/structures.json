@@ -355,7 +355,7 @@
   "mesures": [
    {
     "nom": "Volume du ventre",
-    "valeur": 28.73,
+    "valeur": 32.26,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -364,7 +364,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 28.73
+    "valeur_modele": 32.26
    }
   ],
   "geometrie": {
@@ -395,7 +395,7 @@
   "mesures": [
    {
     "nom": "Volume du ventre",
-    "valeur": 28.1,
+    "valeur": 32.71,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -404,7 +404,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 28.1
+    "valeur_modele": 32.71
    }
   ],
   "geometrie": {
@@ -607,7 +607,7 @@
   "mesures": [
    {
     "nom": "Volume du ventre",
-    "valeur": 54.77,
+    "valeur": 57.69,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -616,7 +616,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 54.77
+    "valeur_modele": 57.69
    }
   ],
   "geometrie": {
@@ -649,7 +649,7 @@
   "mesures": [
    {
     "nom": "Volume du ventre",
-    "valeur": 63.76,
+    "valeur": 67.71,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -658,7 +658,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 63.76
+    "valeur_modele": 67.71
    }
   ],
   "geometrie": {
@@ -855,12 +855,12 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Trois parties non séparées",
-   "Partie haute du cou, très mince, remplacée par une lame construite"
+   "Partie haute du cou très mince, relevée jusqu’à 45 mm sous la ligne nuchale supérieure, puis remplacée par une lame construite"
   ],
   "mesures": [
    {
     "nom": "Volume du ventre",
-    "valeur": 151.9,
+    "valeur": 157.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -869,7 +869,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 151.9
+    "valeur_modele": 157.5
    }
   ],
   "geometrie": {
@@ -898,12 +898,12 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Trois parties non séparées",
-   "Partie haute du cou, très mince, remplacée par une lame construite"
+   "Partie haute du cou très mince, relevée jusqu’à 45 mm sous la ligne nuchale supérieure, puis remplacée par une lame construite"
   ],
   "mesures": [
    {
     "nom": "Volume du ventre",
-    "valeur": 179.36,
+    "valeur": 174.12,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -912,7 +912,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 179.36
+    "valeur_modele": 174.12
    }
   ],
   "geometrie": {
@@ -1013,7 +1013,7 @@
   "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
   "parent": "tendines_trunci_ad_membrum_superius",
   "statut": "extrapole",
-  "justification": "Quatre languettes vers les processus transverses de C1 à C4. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite. Épaisseur choisie.",
+  "justification": "Languettes vers les processus transverses de C1 à C3 ; celle de C4 n’est pas construite. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite. Épaisseur choisie.",
   "sources": [
    "gray_1918_dos"
   ],
@@ -1038,7 +1038,7 @@
   "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
   "parent": "tendines_trunci_ad_membrum_superius",
   "statut": "extrapole",
-  "justification": "Quatre languettes vers les processus transverses de C1 à C4. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite. Épaisseur choisie.",
+  "justification": "Languettes vers les processus transverses de C1 à C3 ; celle de C4 n’est pas construite. Tendu par calcul entre l’extrémité du ventre et l’insertion décrite. Épaisseur choisie.",
   "sources": [
    "gray_1918_dos"
   ],

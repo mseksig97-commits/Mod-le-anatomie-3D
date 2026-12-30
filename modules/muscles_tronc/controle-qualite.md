@@ -24,7 +24,7 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 |---|---|---|
 | Longissimus du thorax | 277,7 | 272,9 |
 | Oblique externe | 189,7 | 178,5 |
-| Transversaires épineux | 167,4 | 155,2 |
+| Transversaires épineux, de C2 au sacrum | 195,5 | 185,6 |
 | Iliocostal | 124,6 | 117,3 |
 | Droit de l'abdomen, parties charnues | 121,4 | 115,2 |
 | Oblique interne | 94,9 | 107,2 |
@@ -49,7 +49,7 @@ La ligne blanche est nettement plus large que dans l'étude. L'écart est lu sur
 ## Défauts visibles
 
 - Petits trous dans l'oblique externe gauche.
-- Extrémités hautes des muscles du dos coupées à plat vers T2, en attendant le cou.
+- Extrémités hautes de l'iliocostal et du longissimus coupées à plat vers T2.
 - Dentelé postéro-inférieur droit commençant environ 5 cm plus haut que le gauche.
 - Élévateur de l'anus : forme simplifiée, bords nets, muscle qui ne rejoint pas partout la paroi du bassin.
 - Intervalle entre la crête iliaque et le bas du carré des lombes et de l'oblique interne.

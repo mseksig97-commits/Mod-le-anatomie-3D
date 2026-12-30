@@ -262,14 +262,12 @@
  {
   "id": "coupe_haute_du_dos",
   "structures": [
-   "musculi_transversospinales_dx",
-   "musculi_transversospinales_sn",
    "musculus_iliocostalis_dx",
    "musculus_iliocostalis_sn",
    "musculus_longissimus_thoracis_dx",
    "musculus_longissimus_thoracis_sn"
   ],
-  "description": "Les muscles sont coupés vers T2. La suite vers le cou reste à faire.",
+  "description": "Les muscles sont coupés vers T2. Au cou, le longissimus est une pièce à part du module muscles_tete_cou, et l’iliocostal du cou n’est pas séparé de ses voisins.",
   "impact": "Extrémité haute plate, sans valeur anatomique.",
   "bloquante": false,
   "etat": "ouverte",

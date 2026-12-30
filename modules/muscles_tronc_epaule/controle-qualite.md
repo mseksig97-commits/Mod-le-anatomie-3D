@@ -6,7 +6,7 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ## Calage et limites
 
-- Côtes, vertèbres C3 à L5, sternum, sacrum et os coxaux calés un par un sur les coupes : contours superposés aux os visibles, à l'œil. C1 et C2 ne se superposent pas, car la tête n'a pas la même position sur les coupes et sur le scanner ; elles ne servent pas au calage des muscles.
+- Côtes, vertèbres C3 à L5, sternum, sacrum et os coxaux calés un par un sur les coupes : contours superposés aux os visibles, à l'œil. **Erreur corrigée le même jour** : C3 à C7 étaient calées environ 13 à 15 mm trop haut ou trop bas, soit un étage de vertèbre. Elles ont été recalées avec le module `muscles_tete_cou`, et le trapèze, l'élévateur, les rhomboïdes et leurs attaches ont été refaits.
 - Contours des muscles regardés sur une trentaine de coupes à droite et une trentaine à gauche. À gauche, les repères reportés en miroir étaient faux pour l'élévateur, les rhomboïdes, une partie du dentelé antérieur et du grand dorsal ; ils ont été relus et repris.
 - Le lissage final éloigne la surface de 0,8 mm au plus sur 95 % des points d'un ventre, 4,2 mm au maximum.
 
@@ -18,9 +18,9 @@ Lancer de rayons : aucune pièce n'entre de plus de 1 mm dans un os ou un cartil
 
 | Muscle | Droite | Gauche |
 |---|---|---|
-| Trapèze | 151,9 | 179,4 |
-| Élévateur de la scapula | 28,7 | 28,1 |
-| Rhomboïdes, ensemble | 54,8 | 63,8 |
+| Trapèze | 157,5 | 174,1 |
+| Élévateur de la scapula | 32,3 | 32,7 |
+| Rhomboïdes, ensemble | 57,7 | 67,7 |
 | Dentelé antérieur | 149,4 | 172,7 |
 | Grand dorsal | 261,8 | 337,2 |
 | Grand pectoral | 245,5 | 243,6 |
