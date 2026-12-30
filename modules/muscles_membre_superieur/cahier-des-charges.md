@@ -17,7 +17,7 @@ Rédigé le 30 décembre 2026, non relu. Épaule, bras, avant-bras et main.
 - **43 tendons** : tendons communs du coude, tendons du poignet, du pouce et des doigts, avec la division du fléchisseur superficiel et l'aponévrose dorsale des doigts, tendons courts des muscles de la main ;
 - **4 nappes** : fascia de l'avant-bras, aponévrose bicipitale, partie centrale de l'aponévrose palmaire, rétinaculum des extenseurs. Le rétinaculum des fléchisseurs se trouve dans le module `ligaments`.
 
-À venir : muscles du tronc qui rejoignent l'épaule (trapèze, pectoraux, grand dorsal, dentelé antérieur, élévateur de la scapula, rhomboïdes, subclavier). Non représentés : long palmaire (non reconnu), bourses, gaines, poulies, vincula, connexions entre tendons extenseurs, fascia axillaire, fascia dorsal de la main.
+Les muscles du tronc qui rejoignent l'épaule sont dans le module `muscles_tronc_epaule`, avec les scripts qui ont refait la limite entre grand rond et grand dorsal. Non représentés : long palmaire (non reconnu), bourses, gaines, poulies, vincula, connexions entre tendons extenseurs, fascia axillaire, fascia dorsal de la main.
 
 ## Origine
 

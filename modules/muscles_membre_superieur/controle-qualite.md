@@ -9,7 +9,7 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 - Les os du modèle, placés sur les coupes anatomiques par recalage rigide os par os, suivent les os visibles, à l'œil.
 - Contours des muscles regardés sur une trentaine de coupes par côté : ils suivent les cloisons visibles, sauf aux endroits déclarés dans `incertitudes.json`.
 - Avant-bras et main : contours regardés sur les coupes des deux côtés ; les os du carpe et les métacarpiens suivent les os visibles.
-- À l'épaule et au bras, le lissage final éloigne la surface de 0,6 à 0,7 mm au plus sur 95 % des points, 2,4 mm au maximum (grand rond droit). À l'avant-bras et à la main, il l'éloigne de 1,5 mm au plus sur 95 % des points et de 4,0 mm au maximum (tendon du long abducteur du pouce droit, repoussé hors du trapèze).
+- À l'épaule et au bras, le lissage final éloigne la surface de 0,6 à 0,7 mm au plus sur 95 % des points, 2,4 mm au maximum. À l'avant-bras et à la main, il l'éloigne de 1,5 mm au plus sur 95 % des points et de 4,0 mm au maximum (tendon du long abducteur du pouce droit, repoussé hors du trapèze).
 
 ## Contacts avec l'os
 
@@ -27,7 +27,7 @@ Le fascia de l'avant-bras a été écarté pour passer par-dessus les tendons su
 | Supra-épineux | 40,5 | 38,9 |
 | Infra-épineux | 99,0 | 99,4 |
 | Petit rond | 16,0 | 24,6 |
-| Grand rond | 82,4 | 94,2 |
+| Grand rond | 83,6 | 89,0 |
 | Subscapulaire | 139,9 | 118,0 |
 | Coracobrachial | 22,4 | 22,1 |
 | Biceps brachial | 121,8 | 102,4 |
@@ -73,7 +73,7 @@ Le fascia de l'avant-bras a été écarté pour passer par-dessus les tendons su
 | Deuxième muscle interosseux palmaire | 2,4 | 2,4 |
 | Troisième muscle interosseux palmaire | 3,2 | 3,6 |
 
-Aucune valeur publiée par muscle n'a pu être lue en entier, donc ces volumes ne sont pas contrôlés. Le résumé de `holzbaur_2007` donne la part du deltoïde dans le volume total (15,2 ± 1 %) ; la comparaison attend les muscles du tronc.
+Aucune valeur publiée par muscle n'a pu être lue en entier, donc ces volumes ne sont pas contrôlés. Le résumé de `holzbaur_2007` donne la part du deltoïde dans le volume total (15,2 ± 1 %) ; comparaison indicative dans le module `muscles_tronc_epaule`.
 
 Les volumes sous 1 cm³ (lombricaux, court palmaire) approchent la résolution des images et sont peu sûrs.
 

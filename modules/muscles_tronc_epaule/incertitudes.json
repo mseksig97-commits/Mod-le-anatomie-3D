@@ -1,0 +1,280 @@
+[
+ {
+  "id": "aucune_relecture",
+  "structures": [
+   "aponeurosis_musculi_trapezii_dx",
+   "aponeurosis_musculi_trapezii_sn",
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "fascia_thoracolumbalis_dx",
+   "fascia_thoracolumbalis_sn",
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn",
+   "tendo_latissimus_dorsi_dx",
+   "tendo_latissimus_dorsi_sn",
+   "tendo_levator_scapulae_dx",
+   "tendo_levator_scapulae_sn",
+   "tendo_pectoralis_major_dx",
+   "tendo_pectoralis_major_sn",
+   "tendo_pectoralis_minor_dx",
+   "tendo_pectoralis_minor_sn",
+   "tendo_subclavius_dx",
+   "tendo_subclavius_sn",
+   "tendo_trapezii_pars_descendens_dx",
+   "tendo_trapezii_pars_descendens_sn"
+  ],
+  "description": "Aucun anatomiste n’a relu cette pièce.",
+  "impact": "Forme, limite ou insertion possiblement erronée.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "limites_tracees_a_l_oeil",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Limites du muscle posées à l’œil sur ses coupes anatomiques, puis complétées par calcul. Aucune mesure de reproductibilité.",
+  "impact": "Erreur de quelques millimètres possible entre muscles voisins.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "construit_par_calcul",
+  "structures": [
+   "tendo_latissimus_dorsi_dx",
+   "tendo_latissimus_dorsi_sn",
+   "tendo_levator_scapulae_dx",
+   "tendo_levator_scapulae_sn",
+   "tendo_pectoralis_major_dx",
+   "tendo_pectoralis_major_sn",
+   "tendo_pectoralis_minor_dx",
+   "tendo_pectoralis_minor_sn",
+   "tendo_subclavius_dx",
+   "tendo_subclavius_sn",
+   "tendo_trapezii_pars_descendens_dx",
+   "tendo_trapezii_pars_descendens_sn"
+  ],
+  "description": "Tendon ou lame construit par calcul entre le muscle relevé et l’os. Son épaisseur est choisie.",
+  "impact": "Ne pas mesurer ni planifier un geste sur cette pièce.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "hauteur_insertion_choisie",
+  "structures": [
+   "tendo_latissimus_dorsi_dx",
+   "tendo_latissimus_dorsi_sn",
+   "tendo_pectoralis_major_dx",
+   "tendo_pectoralis_major_sn"
+  ],
+  "description": "Hauteur d’insertion réglée sur des études d’autres sujets. Sur les coupes du sujet, le muscle grand pectoral touche bien l’humérus dans cette zone, mais le bord inférieur n’y a pas été mesuré.",
+  "impact": "L’accord avec les études ne prouve rien ; hauteur réelle chez ce sujet inconnue.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "fascia_calcule",
+  "structures": [
+   "aponeurosis_musculi_trapezii_dx",
+   "aponeurosis_musculi_trapezii_sn",
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "fascia_thoracolumbalis_dx",
+   "fascia_thoracolumbalis_sn"
+  ],
+  "description": "Nappe calculée. Son épaisseur, ses bords et ses continuités sont choisis.",
+  "impact": "Adhérences et épaisseur réelles inconnues ; ne pas y lire un plan de dissection.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "rhomboides_reunis",
+  "structures": [
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn"
+  ],
+  "description": "Limite entre petit et grand rhomboïdes visible seulement sur quelques coupes.",
+  "impact": "Un seul ventre pour deux muscles.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "haut_du_trapeze",
+  "structures": [
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn",
+   "tendo_trapezii_pars_descendens_dx",
+   "tendo_trapezii_pars_descendens_sn"
+  ],
+  "description": "Au-dessus de C4 environ, le trapèze n’est plus qu’une couche mince difficile à séparer du tissu voisin. La tête du sujet n’a pas la même position sur les coupes et sur le scanner.",
+  "impact": "Lame construite, sans muscle, jusqu’à l’occiput.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "bas_du_dentele",
+  "structures": [
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn"
+  ],
+  "description": "Vers les côtes 8 et 9, limite peu nette entre dentelé antérieur, oblique externe et intercostaux. Du côté gauche, coupes 1302 à 1352, la lame très mince a été représentée par un ruban de 3,6 mm autour du tracé.",
+  "impact": "Digitations basses incomplètes ; épaisseur approximative par endroits.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "graisse_du_grand_dorsal",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Dans sa moitié inférieure, le muscle est mêlé de graisse. Le calcul comble une partie des vides et en laisse d’autres.",
+  "impact": "Contour irrégulier et volume probablement surestimé.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "partie_abdominale",
+  "structures": [
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn"
+  ],
+  "description": "Partie abdominale du grand pectoral peu distincte de l’oblique externe et du droit de l’abdomen.",
+  "impact": "Bord inférieur approximatif.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "asymetrie_subclavier",
+  "structures": [
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn"
+  ],
+  "description": "Volume de 1,75 cm³ à droite et 3,99 cm³ à gauche.",
+  "impact": "L’écart peut venir du tracé, le muscle étant proche de la résolution des images.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "grand_rond_et_grand_dorsal",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "tendo_latissimus_dorsi_dx",
+   "tendo_latissimus_dorsi_sn"
+  ],
+  "description": "Limite avec le grand rond suivie sur une cloison visible près de l’angle inférieur de la scapula, moins nette vers l’humérus. Les deux tendons sont souvent unis en partie ; ici ils sont séparés.",
+  "impact": "Partage approximatif près de l’humérus.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "pieces_absentes",
+  "structures": [
+   "aponeurosis_musculi_trapezii_dx",
+   "aponeurosis_musculi_trapezii_sn",
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "fascia_thoracolumbalis_dx",
+   "fascia_thoracolumbalis_sn",
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn",
+   "tendo_latissimus_dorsi_dx",
+   "tendo_latissimus_dorsi_sn",
+   "tendo_levator_scapulae_dx",
+   "tendo_levator_scapulae_sn",
+   "tendo_pectoralis_major_dx",
+   "tendo_pectoralis_major_sn",
+   "tendo_pectoralis_minor_dx",
+   "tendo_pectoralis_minor_sn",
+   "tendo_subclavius_dx",
+   "tendo_subclavius_sn",
+   "tendo_trapezii_pars_descendens_dx",
+   "tendo_trapezii_pars_descendens_sn"
+  ],
+  "description": "Fascia axillaire, fascia nuchal, bourses et arcs tendineux non représentés.",
+  "impact": "Rapports incomplets au creux axillaire et à la nuque.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "cote_gauche_reporte",
+  "structures": [
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Repères reportés du côté droit en miroir, puis limites cherchées sur les coupes du côté gauche. Repères relus et repris pour le dentelé antérieur, l’élévateur, les rhomboïdes et une partie du grand dorsal.",
+  "impact": "Une asymétrie réelle a pu être sous-estimée.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ }
+]

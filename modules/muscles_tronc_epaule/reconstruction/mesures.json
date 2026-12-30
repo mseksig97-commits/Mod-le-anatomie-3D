@@ -1,0 +1,234 @@
+{
+ "musculus_trapezius_dx": {
+  "volume_cm3": 154.3,
+  "triangles": 98690,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.48,
+  "ecart_p95": 0.77
+ },
+ "musculus_trapezius_sn": {
+  "volume_cm3": 177.32,
+  "triangles": 113010,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.9,
+  "ecart_p95": 0.7
+ },
+ "musculus_levator_scapulae_dx": {
+  "volume_cm3": 28.73,
+  "triangles": 26676,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.11,
+  "ecart_p95": 0.6
+ },
+ "musculus_levator_scapulae_sn": {
+  "volume_cm3": 28.1,
+  "triangles": 38356,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.48,
+  "ecart_p95": 0.54
+ },
+ "musculus_rhomboideus_major_et_minor_dx": {
+  "volume_cm3": 55.81,
+  "triangles": 43618,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.04,
+  "ecart_p95": 0.66
+ },
+ "musculus_rhomboideus_major_et_minor_sn": {
+  "volume_cm3": 62.55,
+  "triangles": 53406,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.22,
+  "ecart_p95": 0.61
+ },
+ "musculus_serratus_anterior_dx": {
+  "volume_cm3": 150.58,
+  "triangles": 124834,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.36,
+  "ecart_p95": 0.68
+ },
+ "musculus_serratus_anterior_sn": {
+  "volume_cm3": 173.95,
+  "triangles": 154342,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.24,
+  "ecart_p95": 0.67
+ },
+ "musculus_latissimus_dorsi_dx": {
+  "volume_cm3": 290.81,
+  "triangles": 139002,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.43,
+  "ecart_p95": 0.76
+ },
+ "musculus_latissimus_dorsi_sn": {
+  "volume_cm3": 297.76,
+  "triangles": 128936,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.43,
+  "ecart_p95": 0.75
+ },
+ "musculus_pectoralis_major_dx": {
+  "volume_cm3": 246.72,
+  "triangles": 127968,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.34,
+  "ecart_p95": 0.78
+ },
+ "musculus_pectoralis_major_sn": {
+  "volume_cm3": 237.14,
+  "triangles": 123974,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.53,
+  "ecart_p95": 0.77
+ },
+ "musculus_pectoralis_minor_dx": {
+  "volume_cm3": 37.29,
+  "triangles": 28898,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.16,
+  "ecart_p95": 0.69
+ },
+ "musculus_pectoralis_minor_sn": {
+  "volume_cm3": 40.98,
+  "triangles": 29146,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.26,
+  "ecart_p95": 0.71
+ },
+ "musculus_subclavius_dx": {
+  "volume_cm3": 1.75,
+  "triangles": 4868,
+  "aretes_non_manifold": 0,
+  "ecart_max": 0.73,
+  "ecart_p95": 0.5
+ },
+ "musculus_subclavius_sn": {
+  "volume_cm3": 3.99,
+  "triangles": 7388,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.33,
+  "ecart_p95": 0.52
+ },
+ "tendo_latissimus_dorsi_dx": {
+  "volume_cm3": 10.11,
+  "triangles": 32042,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.02,
+  "ecart_p95": 0.78
+ },
+ "tendo_latissimus_dorsi_sn": {
+  "volume_cm3": 10.99,
+  "triangles": 29432,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.29,
+  "ecart_p95": 1.16
+ },
+ "tendo_pectoralis_major_dx": {
+  "volume_cm3": 16.63,
+  "triangles": 33476,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.33,
+  "ecart_p95": 0.94
+ },
+ "tendo_pectoralis_major_sn": {
+  "volume_cm3": 15.83,
+  "triangles": 32610,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.42,
+  "ecart_p95": 0.98
+ },
+ "tendo_pectoralis_minor_dx": {
+  "volume_cm3": 1.56,
+  "triangles": 7622,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.51,
+  "ecart_p95": 0.52
+ },
+ "tendo_pectoralis_minor_sn": {
+  "volume_cm3": 1.47,
+  "triangles": 6618,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.45,
+  "ecart_p95": 0.97
+ },
+ "tendo_subclavius_dx": {
+  "volume_cm3": 1.57,
+  "triangles": 8392,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.83,
+  "ecart_p95": 1.2
+ },
+ "tendo_subclavius_sn": {
+  "volume_cm3": 1.81,
+  "triangles": 8964,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.83,
+  "ecart_p95": 1.17
+ },
+ "tendo_levator_scapulae_dx": {
+  "volume_cm3": 3.73,
+  "triangles": 21174,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.86,
+  "ecart_p95": 0.51
+ },
+ "tendo_levator_scapulae_sn": {
+  "volume_cm3": 2.91,
+  "triangles": 18560,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.77,
+  "ecart_p95": 0.43
+ },
+ "fascia_thoracolumbalis_dx": {
+  "volume_cm3": 29.21,
+  "triangles": 30716,
+  "aretes_non_manifold": 0
+ },
+ "fascia_thoracolumbalis_sn": {
+  "volume_cm3": 28.7,
+  "triangles": 30716,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_trapezii_dx": {
+  "volume_cm3": 3.05,
+  "triangles": 10020,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_trapezii_sn": {
+  "volume_cm3": 3.57,
+  "triangles": 9964,
+  "aretes_non_manifold": 0
+ },
+ "tendo_trapezii_pars_descendens_dx": {
+  "volume_cm3": 2.11,
+  "triangles": 5996,
+  "aretes_non_manifold": 0
+ },
+ "tendo_trapezii_pars_descendens_sn": {
+  "volume_cm3": 2.31,
+  "triangles": 5996,
+  "aretes_non_manifold": 0
+ },
+ "fascia_pectoralis_dx": {
+  "volume_cm3": 16.75,
+  "triangles": 64680,
+  "aretes_non_manifold": 0
+ },
+ "fascia_pectoralis_sn": {
+  "volume_cm3": 16.71,
+  "triangles": 69596,
+  "aretes_non_manifold": 0
+ },
+ "fascia_clavipectoralis_dx": {
+  "volume_cm3": 1.58,
+  "triangles": 4076,
+  "aretes_non_manifold": 0
+ },
+ "fascia_clavipectoralis_sn": {
+  "volume_cm3": 1.39,
+  "triangles": 4076,
+  "aretes_non_manifold": 0
+ }
+}

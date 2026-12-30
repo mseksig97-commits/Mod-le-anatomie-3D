@@ -2,8 +2,8 @@ import bpy
 import json,re,numpy as np,fast_simplification as fs,sys
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
-R='/home/user/Mod-le-anatomie-3D/modules/';Z={**np.load('/tmp/ep/lisse.npz'),**np.load('/tmp/fb/a5/maillages.npz'),**np.load('/tmp/fb/a6/maillages.npz'),**np.load('/tmp/fb/a7/maillages.npz'),**np.load('/tmp/fb/a8/maillages.npz'),**np.load('/tmp/fb/a9/maillages.npz'),**np.load('/tmp/mus/a11/maillages.npz')};S={};I={}
-for m in('crane','thorax_squelette','squelette_tronc_membres','ligaments','disques_menisques','larynx','capsules_labrums','capsules_petites_articulations','muscles_membre_superieur'):
+R='/home/user/Mod-le-anatomie-3D/modules/';Z={**np.load('/tmp/ep/lisse.npz'),**np.load('/tmp/fb/a5/maillages.npz'),**np.load('/tmp/fb/a6/maillages.npz'),**np.load('/tmp/fb/a7/maillages.npz'),**np.load('/tmp/fb/a8/maillages.npz'),**np.load('/tmp/fb/a9/maillages.npz'),**np.load('/tmp/mus/a12/maillages.npz')};S={};I={}
+for m in('crane','thorax_squelette','squelette_tronc_membres','ligaments','disques_menisques','larynx','capsules_labrums','capsules_petites_articulations','muscles_membre_superieur','muscles_tronc_epaule'):
     for s in json.load(open(R+m+'/structures.json')):
         if not s.get('groupe'):S[s['id']]=s
     x=json.load(open(R+m+'/incertitudes.json'));x=x if isinstance(x,list) else x['incertitudes']
@@ -19,15 +19,22 @@ def reg(n):
     return 0 if 'temporo' in n else {'capsulae_columnae':1,'capsulae_costarum':2,'capsulae_membri_superioris':3}.get(PET[n],4)
 LAR={s['id'] for s in json.load(open(R+'larynx/structures.json'))};LAL={n for n in LAR if n.startswith(('lig','mem','con'))}
 # fascias : une seule nappe suffit à l'écran ; muscles : pôle vers lequel convergent les fibres dessinées, distance au tendon
-for k,x in np.load('/tmp/mus/nappes11.npz').items():Z[k]=x
+for k,x in np.load('/tmp/mus/nappes12.npz').items():
+    if not k.startswith('tendo'):Z[k]=x
 from scipy.spatial import cKDTree as _K
 def pole(n):
     v=Z[n+'/v'].astype(float);c=v.mean(0);b,s=n[:-3].split('_',1)[1],n[-2:]
     if b=='deltoideus':return [*v[np.argsort(v[:,2])[:40]].mean(0),90.]
-    if b in('supraspinatus','infraspinatus','teres_minor','teres_major','subscapularis'):p=Z[f'tendo_{b}_{s}/v'].mean(0);return [*p.astype(float),float(np.linalg.norm(c-p))]
+    e=-1. if s=='dx' else 1.
+    if b=='trapezius':p=v[np.argsort(-e*v[:,0])[:60]].mean(0);return [*p,float(np.linalg.norm(c-p))]
+    if b=='serratus_anterior':p=v[np.argsort(-v[:,1])[:200]].mean(0);return [*p,float(np.linalg.norm(c-p))]
+    if b.startswith('rhomboideus'):return [*(c+np.array([e*240,-20,-180])),300.]
+    if b in('latissimus_dorsi','pectoralis_major','pectoralis_minor','levator_scapulae','supraspinatus','infraspinatus','teres_minor','teres_major','subscapularis'):p=Z[f'tendo_{b}_{s}/v'].mean(0);return [*p.astype(float),float(np.linalg.norm(c-p))]
     a=np.linalg.svd((v-c)[::7],full_matrices=False)[2][0];L=np.ptp((v-c)@a);a=a if a[2]<0 else -a;p=c+a*L*2;return [*p,float(L*2)]
 def fondu(n,q):
     t=[Z[k] for k in Z if k.startswith('tendo') and k.endswith(n[-2:]+'/v') and any(b in k for b in n[9:-3].split('_caput')[0].split('_et_'))];return np.round(np.clip(_K(np.concatenate(t)).query(q)[0]/14,0,1)*255).astype('u1') if t else np.full(len(q),255,'u1')
+TRO={s['id'] for s in json.load(open(R+'muscles_tronc_epaule/structures.json'))}
+def rm(n):return [3] if n not in TRO else [1] if 'thoracolumb' in n or 'trapezii' in n else [2]
 def grp(n):
     if n.startswith('musculus'):return 10
     if n.startswith('tendo_'):return 11
@@ -82,6 +89,6 @@ for n in noms:
     for x in I.get(n,[]):
         if x not in textes:textes.append(x)
         k.append(textes.index(x))
-    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(h=1) if ht or grp(n)==10 else {}),**(dict(p=[round(x,1) for x in pole(n)],r=[3]) if n.startswith(('musculus','tendo_')) else dict(r=[3]) if grp(n)==12 else {}),**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in Z[n+'/tour'][2:]]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
+    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(h=1) if ht or grp(n)==10 else {}),**(dict(p=[round(x,1) for x in pole(n)],r=rm(n)) if n.startswith(('musculus','tendo_')) else dict(r=rm(n)) if grp(n)==12 else {}),**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in Z[n+'/tour'][2:]]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
 open('p/squelette.bin','wb').write(b''.join(buf));json.dump(dict(taille=off,textes=textes,os=out),open('p/os.json','w'),ensure_ascii=False,separators=(',',':'))
 E.sort(reverse=True);print(T,'triangles',off/1e6,'Mo','p95 max',E[:4],'max',max(e[1] for e in E),'median p95',np.median([e[0] for e in E]));print([sum(o['g']==g for o in out) for g in range(13)],[(len(x)) for x in textes]);print([o['la']+' | '+o['fr'] for o in out[::23]])
