@@ -46,3 +46,5 @@ Versions : TotalSegmentator 2.18.0, nnU-Net 2.9.2, PyTorch 2.15.0 (processeur), 
 Le fichier Blender détaillé (93 Mo) n'est pas versé dans le dépôt. SHA-256 : `d180610eddeb9c69cdf0aad67eb7fd2dc1b65634a943eb192bdedfa54f01ebb4`.
 
 **Lissage final.** Voir [`lissage/`](lissage/).
+
+**Aspect jeune.** Après le lissage, ostéophytes et petites excroissances sont effacés : voir [`osteophytes/`](osteophytes/).

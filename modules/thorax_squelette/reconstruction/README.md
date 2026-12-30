@@ -34,3 +34,5 @@ Fichiers : le `.blend` contient les maillages détaillés en millimètres. Le `.
 **Épaisseur.** Les vertèbres passent ensuite par `squelette_tronc_membres/reconstruction/epaisseur/`, là où leur corticale est dense. Les côtes et le sternum ne sont pas modifiés : le contrôle sur les cryosections ne montre pas d'excès pour les côtes, et le sternum n'a pas été contrôlé.
 
 **Lissage final.** Voir [`lissage/`](../../squelette_tronc_membres/reconstruction/lissage/).
+
+**Aspect jeune.** Après le lissage, ostéophytes et petites excroissances sont effacés : voir [`osteophytes/`](../../squelette_tronc_membres/reconstruction/osteophytes/).

@@ -30,6 +30,7 @@ Ligne moyenne calculée automatiquement pour les côtes et cartilages. Les défi
 | Côtes 2 à 4 | Extrémité antérieure tronquée | park_2015 | Continuité maintenue par le repérage du réseau | Corrigé |
 | Côtes 7 et 8 droites | Extrémité étiquetée avec la côte voisine | Contact des pièces | Fragments rendus à la bonne côte | Corrigé |
 | Vertèbres voisines | Chevauchement jusqu'à 0,9 mm | Contrôle géométrique | Surface de contact à mi-distance | Corrigé |
+| Vertèbres, côtes, sternum | Ostéophytes et petites excroissances du sujet (débord d’environ 7 mm entre T3 et T4) | Effacés pour un aspect jeune, à la demande du commanditaire ([détail](../squelette_tronc_membres/reconstruction/osteophytes/README.md)) | Modifié volontairement : la forme réelle du sujet est conservée à part |
 | Côtes, partie antérieure | Trous et stries, jusqu'à 14 perforations sur une côte | Examen visuel, demande de Martin, comptage des perforations | Seuil local, fermeture et lissage des seules zones trouées ; volume des côtes augmenté de 3 à 22 % | Corrigé, en partie extrapolé ; une perforation reste sur la 8e côte gauche |
 
 ## Divergences arbitrées

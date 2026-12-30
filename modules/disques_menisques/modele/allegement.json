@@ -2,7 +2,7 @@
  "discus_articulationis_acromioclavicularis_dx": {
   "triangles": 3096,
   "p95_mm": 0.002,
-  "max_mm": 0.003
+  "max_mm": 0.005
  },
  "discus_articulationis_acromioclavicularis_sn": {
   "triangles": 3096,
@@ -12,17 +12,17 @@
  "discus_articulationis_radioulnaris_distalis_dx": {
   "triangles": 3096,
   "p95_mm": 0.003,
-  "max_mm": 0.005
+  "max_mm": 0.006
  },
  "discus_articulationis_radioulnaris_distalis_sn": {
   "triangles": 3096,
   "p95_mm": 0.003,
-  "max_mm": 0.005
+  "max_mm": 0.004
  },
  "discus_articulationis_sternoclavicularis_dx": {
   "triangles": 3096,
   "p95_mm": 0.005,
-  "max_mm": 0.01
+  "max_mm": 0.011
  },
  "discus_articulationis_sternoclavicularis_sn": {
   "triangles": 3096,
@@ -47,17 +47,17 @@
  "discus_intervertebralis_c2_c3": {
   "triangles": 3816,
   "p95_mm": 0.005,
-  "max_mm": 0.01
+  "max_mm": 0.015
  },
  "discus_intervertebralis_c3_c4": {
   "triangles": 3816,
   "p95_mm": 0.005,
-  "max_mm": 0.014
+  "max_mm": 0.009
  },
  "discus_intervertebralis_c4_c5": {
   "triangles": 3816,
-  "p95_mm": 0.006,
-  "max_mm": 0.012
+  "p95_mm": 0.007,
+  "max_mm": 0.014
  },
  "discus_intervertebralis_c5_c6": {
   "triangles": 3816,
@@ -66,103 +66,103 @@
  },
  "discus_intervertebralis_c6_c7": {
   "triangles": 3816,
-  "p95_mm": 0.007,
-  "max_mm": 0.012
+  "p95_mm": 0.006,
+  "max_mm": 0.013
  },
  "discus_intervertebralis_c7_t01": {
   "triangles": 3816,
   "p95_mm": 0.007,
-  "max_mm": 0.013
+  "max_mm": 0.012
  },
  "discus_intervertebralis_l1_l2": {
   "triangles": 3816,
-  "p95_mm": 0.016,
+  "p95_mm": 0.015,
   "max_mm": 0.028
  },
  "discus_intervertebralis_l2_l3": {
   "triangles": 3816,
   "p95_mm": 0.016,
-  "max_mm": 0.04
+  "max_mm": 0.037
  },
  "discus_intervertebralis_l3_l4": {
   "triangles": 3816,
   "p95_mm": 0.014,
-  "max_mm": 0.024
+  "max_mm": 0.034
  },
  "discus_intervertebralis_l4_l5": {
   "triangles": 3816,
-  "p95_mm": 0.016,
-  "max_mm": 0.023
+  "p95_mm": 0.015,
+  "max_mm": 0.029
  },
  "discus_intervertebralis_l5_l6": {
   "triangles": 3816,
-  "p95_mm": 0.017,
-  "max_mm": 0.028
+  "p95_mm": 0.016,
+  "max_mm": 0.024
  },
  "discus_intervertebralis_l6_s1": {
   "triangles": 3816,
-  "p95_mm": 0.019,
-  "max_mm": 0.04
+  "p95_mm": 0.018,
+  "max_mm": 0.035
  },
  "discus_intervertebralis_t01_t02": {
   "triangles": 3816,
-  "p95_mm": 0.007,
+  "p95_mm": 0.008,
   "max_mm": 0.014
  },
  "discus_intervertebralis_t02_t03": {
   "triangles": 3816,
-  "p95_mm": 0.01,
-  "max_mm": 0.019
+  "p95_mm": 0.011,
+  "max_mm": 0.02
  },
  "discus_intervertebralis_t03_t04": {
   "triangles": 3816,
-  "p95_mm": 0.011,
-  "max_mm": 0.021
+  "p95_mm": 0.013,
+  "max_mm": 0.024
  },
  "discus_intervertebralis_t04_t05": {
   "triangles": 3816,
-  "p95_mm": 0.012,
-  "max_mm": 0.029
+  "p95_mm": 0.011,
+  "max_mm": 0.02
  },
  "discus_intervertebralis_t05_t06": {
   "triangles": 3816,
-  "p95_mm": 0.014,
-  "max_mm": 0.024
+  "p95_mm": 0.015,
+  "max_mm": 0.022
  },
  "discus_intervertebralis_t06_t07": {
   "triangles": 3816,
   "p95_mm": 0.012,
-  "max_mm": 0.029
+  "max_mm": 0.023
  },
  "discus_intervertebralis_t07_t08": {
   "triangles": 3816,
   "p95_mm": 0.012,
-  "max_mm": 0.022
+  "max_mm": 0.023
  },
  "discus_intervertebralis_t08_t09": {
   "triangles": 3816,
-  "p95_mm": 0.011,
-  "max_mm": 0.022
+  "p95_mm": 0.012,
+  "max_mm": 0.026
  },
  "discus_intervertebralis_t09_t10": {
   "triangles": 3816,
-  "p95_mm": 0.013,
-  "max_mm": 0.023
+  "p95_mm": 0.012,
+  "max_mm": 0.021
  },
  "discus_intervertebralis_t10_t11": {
   "triangles": 3816,
   "p95_mm": 0.016,
-  "max_mm": 0.031
+  "max_mm": 0.035
  },
  "discus_intervertebralis_t11_t12": {
   "triangles": 3816,
   "p95_mm": 0.015,
-  "max_mm": 0.034
+  "max_mm": 0.031
  },
  "discus_intervertebralis_t12_l1": {
   "triangles": 3816,
   "p95_mm": 0.014,
-  "max_mm": 0.025
+  "max_mm": 0.022
  },
  "meniscus_lateralis_dx": {
   "triangles": 1728,
@@ -172,16 +172,16 @@
  "meniscus_lateralis_sn": {
   "triangles": 1728,
   "p95_mm": 0.014,
-  "max_mm": 0.021
+  "max_mm": 0.018
  },
  "meniscus_medialis_dx": {
   "triangles": 1728,
   "p95_mm": 0.016,
-  "max_mm": 0.025
+  "max_mm": 0.027
  },
  "meniscus_medialis_sn": {
   "triangles": 1728,
   "p95_mm": 0.016,
-  "max_mm": 0.026
+  "max_mm": 0.024
  }
 }

@@ -154,7 +154,7 @@ def main(travail, structures, sortie, nom="thorax_squelette", couleurs=COULEURS,
     bpy.ops.export_scene.gltf(filepath=base + ".glb", export_format="GLB", export_extras=True,
                               export_copyright=NLM + "".join(
                                   " ; " + m for k, m in MENTIONS.items()
-                                  if any(s.get("geometrie", {}).get("source") == k for s in arbre.values())))
+                                  if any((s.get("geometrie") or {}).get("source") == k for s in arbre.values())))
     (sortie / "allegement.json").write_text(json.dumps(ecarts, indent=1) + "\n")
     print("ecart p95 le plus grand", max(e["p95_mm"] for e in ecarts.values()),
           "max", max(e["max_mm"] for e in ecarts.values()),

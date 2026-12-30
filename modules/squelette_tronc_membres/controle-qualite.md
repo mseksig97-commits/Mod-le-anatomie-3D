@@ -11,11 +11,11 @@ Vues antérieure, latérale gauche et postérieure, vues rapprochées du bassin,
 | Fémur | 426,5 et 424,4 mm | 430,6 ± 43,1 | simon_2023 | Cohérent |
 | Tibia | 348,9 et 345,2 mm | 350,2 ± 27,8 | simon_2023 | Cohérent |
 | Os coxal, hauteur | 223,5 et 225,0 mm | 203,5 ± 9,3 | collu_2026 | **Plus de 2 écarts types**, non expliqué |
-| Métacarpien 1 | 45,7 et 46,3 mm | 42,9 ± 3,0 | rodriguez_2027 | Environ 1 écart type |
-| Métacarpien 2 | 69,9 et 69,0 mm | 64,0 ± 4,5 | rodriguez_2027 | 1,1 à 1,3 écart type |
-| Métacarpien 3 | 67,8 et 70,4 mm | 62,6 ± 4,4 | rodriguez_2027 | 1,2 à 1,8 écart type |
-| Métacarpien 4 | 57,4 et 58,4 mm | 53,4 ± 3,6 | rodriguez_2027 | 1,1 à 1,4 écart type |
-| Métacarpien 5 | 56,8 et 56,8 mm | 49,1 ± 3,4 | rodriguez_2027 | **Plus de 2 écarts types**, non expliqué |
+| Métacarpien 1 | 44,9 et 45,6 mm | 42,9 ± 3,0 | rodriguez_2027 | Environ 1 écart type |
+| Métacarpien 2 | 69,1 et 68,2 mm | 64,0 ± 4,5 | rodriguez_2027 | 1,1 à 1,3 écart type |
+| Métacarpien 3 | 66,5 et 69,1 mm | 62,6 ± 4,4 | rodriguez_2027 | 1,2 à 1,8 écart type |
+| Métacarpien 4 | 56,2 et 57,2 mm | 53,4 ± 3,6 | rodriguez_2027 | 1,1 à 1,4 écart type |
+| Métacarpien 5 | 55,9 et 56,1 mm | 49,1 ± 3,4 | rodriguez_2027 | **Plus de 2 écarts types**, non expliqué |
 
 Le modèle est mesuré par la plus grande distance entre deux points, ce qui peut dépasser la définition des articles. L'échelle n'est pas en cause : une sphère ajustée aux têtes fémorales donne le même diamètre dans les coupes et en hauteur, à 0,2 % près. Les autres os n'ont pas de référence retenue.
 
@@ -35,6 +35,7 @@ Le modèle est mesuré par la plus grande distance entre deux points, ce qui peu
 | Fémurs et os coxaux, hanche | Acétabulum trop épais jusqu'à environ 3 mm, surfaces en escalier, rebord antérieur gauche attribué au fémur | Interligne relu sur le scanner ([détail](reconstruction/hanches/README.md)) | Corrigé ; crête d'environ 1 mm sur la tête gauche |
 | Atlas et axis | Atlas tronqué en haut et empiétant de 2,7 mm sur l'occipital | Refaits sur le scanner de la tête à 0,49 mm | Corrigé |
 | Axis et troisième vertèbre cervicale | Chevauchement local allant jusqu'à 1,35 mm | Surfaces séparées à mi-distance, déplacement local de 1,5 mm au plus | Corrigé, contact approximatif |
+| Vertèbres, petits os, extrémités des os longs | Ostéophytes et petites excroissances du sujet (débord jusqu’à 10 mm entre L2 et L3, à droite) | Effacés pour un aspect jeune, à la demande du commanditaire ([détail](reconstruction/osteophytes/README.md)) | Modifié volontairement : la forme réelle du sujet est conservée à part |
 | Trapézoïde, trapèze, cunéiforme latéral | Volumes différents à droite et à gauche | Aucune | **Ouvert** |
 
 ## Coudes
