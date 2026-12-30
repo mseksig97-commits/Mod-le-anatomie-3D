@@ -11,23 +11,23 @@
  },
  "fascia_pectoralis_dx": {
   "triangles": 18570,
-  "p95_mm": 0.042,
-  "max_mm": 0.092
+  "p95_mm": 0.044,
+  "max_mm": 0.097
  },
  "fascia_pectoralis_sn": {
   "triangles": 18570,
   "p95_mm": 0.045,
-  "max_mm": 0.091
+  "max_mm": 0.161
  },
  "musculus_latissimus_dorsi_dx": {
-  "triangles": 31782,
+  "triangles": 31788,
   "p95_mm": 0.018,
-  "max_mm": 0.035
+  "max_mm": 0.043
  },
  "musculus_latissimus_dorsi_sn": {
-  "triangles": 32702,
-  "p95_mm": 0.018,
-  "max_mm": 0.039
+  "triangles": 32716,
+  "p95_mm": 0.017,
+  "max_mm": 0.035
  },
  "musculus_levator_scapulae_dx": {
   "triangles": 2622,
@@ -41,23 +41,23 @@
  },
  "musculus_pectoralis_major_dx": {
   "triangles": 15968,
-  "p95_mm": 0.045,
-  "max_mm": 0.085
+  "p95_mm": 0.046,
+  "max_mm": 0.091
  },
  "musculus_pectoralis_major_sn": {
   "triangles": 52296,
-  "p95_mm": 0.009,
-  "max_mm": 0.021
+  "p95_mm": 0.01,
+  "max_mm": 0.022
  },
  "musculus_pectoralis_minor_dx": {
   "triangles": 11068,
   "p95_mm": 0.018,
-  "max_mm": 0.035
+  "max_mm": 0.049
  },
  "musculus_pectoralis_minor_sn": {
   "triangles": 10700,
-  "p95_mm": 0.019,
-  "max_mm": 0.037
+  "p95_mm": 0.018,
+  "max_mm": 0.034
  },
  "musculus_rhomboideus_major_et_minor_dx": {
   "triangles": 4044,
@@ -72,12 +72,12 @@
  "musculus_serratus_anterior_dx": {
   "triangles": 46768,
   "p95_mm": 0.012,
-  "max_mm": 0.034
+  "max_mm": 0.029
  },
  "musculus_serratus_anterior_sn": {
-  "triangles": 13802,
-  "p95_mm": 0.054,
-  "max_mm": 0.121
+  "triangles": 13798,
+  "p95_mm": 0.053,
+  "max_mm": 0.096
  },
  "musculus_subclavius_dx": {
   "triangles": 1500,

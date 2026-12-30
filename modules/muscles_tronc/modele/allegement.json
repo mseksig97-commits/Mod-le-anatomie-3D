@@ -11,28 +11,28 @@
  },
  "fascia_transversalis_dx": {
   "triangles": 4252,
-  "p95_mm": 0.146,
-  "max_mm": 0.287
+  "p95_mm": 0.176,
+  "max_mm": 0.503
  },
  "fascia_transversalis_sn": {
   "triangles": 4252,
-  "p95_mm": 0.174,
-  "max_mm": 0.344
+  "p95_mm": 0.206,
+  "max_mm": 0.486
  },
  "lamina_posterior_vaginae_musculi_recti_abdominis_dx": {
-  "triangles": 2854,
-  "p95_mm": 0.053,
-  "max_mm": 0.146
- },
- "lamina_posterior_vaginae_musculi_recti_abdominis_sn": {
   "triangles": 2854,
   "p95_mm": 0.068,
   "max_mm": 0.143
  },
+ "lamina_posterior_vaginae_musculi_recti_abdominis_sn": {
+  "triangles": 2854,
+  "p95_mm": 0.095,
+  "max_mm": 0.391
+ },
  "linea_alba": {
-  "triangles": 5586,
-  "p95_mm": 0.005,
-  "max_mm": 0.038
+  "triangles": 5642,
+  "p95_mm": 0.0,
+  "max_mm": 0.0
  },
  "musculi_transversospinales_dx": {
   "triangles": 12094,
@@ -55,234 +55,234 @@
   "max_mm": 0.09
  },
  "musculus_iliocostalis_dx": {
-  "triangles": 9886,
-  "p95_mm": 0.057,
-  "max_mm": 0.105
+  "triangles": 9884,
+  "p95_mm": 0.058,
+  "max_mm": 0.108
  },
  "musculus_iliocostalis_sn": {
   "triangles": 9792,
   "p95_mm": 0.053,
-  "max_mm": 0.106
+  "max_mm": 0.095
  },
  "musculus_intercostalis_externus_01_dx": {
   "triangles": 1502,
-  "p95_mm": 0.068,
-  "max_mm": 0.125
+  "p95_mm": 0.066,
+  "max_mm": 0.113
  },
  "musculus_intercostalis_externus_01_sn": {
   "triangles": 1502,
-  "p95_mm": 0.057,
-  "max_mm": 0.133
+  "p95_mm": 0.063,
+  "max_mm": 0.269
  },
  "musculus_intercostalis_externus_02_dx": {
   "triangles": 3130,
-  "p95_mm": 0.043,
-  "max_mm": 0.091
+  "p95_mm": 0.044,
+  "max_mm": 0.073
  },
  "musculus_intercostalis_externus_02_sn": {
   "triangles": 3130,
-  "p95_mm": 0.068,
+  "p95_mm": 0.066,
   "max_mm": 0.211
  },
  "musculus_intercostalis_externus_03_dx": {
   "triangles": 4608,
-  "p95_mm": 0.059,
-  "max_mm": 0.112
+  "p95_mm": 0.06,
+  "max_mm": 0.109
  },
  "musculus_intercostalis_externus_03_sn": {
   "triangles": 4608,
-  "p95_mm": 0.066,
-  "max_mm": 0.143
+  "p95_mm": 0.063,
+  "max_mm": 0.131
  },
  "musculus_intercostalis_externus_04_dx": {
   "triangles": 3606,
-  "p95_mm": 0.083,
-  "max_mm": 0.14
+  "p95_mm": 0.074,
+  "max_mm": 0.273
  },
  "musculus_intercostalis_externus_04_sn": {
   "triangles": 3606,
-  "p95_mm": 0.102,
+  "p95_mm": 0.106,
   "max_mm": 0.194
  },
  "musculus_intercostalis_externus_05_dx": {
   "triangles": 2202,
-  "p95_mm": 0.092,
-  "max_mm": 0.146
+  "p95_mm": 0.095,
+  "max_mm": 0.17
  },
  "musculus_intercostalis_externus_05_sn": {
   "triangles": 2202,
-  "p95_mm": 0.123,
-  "max_mm": 0.199
+  "p95_mm": 0.128,
+  "max_mm": 0.308
  },
  "musculus_intercostalis_externus_06_dx": {
   "triangles": 2702,
-  "p95_mm": 0.111,
-  "max_mm": 0.173
+  "p95_mm": 0.108,
+  "max_mm": 0.256
  },
  "musculus_intercostalis_externus_06_sn": {
   "triangles": 2702,
-  "p95_mm": 0.151,
-  "max_mm": 0.323
+  "p95_mm": 0.165,
+  "max_mm": 0.35
  },
  "musculus_intercostalis_externus_07_dx": {
   "triangles": 3906,
   "p95_mm": 0.115,
-  "max_mm": 0.226
+  "max_mm": 0.318
  },
  "musculus_intercostalis_externus_07_sn": {
   "triangles": 3906,
-  "p95_mm": 0.119,
-  "max_mm": 0.202
+  "p95_mm": 0.125,
+  "max_mm": 0.247
  },
  "musculus_intercostalis_externus_08_dx": {
   "triangles": 4466,
-  "p95_mm": 0.081,
-  "max_mm": 0.151
+  "p95_mm": 0.07,
+  "max_mm": 0.17
  },
  "musculus_intercostalis_externus_08_sn": {
   "triangles": 4466,
-  "p95_mm": 0.098,
-  "max_mm": 0.195
+  "p95_mm": 0.099,
+  "max_mm": 0.177
  },
  "musculus_intercostalis_externus_09_dx": {
   "triangles": 4382,
-  "p95_mm": 0.079,
-  "max_mm": 0.176
+  "p95_mm": 0.086,
+  "max_mm": 0.189
  },
  "musculus_intercostalis_externus_09_sn": {
   "triangles": 4382,
-  "p95_mm": 0.086,
-  "max_mm": 0.169
+  "p95_mm": 0.093,
+  "max_mm": 0.217
  },
  "musculus_intercostalis_externus_10_dx": {
   "triangles": 3762,
-  "p95_mm": 0.102,
-  "max_mm": 0.178
+  "p95_mm": 0.099,
+  "max_mm": 0.176
  },
  "musculus_intercostalis_externus_10_sn": {
   "triangles": 3762,
-  "p95_mm": 0.098,
-  "max_mm": 0.218
+  "p95_mm": 0.115,
+  "max_mm": 0.198
  },
  "musculus_intercostalis_externus_11_dx": {
   "triangles": 1536,
-  "p95_mm": 0.042,
-  "max_mm": 0.066
+  "p95_mm": 0.045,
+  "max_mm": 0.093
  },
  "musculus_intercostalis_externus_11_sn": {
   "triangles": 1536,
-  "p95_mm": 0.074,
-  "max_mm": 0.139
+  "p95_mm": 0.07,
+  "max_mm": 0.12
  },
  "musculus_intercostalis_internus_01_dx": {
   "triangles": 1258,
-  "p95_mm": 0.069,
-  "max_mm": 0.112
+  "p95_mm": 0.087,
+  "max_mm": 0.124
  },
  "musculus_intercostalis_internus_01_sn": {
   "triangles": 1258,
-  "p95_mm": 0.087,
-  "max_mm": 0.126
+  "p95_mm": 0.083,
+  "max_mm": 0.158
  },
  "musculus_intercostalis_internus_02_dx": {
   "triangles": 3358,
-  "p95_mm": 0.044,
-  "max_mm": 0.116
+  "p95_mm": 0.048,
+  "max_mm": 0.144
  },
  "musculus_intercostalis_internus_02_sn": {
   "triangles": 3358,
-  "p95_mm": 0.07,
-  "max_mm": 0.159
+  "p95_mm": 0.071,
+  "max_mm": 0.137
  },
  "musculus_intercostalis_internus_03_dx": {
   "triangles": 4238,
-  "p95_mm": 0.054,
-  "max_mm": 0.108
+  "p95_mm": 0.052,
+  "max_mm": 0.079
  },
  "musculus_intercostalis_internus_03_sn": {
   "triangles": 4238,
-  "p95_mm": 0.079,
-  "max_mm": 0.143
+  "p95_mm": 0.082,
+  "max_mm": 0.162
  },
  "musculus_intercostalis_internus_04_dx": {
   "triangles": 4124,
-  "p95_mm": 0.056,
-  "max_mm": 0.112
+  "p95_mm": 0.055,
+  "max_mm": 0.122
  },
  "musculus_intercostalis_internus_04_sn": {
   "triangles": 4124,
-  "p95_mm": 0.087,
-  "max_mm": 0.155
+  "p95_mm": 0.093,
+  "max_mm": 0.222
  },
  "musculus_intercostalis_internus_05_dx": {
   "triangles": 3024,
-  "p95_mm": 0.066,
-  "max_mm": 0.158
+  "p95_mm": 0.07,
+  "max_mm": 0.135
  },
  "musculus_intercostalis_internus_05_sn": {
   "triangles": 3024,
-  "p95_mm": 0.102,
-  "max_mm": 0.181
+  "p95_mm": 0.103,
+  "max_mm": 0.174
  },
  "musculus_intercostalis_internus_06_dx": {
   "triangles": 3058,
-  "p95_mm": 0.103,
-  "max_mm": 0.192
+  "p95_mm": 0.115,
+  "max_mm": 0.17
  },
  "musculus_intercostalis_internus_06_sn": {
   "triangles": 3058,
-  "p95_mm": 0.138,
-  "max_mm": 0.218
+  "p95_mm": 0.137,
+  "max_mm": 0.278
  },
  "musculus_intercostalis_internus_07_dx": {
   "triangles": 3350,
-  "p95_mm": 0.125,
-  "max_mm": 0.191
+  "p95_mm": 0.123,
+  "max_mm": 0.257
  },
  "musculus_intercostalis_internus_07_sn": {
   "triangles": 3350,
-  "p95_mm": 0.123,
-  "max_mm": 0.277
+  "p95_mm": 0.119,
+  "max_mm": 0.25
  },
  "musculus_intercostalis_internus_08_dx": {
   "triangles": 4198,
-  "p95_mm": 0.082,
-  "max_mm": 0.193
+  "p95_mm": 0.076,
+  "max_mm": 0.167
  },
  "musculus_intercostalis_internus_08_sn": {
   "triangles": 4198,
-  "p95_mm": 0.107,
-  "max_mm": 0.254
+  "p95_mm": 0.114,
+  "max_mm": 0.229
  },
  "musculus_intercostalis_internus_09_dx": {
   "triangles": 4244,
-  "p95_mm": 0.063,
-  "max_mm": 0.147
+  "p95_mm": 0.073,
+  "max_mm": 0.14
  },
  "musculus_intercostalis_internus_09_sn": {
   "triangles": 4244,
-  "p95_mm": 0.064,
-  "max_mm": 0.121
+  "p95_mm": 0.083,
+  "max_mm": 0.172
  },
  "musculus_intercostalis_internus_10_dx": {
   "triangles": 2988,
-  "p95_mm": 0.12,
-  "max_mm": 0.234
+  "p95_mm": 0.123,
+  "max_mm": 0.206
  },
  "musculus_intercostalis_internus_10_sn": {
   "triangles": 2988,
-  "p95_mm": 0.117,
-  "max_mm": 0.208
+  "p95_mm": 0.124,
+  "max_mm": 0.217
  },
  "musculus_intercostalis_internus_11_dx": {
   "triangles": 980,
-  "p95_mm": 0.029,
+  "p95_mm": 0.031,
   "max_mm": 0.052
  },
  "musculus_intercostalis_internus_11_sn": {
   "triangles": 980,
-  "p95_mm": 0.087,
-  "max_mm": 0.167
+  "p95_mm": 0.077,
+  "max_mm": 0.138
  },
  "musculus_levator_ani_dx": {
   "triangles": 2162,
@@ -305,54 +305,54 @@
   "max_mm": 0.092
  },
  "musculus_obliquus_externus_abdominis_dx": {
-  "triangles": 40946,
-  "p95_mm": 0.017,
-  "max_mm": 0.037
+  "triangles": 40358,
+  "p95_mm": 0.02,
+  "max_mm": 0.072
  },
  "musculus_obliquus_externus_abdominis_sn": {
-  "triangles": 42150,
-  "p95_mm": 0.017,
-  "max_mm": 0.038
+  "triangles": 41874,
+  "p95_mm": 0.021,
+  "max_mm": 0.053
  },
  "musculus_obliquus_internus_abdominis_dx": {
-  "triangles": 15896,
-  "p95_mm": 0.026,
-  "max_mm": 0.07
+  "triangles": 11880,
+  "p95_mm": 0.027,
+  "max_mm": 0.063
  },
  "musculus_obliquus_internus_abdominis_sn": {
-  "triangles": 18878,
-  "p95_mm": 0.021,
-  "max_mm": 0.045
+  "triangles": 15524,
+  "p95_mm": 0.02,
+  "max_mm": 0.065
  },
  "musculus_quadratus_lumborum_dx": {
   "triangles": 3598,
-  "p95_mm": 0.042,
-  "max_mm": 0.088
+  "p95_mm": 0.05,
+  "max_mm": 0.093
  },
  "musculus_quadratus_lumborum_sn": {
   "triangles": 3690,
-  "p95_mm": 0.043,
-  "max_mm": 0.098
+  "p95_mm": 0.05,
+  "max_mm": 0.08
  },
  "musculus_rectus_abdominis_dx": {
   "triangles": 57016,
-  "p95_mm": 0.013,
-  "max_mm": 0.055
+  "p95_mm": 0.015,
+  "max_mm": 0.042
  },
  "musculus_rectus_abdominis_sn": {
-  "triangles": 15804,
-  "p95_mm": 0.053,
-  "max_mm": 0.109
+  "triangles": 15266,
+  "p95_mm": 0.061,
+  "max_mm": 0.132
  },
  "musculus_serratus_posterior_inferior_dx": {
   "triangles": 6030,
   "p95_mm": 0.024,
-  "max_mm": 0.043
+  "max_mm": 0.053
  },
  "musculus_serratus_posterior_inferior_sn": {
   "triangles": 6190,
-  "p95_mm": 0.023,
-  "max_mm": 0.041
+  "p95_mm": 0.024,
+  "max_mm": 0.043
  },
  "musculus_spinalis_thoracis_dx": {
   "triangles": 1500,
@@ -365,13 +365,13 @@
   "max_mm": 0.099
  },
  "musculus_transversus_abdominis_dx": {
-  "triangles": 16922,
-  "p95_mm": 0.029,
-  "max_mm": 0.07
+  "triangles": 12904,
+  "p95_mm": 0.036,
+  "max_mm": 0.074
  },
  "musculus_transversus_abdominis_sn": {
-  "triangles": 20042,
-  "p95_mm": 0.024,
-  "max_mm": 0.056
+  "triangles": 16688,
+  "p95_mm": 0.025,
+  "max_mm": 0.087
  }
 }

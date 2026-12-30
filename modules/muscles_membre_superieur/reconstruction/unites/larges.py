@@ -6,7 +6,7 @@ from scipy import ndimage as nd
 from matplotlib.path import Path
 from champ import scene
 F=np.load(sys.argv[1]);O=np.load('/tmp/ep/lisse.npz');RE=json.load(open('/tmp/web/p/reliefs.json'))
-C0=np.array([0.,-5.]);DT=np.radians(.7);DZ=1.5;A=(np.arange(int(np.pi/DT))+.5)*DT;Z=np.arange(-940,-398,DZ);RB=130.
+C0=np.array([0.,-5.]);DT=np.radians(.7);DZ=1.5;A=(np.arange(int(np.pi/DT))+.5)*DT;Z=np.arange(-940,-398,DZ);RB=130.;import os;GONFLE=float(os.environ.get('GONFLE',.25))
 sst=lambda x:np.clip(x,0,1)**2*(3-2*np.clip(x,0,1))
 def os_(f):return [(O[k],O[k[:-1]+'t']) for k in O.files if k.endswith('/v') and f(k[:-2])]
 def rayons(L,sg,dehors=True):
@@ -76,13 +76,47 @@ def cote(sg,cs):
         q=np.abs(v[(np.abs(v[:,2]-zz)<2)&(v[:,1]<-55),0])
         if len(q)>8:xm[i]=np.sort(q)[:6].mean()
     o=np.isfinite(xm);xm=np.clip(nd.gaussian_filter1d(np.interp(Z,Z[o],xm[o]),4),1.5,6)
+    # --- paroi tendue : la ligne blanche est la droite qui va de la pointe du processus xiphoïde au bord supérieur de la symphyse pubienne ;
+    # la nappe moyenne (plan de la ligne blanche, milieu des muscles droits, milieu de l'oblique interne) est tendue entre cette droite, le rebord costal, la crête iliaque et la ligne inguinale
+    abd=ok&(z<zcm[:,None]-6)&(nd.distance_transform_edt(ok)>3);tout0=(z>zlow[:,None]-5)&(z<zcm[:,None]+25)&(a<aTA+.3)
+    Rv=lisse(remplir(np.where(abd,nd.median_filter(np.where(ok,ro,0),5),0),abd,tout0,1500),tout0,5.)-ep['oe']-.5-ep['obliquus_internus_abdominis']/2
+    xv=O['processus_xiphoideus/v'];tp=xv[xv[:,2]<xv[:,2].min()+4].mean(0);sy=[]
+    for c_ in('dx','sn'):
+        pc=O[f'os_coxae_{c_}/v'];pc=pc[np.abs(pc[:,0])<12];sy.append([(pc[pc[:,2].argmax(),1]+pc[:,1].min())/2,pc[:,2].max()])
+    sy=np.mean(sy,0);rT,zT,rS,zS=C0[1]-tp[1],tp[2],C0[1]-sy[0],sy[1];rl=np.interp(Z,[zS,zT],[rS,rT]);print(cs,'ligne blanche : xiphoïde y',round(tp[1],1),'z',round(zT),' symphyse y',round(sy[0],1),'z',round(zS))
+    Dm=(z<zcm[:,None])&(z>zlow[:,None])&(a<aOI);B=np.where(z>=zcm[:,None],((rmo+rmi)/2)[:,None],np.where(A>=aA,rco-3.8,rlig-2.4)[:,None]);B=np.where(a>=aOI-.05,Rv,B);B[0]=rl;B[0,Z>zT]=rT;B[0,Z<zS]=rS;libre=Dm&(a<aOI-.05);libre[0]=False
+    import scipy.sparse as sp
+    from pypardiso import spsolve
+    idx=-np.ones(B.shape,int);n=libre.sum();idx[libre]=np.arange(n);I,J=np.nonzero(libre);vals=[B,np.sin(a)*B,-np.cos(a)*B];rhs=[np.zeros(n) for _ in vals];rw=[];cl=[]
+    for di,dj in((1,0),(-1,0),(0,1),(0,-1)):
+        ii,jj=I+di,J+dj;f=libre[ii,jj];rw.append(idx[I,J][f]);cl.append(idx[ii,jj][f])
+        for b_,V_ in zip(rhs,vals):np.add.at(b_,idx[I,J][~f],V_[ii,jj][~f])
+    rw=np.concatenate(rw);cl=np.concatenate(cl);Mx=sp.csr_matrix((np.concatenate([-np.ones(len(rw)),4*np.ones(n)]),(np.concatenate([rw,np.arange(n)]),np.concatenate([cl,np.arange(n)]))),shape=(n,n));sol=[]
+    for b_,V_ in zip(rhs,vals):W_=V_.copy();W_[libre]=spsolve(Mx,b_);sol.append(W_)
+    al_=np.maximum.accumulate(np.arctan2(sol[1],-sol[2]),0)+np.arange(len(A))[:,None]*1e-9;ro_=np.hypot(sol[1],sol[2]);Rt=np.stack([np.interp(A,al_[:,j],ro_[:,j]) for j in range(len(Z))],1)
+    Rm=np.where(Dm,(1-GONFLE)*Rt+GONFLE*sol[0],B);Rm[1:]=lisse(Rm,np.ones(Rm.shape,bool),1.2)[1:]
+    for zz in(-600,-700,-780,-860):
+        j=int((zz-Z[0])/DZ);print(cs,'z',zz,'nappe moyenne (x,y) :',[(round(float(np.sin(A[i])*Rm[i,j])),round(float(C0[1]-np.cos(A[i])*Rm[i,j]))) for i in range(0,150,18)],'ancienne y au milieu',round(float(C0[1]-Rv[0,j])))
+    # muscle droit : même pièce, reposée sur la nappe moyenne ; largeur gardée (longueur d'arc), épaisseur et relief gardés ; rien ne bouge sur les côtes ni au pubis
+    kr=f'musculus_rectus_abdominis_{cs}';vr=F[kr+'/v'];Rco=remplir(np.where(rok,(rro+rri)/2,0),rok,nd.binary_dilation(rok,iterations=40),300);Rco=nd.gaussian_filter(Rco,4.)
+    arc=lambda R_:np.cumsum(np.hypot(R_,np.gradient(R_,DT,axis=0))*DT,0);so,sn_=arc(Rco),arc(Rm);Ap=np.stack([np.interp(so[:,j],sn_[:,j],A) for j in range(len(Z))],1)
+    Wt=nd.gaussian_filter(sst((zcm[:,None]-z)/40)*sst((z-vr[:,2].min())/25),3.);dA=Wt*(Ap-a);dR=Wt*(np.stack([np.interp(Ap[:,j],A,Rm[:,j]) for j in range(len(Z))],1)-Rco)
+    def tordre(v):
+        v=np.asarray(v,float);x_=sg*(v[:,0]-C0[0]);y_=v[:,1]-C0[1];al=np.arctan2(x_,-y_);s_=np.where(al<0,-1.,1.);al=np.abs(al);r_=np.hypot(x_,y_);co=[al/DT-.5,(v[:,2]-Z[0])/DZ]
+        al2=(al+nd.map_coordinates(dA,co,order=1,mode='nearest'))*s_;r2=r_+nd.map_coordinates(dR,co,order=1,mode='nearest');return np.stack([C0[0]+sg*np.sin(al2)*r2,C0[1]-np.cos(al2)*r2,v[:,2]],1).astype('f4')
+    vn=tordre(vr).astype(float);zc_=np.arange(vn[:,2].min(),vn[:,2].max(),3.);me=np.array([(sg*vn[np.abs(vn[:,2]-q_)<3,0]).min() for q_ in zc_]);me=nd.gaussian_filter1d(me,3)   # bord médial du droit ramené à côté de la ligne blanche, à égale distance des deux côtés
+    dec=np.clip(np.interp(zc_,Z,xm)+1.3-me,-6,8)*sst((zT+10-zc_)/30)*sst((zc_-zS)/40);mz=np.interp(vn[:,2],zc_,me);vn[:,0]+=sg*np.interp(vn[:,2],zc_,dec)*sst(1-(sg*vn[:,0]-mz)/40);vn=vn.astype('f4');print(cs,'bord médial du droit décalé de',round(float(dec.min()),1),'à',round(float(dec.max()),1),'mm')
+    json.dump(dict(yT=float(tp[1]),zT=float(zT),yS=float(sy[0]),zS=float(zS)),open('ligne_tendue.json','w'))
+    print(cs,'muscle droit déplacé de',round(float(np.linalg.norm(vn-vr,axis=1).max()),1),'mm au plus',flush=True);out={kr+'/v':vn,**{f'{kr}/{h}':F[f'{kr}/{h}'] for h in('t','T','p')},'_dA_'+cs:dA.astype('f4'),'_dR_'+cs:dR.astype('f4')}
+    rro,rri=rayons([(vn,F[kr+'/t'])],sg),rayons([(vn,F[kr+'/t'])],sg,False);rok=np.isfinite(rro)&np.isfinite(rri)&(rro>rri)
+    hr=rok.any(0);ar0=ar.copy();ar=np.where(hr,A[len(A)-1-np.argmax(rok[::-1],0)],np.nan);o=np.isfinite(ar);ar=nd.gaussian_filter1d(np.interp(Z,Z[o],ar[o]),4);out['_wl_'+cs]=sst((ar0[None]+30/RB-a)*RB/30).astype('f4')
     # teinte de l'oblique externe : chair en dehors d'une ligne parallèle au bord du droit, rejoignant l'épine iliaque ; rien de charnu sous l'épine
     zA=asis[2];ab=np.where(Z>zA+70,ar+14/RB,np.interp(Z,[zA,zA+70],[aA+.02,np.interp(zA+70,Z,ar)+14/RB]));T1=np.maximum(sst((ab[None]-a)*RB/7+.5),sst((zA+6-z)/8))
     e1=1.6+(ep['oe']-1.6)*(1-T1);w=sst((z-zcm[:,None])/20);e1=e1*(1-w)+np.minimum(e1,4.)*w
     # appui : cage fermée d'un espace à l'autre, et droit de l'abdomen
     S=np.where(np.isfinite(ko),ko,0);S=nd.grey_closing(S,size=(3,19));S=np.maximum(S,np.where(rok,rro,0));S=np.maximum(S,nd.gaussian_filter(S,1.2)*(S>0));sup=S>0
-    tout=nd.binary_dilation(mOE,iterations=40)|(a<aP+.6)&(z>zlow[:,None]-5)&(z<zcm[:,None]+25);abd=ok&(z<zcm[:,None]-6)&(nd.distance_transform_edt(ok)>3)
-    Ro=remplir(np.where(abd,nd.median_filter(np.where(ok,ro,0),5),0),abd,tout,1500);Ro=lisse(Ro,tout,5.);Ro=np.where(sup,np.maximum(Ro,S+.4+e1),Ro);Ro=lisse(Ro,tout,1.5);Ro=np.where(sup,np.maximum(Ro,S+.4+e1),Ro);surcote=np.isfinite(ko)&(z>zcm[:,None]+3)&(a>ar[None]+28/RB);Ro=np.where(surcote,np.minimum(Ro,np.maximum(ko+.3,np.where(rok,rro+.4,0))+e1),Ro)
+    tout=nd.binary_dilation(mOE,iterations=40)|(a<aP+.6)&(z>zlow[:,None]-5)&(z<zcm[:,None]+25);
+    Ro=Rm+(.5+ep['obliquus_internus_abdominis']/2)*nd.gaussian_filter(((z<zcm[:,None]+2.5)&(a>ar[None]+1/RB)&(a<aOI)).astype(float),5)+e1;Ro=np.where(sup,np.maximum(Ro,S+.4+e1),Ro);Ro=lisse(Ro,tout,1.5);Ro=np.where(sup,np.maximum(Ro,S+.4+e1),Ro);surcote=np.isfinite(ko)&(z>zcm[:,None]+3)&(a>ar[None]+28/RB);Ro=np.where(surcote,np.minimum(Ro,np.maximum(ko+.3,np.where(rok,rro+.4,0))+e1),Ro)
     mOE&=(Ro*np.sin(a)>=xm[None]-2.2)
     # vers la crête et le ligament inguinal : les trois nappes viennent se poser sur les lèvres de la crête
     wl=sst(1-(z-zlow[:,None])/22);cr=(A>=aA)[:,None]
@@ -101,7 +135,7 @@ def cote(sg,cs):
     Rc3,E3=poser(Rc3,E3,rco-6.4,rlig-4.8,2.)
     # fibres : éventail de l'oblique externe (vers le bas et le dedans), éventail de l'oblique interne depuis l'épine iliaque, transverse horizontal
     def pol(xf,zf,R=220.):s=np.arctan2(xf-X,zf-z)*R;return np.stack([s*sg,0*s,0*s+zf],-1)
-    p1=pol(aP*RB+50,Tk[0][1]+70);p2=pol(aA*RB+45,zA-35);p3=np.stack([0*z+sg*100,0*z,z],-1);out={}
+    p1=pol(aP*RB+50,Tk[0][1]+70);p2=pol(aA*RB+45,zA-35);p3=np.stack([0*z+sg*100,0*z,z],-1)
     Rc1,E1,Rc2,E2,Rc3,E3=lisse(Rc1,mOE,1.5),lisse(E1,mOE,1.5),lisse(Rc2,mOI,1.5),lisse(E2,mOI,1.5),lisse(Rc3,mTA,1.5),lisse(E3,mTA,1.5)
     g=np.where(mOE&mOI,(Rc1-E1/2)-(Rc2+E2/2),9);print(cs,'écart mini OE/OI avant ordre',round(float(g.min()),1),'à',[round(float(x)) for x in(np.degrees(a[np.unravel_index(g.argmin(),g.shape)]),z[np.unravel_index(g.argmin(),g.shape)])]);Rc2=np.where(mOE,np.minimum(Rc2,Rc1-E1/2-.5-E2/2),Rc2)
     g=np.where(mTA&mOI,(Rc2-E2/2)-(Rc3+E3/2),9);print(cs,'écart mini OI/TA avant ordre',round(float(g.min()),1),'à',[round(float(x)) for x in(np.degrees(a[np.unravel_index(g.argmin(),g.shape)]),z[np.unravel_index(g.argmin(),g.shape)])]);Rc3=np.where(mOI,np.minimum(Rc3,Rc2-E2/2-.5-E3/2),Rc3)
@@ -127,6 +161,6 @@ def cote(sg,cs):
     k=f'musculus_serratus_posterior_inferior_{cs}';b,c,kk=carte('serratus_posterior_inferior');mP=nd.binary_fill_holes(nd.binary_closing(np.pad(kk,12),iterations=9)[12:-12,12:-12])|kk;ee=float(np.median((b-c)[kk]));Rp=remplir(np.where(kk,(b+c)/2,0),kk,mP,800)
     q,N=nappe(mP,lisse(Rp,mP,2.5),np.full(a.shape,ee),0*a,ps,sg);d,i=K(F[k+'/v']).query(q['v']);q['T']=F[k+'/T'][i];q['p']=F[k+'/p'][i];print(cs,'dentelé postéro-inférieur : surface',round(kk.sum()*DZ*DT*RB/100),'->',round(mP.sum()*DZ*DT*RB/100),'cm2, épaisseur',round(ee,1))
     for h in q:out[f'{k}/{h}']=q[h]
-    out[f'_ti_{cs}']=np.where(mTA,Rc3-E3/2,np.nan).astype('f4');return out
+    dv=(a<ar[None]+2/RB)&(z<zcm[:,None]+20)&(z>zlow[:,None]-5);rin=remplir(np.where(rok,rri,0),rok,dv,400)-2.2;out[f'_ti_{cs}']=np.where(mTA,Rc3-E3/2,np.where(dv,rin,np.nan)).astype('f4');return out
 if __name__=='__main__':
     R={};[R.update(cote(sg,cs)) for sg,cs in((-1,'dx'),(1,'sn'))];np.savez(sys.argv[2],**R)

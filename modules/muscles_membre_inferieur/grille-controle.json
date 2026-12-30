@@ -2498,7 +2498,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 212.1,
+    "cm3": 211.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2511,18 +2511,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_obliquus_internus_abdominis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_obliquus_externus_abdominis_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2553,7 +2542,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 219.4,
+    "cm3": 219.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2568,13 +2557,13 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 0.5,
+      "piece": "musculus_obliquus_internus_abdominis_sn",
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      },
      {
       "piece": "musculus_transversus_abdominis_sn",
-      "profondeur_mm": 0.5,
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
     ],
@@ -2790,7 +2779,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 62.3,
+    "cm3": 62.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2803,7 +2792,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_rectus_abdominis_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2834,7 +2829,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 63.2,
+    "cm3": 63.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {

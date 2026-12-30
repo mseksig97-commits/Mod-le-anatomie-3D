@@ -628,6 +628,25 @@
   "resolution": null
  },
  {
+  "id": "paroi_abdominale_tendue",
+  "structures": [
+   "linea_alba",
+   "musculus_rectus_abdominis_dx",
+   "musculus_rectus_abdominis_sn",
+   "musculus_obliquus_externus_abdominis_dx",
+   "musculus_obliquus_externus_abdominis_sn",
+   "musculus_obliquus_internus_abdominis_dx",
+   "musculus_obliquus_internus_abdominis_sn",
+   "musculus_transversus_abdominis_dx",
+   "musculus_transversus_abdominis_sn"
+  ],
+  "description": "La paroi antérieure de l’abdomen n’est plus celle du sujet. La ligne blanche est une droite tendue de la pointe du processus xiphoïde au bord supérieur de la symphyse pubienne ; les muscles droits et les trois muscles larges sont posés sur une nappe calculée, tendue entre cette droite, le rebord costal, la crête iliaque et la ligne inguinale, avec un léger galbe choisi (un quart). Sur les coupes du sujet, la paroi passait de 36 à 73 mm en avant de cette droite.",
+  "impact": "Profil, courbure et position de la paroi choisis, non observés ni mesurés. Distance entre la paroi et le rachis plus courte que chez le sujet. Ne pas y lire l’anatomie du sujet.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
   "id": "masse_idealisee",
   "structures": [
    "musculi_transversospinales_dx",
@@ -681,7 +700,7 @@
   "structures": [
    "linea_alba"
   ],
-  "description": "Largeur choisie, de 6 à 8 mm. Le relevé du sujet donnait de 9 à 48 mm. Les études lues donnent en moyenne 7 à 13 mm chez des femmes jeunes sans grossesse (beer_2009) et des médianes de 3 à 25 mm chez des adultes des deux sexes (kaufmann_2022).",
+  "description": "Largeur choisie, de 4 à 9 mm. Le relevé du sujet donnait de 9 à 48 mm. Les études lues donnent en moyenne 7 à 13 mm chez des femmes jeunes sans grossesse (beer_2009) et des médianes de 3 à 25 mm chez des adultes des deux sexes (kaufmann_2022).",
   "impact": "Ne pas prendre cette largeur pour une mesure.",
   "bloquante": true,
   "etat": "ouverte",

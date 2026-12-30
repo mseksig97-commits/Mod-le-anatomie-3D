@@ -129,7 +129,7 @@
   "ta2_id": 2389,
   "hors_ta2": null,
   "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
+  "statut": "incertain",
   "justification": "Face profonde de la paroi du ventre. Épaisseur de 0,5 mm choisie par le projet.",
   "sources": [
    "gray_1918_abdomen",
@@ -138,7 +138,8 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
-   "Anneau inguinal profond non représenté"
+   "Anneau inguinal profond non représenté",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
   ],
   "mesures": [],
   "geometrie": {
@@ -156,7 +157,7 @@
   "ta2_id": 2389,
   "hors_ta2": null,
   "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
+  "statut": "incertain",
   "justification": "Face profonde de la paroi du ventre. Épaisseur de 0,5 mm choisie par le projet.",
   "sources": [
    "gray_1918_abdomen",
@@ -166,7 +167,8 @@
    "Nappe d’épaisseur constante",
    "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
    "Anneau inguinal profond non représenté",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
   ],
   "mesures": [],
   "geometrie": {
@@ -184,7 +186,7 @@
   "ta2_id": 2361,
   "hors_ta2": null,
   "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
+  "statut": "incertain",
   "justification": "Derrière le muscle, de la ligne arquée au rebord costal. Épaisseur de 0,7 mm choisie par le projet.",
   "sources": [
    "gray_1918_abdomen",
@@ -192,7 +194,8 @@
   ],
   "simplifications": [
    "Nappe d’épaisseur constante",
-   "Ligne arquée placée à une hauteur choisie, bord droit"
+   "Ligne arquée placée à une hauteur choisie, bord droit",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
   ],
   "mesures": [
    {
@@ -224,7 +227,7 @@
   "ta2_id": 2361,
   "hors_ta2": null,
   "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
+  "statut": "incertain",
   "justification": "Derrière le muscle, de la ligne arquée au rebord costal. Épaisseur de 0,7 mm choisie par le projet.",
   "sources": [
    "gray_1918_abdomen",
@@ -233,7 +236,8 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Ligne arquée placée à une hauteur choisie, bord droit",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
   ],
   "mesures": [
    {
@@ -265,16 +269,16 @@
   "ta2_id": 2377,
   "hors_ta2": null,
   "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Entre les deux muscles droits, du processus xiphoïde à la symphyse pubienne. Épaisseur de 1,6 mm choisie par le projet.",
+  "statut": "incertain",
+  "justification": "Droite tendue de la pointe du processus xiphoïde au bord supérieur de la symphyse pubienne, dans le plan moyen des deux muscles droits. Épaisseur de 2,5 mm et largeur de 4 à 9 mm choisies par le projet.",
   "sources": [
    "gray_1918_abdomen",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
-   "Nappe d’épaisseur constante",
+   "Bande plane et rectiligne : la courbure de la paroi du sujet n’est pas gardée",
+   "Épaisseur constante",
    "Ombilic non représenté",
-   "Décalée à droite sous l’ombilic, comme les muscles sur les coupes",
    "Largeur choisie, plus fine que celle du sujet et proche des plus petites valeurs publiées"
   ],
   "mesures": [
@@ -289,13 +293,13 @@
      "beer_2009"
     ],
     "justification": "Femmes nullipares de 20 à 45 ans, autres sujets, échographie ; étude lue en résumé",
-    "valeur_modele": 8
+    "valeur_modele": 5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+   "methode": "Bande calculée entre deux repères osseux du modèle ; largeur prise entre les bords des aponévroses"
   },
   "validation": "V2",
   "relectures": []
@@ -2125,7 +2129,9 @@
    "Digitations schématiques",
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2143,7 +2149,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 211.8,
+    "valeur": 161.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2152,7 +2158,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 211.8
+    "valeur_modele": 161.3
    }
   ],
   "geometrie": {
@@ -2188,7 +2194,9 @@
    "Digitations schématiques",
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2206,7 +2214,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 220.4,
+    "valeur": 168.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2215,7 +2223,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 220.4
+    "valeur_modele": 168.6
    }
   ],
   "geometrie": {
@@ -2250,7 +2258,9 @@
    "Ne passe pas derrière le muscle droit : s’arrête à la ligne semi-lunaire",
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2268,7 +2278,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 208.3,
+    "valeur": 130.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2277,7 +2287,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 208.3
+    "valeur_modele": 130.1
    }
   ],
   "geometrie": {
@@ -2312,7 +2322,9 @@
    "Ne passe pas derrière le muscle droit : s’arrête à la ligne semi-lunaire",
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2330,7 +2342,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 208.3,
+    "valeur": 140.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2339,7 +2351,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 208.3
+    "valeur_modele": 140.8
    }
   ],
   "geometrie": {
@@ -2390,7 +2402,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 47.4,
+    "valeur": 46.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2399,7 +2411,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 47.4
+    "valeur_modele": 46.7
    }
   ],
   "geometrie": {
@@ -2450,7 +2462,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 53.0,
+    "valeur": 52.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2459,7 +2471,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 53.0
+    "valeur_modele": 52.2
    }
   ],
   "geometrie": {
@@ -2490,6 +2502,8 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce relevée déplacée par calcul (jusqu’à 41 mm) : largeur, épaisseur et relief gardés ; inchangée sur les côtes et au pubis ; bord médial ramené à côté de la ligne blanche",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2509,7 +2523,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 271.3,
+    "valeur": 242.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2518,7 +2532,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 271.3
+    "valeur_modele": 242.8
    }
   ],
   "geometrie": {
@@ -2536,7 +2550,7 @@
   "ta2_id": 2357,
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
-  "statut": "extrapole",
+  "statut": "incertain",
   "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
@@ -2549,6 +2563,8 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce relevée déplacée par calcul (jusqu’à 41 mm) : largeur, épaisseur et relief gardés ; inchangée sur les côtes et au pubis ; bord médial ramené à côté de la ligne blanche",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2568,7 +2584,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 252.1,
+    "valeur": 210.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2577,7 +2593,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 252.1
+    "valeur_modele": 210.8
    }
   ],
   "geometrie": {
@@ -2857,6 +2873,7 @@
    "Ne passe pas derrière le muscle droit : s’arrête à la ligne semi-lunaire",
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2876,7 +2893,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 129.5,
+    "valeur": 83.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2885,7 +2902,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 129.5
+    "valeur_modele": 83.9
    }
   ],
   "geometrie": {
@@ -2921,6 +2938,7 @@
    "Ne passe pas derrière le muscle droit : s’arrête à la ligne semi-lunaire",
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2940,7 +2958,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 136.0,
+    "valeur": 93.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2949,7 +2967,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 136.0
+    "valeur_modele": 93.7
    }
   ],
   "geometrie": {

@@ -3404,7 +3404,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 212.1,
+   "volume_cm3": 211.9,
    "encombrement_mm": [
     194,
     108,
@@ -3446,8 +3446,9 @@
     "musculus_rectus_femoris_dx": 7,
     "musculus_sartorius_dx": 6,
     "musculus_pectineus_dx": 3,
+    "musculus_obliquus_internus_abdominis_dx": 3,
     "musculus_obliquus_externus_abdominis_dx": 2,
-    "musculus_obliquus_internus_abdominis_dx": 2
+    "musculus_transversus_abdominis_dx": 2
    }
   },
   "statut": "incertain",
@@ -3469,11 +3470,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 219.4,
+   "volume_cm3": 219.3,
    "encombrement_mm": [
     192,
     108,
-    58
+    59
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3511,7 +3512,9 @@
     "musculus_rectus_femoris_sn": 7,
     "musculus_sartorius_sn": 6,
     "musculus_pectineus_sn": 3,
-    "musculus_transversus_abdominis_sn": 2
+    "musculus_obliquus_internus_abdominis_sn": 3,
+    "musculus_transversus_abdominis_sn": 3,
+    "musculus_obliquus_externus_abdominis_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3783,9 +3786,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 62.3,
+   "volume_cm3": 62.2,
    "encombrement_mm": [
-    132,
+    131,
     52,
     38
    ],
@@ -3796,7 +3799,7 @@
    "texte": "Du pecten du pubis au fémur, sous le petit trochanter",
    "surfaces_de_contact_cm2": {
     "femur_dx": 3.9,
-    "os_coxae_dx": 11.3
+    "os_coxae_dx": 11.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3845,7 +3848,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 63.2,
+   "volume_cm3": 63.1,
    "encombrement_mm": [
     128,
     51,
@@ -3858,7 +3861,7 @@
    "texte": "Du pecten du pubis au fémur, sous le petit trochanter",
    "surfaces_de_contact_cm2": {
     "femur_sn": 3.1,
-    "os_coxae_sn": 10.2
+    "os_coxae_sn": 10.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },

@@ -99,3 +99,19 @@ Avant la forme idéalisée, la ligne blanche était nettement plus large que dan
 - Bords des aponévroses et des fascias sur les coupes.
 - Reproductibilité du tracé.
 - Direction des fibres : celle qu'on voit sur la page web est un dessin.
+
+## Paroi tendue de l'abdomen (31 décembre 2026)
+
+Demande : ventre trop bombé, ligne blanche posée à la surface des couches. Mesure avant correction : sur la ligne médiane, la paroi passait de 36 à 73 mm en avant de la droite qui joint la pointe du processus xiphoïde au bord supérieur de la symphyse pubienne.
+
+Correction : la ligne blanche est cette droite. Les muscles droits (déplacés de 41 mm au plus, largeur et épaisseur gardées) et les trois muscles larges sont posés sur une nappe tendue entre cette droite, le rebord costal, la crête iliaque et la ligne inguinale.
+
+Contrôles faits sur le modèle :
+
+- coupes sagittales et horizontales regardées : ligne blanche rectiligne, dans le plan moyen des deux muscles droits ; profil plat ;
+- largeur de la ligne blanche : 4 à 9 mm ; épaisseur 2,5 mm, choisie ;
+- contacts osseux : muscle droit sur les cartilages 5 à 8, le processus xiphoïde et le pubis ; oblique externe sur les côtes 5 à 11 et l'os coxal ;
+- voisins : après écartement, 10 recouvrements de plus de 1 mm dans le module, 1,6 mm au plus ; 8 muscles (intercostaux) se recoupent encore eux-mêmes ;
+- volumes des pièces : oblique externe 168 et 178 cm³, oblique interne 132 et 144 cm³, transverse 85 et 96 cm³.
+
+Limites : profil choisi, non mesuré ; plis de l'aponévrose de l'oblique externe sous le rebord costal et au-dessus du pli de l'aine ; pas de relecture par un anatomiste.
