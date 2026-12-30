@@ -1,7 +1,7 @@
 {
  "id": "muscles_membre_inferieur",
  "titre": "Muscles, tendons et fascias du membre inférieur",
- "type_modele": "individuel",
+ "type_modele": "reference",
  "individus": [
   {
    "id": "vh_femme",
@@ -10,7 +10,7 @@
    "source": "nlm_vhp"
   }
  ],
- "population_et_methode": null,
+ "population_et_methode": "Muscles relevés sur une femme (vh_femme), puis lissés et agrandis pour figurer un homme musclé sur ce même squelette. Volumes visés du membre inférieur : moyennes de 31 sprinteurs (miller_2024), par groupe, ramenées à la taille du squelette ; autres facteurs choisis. Méthode : modules/muscles_membre_superieur/reconstruction/unites/README.md.",
  "recalage": null,
  "usage_commercial": null,
  "unite": "mm",

@@ -93,7 +93,7 @@ KO,PO,NO=_os()
 def hauteur(q):                                                   # hauteur signée au-dessus de l'os le plus proche, 0 à 3 mm sur un octet
     d,i=KO.query(q,k=4,distance_upper_bound=8);j=np.minimum(i,len(PO)-1);h=np.median(((q[:,None]-PO[j])*NO[j]).sum(2),1);h[~np.isfinite(d).all(1)]=9;return np.round(np.clip((h+.6)/3,0,1)*255).astype('u1')
 # muscles unis à leurs tendons : teinte tendineuse et coordonnée de fibre par point ; les tendons fondus dans un muscle ne sont plus servis à part
-_u=np.load('/tmp/mu/corps.npz');U={k:_u[k] for k in _u.files};FONDUS=set(json.load(open('/tmp/mu/fondus.json')))
+_u=np.load('/tmp/mu/corps.npz');U={k:_u[k] for k in _u.files};sys.path[:0]=['/tmp/mu'];from pages import voile;U=voile(U);FONDUS=set(json.load(open('/tmp/mu/fondus.json')))
 for k in U:
     if k[-2:] in('/v','/t'):Z[k]=U[k]
 noms=sorted({k.split('/')[0] for k in Z}-FONDUS);assert set(noms)<=set(S),set(noms)-set(S)

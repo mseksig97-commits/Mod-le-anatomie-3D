@@ -4,6 +4,17 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles et tendons de l'avant-bras et de la main](modele/apercu.jpg)
 
+## Forme idéalisée d’un homme musclé (30 décembre 2026)
+
+96 muscles de ce module ont été lissés le long de leurs fibres et agrandis ou déplacés ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les volumes et écarts donnés dans les sections suivantes sont ceux d’avant cette étape.** Détail par muscle : [grille-controle.json](grille-controle.json) et [parametres-muscles.json](parametres-muscles.json).
+
+- Maillages : aucune arête ouverte, aucune face en double, aucune normale vers l’intérieur. Auto-intersections dans 5 muscles sur 98, non corrigées.
+- Os : 2 contacts de plus de 0,5 mm, 0,6 mm au plus.
+- Muscles voisins : 102 recouvrements de plus de 0,5 mm, dont 30 de plus de 1 mm, 3,3 mm au plus. Les chefs qui partagent un tendon sont exclus. Une même paire peut compter deux fois.
+- Attaches : os touchés par chaque muscle comparés à ceux d’avant l’étape. L’étendue des surfaces d’attache n’est pas validée.
+- Contacts perdus et non repris : court abducteur et court fléchisseur du pouce avec la phalange proximale.
+- Non validé : volumes, contours et architecture, faute de comparaison avec un homme musclé réel.
+
 ## Muscles unis à leurs tendons (30 décembre 2026)
 
 Les 96 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.

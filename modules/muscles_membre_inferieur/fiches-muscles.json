@@ -15,11 +15,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 8.1,
+   "volume_cm3": 6.1,
    "encombrement_mm": [
-    71,
+    72,
     25,
-    17
+    16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -27,8 +27,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine ischiatique et de la tubérosité ischiatique au grand trochanter, avec le tendon de l’obturateur interne",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 0.4,
-    "os_coxae_dx": 6.8
+    "femur_dx": 0.3,
+    "os_coxae_dx": 6.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -41,13 +41,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 33,
+   "part_de_la_surface_pct": 34,
    "compris": "tendons des jumeaux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_quadratus_femoris_dx": 21,
-    "musculus_obturatorius_internus_dx": 11,
+    "musculus_obturatorius_internus_dx": 32,
+    "musculus_quadratus_femoris_dx": 15,
     "musculus_obturatorius_externus_dx": 2
    }
   },
@@ -70,11 +70,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 8.0,
+   "volume_cm3": 6.0,
    "encombrement_mm": [
-    77,
+    74,
     25,
-    17
+    16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -82,8 +82,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine ischiatique et de la tubérosité ischiatique au grand trochanter, avec le tendon de l’obturateur interne",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 0.3,
-    "os_coxae_sn": 7.2
+    "femur_sn": 0.2,
+    "os_coxae_sn": 6.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -101,10 +101,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_quadratus_femoris_sn": 20,
-    "musculus_obturatorius_internus_sn": 11,
-    "musculus_obturatorius_externus_sn": 3,
-    "musculus_gluteus_maximus_sn": 2
+    "musculus_obturatorius_internus_sn": 35,
+    "musculus_quadratus_femoris_sn": 15,
+    "musculus_piriformis_sn": 3,
+    "musculus_obturatorius_externus_sn": 2
    }
   },
   "statut": "extrapole",
@@ -126,11 +126,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 14.4,
+   "volume_cm3": 13.3,
    "encombrement_mm": [
     79,
-    56,
-    24
+    54,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -138,15 +138,15 @@
   "origine_et_terminaison": {
    "texte": "Entre les métatarsiens, vers les phalanges proximales des orteils 2 à 5",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_1_dx": 0.3,
-    "os_metatarsi_2_dx": 7.8,
-    "os_metatarsi_3_dx": 10.4,
-    "os_metatarsi_4_dx": 12.7,
-    "os_metatarsi_5_dx": 6.8,
-    "phalanx_proximalis_pedis_2_dx": 0.7,
-    "phalanx_proximalis_pedis_3_dx": 0.9,
-    "phalanx_proximalis_pedis_4_dx": 0.8,
-    "phalanx_proximalis_pedis_5_dx": 0.9
+    "os_metatarsi_1_dx": 0.4,
+    "os_metatarsi_2_dx": 7.7,
+    "os_metatarsi_3_dx": 10.7,
+    "os_metatarsi_4_dx": 13.5,
+    "os_metatarsi_5_dx": 6.7,
+    "phalanx_proximalis_pedis_2_dx": 0.3,
+    "phalanx_proximalis_pedis_3_dx": 0.4,
+    "phalanx_proximalis_pedis_4_dx": 0.7,
+    "phalanx_proximalis_pedis_5_dx": 0.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -159,17 +159,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 53,
+   "part_de_la_surface_pct": 55,
    "compris": "tendons des interosseux du pied"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_hallucis_dx": 9,
+    "musculus_adductor_hallucis_dx": 10,
+    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx": 10,
     "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 9,
-    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx": 8,
-    "musculi_lumbricales_pedis_dx": 7,
-    "musculus_flexor_digitorum_longus_dx": 7,
-    "musculus_flexor_digiti_minimi_brevis_pedis_dx": 2
+    "musculi_lumbricales_pedis_dx": 5,
+    "musculus_flexor_digitorum_longus_dx": 4,
+    "musculus_flexor_digiti_minimi_brevis_pedis_dx": 3
    }
   },
   "statut": "incertain",
@@ -191,11 +191,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 14.2,
+   "volume_cm3": 13.0,
    "encombrement_mm": [
     79,
-    56,
-    25
+    55,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -203,15 +203,15 @@
   "origine_et_terminaison": {
    "texte": "Entre les métatarsiens, vers les phalanges proximales des orteils 2 à 5",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_1_sn": 0.5,
-    "os_metatarsi_2_sn": 7.8,
-    "os_metatarsi_3_sn": 9.3,
-    "os_metatarsi_4_sn": 12.8,
+    "os_metatarsi_1_sn": 0.6,
+    "os_metatarsi_2_sn": 7.5,
+    "os_metatarsi_3_sn": 10.0,
+    "os_metatarsi_4_sn": 13.4,
     "os_metatarsi_5_sn": 6.7,
-    "phalanx_proximalis_pedis_2_sn": 0.3,
-    "phalanx_proximalis_pedis_3_sn": 0.6,
+    "phalanx_proximalis_pedis_2_sn": 0.2,
+    "phalanx_proximalis_pedis_3_sn": 0.4,
     "phalanx_proximalis_pedis_4_sn": 0.8,
-    "phalanx_proximalis_pedis_5_sn": 0.7
+    "phalanx_proximalis_pedis_5_sn": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -224,17 +224,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 53,
+   "part_de_la_surface_pct": 56,
    "compris": "tendons des interosseux du pied"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_hallucis_sn": 9,
+    "musculus_adductor_hallucis_sn": 11,
+    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": 9,
     "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 9,
-    "musculi_lumbricales_pedis_sn": 8,
-    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": 7,
-    "musculus_flexor_digitorum_longus_sn": 7,
-    "musculus_flexor_digiti_minimi_brevis_pedis_sn": 2
+    "musculi_lumbricales_pedis_sn": 7,
+    "musculus_flexor_digiti_minimi_brevis_pedis_sn": 3,
+    "musculus_flexor_digitorum_longus_sn": 3
    }
   },
   "statut": "extrapole",
@@ -256,11 +256,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.1,
+   "volume_cm3": 1.0,
    "encombrement_mm": [
-    57,
-    34,
-    11
+    54,
+    28,
+    10
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -268,11 +268,13 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du long fléchisseur des orteils au côté médial des orteils 2 à 5",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_1_dx": 0.4,
-    "os_metatarsi_2_dx": 1.4,
+    "os_metatarsi_1_dx": 0.5,
+    "os_metatarsi_2_dx": 1.2,
     "os_metatarsi_3_dx": 0.9,
-    "os_metatarsi_4_dx": 0.5,
-    "phalanx_proximalis_pedis_2_dx": 0.4
+    "os_metatarsi_4_dx": 0.4,
+    "os_sesamoideum_hallucis_laterale_dx": 0.2,
+    "phalanx_proximalis_pedis_2_dx": 0.3,
+    "phalanx_proximalis_pedis_4_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -285,16 +287,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 71,
+   "part_de_la_surface_pct": 74,
    "compris": "tendons des lombricaux du pied"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digitorum_brevis_dx": 36,
-    "musculi_interossei_pedis_dx": 29,
-    "musculus_flexor_hallucis_brevis_dx": 13,
-    "musculus_flexor_digitorum_longus_dx": 11,
-    "musculus_adductor_hallucis_dx": 8
+    "musculus_flexor_digitorum_brevis_dx": 33,
+    "musculi_interossei_pedis_dx": 26,
+    "musculus_flexor_digitorum_longus_dx": 16,
+    "musculus_flexor_hallucis_brevis_dx": 11,
+    "musculus_adductor_hallucis_dx": 6
    }
   },
   "statut": "incertain",
@@ -316,11 +318,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.2,
+   "volume_cm3": 1.0,
    "encombrement_mm": [
-    57,
-    40,
-    10
+    55,
+    38,
+    9
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -328,15 +330,14 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du long fléchisseur des orteils au côté médial des orteils 2 à 5",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_2_sn": 1.6,
-    "os_metatarsi_3_sn": 0.8,
-    "os_metatarsi_4_sn": 0.4,
-    "os_sesamoideum_hallucis_laterale_sn": 0.4,
-    "phalanx_proximalis_pedis_1_sn": 0.4,
-    "phalanx_proximalis_pedis_2_sn": 0.6,
-    "phalanx_proximalis_pedis_3_sn": 0.3,
-    "phalanx_proximalis_pedis_4_sn": 0.2,
-    "phalanx_proximalis_pedis_5_sn": 0.3
+    "os_metatarsi_2_sn": 1.3,
+    "os_metatarsi_3_sn": 0.9,
+    "os_metatarsi_4_sn": 0.9,
+    "os_sesamoideum_hallucis_laterale_sn": 0.3,
+    "phalanx_proximalis_pedis_1_sn": 0.3,
+    "phalanx_proximalis_pedis_2_sn": 0.4,
+    "phalanx_proximalis_pedis_3_sn": 0.2,
+    "phalanx_proximalis_pedis_5_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -349,16 +350,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 69,
+   "part_de_la_surface_pct": 74,
    "compris": "tendons des lombricaux du pied"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digitorum_brevis_sn": 33,
-    "musculi_interossei_pedis_sn": 32,
-    "musculus_adductor_hallucis_sn": 11,
-    "musculus_flexor_hallucis_brevis_sn": 11,
-    "musculus_flexor_digitorum_longus_sn": 10
+    "musculi_interossei_pedis_sn": 30,
+    "musculus_flexor_digitorum_brevis_sn": 30,
+    "musculus_flexor_digitorum_longus_sn": 17,
+    "musculus_adductor_hallucis_sn": 8,
+    "musculus_flexor_hallucis_brevis_sn": 8
    }
   },
   "statut": "extrapole",
@@ -380,9 +381,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 12.3,
+   "volume_cm3": 11.8,
    "encombrement_mm": [
-    131,
+    129,
     35,
     25
    ],
@@ -392,9 +393,9 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité du calcanéus à la phalange proximale du cinquième orteil",
    "surfaces_de_contact_cm2": {
-    "calcaneus_dx": 13.2,
-    "os_cuboideum_dx": 0.9,
-    "os_metatarsi_5_dx": 2.8
+    "calcaneus_dx": 12.4,
+    "os_cuboideum_dx": 1.0,
+    "os_metatarsi_5_dx": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -407,14 +408,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 32,
+   "part_de_la_surface_pct": 33,
    "compris": "tendon de l’abducteur du petit orteil"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digiti_minimi_brevis_pedis_dx": 7,
-    "musculus_fibularis_longus_dx": 5,
-    "musculus_flexor_digitorum_brevis_dx": 4
+    "musculus_flexor_digiti_minimi_brevis_pedis_dx": 9,
+    "musculus_fibularis_longus_dx": 8,
+    "musculus_flexor_digitorum_brevis_dx": 6
    }
   },
   "statut": "incertain",
@@ -436,10 +437,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 12.6,
+   "volume_cm3": 12.0,
    "encombrement_mm": [
-    134,
-    33,
+    132,
+    35,
     24
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -448,9 +449,9 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité du calcanéus à la phalange proximale du cinquième orteil",
    "surfaces_de_contact_cm2": {
-    "calcaneus_sn": 12.6,
-    "os_cuboideum_sn": 0.9,
-    "os_metatarsi_5_sn": 3.0
+    "calcaneus_sn": 12.1,
+    "os_cuboideum_sn": 1.0,
+    "os_metatarsi_5_sn": 3.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -463,14 +464,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 31,
+   "part_de_la_surface_pct": 32,
    "compris": "tendon de l’abducteur du petit orteil"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digiti_minimi_brevis_pedis_sn": 7,
-    "musculus_fibularis_longus_sn": 6,
-    "musculus_flexor_digitorum_brevis_sn": 4
+    "musculus_flexor_digiti_minimi_brevis_pedis_sn": 9,
+    "musculus_fibularis_longus_sn": 8,
+    "musculus_flexor_digitorum_brevis_sn": 6
    }
   },
   "statut": "extrapole",
@@ -492,11 +493,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 15.9,
+   "volume_cm3": 15.1,
    "encombrement_mm": [
-    137,
-    30,
-    16
+    134,
+    26,
+    15
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -504,10 +505,10 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité du calcanéus au côté médial de la phalange proximale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "calcaneus_dx": 2.5,
-    "os_cuneiforme_mediale_dx": 0.9,
-    "os_metatarsi_1_dx": 0.7,
-    "phalanx_proximalis_pedis_1_dx": 0.3
+    "calcaneus_dx": 1.9,
+    "os_cuneiforme_mediale_dx": 0.8,
+    "os_metatarsi_1_dx": 0.9,
+    "phalanx_proximalis_pedis_1_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -525,11 +526,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_hallucis_brevis_dx": 9,
-    "musculus_flexor_digitorum_longus_dx": 4,
+    "musculus_flexor_digitorum_longus_dx": 9,
+    "musculus_flexor_hallucis_brevis_dx": 8,
+    "musculus_flexor_hallucis_longus_dx": 7,
     "musculus_quadratus_plantae_dx": 4,
-    "musculus_tibialis_posterior_dx": 4,
-    "musculus_flexor_hallucis_longus_dx": 3
+    "musculus_tibialis_posterior_dx": 4
    }
   },
   "statut": "incertain",
@@ -551,11 +552,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 16.0,
+   "volume_cm3": 15.1,
    "encombrement_mm": [
-    138,
-    31,
-    16
+    135,
+    28,
+    15
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -563,10 +564,10 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité du calcanéus au côté médial de la phalange proximale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "calcaneus_sn": 3.0,
-    "os_cuneiforme_mediale_sn": 0.8,
-    "os_metatarsi_1_sn": 0.6,
-    "phalanx_proximalis_pedis_1_sn": 0.4
+    "calcaneus_sn": 2.1,
+    "os_cuneiforme_mediale_sn": 0.9,
+    "os_metatarsi_1_sn": 0.7,
+    "phalanx_proximalis_pedis_1_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -584,11 +585,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
+    "musculus_flexor_digitorum_longus_sn": 9,
     "musculus_flexor_hallucis_brevis_sn": 9,
-    "musculus_flexor_digitorum_longus_sn": 4,
-    "musculus_tibialis_posterior_sn": 4,
-    "musculus_flexor_hallucis_longus_sn": 3,
-    "musculus_quadratus_plantae_sn": 3
+    "musculus_flexor_hallucis_longus_sn": 8,
+    "musculus_quadratus_plantae_sn": 4,
+    "musculus_tibialis_posterior_sn": 4
    }
   },
   "statut": "extrapole",
@@ -610,11 +611,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 90.2,
+   "volume_cm3": 137.3,
    "encombrement_mm": [
-    134,
-    61,
-    32
+    132,
+    70,
+    34
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -622,8 +623,8 @@
   "origine_et_terminaison": {
    "texte": "Du corps et de la branche inférieure du pubis à la ligne âpre",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 11.1,
-    "os_coxae_dx": 1.0
+    "femur_dx": 10.0,
+    "os_coxae_dx": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -642,16 +643,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 13,
+   "part_de_la_surface_pct": 11,
    "compris": "tendon du court adducteur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_dx": 30,
-    "musculus_adductor_longus_dx": 18,
-    "musculus_pectineus_dx": 10,
-    "musculus_vastus_intermedius_dx": 6,
-    "musculus_vastus_medialis_dx": 3
+    "musculus_adductor_magnus_dx": 32,
+    "musculus_adductor_longus_dx": 16,
+    "musculus_pectineus_dx": 9,
+    "musculus_vastus_intermedius_dx": 9,
+    "musculus_gracilis_dx": 2
    }
   },
   "statut": "incertain",
@@ -673,11 +674,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 88.6,
+   "volume_cm3": 133.6,
    "encombrement_mm": [
-    132,
-    62,
-    32
+    131,
+    70,
+    34
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -685,8 +686,8 @@
   "origine_et_terminaison": {
    "texte": "Du corps et de la branche inférieure du pubis à la ligne âpre",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 11.3,
-    "os_coxae_sn": 1.1
+    "femur_sn": 10.2,
+    "os_coxae_sn": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -705,16 +706,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 13,
+   "part_de_la_surface_pct": 11,
    "compris": "tendon du court adducteur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_sn": 30,
-    "musculus_adductor_longus_sn": 17,
-    "musculus_pectineus_sn": 9,
-    "musculus_vastus_intermedius_sn": 7,
-    "musculus_vastus_medialis_sn": 3
+    "musculus_adductor_magnus_sn": 33,
+    "musculus_adductor_longus_sn": 16,
+    "musculus_vastus_intermedius_sn": 9,
+    "musculus_pectineus_sn": 8,
+    "musculus_gracilis_sn": 2
    }
   },
   "statut": "extrapole",
@@ -736,10 +737,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 8.3,
+   "volume_cm3": 7.6,
    "encombrement_mm": [
-    71,
-    27,
+    67,
+    25,
     16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -748,11 +749,12 @@
   "origine_et_terminaison": {
    "texte": "Des bases des métatarsiens 2 à 4 à la phalange proximale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_1_dx": 2.7,
-    "os_metatarsi_2_dx": 2.7,
+    "os_metatarsi_1_dx": 2.2,
+    "os_metatarsi_2_dx": 2.4,
     "os_metatarsi_3_dx": 3.9,
     "os_metatarsi_4_dx": 2.6,
-    "os_sesamoideum_hallucis_laterale_dx": 0.4
+    "os_metatarsi_5_dx": 0.2,
+    "os_sesamoideum_hallucis_laterale_dx": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -770,11 +772,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculi_interossei_pedis_dx": 22,
-    "musculus_flexor_digitorum_longus_dx": 15,
-    "musculus_flexor_hallucis_brevis_dx": 15,
-    "musculus_fibularis_longus_dx": 9,
-    "musculi_lumbricales_pedis_dx": 4
+    "musculi_interossei_pedis_dx": 24,
+    "musculus_flexor_digitorum_longus_dx": 23,
+    "musculus_flexor_hallucis_brevis_dx": 14,
+    "musculus_fibularis_longus_dx": 12,
+    "musculi_lumbricales_pedis_dx": 3
    }
   },
   "statut": "incertain",
@@ -796,11 +798,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 8.8,
+   "volume_cm3": 8.0,
    "encombrement_mm": [
-    75,
-    26,
-    18
+    73,
+    24,
+    17
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -808,12 +810,12 @@
   "origine_et_terminaison": {
    "texte": "Des bases des métatarsiens 2 à 4 à la phalange proximale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_1_sn": 1.8,
-    "os_metatarsi_2_sn": 3.1,
-    "os_metatarsi_3_sn": 3.7,
+    "os_metatarsi_1_sn": 1.7,
+    "os_metatarsi_2_sn": 2.8,
+    "os_metatarsi_3_sn": 4.0,
     "os_metatarsi_4_sn": 2.7,
-    "os_sesamoideum_hallucis_laterale_sn": 1.1,
-    "phalanx_proximalis_pedis_1_sn": 0.3
+    "os_sesamoideum_hallucis_laterale_sn": 0.9,
+    "phalanx_proximalis_pedis_1_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -826,16 +828,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 35,
+   "part_de_la_surface_pct": 36,
    "compris": "tendon de l’adducteur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculi_interossei_pedis_sn": 21,
-    "musculus_flexor_digitorum_longus_sn": 16,
-    "musculus_flexor_hallucis_brevis_sn": 15,
-    "musculus_fibularis_longus_sn": 8,
-    "musculi_lumbricales_pedis_sn": 5
+    "musculi_interossei_pedis_sn": 25,
+    "musculus_flexor_digitorum_longus_sn": 20,
+    "musculus_fibularis_longus_sn": 13,
+    "musculus_flexor_hallucis_brevis_sn": 13,
+    "musculi_lumbricales_pedis_sn": 4
    }
   },
   "statut": "extrapole",
@@ -857,10 +859,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 106.8,
+   "volume_cm3": 144.0,
    "encombrement_mm": [
-    232,
-    63,
+    228,
+    82,
     33
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -869,8 +871,8 @@
   "origine_et_terminaison": {
    "texte": "Du pubis à la ligne âpre",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 10.8,
-    "os_coxae_dx": 3.0
+    "femur_dx": 6.6,
+    "os_coxae_dx": 2.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -889,16 +891,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 15,
+   "part_de_la_surface_pct": 14,
    "compris": "tendon du long adducteur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_dx": 19,
-    "musculus_vastus_medialis_dx": 19,
-    "musculus_adductor_brevis_dx": 12,
-    "musculus_sartorius_dx": 3,
-    "musculus_vastus_intermedius_dx": 2
+    "musculus_adductor_magnus_dx": 16,
+    "musculus_vastus_medialis_dx": 12,
+    "musculus_adductor_brevis_dx": 11,
+    "musculus_vastus_intermedius_dx": 5
    }
   },
   "statut": "incertain",
@@ -920,11 +921,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 103.7,
+   "volume_cm3": 141.0,
    "encombrement_mm": [
-    228,
-    62,
-    33
+    226,
+    82,
+    34
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -932,8 +933,8 @@
   "origine_et_terminaison": {
    "texte": "Du pubis à la ligne âpre",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 10.7,
-    "os_coxae_sn": 2.8
+    "femur_sn": 6.3,
+    "os_coxae_sn": 2.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -952,16 +953,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 15,
+   "part_de_la_surface_pct": 14,
    "compris": "tendon du long adducteur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_sn": 19,
-    "musculus_vastus_medialis_sn": 19,
-    "musculus_adductor_brevis_sn": 12,
-    "musculus_sartorius_sn": 3,
-    "musculus_vastus_intermedius_sn": 2
+    "musculus_adductor_magnus_sn": 15,
+    "musculus_vastus_medialis_sn": 13,
+    "musculus_adductor_brevis_sn": 11,
+    "musculus_vastus_intermedius_sn": 6,
+    "musculus_sartorius_sn": 2
    }
   },
   "statut": "extrapole",
@@ -983,11 +984,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 401.8,
+   "volume_cm3": 704.0,
    "encombrement_mm": [
-    310,
-    86,
-    77
+    307,
+    115,
+    83
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -995,8 +996,8 @@
   "origine_et_terminaison": {
    "texte": "De la branche ischiopubienne et de la tubérosité ischiatique à la ligne âpre et au tubercule de l’adducteur",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 30.6,
-    "os_coxae_dx": 2.7
+    "femur_dx": 38.0,
+    "os_coxae_dx": 5.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1015,18 +1016,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 19,
+   "part_de_la_surface_pct": 17,
    "compris": "tendon distal du grand adducteur, tendon proximal du grand adducteur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_adductor_brevis_dx": 10,
-    "musculus_adductor_longus_dx": 9,
-    "musculus_vastus_lateralis_dx": 5,
-    "musculus_vastus_medialis_dx": 5,
-    "musculus_biceps_femoris_caput_breve_dx": 3,
-    "musculus_quadratus_femoris_dx": 3,
-    "musculus_semimembranosus_dx": 3
+    "musculus_vastus_medialis_dx": 9,
+    "musculus_adductor_longus_dx": 7,
+    "musculus_vastus_lateralis_dx": 6,
+    "musculus_semimembranosus_dx": 4,
+    "musculus_biceps_femoris_caput_breve_dx": 3
    }
   },
   "statut": "incertain",
@@ -1048,11 +1048,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 399.8,
+   "volume_cm3": 700.5,
    "encombrement_mm": [
-    308,
-    87,
-    76
+    304,
+    115,
+    82
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1060,8 +1060,8 @@
   "origine_et_terminaison": {
    "texte": "De la branche ischiopubienne et de la tubérosité ischiatique à la ligne âpre et au tubercule de l’adducteur",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 31.3,
-    "os_coxae_sn": 2.4
+    "femur_sn": 38.1,
+    "os_coxae_sn": 5.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1080,18 +1080,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 19,
+   "part_de_la_surface_pct": 16,
    "compris": "tendon distal du grand adducteur, tendon proximal du grand adducteur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_adductor_brevis_sn": 10,
-    "musculus_adductor_longus_sn": 9,
-    "musculus_vastus_lateralis_sn": 5,
-    "musculus_vastus_medialis_sn": 5,
-    "musculus_biceps_femoris_caput_breve_sn": 3,
-    "musculus_quadratus_femoris_sn": 3,
-    "musculus_semimembranosus_sn": 3
+    "musculus_vastus_medialis_sn": 9,
+    "musculus_adductor_longus_sn": 7,
+    "musculus_vastus_lateralis_sn": 6,
+    "musculus_semimembranosus_sn": 4,
+    "musculus_biceps_femoris_caput_breve_sn": 3
    }
   },
   "statut": "extrapole",
@@ -1113,11 +1112,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 68.2,
+   "volume_cm3": 112.6,
    "encombrement_mm": [
-    205,
-    44,
-    26
+    200,
+    59,
+    30
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1125,8 +1124,8 @@
   "origine_et_terminaison": {
    "texte": "De la ligne âpre à la tête de la fibula",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 13.4,
-    "fibula_dx": 1.6
+    "femur_dx": 12.3,
+    "fibula_dx": 1.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1145,15 +1144,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 30,
+   "part_de_la_surface_pct": 28,
    "compris": "tendon distal du biceps fémoral, tendons proximal des ischio-jambiers"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_biceps_femoris_caput_longum_dx": 25,
-    "musculus_vastus_lateralis_dx": 14,
+    "musculus_biceps_femoris_caput_longum_dx": 17,
+    "musculus_vastus_lateralis_dx": 17,
     "musculus_adductor_magnus_dx": 9,
-    "musculus_gastrocnemius_caput_laterale_dx": 2
+    "musculus_gastrocnemius_caput_laterale_dx": 3,
+    "musculus_plantaris_dx": 3
    }
   },
   "statut": "incertain",
@@ -1175,11 +1175,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 68.5,
+   "volume_cm3": 113.5,
    "encombrement_mm": [
-    203,
-    45,
-    27
+    199,
+    58,
+    30
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1187,8 +1187,8 @@
   "origine_et_terminaison": {
    "texte": "De la ligne âpre à la tête de la fibula",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 13.3,
-    "fibula_sn": 1.4
+    "femur_sn": 12.4,
+    "fibula_sn": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1207,15 +1207,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 30,
+   "part_de_la_surface_pct": 27,
    "compris": "tendon distal du biceps fémoral, tendons proximal des ischio-jambiers"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_biceps_femoris_caput_longum_sn": 24,
-    "musculus_vastus_lateralis_sn": 15,
-    "musculus_adductor_magnus_sn": 9,
-    "musculus_gastrocnemius_caput_laterale_sn": 2
+    "musculus_biceps_femoris_caput_longum_sn": 18,
+    "musculus_vastus_lateralis_sn": 18,
+    "musculus_adductor_magnus_sn": 8,
+    "musculus_gastrocnemius_caput_laterale_sn": 4,
+    "musculus_plantaris_sn": 3
    }
   },
   "statut": "extrapole",
@@ -1237,11 +1238,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 178.0,
+   "volume_cm3": 299.0,
    "encombrement_mm": [
-    349,
-    53,
-    37
+    365,
+    82,
+    53
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1249,7 +1250,8 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique à la tête de la fibula",
    "surfaces_de_contact_cm2": {
-    "fibula_dx": 1.7
+    "os_coxae_dx": 0.2,
+    "fibula_dx": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1268,13 +1270,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 28,
+   "part_de_la_surface_pct": 31,
    "compris": "tendon distal du biceps fémoral, tendons proximal des ischio-jambiers"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semitendinosus_dx": 18,
-    "musculus_biceps_femoris_caput_breve_dx": 15
+    "musculus_semitendinosus_dx": 17,
+    "musculus_biceps_femoris_caput_breve_dx": 10
    }
   },
   "statut": "incertain",
@@ -1296,11 +1298,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 177.9,
+   "volume_cm3": 298.8,
    "encombrement_mm": [
-    366,
-    53,
-    44
+    363,
+    83,
+    51
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1308,7 +1310,7 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique à la tête de la fibula",
    "surfaces_de_contact_cm2": {
-    "fibula_sn": 1.5
+    "fibula_sn": 1.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1327,13 +1329,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 29,
+   "part_de_la_surface_pct": 31,
    "compris": "tendon distal du biceps fémoral, tendons proximal des ischio-jambiers"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semitendinosus_sn": 18,
-    "musculus_biceps_femoris_caput_breve_sn": 14
+    "musculus_semitendinosus_sn": 17,
+    "musculus_biceps_femoris_caput_breve_sn": 10
    }
   },
   "statut": "extrapole",
@@ -1355,11 +1357,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 5.0,
+   "volume_cm3": 4.2,
    "encombrement_mm": [
-    122,
-    52,
-    21
+    120,
+    51,
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1367,17 +1369,15 @@
   "origine_et_terminaison": {
    "texte": "De la face dorsale du calcanéus aux quatre premiers orteils",
    "surfaces_de_contact_cm2": {
-    "calcaneus_dx": 3.4,
+    "calcaneus_dx": 2.9,
     "os_naviculare_dx": 1.1,
-    "os_cuneiforme_laterale_dx": 1.9,
-    "os_cuboideum_dx": 4.0,
-    "os_metatarsi_1_dx": 1.9,
-    "os_metatarsi_2_dx": 2.0,
-    "os_metatarsi_3_dx": 2.8,
+    "os_cuneiforme_laterale_dx": 1.6,
+    "os_cuboideum_dx": 3.9,
+    "os_metatarsi_1_dx": 1.5,
+    "os_metatarsi_2_dx": 1.7,
+    "os_metatarsi_3_dx": 2.4,
     "os_metatarsi_4_dx": 0.4,
-    "phalanx_proximalis_pedis_1_dx": 0.3,
-    "phalanx_proximalis_pedis_2_dx": 0.3,
-    "phalanx_proximalis_pedis_3_dx": 0.2
+    "phalanx_proximalis_pedis_2_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1390,14 +1390,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 66,
+   "part_de_la_surface_pct": 67,
    "compris": "tendons des courts extenseurs des orteils et de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 37,
-    "musculi_interossei_pedis_dx": 11,
-    "musculus_extensor_hallucis_longus_dx": 6
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 42,
+    "musculi_interossei_pedis_dx": 13,
+    "musculus_extensor_hallucis_longus_dx": 5
    }
   },
   "statut": "incertain",
@@ -1419,11 +1419,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.8,
+   "volume_cm3": 4.1,
    "encombrement_mm": [
-    124,
-    51,
-    19
+    122,
+    52,
+    17
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1431,16 +1431,14 @@
   "origine_et_terminaison": {
    "texte": "De la face dorsale du calcanéus aux quatre premiers orteils",
    "surfaces_de_contact_cm2": {
-    "calcaneus_sn": 3.2,
-    "os_naviculare_sn": 1.2,
-    "os_cuneiforme_laterale_sn": 1.8,
-    "os_cuboideum_sn": 3.3,
+    "calcaneus_sn": 2.9,
+    "os_naviculare_sn": 1.1,
+    "os_cuneiforme_laterale_sn": 1.7,
+    "os_cuboideum_sn": 3.4,
     "os_metatarsi_1_sn": 1.2,
-    "os_metatarsi_2_sn": 1.9,
-    "os_metatarsi_3_sn": 2.5,
-    "os_metatarsi_4_sn": 0.6,
-    "phalanx_proximalis_pedis_1_sn": 0.4,
-    "phalanx_proximalis_pedis_3_sn": 0.2
+    "os_metatarsi_2_sn": 1.6,
+    "os_metatarsi_3_sn": 2.6,
+    "os_metatarsi_4_sn": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1453,14 +1451,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 66,
+   "part_de_la_surface_pct": 68,
    "compris": "tendons des courts extenseurs des orteils et de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 39,
-    "musculi_interossei_pedis_sn": 11,
-    "musculus_extensor_hallucis_longus_sn": 6
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 44,
+    "musculi_interossei_pedis_sn": 13,
+    "musculus_extensor_hallucis_longus_sn": 5
    }
   },
   "statut": "extrapole",
@@ -1482,11 +1480,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 47.3,
+   "volume_cm3": 68.2,
    "encombrement_mm": [
-    449,
-    93,
-    36
+    446,
+    95,
+    37
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1494,28 +1492,25 @@
   "origine_et_terminaison": {
    "texte": "Du tibia et de la fibula aux quatre derniers orteils et à la base du cinquième métatarsien",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 6.2,
-    "fibula_dx": 16.1,
+    "tibia_dx": 6.0,
+    "fibula_dx": 18.2,
     "talus_dx": 0.2,
-    "os_naviculare_dx": 0.2,
-    "os_cuneiforme_intermedium_dx": 0.6,
-    "os_cuneiforme_laterale_dx": 0.4,
+    "os_naviculare_dx": 0.5,
+    "os_cuneiforme_intermedium_dx": 0.4,
+    "os_cuneiforme_laterale_dx": 0.5,
     "os_cuboideum_dx": 1.3,
-    "os_metatarsi_2_dx": 1.2,
-    "os_metatarsi_3_dx": 0.7,
-    "os_metatarsi_4_dx": 0.7,
-    "os_metatarsi_5_dx": 2.0,
-    "phalanx_proximalis_pedis_2_dx": 1.1,
-    "phalanx_media_pedis_2_dx": 0.8,
-    "phalanx_distalis_pedis_2_dx": 0.2,
-    "phalanx_proximalis_pedis_3_dx": 1.2,
-    "phalanx_media_pedis_3_dx": 0.7,
-    "phalanx_distalis_pedis_3_dx": 0.3,
-    "phalanx_proximalis_pedis_4_dx": 0.8,
-    "phalanx_media_pedis_4_dx": 0.6,
-    "phalanx_distalis_pedis_4_dx": 0.2,
-    "phalanx_proximalis_pedis_5_dx": 1.3,
-    "phalanx_media_distalis_pedis_5_dx": 0.7
+    "os_metatarsi_2_dx": 1.1,
+    "os_metatarsi_3_dx": 0.6,
+    "os_metatarsi_4_dx": 0.8,
+    "os_metatarsi_5_dx": 1.8,
+    "phalanx_proximalis_pedis_2_dx": 0.9,
+    "phalanx_media_pedis_2_dx": 0.7,
+    "phalanx_proximalis_pedis_3_dx": 1.0,
+    "phalanx_media_pedis_3_dx": 0.5,
+    "phalanx_proximalis_pedis_4_dx": 0.7,
+    "phalanx_media_pedis_4_dx": 0.5,
+    "phalanx_proximalis_pedis_5_dx": 1.1,
+    "phalanx_media_distalis_pedis_5_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1528,18 +1523,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 35,
+   "part_de_la_surface_pct": 32,
    "compris": "tendon du long extenseur des orteils et du troisième fibulaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_tibialis_anterior_dx": 14,
-    "musculus_fibularis_brevis_dx": 9,
+    "musculus_tibialis_anterior_dx": 15,
+    "musculus_fibularis_brevis_dx": 8,
     "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx": 7,
-    "musculus_extensor_hallucis_longus_dx": 7,
-    "musculus_fibularis_longus_dx": 7,
+    "musculus_fibularis_longus_dx": 6,
     "musculus_tibialis_posterior_dx": 5,
-    "musculi_interossei_pedis_dx": 3
+    "musculus_extensor_hallucis_longus_dx": 4,
+    "musculi_interossei_pedis_dx": 2
    }
   },
   "statut": "incertain",
@@ -1561,11 +1556,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 46.4,
+   "volume_cm3": 67.3,
    "encombrement_mm": [
-    447,
-    92,
-    37
+    445,
+    94,
+    38
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1573,28 +1568,25 @@
   "origine_et_terminaison": {
    "texte": "Du tibia et de la fibula aux quatre derniers orteils et à la base du cinquième métatarsien",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 5.8,
-    "fibula_sn": 16.6,
+    "tibia_sn": 5.5,
+    "fibula_sn": 18.7,
     "talus_sn": 0.2,
     "os_naviculare_sn": 0.7,
-    "os_cuneiforme_intermedium_sn": 1.1,
-    "os_cuneiforme_laterale_sn": 1.0,
-    "os_cuboideum_sn": 1.0,
-    "os_metatarsi_2_sn": 1.6,
-    "os_metatarsi_3_sn": 0.7,
-    "os_metatarsi_4_sn": 1.0,
+    "os_cuneiforme_intermedium_sn": 0.9,
+    "os_cuneiforme_laterale_sn": 0.8,
+    "os_cuboideum_sn": 0.8,
+    "os_metatarsi_2_sn": 1.3,
+    "os_metatarsi_3_sn": 0.8,
+    "os_metatarsi_4_sn": 0.9,
     "os_metatarsi_5_sn": 2.3,
-    "phalanx_proximalis_pedis_2_sn": 1.0,
-    "phalanx_media_pedis_2_sn": 0.9,
-    "phalanx_distalis_pedis_2_sn": 0.2,
-    "phalanx_proximalis_pedis_3_sn": 1.1,
-    "phalanx_media_pedis_3_sn": 0.7,
-    "phalanx_distalis_pedis_3_sn": 0.3,
-    "phalanx_proximalis_pedis_4_sn": 0.9,
-    "phalanx_media_pedis_4_sn": 0.6,
-    "phalanx_distalis_pedis_4_sn": 0.3,
-    "phalanx_proximalis_pedis_5_sn": 1.4,
-    "phalanx_media_pedis_5_sn": 0.3
+    "phalanx_proximalis_pedis_2_sn": 0.8,
+    "phalanx_media_pedis_2_sn": 0.8,
+    "phalanx_proximalis_pedis_3_sn": 0.9,
+    "phalanx_media_pedis_3_sn": 0.6,
+    "phalanx_distalis_pedis_3_sn": 0.2,
+    "phalanx_proximalis_pedis_4_sn": 0.8,
+    "phalanx_media_pedis_4_sn": 0.5,
+    "phalanx_proximalis_pedis_5_sn": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1607,18 +1599,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 36,
+   "part_de_la_surface_pct": 32,
    "compris": "tendon du long extenseur des orteils et du troisième fibulaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_tibialis_anterior_sn": 14,
-    "musculus_fibularis_brevis_sn": 9,
-    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": 8,
-    "musculus_extensor_hallucis_longus_sn": 7,
-    "musculus_fibularis_longus_sn": 7,
-    "musculus_tibialis_posterior_sn": 5,
-    "musculi_interossei_pedis_sn": 3
+    "musculus_tibialis_anterior_sn": 15,
+    "musculus_fibularis_brevis_sn": 8,
+    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": 7,
+    "musculus_fibularis_longus_sn": 6,
+    "musculus_extensor_hallucis_longus_sn": 5,
+    "musculus_tibialis_posterior_sn": 4,
+    "musculi_interossei_pedis_sn": 2
    }
   },
   "statut": "extrapole",
@@ -1640,10 +1632,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 10.5,
+   "volume_cm3": 10.6,
    "encombrement_mm": [
-    321,
-    42,
+    284,
+    37,
     21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -1652,13 +1644,13 @@
   "origine_et_terminaison": {
    "texte": "De la fibula et de la membrane interosseuse à la phalange distale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 12.9,
-    "fibula_dx": 1.8,
-    "os_naviculare_dx": 0.3,
-    "os_cuneiforme_mediale_dx": 0.8,
-    "os_metatarsi_1_dx": 1.4,
-    "phalanx_proximalis_pedis_1_dx": 0.3,
-    "phalanx_distalis_pedis_1_dx": 0.7
+    "tibia_dx": 14.0,
+    "fibula_dx": 0.2,
+    "os_naviculare_dx": 0.5,
+    "os_cuneiforme_mediale_dx": 1.2,
+    "os_metatarsi_1_dx": 3.0,
+    "phalanx_proximalis_pedis_1_dx": 0.8,
+    "phalanx_distalis_pedis_1_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1677,16 +1669,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 67,
    "compris": "tendon du long extenseur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 20,
     "musculus_tibialis_anterior_dx": 17,
-    "musculus_tibialis_posterior_dx": 8,
-    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx": 4,
-    "musculus_fibularis_brevis_dx": 3
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 13,
+    "musculus_tibialis_posterior_dx": 5,
+    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx": 4
    }
   },
   "statut": "incertain",
@@ -1708,11 +1699,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 10.4,
+   "volume_cm3": 11.4,
    "encombrement_mm": [
-    318,
-    42,
-    20
+    298,
+    38,
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1720,12 +1711,13 @@
   "origine_et_terminaison": {
    "texte": "De la fibula et de la membrane interosseuse à la phalange distale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 12.9,
-    "fibula_sn": 2.3,
-    "os_cuneiforme_mediale_sn": 0.8,
-    "os_metatarsi_1_sn": 1.5,
-    "phalanx_proximalis_pedis_1_sn": 0.2,
-    "phalanx_distalis_pedis_1_sn": 1.0
+    "tibia_sn": 14.0,
+    "fibula_sn": 1.8,
+    "os_naviculare_sn": 0.4,
+    "os_cuneiforme_mediale_sn": 1.3,
+    "os_metatarsi_1_sn": 3.2,
+    "phalanx_proximalis_pedis_1_sn": 1.1,
+    "phalanx_distalis_pedis_1_sn": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1744,16 +1736,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 61,
    "compris": "tendon du long extenseur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 20,
     "musculus_tibialis_anterior_sn": 17,
-    "musculus_tibialis_posterior_sn": 8,
-    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": 4,
-    "musculus_fibularis_brevis_sn": 3
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 14,
+    "musculus_tibialis_posterior_sn": 9,
+    "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn": 5,
+    "musculus_fibularis_brevis_sn": 2
    }
   },
   "statut": "extrapole",
@@ -1775,11 +1767,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 52.1,
+   "volume_cm3": 63.8,
    "encombrement_mm": [
-    308,
-    56,
-    19
+    306,
+    59,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1787,10 +1779,10 @@
   "origine_et_terminaison": {
    "texte": "De la face latérale de la fibula à la tubérosité du cinquième métatarsien",
    "surfaces_de_contact_cm2": {
-    "fibula_dx": 34.0,
-    "calcaneus_dx": 0.8,
-    "os_cuboideum_dx": 0.5,
-    "os_metatarsi_5_dx": 0.7
+    "fibula_dx": 34.9,
+    "calcaneus_dx": 2.0,
+    "os_cuboideum_dx": 0.8,
+    "os_metatarsi_5_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1809,15 +1801,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 32,
+   "part_de_la_surface_pct": 34,
    "compris": "tendon du court fibulaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_fibularis_longus_dx": 16,
-    "musculus_flexor_hallucis_longus_dx": 14,
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 10,
-    "musculus_soleus_dx": 6
+    "musculus_fibularis_longus_dx": 17,
+    "musculus_flexor_hallucis_longus_dx": 17,
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 10
    }
   },
   "statut": "incertain",
@@ -1839,11 +1830,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 52.1,
+   "volume_cm3": 63.8,
    "encombrement_mm": [
-    305,
-    53,
-    19
+    304,
+    56,
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1851,9 +1842,9 @@
   "origine_et_terminaison": {
    "texte": "De la face latérale de la fibula à la tubérosité du cinquième métatarsien",
    "surfaces_de_contact_cm2": {
-    "fibula_sn": 34.6,
-    "calcaneus_sn": 0.6,
-    "os_cuboideum_sn": 0.4,
+    "fibula_sn": 36.6,
+    "calcaneus_sn": 1.9,
+    "os_cuboideum_sn": 0.7,
     "os_metatarsi_5_sn": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1873,15 +1864,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 31,
+   "part_de_la_surface_pct": 33,
    "compris": "tendon du court fibulaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_fibularis_longus_sn": 16,
-    "musculus_flexor_hallucis_longus_sn": 15,
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 10,
-    "musculus_soleus_sn": 6
+    "musculus_fibularis_longus_sn": 17,
+    "musculus_flexor_hallucis_longus_sn": 17,
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 9
    }
   },
   "statut": "extrapole",
@@ -1903,11 +1893,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 22.0,
+   "volume_cm3": 37.8,
    "encombrement_mm": [
-    389,
-    72,
-    22
+    390,
+    74,
+    30
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1915,10 +1905,12 @@
   "origine_et_terminaison": {
    "texte": "De la tête et de la face latérale de la fibula au premier métatarsien, par la plante du pied",
    "surfaces_de_contact_cm2": {
-    "fibula_dx": 7.1,
-    "calcaneus_dx": 1.0,
-    "os_cuboideum_dx": 1.2,
-    "os_metatarsi_1_dx": 0.6
+    "fibula_dx": 7.7,
+    "calcaneus_dx": 2.1,
+    "os_cuboideum_dx": 1.5,
+    "os_metatarsi_1_dx": 0.9,
+    "os_metatarsi_2_dx": 0.2,
+    "os_metatarsi_3_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1937,16 +1929,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 52,
+   "part_de_la_surface_pct": 55,
    "compris": "tendon du long fibulaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_fibularis_brevis_dx": 24,
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 12,
-    "musculus_soleus_dx": 11,
+    "musculus_fibularis_brevis_dx": 22,
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 11,
+    "musculus_soleus_dx": 9,
+    "musculus_abductor_digiti_minimi_pedis_dx": 3,
     "musculus_quadratus_plantae_dx": 3,
-    "musculus_abductor_digiti_minimi_pedis_dx": 2,
     "musculus_adductor_hallucis_dx": 2
    }
   },
@@ -1969,11 +1961,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 22.0,
+   "volume_cm3": 37.5,
    "encombrement_mm": [
-    387,
-    71,
-    23
+    390,
+    72,
+    30
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1981,10 +1973,12 @@
   "origine_et_terminaison": {
    "texte": "De la tête et de la face latérale de la fibula au premier métatarsien, par la plante du pied",
    "surfaces_de_contact_cm2": {
-    "fibula_sn": 7.2,
-    "calcaneus_sn": 0.9,
-    "os_cuboideum_sn": 1.4,
-    "os_metatarsi_1_sn": 0.5
+    "fibula_sn": 7.8,
+    "calcaneus_sn": 2.1,
+    "os_cuboideum_sn": 1.6,
+    "os_metatarsi_1_sn": 0.7,
+    "os_metatarsi_2_sn": 0.4,
+    "os_metatarsi_3_sn": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2003,17 +1997,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 57,
    "compris": "tendon du long fibulaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_fibularis_brevis_sn": 25,
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 12,
-    "musculus_soleus_sn": 12,
-    "musculus_quadratus_plantae_sn": 4,
-    "musculus_abductor_digiti_minimi_pedis_sn": 2,
-    "musculus_adductor_hallucis_sn": 2
+    "musculus_fibularis_brevis_sn": 21,
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 10,
+    "musculus_soleus_sn": 9,
+    "musculus_abductor_digiti_minimi_pedis_sn": 3,
+    "musculus_adductor_hallucis_sn": 3,
+    "musculus_quadratus_plantae_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2035,10 +2029,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.3,
+   "volume_cm3": 2.4,
    "encombrement_mm": [
-    64,
-    16,
+    63,
+    17,
     10
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2047,8 +2041,7 @@
   "origine_et_terminaison": {
    "texte": "De la base du cinquième métatarsien à la phalange proximale du cinquième orteil",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_5_dx": 3.1,
-    "phalanx_proximalis_pedis_5_dx": 0.2
+    "os_metatarsi_5_dx": 4.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2061,14 +2054,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 41,
+   "part_de_la_surface_pct": 44,
    "compris": "tendon du court fléchisseur du petit orteil"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_abductor_digiti_minimi_pedis_dx": 30,
-    "musculi_interossei_pedis_dx": 11,
-    "musculus_flexor_digitorum_longus_dx": 8
+    "musculus_abductor_digiti_minimi_pedis_dx": 31,
+    "musculi_interossei_pedis_dx": 14,
+    "musculus_flexor_digitorum_longus_dx": 5
    }
   },
   "statut": "incertain",
@@ -2102,7 +2095,7 @@
   "origine_et_terminaison": {
    "texte": "De la base du cinquième métatarsien à la phalange proximale du cinquième orteil",
    "surfaces_de_contact_cm2": {
-    "os_metatarsi_5_sn": 3.4
+    "os_metatarsi_5_sn": 4.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2115,14 +2108,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 39,
+   "part_de_la_surface_pct": 43,
    "compris": "tendon du court fléchisseur du petit orteil"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_abductor_digiti_minimi_pedis_sn": 28,
-    "musculi_interossei_pedis_sn": 13,
-    "musculus_flexor_digitorum_longus_sn": 6
+    "musculus_abductor_digiti_minimi_pedis_sn": 29,
+    "musculi_interossei_pedis_sn": 11,
+    "musculus_flexor_digitorum_longus_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2144,10 +2137,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.9,
+   "volume_cm3": 11.2,
    "encombrement_mm": [
-    181,
-    44,
+    163,
+    34,
     28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2156,12 +2149,11 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité du calcanéus aux phalanges moyennes des quatre derniers orteils",
    "surfaces_de_contact_cm2": {
-    "calcaneus_dx": 5.4,
-    "phalanx_media_pedis_2_dx": 0.6,
-    "phalanx_media_pedis_3_dx": 0.2,
-    "phalanx_media_pedis_4_dx": 0.6,
-    "phalanx_proximalis_pedis_5_dx": 0.4,
-    "phalanx_media_distalis_pedis_5_dx": 0.2
+    "calcaneus_dx": 5.5,
+    "os_metatarsi_4_dx": 0.7,
+    "os_metatarsi_5_dx": 0.3,
+    "phalanx_proximalis_pedis_4_dx": 0.2,
+    "phalanx_proximalis_pedis_5_dx": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2174,15 +2166,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 53,
+   "part_de_la_surface_pct": 41,
    "compris": "tendons du court fléchisseur des orteils"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digitorum_longus_dx": 25,
-    "musculus_quadratus_plantae_dx": 13,
-    "musculi_lumbricales_pedis_dx": 6,
-    "musculus_abductor_digiti_minimi_pedis_dx": 4
+    "musculus_quadratus_plantae_dx": 17,
+    "musculus_flexor_digitorum_longus_dx": 12,
+    "musculus_abductor_digiti_minimi_pedis_dx": 6,
+    "musculi_lumbricales_pedis_dx": 5
    }
   },
   "statut": "incertain",
@@ -2204,11 +2196,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 12.3,
+   "volume_cm3": 11.4,
    "encombrement_mm": [
-    183,
-    45,
-    26
+    179,
+    40,
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2216,12 +2208,14 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité du calcanéus aux phalanges moyennes des quatre derniers orteils",
    "surfaces_de_contact_cm2": {
-    "calcaneus_sn": 5.8,
-    "phalanx_media_pedis_2_sn": 1.0,
+    "calcaneus_sn": 5.6,
+    "os_metatarsi_3_sn": 0.5,
+    "os_metatarsi_5_sn": 0.2,
+    "phalanx_proximalis_pedis_2_sn": 0.2,
+    "phalanx_media_pedis_2_sn": 0.6,
+    "phalanx_proximalis_pedis_3_sn": 0.3,
     "phalanx_media_pedis_3_sn": 0.4,
-    "phalanx_media_pedis_4_sn": 0.3,
-    "phalanx_proximalis_pedis_5_sn": 0.2,
-    "phalanx_media_pedis_5_sn": 0.4
+    "phalanx_media_pedis_5_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2234,15 +2228,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 50,
+   "part_de_la_surface_pct": 45,
    "compris": "tendons du court fléchisseur des orteils"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digitorum_longus_sn": 26,
-    "musculus_quadratus_plantae_sn": 13,
-    "musculi_lumbricales_pedis_sn": 6,
-    "musculus_abductor_digiti_minimi_pedis_sn": 4
+    "musculus_flexor_digitorum_longus_sn": 17,
+    "musculus_quadratus_plantae_sn": 16,
+    "musculi_lumbricales_pedis_sn": 5,
+    "musculus_abductor_digiti_minimi_pedis_sn": 5
    }
   },
   "statut": "extrapole",
@@ -2264,11 +2258,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 24.4,
+   "volume_cm3": 29.8,
    "encombrement_mm": [
-    400,
-    105,
-    37
+    398,
+    101,
+    38
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2276,22 +2270,20 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure du tibia aux phalanges distales des quatre derniers orteils",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 28.5,
-    "talus_dx": 0.4,
-    "calcaneus_dx": 0.6,
-    "os_metatarsi_2_dx": 0.4,
-    "os_metatarsi_3_dx": 0.4,
-    "os_metatarsi_4_dx": 0.4,
+    "tibia_dx": 27.7,
+    "talus_dx": 0.6,
+    "calcaneus_dx": 1.3,
+    "os_metatarsi_2_dx": 0.6,
+    "os_metatarsi_3_dx": 0.5,
+    "os_metatarsi_4_dx": 0.6,
     "os_metatarsi_5_dx": 0.4,
-    "phalanx_proximalis_pedis_2_dx": 0.3,
-    "phalanx_media_pedis_2_dx": 0.3,
-    "phalanx_distalis_pedis_2_dx": 0.3,
-    "phalanx_proximalis_pedis_3_dx": 0.4,
-    "phalanx_media_pedis_3_dx": 0.3,
-    "phalanx_distalis_pedis_3_dx": 0.3,
-    "phalanx_proximalis_pedis_4_dx": 0.3,
-    "phalanx_media_pedis_4_dx": 0.2,
-    "phalanx_distalis_pedis_4_dx": 0.2,
+    "phalanx_proximalis_pedis_2_dx": 0.5,
+    "phalanx_media_pedis_2_dx": 0.6,
+    "phalanx_distalis_pedis_2_dx": 0.2,
+    "phalanx_proximalis_pedis_3_dx": 0.5,
+    "phalanx_media_pedis_3_dx": 0.4,
+    "phalanx_proximalis_pedis_4_dx": 0.5,
+    "phalanx_media_pedis_4_dx": 0.3,
     "phalanx_media_distalis_pedis_5_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2311,16 +2303,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 57,
+   "part_de_la_surface_pct": 61,
    "compris": "tendon du long fléchisseur des orteils"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_tibialis_posterior_dx": 20,
-    "musculus_soleus_dx": 14,
-    "musculus_flexor_digitorum_brevis_dx": 10,
-    "musculi_interossei_pedis_dx": 4,
-    "musculus_adductor_hallucis_dx": 3
+    "musculus_tibialis_posterior_dx": 19,
+    "musculus_soleus_dx": 9,
+    "musculus_flexor_digitorum_brevis_dx": 4,
+    "musculus_flexor_hallucis_longus_dx": 4,
+    "musculus_abductor_hallucis_dx": 3,
+    "musculus_adductor_hallucis_dx": 3,
+    "musculus_quadratus_plantae_dx": 2
    }
   },
   "statut": "incertain",
@@ -2342,11 +2336,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 23.7,
+   "volume_cm3": 29.7,
    "encombrement_mm": [
-    396,
-    103,
-    40
+    395,
+    99,
+    41
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2354,23 +2348,21 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure du tibia aux phalanges distales des quatre derniers orteils",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 27.2,
-    "talus_sn": 0.5,
-    "calcaneus_sn": 0.6,
-    "os_metatarsi_2_sn": 0.5,
-    "os_metatarsi_3_sn": 0.5,
-    "os_metatarsi_4_sn": 0.5,
-    "os_metatarsi_5_sn": 0.4,
-    "phalanx_proximalis_pedis_2_sn": 0.3,
-    "phalanx_media_pedis_2_sn": 0.4,
-    "phalanx_distalis_pedis_2_sn": 0.3,
-    "phalanx_proximalis_pedis_3_sn": 0.2,
-    "phalanx_media_pedis_3_sn": 0.2,
-    "phalanx_distalis_pedis_3_sn": 0.2,
-    "phalanx_proximalis_pedis_4_sn": 0.4,
+    "tibia_sn": 27.5,
+    "talus_sn": 0.8,
+    "calcaneus_sn": 1.5,
+    "os_metatarsi_2_sn": 0.6,
+    "os_metatarsi_3_sn": 0.6,
+    "os_metatarsi_4_sn": 0.7,
+    "os_metatarsi_5_sn": 0.3,
+    "phalanx_proximalis_pedis_2_sn": 0.4,
+    "phalanx_media_pedis_2_sn": 0.6,
+    "phalanx_distalis_pedis_2_sn": 0.2,
+    "phalanx_proximalis_pedis_3_sn": 0.4,
+    "phalanx_media_pedis_3_sn": 0.3,
+    "phalanx_proximalis_pedis_4_sn": 0.5,
     "phalanx_media_pedis_4_sn": 0.3,
-    "phalanx_distalis_pedis_4_sn": 0.3,
-    "phalanx_distalis_pedis_5_sn": 0.2
+    "phalanx_media_pedis_5_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2389,18 +2381,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 56,
+   "part_de_la_surface_pct": 59,
    "compris": "tendon du long fléchisseur des orteils"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_tibialis_posterior_sn": 19,
-    "musculus_soleus_sn": 14,
-    "musculus_flexor_digitorum_brevis_sn": 10,
-    "musculi_interossei_pedis_sn": 3,
-    "musculus_adductor_hallucis_sn": 3,
-    "musculus_flexor_hallucis_longus_sn": 2,
-    "musculus_quadratus_plantae_sn": 2
+    "musculus_flexor_digitorum_brevis_sn": 9,
+    "musculus_soleus_sn": 9,
+    "musculus_flexor_hallucis_longus_sn": 4,
+    "musculus_abductor_hallucis_sn": 3,
+    "musculus_adductor_hallucis_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2422,11 +2413,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.4,
+   "volume_cm3": 4.8,
    "encombrement_mm": [
     73,
     29,
-    18
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2434,11 +2425,11 @@
   "origine_et_terminaison": {
    "texte": "Du cuboïde et du cunéiforme latéral à la phalange proximale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "os_cuneiforme_mediale_dx": 0.9,
+    "os_cuneiforme_mediale_dx": 0.8,
     "os_metatarsi_1_dx": 2.8,
     "os_metatarsi_2_dx": 0.3,
     "os_sesamoideum_hallucis_mediale_dx": 0.5,
-    "os_sesamoideum_hallucis_laterale_dx": 1.1,
+    "os_sesamoideum_hallucis_laterale_dx": 1.3,
     "phalanx_proximalis_pedis_1_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2452,17 +2443,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 35,
+   "part_de_la_surface_pct": 32,
    "compris": "tendon du court fléchisseur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_abductor_hallucis_dx": 19,
-    "musculus_adductor_hallucis_dx": 18,
-    "musculus_flexor_hallucis_longus_dx": 14,
-    "musculi_lumbricales_pedis_dx": 7,
-    "musculus_flexor_digitorum_brevis_dx": 4,
-    "musculus_flexor_digitorum_longus_dx": 4
+    "musculus_flexor_hallucis_longus_dx": 41,
+    "musculus_abductor_hallucis_dx": 16,
+    "musculus_adductor_hallucis_dx": 14,
+    "musculi_lumbricales_pedis_dx": 6,
+    "musculus_flexor_digitorum_longus_dx": 6
    }
   },
   "statut": "incertain",
@@ -2484,11 +2474,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 5.9,
+   "volume_cm3": 4.4,
    "encombrement_mm": [
     71,
     29,
-    16
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2496,12 +2486,12 @@
   "origine_et_terminaison": {
    "texte": "Du cuboïde et du cunéiforme latéral à la phalange proximale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "os_cuneiforme_mediale_sn": 0.9,
-    "os_metatarsi_1_sn": 2.3,
-    "os_metatarsi_2_sn": 0.6,
+    "os_cuneiforme_mediale_sn": 0.7,
+    "os_metatarsi_1_sn": 2.2,
+    "os_metatarsi_2_sn": 0.3,
     "os_sesamoideum_hallucis_mediale_sn": 0.8,
-    "os_sesamoideum_hallucis_laterale_sn": 1.4,
-    "phalanx_proximalis_pedis_1_sn": 0.4
+    "os_sesamoideum_hallucis_laterale_sn": 1.5,
+    "phalanx_proximalis_pedis_1_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2514,17 +2504,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 37,
+   "part_de_la_surface_pct": 35,
    "compris": "tendon du court fléchisseur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_abductor_hallucis_sn": 19,
-    "musculus_adductor_hallucis_sn": 18,
-    "musculus_flexor_hallucis_longus_sn": 13,
-    "musculi_lumbricales_pedis_sn": 8,
-    "musculus_flexor_digitorum_longus_sn": 5,
-    "musculus_flexor_digitorum_brevis_sn": 3
+    "musculus_flexor_hallucis_longus_sn": 40,
+    "musculus_abductor_hallucis_sn": 17,
+    "musculus_adductor_hallucis_sn": 13,
+    "musculus_flexor_digitorum_longus_sn": 6,
+    "musculi_lumbricales_pedis_sn": 5
    }
   },
   "statut": "extrapole",
@@ -2546,11 +2535,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 73.6,
+   "volume_cm3": 91.8,
    "encombrement_mm": [
-    441,
-    110,
-    33
+    438,
+    103,
+    36
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2558,13 +2547,14 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de la fibula à la phalange distale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 2.0,
-    "fibula_dx": 26.0,
-    "talus_dx": 1.2,
-    "calcaneus_dx": 1.1,
-    "os_sesamoideum_hallucis_mediale_dx": 0.9,
-    "os_sesamoideum_hallucis_laterale_dx": 1.4,
-    "phalanx_proximalis_pedis_1_dx": 1.5,
+    "tibia_dx": 2.7,
+    "fibula_dx": 27.0,
+    "talus_dx": 1.6,
+    "calcaneus_dx": 2.2,
+    "os_metatarsi_1_dx": 0.2,
+    "os_sesamoideum_hallucis_mediale_dx": 1.2,
+    "os_sesamoideum_hallucis_laterale_dx": 1.5,
+    "phalanx_proximalis_pedis_1_dx": 2.4,
     "phalanx_distalis_pedis_1_dx": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2584,14 +2574,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 33,
+   "part_de_la_surface_pct": 39,
    "compris": "tendon du long fléchisseur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_dx": 30,
-    "musculus_tibialis_posterior_dx": 19,
-    "musculus_fibularis_brevis_dx": 11
+    "musculus_soleus_dx": 23,
+    "musculus_tibialis_posterior_dx": 18,
+    "musculus_fibularis_brevis_dx": 13,
+    "musculus_flexor_hallucis_brevis_dx": 4,
+    "musculus_flexor_digitorum_longus_dx": 3,
+    "musculus_quadratus_plantae_dx": 3
    }
   },
   "statut": "incertain",
@@ -2613,11 +2606,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 71.6,
+   "volume_cm3": 89.0,
    "encombrement_mm": [
-    436,
-    108,
-    33
+    437,
+    101,
+    37
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2625,14 +2618,14 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de la fibula à la phalange distale de l’hallux",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 3.1,
-    "fibula_sn": 26.2,
-    "talus_sn": 1.3,
-    "calcaneus_sn": 1.2,
-    "os_sesamoideum_hallucis_mediale_sn": 1.1,
-    "os_sesamoideum_hallucis_laterale_sn": 1.0,
-    "phalanx_proximalis_pedis_1_sn": 1.4,
-    "phalanx_distalis_pedis_1_sn": 0.9
+    "tibia_sn": 4.3,
+    "fibula_sn": 27.4,
+    "talus_sn": 2.0,
+    "calcaneus_sn": 2.3,
+    "os_sesamoideum_hallucis_mediale_sn": 1.4,
+    "os_sesamoideum_hallucis_laterale_sn": 1.2,
+    "phalanx_proximalis_pedis_1_sn": 2.1,
+    "phalanx_distalis_pedis_1_sn": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2651,14 +2644,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 33,
+   "part_de_la_surface_pct": 40,
    "compris": "tendon du long fléchisseur de l’hallux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_sn": 30,
-    "musculus_tibialis_posterior_sn": 20,
-    "musculus_fibularis_brevis_sn": 12
+    "musculus_soleus_sn": 23,
+    "musculus_tibialis_posterior_sn": 18,
+    "musculus_fibularis_brevis_sn": 13,
+    "musculus_flexor_hallucis_brevis_sn": 4,
+    "musculus_flexor_digitorum_longus_sn": 3,
+    "musculus_quadratus_plantae_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2680,11 +2676,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 93.8,
+   "volume_cm3": 119.3,
    "encombrement_mm": [
-    438,
-    72,
-    49
+    417,
+    67,
+    58
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2692,10 +2688,10 @@
   "origine_et_terminaison": {
    "texte": "Du condyle latéral du fémur au tendon calcanéen",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 1.3,
-    "tibia_dx": 0.9,
-    "fibula_dx": 1.6,
-    "calcaneus_dx": 4.7
+    "femur_dx": 4.1,
+    "tibia_dx": 0.6,
+    "fibula_dx": 1.2,
+    "calcaneus_dx": 4.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2714,14 +2710,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 50,
+   "part_de_la_surface_pct": 47,
    "compris": "tendon calcanéen (tendon d’Achille), tendons proximaux du gastrocnémien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_dx": 55,
-    "musculus_gastrocnemius_caput_mediale_dx": 52,
-    "musculus_plantaris_dx": 13
+    "musculus_soleus_dx": 46,
+    "musculus_gastrocnemius_caput_mediale_dx": 45,
+    "musculus_plantaris_dx": 16,
+    "musculus_biceps_femoris_caput_breve_dx": 2
    }
   },
   "statut": "incertain",
@@ -2743,11 +2740,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 92.3,
+   "volume_cm3": 117.7,
    "encombrement_mm": [
-    429,
+    412,
     67,
-    48
+    60
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2755,9 +2752,9 @@
   "origine_et_terminaison": {
    "texte": "Du condyle latéral du fémur au tendon calcanéen",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 1.4,
-    "tibia_sn": 0.7,
-    "fibula_sn": 1.3,
+    "femur_sn": 4.6,
+    "tibia_sn": 0.6,
+    "fibula_sn": 1.0,
     "calcaneus_sn": 4.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2777,14 +2774,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 49,
+   "part_de_la_surface_pct": 46,
    "compris": "tendon calcanéen (tendon d’Achille), tendons proximaux du gastrocnémien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_sn": 54,
-    "musculus_gastrocnemius_caput_mediale_sn": 52,
-    "musculus_plantaris_sn": 13
+    "musculus_gastrocnemius_caput_mediale_sn": 45,
+    "musculus_soleus_sn": 45,
+    "musculus_plantaris_sn": 14,
+    "musculus_biceps_femoris_caput_breve_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2806,11 +2804,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 193.9,
+   "volume_cm3": 247.8,
    "encombrement_mm": [
-    440,
-    63,
-    43
+    435,
+    73,
+    51
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2818,9 +2816,9 @@
   "origine_et_terminaison": {
    "texte": "Du condyle médial du fémur au tendon calcanéen",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 4.4,
-    "tibia_dx": 6.2,
-    "calcaneus_dx": 4.1
+    "femur_dx": 4.2,
+    "tibia_dx": 5.3,
+    "calcaneus_dx": 3.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2839,16 +2837,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 42,
+   "part_de_la_surface_pct": 39,
    "compris": "tendon calcanéen (tendon d’Achille), tendons proximaux du gastrocnémien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_dx": 41,
-    "musculus_gastrocnemius_caput_laterale_dx": 39,
+    "musculus_soleus_dx": 33,
+    "musculus_gastrocnemius_caput_laterale_dx": 32,
     "musculus_plantaris_dx": 4,
-    "musculus_popliteus_dx": 3,
-    "musculus_semimembranosus_dx": 2
+    "musculus_semimembranosus_dx": 4,
+    "musculus_popliteus_dx": 3
    }
   },
   "statut": "incertain",
@@ -2870,11 +2868,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 193.0,
+   "volume_cm3": 246.4,
    "encombrement_mm": [
-    431,
-    64,
-    43
+    424,
+    73,
+    50
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2882,9 +2880,9 @@
   "origine_et_terminaison": {
    "texte": "Du condyle médial du fémur au tendon calcanéen",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 4.1,
-    "tibia_sn": 6.5,
-    "calcaneus_sn": 3.7
+    "femur_sn": 4.0,
+    "tibia_sn": 5.6,
+    "calcaneus_sn": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2903,16 +2901,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 40,
+   "part_de_la_surface_pct": 38,
    "compris": "tendon calcanéen (tendon d’Achille), tendons proximaux du gastrocnémien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_sn": 40,
-    "musculus_gastrocnemius_caput_laterale_sn": 38,
+    "musculus_soleus_sn": 33,
+    "musculus_gastrocnemius_caput_laterale_sn": 32,
     "musculus_plantaris_sn": 4,
-    "musculus_popliteus_sn": 3,
-    "musculus_semimembranosus_sn": 2
+    "musculus_semimembranosus_sn": 4,
+    "musculus_popliteus_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2934,11 +2932,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 751.8,
+   "volume_cm3": 1162.6,
    "encombrement_mm": [
-    239,
-    158,
-    60
+    235,
+    172,
+    73
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2946,9 +2944,9 @@
   "origine_et_terminaison": {
    "texte": "De l’ilium, du sacrum, du coccyx et du ligament sacrotubéral au tractus iliotibial et à la tubérosité glutéale",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 6.2,
-    "os_sacrum": 12.5,
-    "os_coxae_dx": 19.0
+    "femur_dx": 4.3,
+    "os_sacrum": 11.4,
+    "os_coxae_dx": 17.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2967,13 +2965,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 12,
+   "part_de_la_surface_pct": 11,
    "compris": "tendon du grand fessier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_medius_dx": 8,
-    "musculus_piriformis_dx": 2
+    "musculus_gluteus_medius_dx": 7,
+    "musculus_piriformis_dx": 3,
+    "musculus_quadratus_femoris_dx": 2
    }
   },
   "statut": "incertain",
@@ -2995,11 +2994,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 754.2,
+   "volume_cm3": 1165.7,
    "encombrement_mm": [
-    237,
-    164,
-    59
+    234,
+    177,
+    72
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3007,9 +3006,9 @@
   "origine_et_terminaison": {
    "texte": "De l’ilium, du sacrum, du coccyx et du ligament sacrotubéral au tractus iliotibial et à la tubérosité glutéale",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 7.0,
-    "os_sacrum": 11.4,
-    "os_coxae_sn": 18.0
+    "femur_sn": 5.2,
+    "os_sacrum": 10.9,
+    "os_coxae_sn": 17.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3028,13 +3027,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 12,
+   "part_de_la_surface_pct": 10,
    "compris": "tendon du grand fessier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_medius_sn": 9,
-    "musculus_piriformis_sn": 2
+    "musculus_gluteus_medius_sn": 7,
+    "musculus_piriformis_sn": 3,
+    "musculus_quadratus_femoris_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3056,11 +3056,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 338.1,
+   "volume_cm3": 339.7,
    "encombrement_mm": [
-    195,
-    110,
-    68
+    188,
+    106,
+    66
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3068,8 +3068,8 @@
   "origine_et_terminaison": {
    "texte": "De la face externe de l’ilium au grand trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 7.0,
-    "os_coxae_dx": 56.2
+    "femur_dx": 6.0,
+    "os_coxae_dx": 50.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3088,14 +3088,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 25,
+   "part_de_la_surface_pct": 23,
    "compris": "tendon du moyen fessier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_minimus_dx": 15,
+    "musculus_gluteus_minimus_dx": 22,
     "musculus_gluteus_maximus_dx": 13,
-    "musculus_tensor_fasciae_latae_dx": 5
+    "musculus_tensor_fasciae_latae_dx": 3
    }
   },
   "statut": "incertain",
@@ -3117,11 +3117,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 344.9,
+   "volume_cm3": 348.1,
    "encombrement_mm": [
-    195,
-    112,
-    66
+    189,
+    107,
+    63
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3129,8 +3129,8 @@
   "origine_et_terminaison": {
    "texte": "De la face externe de l’ilium au grand trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 5.7,
-    "os_coxae_sn": 55.8
+    "femur_sn": 4.1,
+    "os_coxae_sn": 51.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3149,14 +3149,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 24,
+   "part_de_la_surface_pct": 22,
    "compris": "tendon du moyen fessier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_maximus_sn": 14,
-    "musculus_gluteus_minimus_sn": 14,
-    "musculus_tensor_fasciae_latae_sn": 6
+    "musculus_gluteus_minimus_sn": 22,
+    "musculus_gluteus_maximus_sn": 13,
+    "musculus_tensor_fasciae_latae_sn": 3
    }
   },
   "statut": "extrapole",
@@ -3178,11 +3178,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 94.0,
+   "volume_cm3": 126.5,
    "encombrement_mm": [
-    118,
-    98,
-    36
+    115,
+    92,
+    35
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3190,8 +3190,8 @@
   "origine_et_terminaison": {
    "texte": "De la face externe de l’ilium, sous le moyen fessier, au bord antérieur du grand trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 6.2,
-    "os_coxae_dx": 64.2
+    "femur_dx": 4.0,
+    "os_coxae_dx": 63.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3204,13 +3204,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 51,
+   "part_de_la_surface_pct": 50,
    "compris": "tendon du petit fessier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_medius_dx": 31,
-    "musculus_piriformis_dx": 5
+    "musculus_gluteus_medius_dx": 41,
+    "musculus_piriformis_dx": 6
    }
   },
   "statut": "incertain",
@@ -3232,11 +3232,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 90.2,
+   "volume_cm3": 120.8,
    "encombrement_mm": [
-    120,
-    103,
-    35
+    121,
+    96,
+    34
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3244,8 +3244,8 @@
   "origine_et_terminaison": {
    "texte": "De la face externe de l’ilium, sous le moyen fessier, au bord antérieur du grand trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 4.5,
-    "os_coxae_sn": 63.8
+    "femur_sn": 2.8,
+    "os_coxae_sn": 64.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3258,13 +3258,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 51,
+   "part_de_la_surface_pct": 50,
    "compris": "tendon du petit fessier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_medius_sn": 30,
-    "musculus_piriformis_sn": 5
+    "musculus_gluteus_medius_sn": 42,
+    "musculus_piriformis_sn": 6
    }
   },
   "statut": "extrapole",
@@ -3286,11 +3286,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 70.4,
+   "volume_cm3": 95.2,
    "encombrement_mm": [
-    413,
-    72,
-    20
+    403,
+    95,
+    32
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3298,8 +3298,68 @@
   "origine_et_terminaison": {
    "texte": "De la branche inférieure du pubis à la face médiale du tibia",
    "surfaces_de_contact_cm2": {
-    "os_coxae_dx": 1.3,
-    "tibia_dx": 2.8
+    "os_coxae_dx": 1.0,
+    "tibia_dx": 1.6
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": [
+    {
+     "portion": null,
+     "angle_pennation_deg": 0.0,
+     "longueur_fascicules_cm": 19.6
+    }
+   ],
+   "sujets": 1,
+   "source": "ruggiero_2016",
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 22,
+   "compris": "tendon distal du gracile, tendon proximal du gracile"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_gracilis_sn": 16,
+    "musculus_semimembranosus_dx": 9
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_gracilis_sn",
+  "identification": {
+   "terme_latin": "Musculus gracilis (sn)",
+   "terme_francais": "Muscle gracile, côté gauche",
+   "ta2_id": 2635,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cuisse",
+   "loge_ou_groupe": "loge médiale",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 92.3,
+   "encombrement_mm": [
+    407,
+    100,
+    34
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la branche inférieure du pubis à la face médiale du tibia",
+   "surfaces_de_contact_cm2": {
+    "os_coxae_sn": 0.9,
+    "tibia_sn": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3323,70 +3383,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semimembranosus_dx": 10,
-    "musculus_sartorius_dx": 2,
-    "musculus_semitendinosus_dx": 2
-   }
-  },
-  "statut": "incertain",
-  "validation": "V2"
- },
- {
-  "id": "musculus_gracilis_sn",
-  "identification": {
-   "terme_latin": "Musculus gracilis (sn)",
-   "terme_francais": "Muscle gracile, côté gauche",
-   "ta2_id": 2635,
-   "synonymes": null,
-   "lateralite": "gauche"
-  },
-  "classification": {
-   "region": "Cuisse",
-   "loge_ou_groupe": "loge médiale",
-   "plan": null
-  },
-  "morphologie": {
-   "forme": null,
-   "volume_cm3": 69.6,
-   "encombrement_mm": [
-    411,
-    74,
-    19
-   ],
-   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
-  },
-  "subdivisions": null,
-  "origine_et_terminaison": {
-   "texte": "De la branche inférieure du pubis à la face médiale du tibia",
-   "surfaces_de_contact_cm2": {
-    "os_coxae_sn": 1.3,
-    "tibia_sn": 2.7
-   },
-   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
-  },
-  "trajet": null,
-  "architecture": {
-   "mesures_publiees": [
-    {
-     "portion": null,
-     "angle_pennation_deg": 0.0,
-     "longueur_fascicules_cm": 19.6
-    }
-   ],
-   "sujets": 1,
-   "source": "ruggiero_2016",
-   "qualitatif": null,
-   "sources_qualitatif": []
-  },
-  "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 24,
-   "compris": "tendon distal du gracile, tendon proximal du gracile"
-  },
-  "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculus_semimembranosus_sn": 9,
-    "musculus_sartorius_sn": 2,
-    "musculus_semitendinosus_sn": 2
+    "musculus_gracilis_dx": 17,
+    "musculus_semimembranosus_sn": 9
    }
   },
   "statut": "extrapole",
@@ -3408,11 +3406,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 128.9,
+   "volume_cm3": 215.9,
    "encombrement_mm": [
-    197,
-    100,
-    48
+    194,
+    108,
+    57
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3420,9 +3418,9 @@
   "origine_et_terminaison": {
    "texte": "De la fosse iliaque au petit trochanter, avec le grand psoas",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 14.0,
-    "os_sacrum": 1.2,
-    "os_coxae_dx": 94.6
+    "femur_dx": 17.1,
+    "os_sacrum": 1.1,
+    "os_coxae_dx": 95.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3441,15 +3439,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 52,
+   "part_de_la_surface_pct": 44,
    "compris": "tendon de l’ilio-psoas"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_femoris_dx": 5,
-    "musculus_sartorius_dx": 5,
-    "musculus_psoas_major_dx": 4,
-    "musculus_pectineus_dx": 3
+    "musculus_psoas_major_dx": 9,
+    "musculus_rectus_femoris_dx": 7,
+    "musculus_sartorius_dx": 6,
+    "musculus_pectineus_dx": 3,
+    "musculus_transversus_abdominis_dx": 3,
+    "musculus_obliquus_externus_abdominis_dx": 2
    }
   },
   "statut": "incertain",
@@ -3471,11 +3471,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 130.2,
+   "volume_cm3": 224.0,
    "encombrement_mm": [
-    195,
-    101,
-    51
+    192,
+    108,
+    59
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3483,9 +3483,9 @@
   "origine_et_terminaison": {
    "texte": "De la fosse iliaque au petit trochanter, avec le grand psoas",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 13.2,
-    "os_sacrum": 1.2,
-    "os_coxae_sn": 95.9
+    "femur_sn": 16.4,
+    "os_sacrum": 1.0,
+    "os_coxae_sn": 96.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3504,15 +3504,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 51,
+   "part_de_la_surface_pct": 43,
    "compris": "tendon de l’ilio-psoas"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_femoris_sn": 5,
-    "musculus_sartorius_sn": 5,
-    "musculus_psoas_major_sn": 4,
-    "musculus_pectineus_sn": 3
+    "musculus_psoas_major_sn": 9,
+    "musculus_rectus_femoris_sn": 7,
+    "musculus_sartorius_sn": 6,
+    "musculus_pectineus_sn": 4
    }
   },
   "statut": "extrapole",
@@ -3534,11 +3534,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 37.8,
+   "volume_cm3": 35.3,
    "encombrement_mm": [
-    118,
-    45,
-    24
+    117,
+    44,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3546,8 +3546,8 @@
   "origine_et_terminaison": {
    "texte": "De la face externe du pourtour du foramen obturé à la fosse trochantérique",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 5.0,
-    "os_coxae_dx": 18.9
+    "femur_dx": 4.3,
+    "os_coxae_dx": 18.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3566,15 +3566,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 38,
+   "part_de_la_surface_pct": 42,
    "compris": "tendon de l’obturateur externe"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_dx": 10,
-    "musculus_obturatorius_internus_dx": 10,
-    "musculus_quadratus_femoris_dx": 9,
-    "musculus_iliacus_dx": 4
+    "musculus_obturatorius_internus_dx": 13,
+    "musculus_quadratus_femoris_dx": 13,
+    "musculus_adductor_magnus_dx": 11,
+    "musculus_iliacus_dx": 4,
+    "musculus_pectineus_dx": 3,
+    "musculus_levator_ani_dx": 3
    }
   },
   "statut": "incertain",
@@ -3596,11 +3598,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 39.4,
+   "volume_cm3": 36.6,
    "encombrement_mm": [
-    120,
-    46,
-    25
+    119,
+    47,
+    23
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3608,8 +3610,8 @@
   "origine_et_terminaison": {
    "texte": "De la face externe du pourtour du foramen obturé à la fosse trochantérique",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 5.2,
-    "os_coxae_sn": 19.9
+    "femur_sn": 3.9,
+    "os_coxae_sn": 18.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3628,15 +3630,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 39,
+   "part_de_la_surface_pct": 43,
    "compris": "tendon de l’obturateur externe"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obturatorius_internus_sn": 11,
-    "musculus_quadratus_femoris_sn": 11,
+    "musculus_obturatorius_internus_sn": 14,
+    "musculus_quadratus_femoris_sn": 13,
     "musculus_adductor_magnus_sn": 10,
-    "musculus_iliacus_sn": 4
+    "musculus_pectineus_sn": 4,
+    "musculus_iliacus_sn": 3,
+    "musculus_levator_ani_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3658,11 +3662,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 50.0,
+   "volume_cm3": 50.3,
    "encombrement_mm": [
-    103,
-    84,
-    76
+    95,
+    80,
+    66
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3670,7 +3674,7 @@
   "origine_et_terminaison": {
    "texte": "De la face interne du pourtour du foramen obturé à la face médiale du grand trochanter, par la petite incisure ischiatique",
    "surfaces_de_contact_cm2": {
-    "os_coxae_dx": 51.0
+    "os_coxae_dx": 49.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3689,13 +3693,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 41,
+   "part_de_la_surface_pct": 45,
    "compris": "tendon de l’obturateur interne"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obturatorius_externus_dx": 7,
-    "musculus_levator_ani_dx": 4
+    "musculus_obturatorius_externus_dx": 8,
+    "musculi_gemelli_dx": 7,
+    "musculus_levator_ani_dx": 3,
+    "musculus_quadratus_femoris_dx": 2
    }
   },
   "statut": "incertain",
@@ -3717,11 +3723,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 49.1,
+   "volume_cm3": 49.5,
    "encombrement_mm": [
-    104,
-    85,
-    85
+    96,
+    80,
+    74
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3729,8 +3735,7 @@
   "origine_et_terminaison": {
    "texte": "De la face interne du pourtour du foramen obturé à la face médiale du grand trochanter, par la petite incisure ischiatique",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 0.2,
-    "os_coxae_sn": 50.8
+    "os_coxae_sn": 48.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3749,14 +3754,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 41,
+   "part_de_la_surface_pct": 45,
    "compris": "tendon de l’obturateur interne"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obturatorius_externus_sn": 7,
-    "musculus_levator_ani_sn": 4,
-    "musculi_gemelli_sn": 2
+    "musculus_obturatorius_externus_sn": 9,
+    "musculi_gemelli_sn": 7,
+    "musculus_quadratus_femoris_sn": 3,
+    "musculus_levator_ani_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3778,11 +3784,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 41.8,
+   "volume_cm3": 62.5,
    "encombrement_mm": [
-    131,
-    45,
-    34
+    132,
+    52,
+    38
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3791,7 +3797,7 @@
    "texte": "Du pecten du pubis au fémur, sous le petit trochanter",
    "surfaces_de_contact_cm2": {
     "femur_dx": 3.9,
-    "os_coxae_dx": 11.2
+    "os_coxae_dx": 11.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3810,15 +3816,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 30,
+   "part_de_la_surface_pct": 26,
    "compris": "tendon du pectiné"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_brevis_dx": 14,
+    "musculus_adductor_brevis_dx": 13,
     "musculus_iliacus_dx": 7,
     "musculus_adductor_magnus_dx": 6,
-    "musculus_vastus_intermedius_dx": 2
+    "musculus_vastus_intermedius_dx": 4
    }
   },
   "statut": "incertain",
@@ -3840,11 +3846,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 42.1,
+   "volume_cm3": 63.6,
    "encombrement_mm": [
     128,
-    46,
-    34
+    51,
+    37
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3852,8 +3858,8 @@
   "origine_et_terminaison": {
    "texte": "Du pecten du pubis au fémur, sous le petit trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 4.0,
-    "os_coxae_sn": 11.0
+    "femur_sn": 3.4,
+    "os_coxae_sn": 10.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3872,15 +3878,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 29,
+   "part_de_la_surface_pct": 24,
    "compris": "tendon du pectiné"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_brevis_sn": 13,
-    "musculus_iliacus_sn": 8,
+    "musculus_adductor_brevis_sn": 12,
+    "musculus_iliacus_sn": 10,
     "musculus_adductor_magnus_sn": 6,
-    "musculus_vastus_intermedius_sn": 2
+    "musculus_vastus_intermedius_sn": 4,
+    "musculus_obturatorius_externus_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3902,11 +3909,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 44.9,
+   "volume_cm3": 44.4,
    "encombrement_mm": [
     165,
-    45,
-    27
+    46,
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3914,8 +3921,8 @@
   "origine_et_terminaison": {
    "texte": "De la face antérieure du sacrum au grand trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 5.0,
-    "os_sacrum": 15.2,
+    "femur_dx": 4.4,
+    "os_sacrum": 14.1,
     "os_coxae_dx": 3.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3935,13 +3942,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 37,
+   "part_de_la_surface_pct": 42,
    "compris": "tendon du piriforme"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_maximus_dx": 13,
-    "musculus_gluteus_minimus_dx": 8
+    "musculus_gluteus_maximus_dx": 16,
+    "musculus_gluteus_minimus_dx": 10
    }
   },
   "statut": "incertain",
@@ -3963,11 +3970,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 44.3,
+   "volume_cm3": 43.8,
    "encombrement_mm": [
-    170,
-    44,
-    26
+    167,
+    45,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3975,9 +3982,9 @@
   "origine_et_terminaison": {
    "texte": "De la face antérieure du sacrum au grand trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 3.2,
-    "os_sacrum": 14.9,
-    "os_coxae_sn": 4.6
+    "femur_sn": 2.3,
+    "os_sacrum": 13.9,
+    "os_coxae_sn": 4.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3996,13 +4003,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 35,
+   "part_de_la_surface_pct": 39,
    "compris": "tendon du piriforme"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_maximus_sn": 14,
-    "musculus_gluteus_minimus_sn": 9
+    "musculus_gluteus_maximus_sn": 17,
+    "musculus_gluteus_minimus_sn": 10
    }
   },
   "statut": "extrapole",
@@ -4024,11 +4031,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 9.4,
+   "volume_cm3": 8.8,
    "encombrement_mm": [
-    421,
-    51,
-    20
+    419,
+    58,
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4036,8 +4043,8 @@
   "origine_et_terminaison": {
    "texte": "De la ligne supracondylaire latérale au calcanéus, par un long tendon mince",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 4.4,
-    "tibia_dx": 0.3,
+    "femur_dx": 5.0,
+    "tibia_dx": 0.5,
     "calcaneus_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -4057,16 +4064,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 62,
+   "part_de_la_surface_pct": 73,
    "compris": "tendon du plantaire, tendon proximal du plantaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gastrocnemius_caput_laterale_dx": 58,
-    "musculus_soleus_dx": 27,
-    "musculus_gastrocnemius_caput_mediale_dx": 19,
-    "musculus_popliteus_dx": 7,
-    "musculus_biceps_femoris_caput_breve_dx": 4
+    "musculus_gastrocnemius_caput_laterale_dx": 65,
+    "musculus_soleus_dx": 32,
+    "musculus_gastrocnemius_caput_mediale_dx": 18,
+    "musculus_biceps_femoris_caput_breve_dx": 9,
+    "musculus_popliteus_dx": 6
    }
   },
   "statut": "incertain",
@@ -4088,11 +4095,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 9.2,
+   "volume_cm3": 8.9,
    "encombrement_mm": [
-    414,
-    49,
-    21
+    412,
+    57,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4100,8 +4107,8 @@
   "origine_et_terminaison": {
    "texte": "De la ligne supracondylaire latérale au calcanéus, par un long tendon mince",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 4.8,
-    "tibia_sn": 0.3,
+    "femur_sn": 5.3,
+    "tibia_sn": 0.5,
     "calcaneus_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -4121,16 +4128,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 65,
+   "part_de_la_surface_pct": 73,
    "compris": "tendon du plantaire, tendon proximal du plantaire"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gastrocnemius_caput_laterale_sn": 55,
-    "musculus_soleus_sn": 25,
+    "musculus_gastrocnemius_caput_laterale_sn": 60,
+    "musculus_soleus_sn": 31,
     "musculus_gastrocnemius_caput_mediale_sn": 18,
-    "musculus_popliteus_sn": 6,
-    "musculus_biceps_femoris_caput_breve_sn": 4
+    "musculus_biceps_femoris_caput_breve_sn": 10,
+    "musculus_popliteus_sn": 6
    }
   },
   "statut": "extrapole",
@@ -4152,11 +4159,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 17.3,
+   "volume_cm3": 16.5,
    "encombrement_mm": [
-    99,
-    39,
-    29
+    102,
+    37,
+    31
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4164,8 +4171,9 @@
   "origine_et_terminaison": {
    "texte": "Du condyle latéral du fémur à la face postérieure du tibia, au-dessus de la ligne du soléaire",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 3.4,
-    "tibia_dx": 20.6
+    "femur_dx": 3.3,
+    "tibia_dx": 24.8,
+    "fibula_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4184,15 +4192,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 56,
+   "part_de_la_surface_pct": 60,
    "compris": "tendon du poplité"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_soleus_dx": 19,
-    "musculus_gastrocnemius_caput_mediale_dx": 17,
-    "musculus_plantaris_dx": 6,
-    "musculus_tibialis_posterior_dx": 5
+    "musculus_gastrocnemius_caput_mediale_dx": 20,
+    "musculus_soleus_dx": 18,
+    "musculus_plantaris_dx": 7,
+    "musculus_tibialis_posterior_dx": 4,
+    "musculus_biceps_femoris_caput_breve_dx": 2,
+    "musculus_semitendinosus_dx": 2
    }
   },
   "statut": "incertain",
@@ -4214,11 +4224,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 16.1,
+   "volume_cm3": 15.8,
    "encombrement_mm": [
-    96,
-    37,
-    29
+    101,
+    36,
+    31
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4226,8 +4236,9 @@
   "origine_et_terminaison": {
    "texte": "Du condyle latéral du fémur à la face postérieure du tibia, au-dessus de la ligne du soléaire",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 2.8,
-    "tibia_sn": 20.2
+    "femur_sn": 3.0,
+    "tibia_sn": 24.8,
+    "fibula_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4246,15 +4257,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 56,
+   "part_de_la_surface_pct": 60,
    "compris": "tendon du poplité"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
+    "musculus_gastrocnemius_caput_mediale_sn": 22,
     "musculus_soleus_sn": 20,
-    "musculus_gastrocnemius_caput_mediale_sn": 17,
     "musculus_plantaris_sn": 6,
-    "musculus_tibialis_posterior_sn": 5
+    "musculus_tibialis_posterior_sn": 5,
+    "musculus_semitendinosus_sn": 3,
+    "musculus_biceps_femoris_caput_breve_sn": 2
    }
   },
   "statut": "extrapole",
@@ -4276,11 +4289,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 153.7,
+   "volume_cm3": 290.2,
    "encombrement_mm": [
-    306,
-    47,
-    36
+    304,
+    61,
+    44
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4288,13 +4301,12 @@
   "origine_et_terminaison": {
    "texte": "Des corps, des disques et des processus transverses de T12 à L5 au petit trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 0.2,
-    "vertebra_lumbalis_2": 7.8,
-    "vertebra_lumbalis_3": 10.4,
-    "vertebra_lumbalis_4": 7.3,
-    "vertebra_lumbalis_5": 2.8,
-    "vertebra_lumbalis_6": 2.1,
-    "os_coxae_dx": 4.1
+    "vertebra_lumbalis_2": 6.9,
+    "vertebra_lumbalis_3": 10.2,
+    "vertebra_lumbalis_4": 7.4,
+    "vertebra_lumbalis_5": 3.9,
+    "vertebra_lumbalis_6": 2.2,
+    "os_coxae_dx": 3.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4313,12 +4325,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 15,
+   "part_de_la_surface_pct": 11,
    "compris": "tendon de l’ilio-psoas"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_iliacus_dx": 4
+    "musculus_iliacus_dx": 8
    }
   },
   "statut": "incertain",
@@ -4340,11 +4352,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 153.8,
+   "volume_cm3": 289.7,
    "encombrement_mm": [
-    302,
-    51,
-    35
+    299,
+    61,
+    45
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4352,13 +4364,12 @@
   "origine_et_terminaison": {
    "texte": "Des corps, des disques et des processus transverses de T12 à L5 au petit trochanter",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 0.2,
-    "vertebra_lumbalis_2": 8.2,
-    "vertebra_lumbalis_3": 10.9,
-    "vertebra_lumbalis_4": 7.7,
-    "vertebra_lumbalis_5": 2.9,
-    "vertebra_lumbalis_6": 2.1,
-    "os_coxae_sn": 4.8
+    "vertebra_lumbalis_2": 7.3,
+    "vertebra_lumbalis_3": 10.8,
+    "vertebra_lumbalis_4": 8.2,
+    "vertebra_lumbalis_5": 5.0,
+    "vertebra_lumbalis_6": 2.2,
+    "os_coxae_sn": 4.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4377,12 +4388,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 15,
+   "part_de_la_surface_pct": 12,
    "compris": "tendon de l’ilio-psoas"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_iliacus_sn": 4
+    "musculus_iliacus_sn": 9
    }
   },
   "statut": "extrapole",
@@ -4404,11 +4415,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 42.2,
+   "volume_cm3": 38.4,
    "encombrement_mm": [
-    94,
-    61,
-    29
+    80,
+    60,
+    28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4416,8 +4427,8 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique à la crête intertrochantérique",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 19.1,
-    "os_coxae_dx": 12.7
+    "femur_dx": 17.8,
+    "os_coxae_dx": 10.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4436,15 +4447,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 32,
+   "part_de_la_surface_pct": 34,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_dx": 12,
-    "musculus_gluteus_maximus_dx": 10,
-    "musculus_obturatorius_externus_dx": 9,
-    "musculi_gemelli_dx": 7,
+    "musculus_gluteus_maximus_dx": 17,
+    "musculus_obturatorius_externus_dx": 12,
+    "musculus_adductor_magnus_dx": 11,
+    "musculi_gemelli_dx": 6,
+    "musculus_obturatorius_internus_dx": 4,
     "musculus_iliacus_dx": 2
    }
   },
@@ -4467,11 +4479,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 45.3,
+   "volume_cm3": 41.0,
    "encombrement_mm": [
-    97,
+    82,
     59,
-    29
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4479,8 +4491,8 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique à la crête intertrochantérique",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 18.8,
-    "os_coxae_sn": 13.0
+    "femur_sn": 17.6,
+    "os_coxae_sn": 11.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4499,16 +4511,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 30,
+   "part_de_la_surface_pct": 33,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_adductor_magnus_sn": 12,
-    "musculus_gluteus_maximus_sn": 12,
-    "musculus_obturatorius_externus_sn": 10,
+    "musculus_gluteus_maximus_sn": 17,
+    "musculus_obturatorius_externus_sn": 12,
+    "musculus_adductor_magnus_sn": 11,
     "musculi_gemelli_sn": 6,
-    "musculus_iliacus_sn": 3
+    "musculus_obturatorius_internus_sn": 4
    }
   },
   "statut": "extrapole",
@@ -4530,11 +4542,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.0,
+   "volume_cm3": 9.0,
    "encombrement_mm": [
-    84,
-    23,
-    19
+    83,
+    21,
+    18
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4542,7 +4554,7 @@
   "origine_et_terminaison": {
    "texte": "Du calcanéus au tendon du long fléchisseur des orteils",
    "surfaces_de_contact_cm2": {
-    "calcaneus_dx": 9.7,
+    "calcaneus_dx": 10.0,
     "os_cuboideum_dx": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -4556,15 +4568,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 28,
+   "part_de_la_surface_pct": 34,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digitorum_brevis_dx": 21,
-    "musculus_flexor_hallucis_longus_dx": 10,
-    "musculus_fibularis_longus_dx": 8,
-    "musculus_flexor_digitorum_longus_dx": 7,
+    "musculus_flexor_digitorum_brevis_dx": 25,
+    "musculus_flexor_hallucis_longus_dx": 15,
+    "musculus_fibularis_longus_dx": 9,
+    "musculus_flexor_digitorum_longus_dx": 9,
     "musculus_abductor_hallucis_dx": 6
    }
   },
@@ -4587,11 +4599,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.7,
+   "volume_cm3": 9.5,
    "encombrement_mm": [
-    87,
-    28,
-    25
+    82,
+    23,
+    23
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4599,8 +4611,8 @@
   "origine_et_terminaison": {
    "texte": "Du calcanéus au tendon du long fléchisseur des orteils",
    "surfaces_de_contact_cm2": {
-    "calcaneus_sn": 9.4,
-    "os_cuboideum_sn": 2.8
+    "calcaneus_sn": 10.1,
+    "os_cuboideum_sn": 3.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4613,16 +4625,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 22,
+   "part_de_la_surface_pct": 26,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digitorum_brevis_sn": 20,
-    "musculus_flexor_hallucis_longus_sn": 10,
+    "musculus_flexor_digitorum_brevis_sn": 25,
+    "musculus_flexor_hallucis_longus_sn": 16,
     "musculus_fibularis_longus_sn": 9,
-    "musculus_flexor_digitorum_longus_sn": 7,
-    "musculus_abductor_hallucis_sn": 4
+    "musculus_flexor_digitorum_longus_sn": 8,
+    "musculus_abductor_hallucis_sn": 5
    }
   },
   "statut": "extrapole",
@@ -4644,11 +4656,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 151.6,
+   "volume_cm3": 330.3,
    "encombrement_mm": [
-    388,
-    51,
-    43
+    387,
+    77,
+    61
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4656,9 +4668,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épine iliaque antéro-inférieure à la base de la patella",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 8.5,
-    "os_coxae_dx": 1.3,
-    "patella_dx": 2.7
+    "femur_dx": 8.3,
+    "os_coxae_dx": 1.0,
+    "patella_dx": 2.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4677,16 +4689,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 38,
+   "part_de_la_surface_pct": 32,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_intermedius_dx": 39,
-    "musculus_vastus_lateralis_dx": 39,
-    "musculus_vastus_medialis_dx": 33,
-    "musculus_sartorius_dx": 6,
-    "musculus_iliacus_dx": 5
+    "musculus_vastus_intermedius_dx": 26,
+    "musculus_vastus_lateralis_dx": 23,
+    "musculus_vastus_medialis_dx": 22,
+    "musculus_iliacus_dx": 6,
+    "musculus_sartorius_dx": 6
    }
   },
   "statut": "incertain",
@@ -4708,11 +4720,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 153.4,
+   "volume_cm3": 334.7,
    "encombrement_mm": [
-    386,
-    51,
-    43
+    384,
+    77,
+    61
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4720,9 +4732,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épine iliaque antéro-inférieure à la base de la patella",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 9.0,
-    "os_coxae_sn": 1.8,
-    "patella_sn": 2.6
+    "femur_sn": 8.6,
+    "os_coxae_sn": 1.7,
+    "patella_sn": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4741,16 +4753,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 37,
+   "part_de_la_surface_pct": 32,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_lateralis_sn": 39,
-    "musculus_vastus_intermedius_sn": 38,
-    "musculus_vastus_medialis_sn": 32,
-    "musculus_sartorius_sn": 6,
-    "musculus_iliacus_sn": 5
+    "musculus_vastus_intermedius_sn": 26,
+    "musculus_vastus_lateralis_sn": 23,
+    "musculus_vastus_medialis_sn": 22,
+    "musculus_iliacus_sn": 6,
+    "musculus_sartorius_sn": 6
    }
   },
   "statut": "extrapole",
@@ -4772,11 +4784,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 100.3,
+   "volume_cm3": 189.9,
    "encombrement_mm": [
-    519,
-    83,
-    34
+    511,
+    114,
+    67
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4784,8 +4796,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine iliaque antérosupérieure à la face médiale du tibia",
    "surfaces_de_contact_cm2": {
-    "os_coxae_dx": 1.1,
-    "tibia_dx": 4.4
+    "os_coxae_dx": 0.8,
+    "tibia_dx": 2.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4809,10 +4821,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_femoris_dx": 6,
-    "musculus_iliacus_dx": 5,
-    "musculus_vastus_medialis_dx": 4,
-    "musculus_adductor_longus_dx": 2
+    "musculus_rectus_femoris_dx": 7,
+    "musculus_iliacus_dx": 6,
+    "musculus_vastus_medialis_dx": 6
    }
   },
   "statut": "incertain",
@@ -4834,11 +4845,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 101.4,
+   "volume_cm3": 192.2,
    "encombrement_mm": [
-    514,
-    85,
-    38
+    504,
+    117,
+    73
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4846,8 +4857,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine iliaque antérosupérieure à la face médiale du tibia",
    "surfaces_de_contact_cm2": {
-    "os_coxae_sn": 0.5,
-    "tibia_sn": 4.1
+    "os_coxae_sn": 0.3,
+    "tibia_sn": 2.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4871,10 +4882,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_femoris_sn": 6,
-    "musculus_iliacus_sn": 5,
-    "musculus_vastus_medialis_sn": 4,
-    "musculus_adductor_longus_sn": 3
+    "musculus_rectus_femoris_sn": 7,
+    "musculus_vastus_medialis_sn": 6,
+    "musculus_iliacus_sn": 5
    }
   },
   "statut": "extrapole",
@@ -4896,20 +4906,18 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 204.2,
+   "volume_cm3": 339.7,
    "encombrement_mm": [
-    347,
-    49,
-    43
+    346,
+    87,
+    56
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
   "subdivisions": null,
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique au condyle médial du tibia",
-   "surfaces_de_contact_cm2": {
-    "os_coxae_dx": 0.3
-   },
+   "surfaces_de_contact_cm2": {},
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
   "trajet": null,
@@ -4927,15 +4935,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 24,
+   "part_de_la_surface_pct": 27,
    "compris": "tendons proximal des ischio-jambiers, tendon distal du semi-membraneux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semitendinosus_dx": 21,
+    "musculus_semitendinosus_dx": 20,
+    "musculus_adductor_magnus_dx": 7,
     "musculus_gracilis_dx": 7,
-    "musculus_adductor_magnus_dx": 5,
-    "musculus_gastrocnemius_caput_mediale_dx": 3
+    "musculus_gastrocnemius_caput_mediale_dx": 4
    }
   },
   "statut": "incertain",
@@ -4957,11 +4965,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 202.9,
+   "volume_cm3": 337.9,
    "encombrement_mm": [
-    343,
-    48,
-    43
+    342,
+    87,
+    56
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4988,15 +4996,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 24,
+   "part_de_la_surface_pct": 26,
    "compris": "tendons proximal des ischio-jambiers, tendon distal du semi-membraneux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semitendinosus_sn": 21,
-    "musculus_gracilis_sn": 7,
-    "musculus_adductor_magnus_sn": 5,
-    "musculus_gastrocnemius_caput_mediale_sn": 3
+    "musculus_semitendinosus_sn": 20,
+    "musculus_adductor_magnus_sn": 7,
+    "musculus_gracilis_sn": 6,
+    "musculus_gastrocnemius_caput_mediale_sn": 4
    }
   },
   "statut": "extrapole",
@@ -5018,11 +5026,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 97.0,
+   "volume_cm3": 156.9,
    "encombrement_mm": [
-    432,
-    60,
-    31
+    428,
+    90,
+    32
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5030,8 +5038,8 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique à la face médiale du tibia",
    "surfaces_de_contact_cm2": {
-    "os_coxae_dx": 3.2,
-    "tibia_dx": 2.0
+    "os_coxae_dx": 3.1,
+    "tibia_dx": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5050,15 +5058,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 45,
+   "part_de_la_surface_pct": 43,
    "compris": "tendons proximal des ischio-jambiers, tendon distal du semi-tendineux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semimembranosus_dx": 25,
+    "musculus_semimembranosus_dx": 26,
     "musculus_biceps_femoris_caput_longum_dx": 21,
-    "musculus_gluteus_maximus_dx": 3,
-    "musculus_gracilis_dx": 2
+    "musculus_gluteus_maximus_dx": 4,
+    "musculus_gastrocnemius_caput_mediale_dx": 2
    }
   },
   "statut": "incertain",
@@ -5080,11 +5088,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 96.3,
+   "volume_cm3": 155.2,
    "encombrement_mm": [
-    428,
-    60,
-    31
+    425,
+    89,
+    33
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5092,8 +5100,8 @@
   "origine_et_terminaison": {
    "texte": "De la tubérosité ischiatique à la face médiale du tibia",
    "surfaces_de_contact_cm2": {
-    "os_coxae_sn": 3.5,
-    "tibia_sn": 1.6
+    "os_coxae_sn": 3.3,
+    "tibia_sn": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5112,15 +5120,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 46,
+   "part_de_la_surface_pct": 44,
    "compris": "tendons proximal des ischio-jambiers, tendon distal du semi-tendineux"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_semimembranosus_sn": 26,
-    "musculus_biceps_femoris_caput_longum_sn": 22,
-    "musculus_gluteus_maximus_sn": 3,
-    "musculus_gracilis_sn": 2
+    "musculus_biceps_femoris_caput_longum_sn": 21,
+    "musculus_gluteus_maximus_sn": 4
    }
   },
   "statut": "extrapole",
@@ -5142,11 +5149,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 331.4,
+   "volume_cm3": 446.5,
    "encombrement_mm": [
-    357,
-    80,
-    49
+    352,
+    88,
+    55
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5154,9 +5161,9 @@
   "origine_et_terminaison": {
    "texte": "De la tête et du corps de la fibula et de la ligne du muscle soléaire au tendon calcanéen",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 8.3,
-    "fibula_dx": 12.1,
-    "calcaneus_dx": 3.6
+    "tibia_dx": 8.9,
+    "fibula_dx": 13.6,
+    "calcaneus_dx": 3.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5180,12 +5187,12 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gastrocnemius_caput_laterale_dx": 32,
-    "musculus_gastrocnemius_caput_mediale_dx": 32,
-    "musculus_flexor_hallucis_longus_dx": 14,
-    "musculus_flexor_digitorum_longus_dx": 4,
-    "musculus_plantaris_dx": 4,
-    "musculus_fibularis_longus_dx": 3,
+    "musculus_gastrocnemius_caput_mediale_dx": 27,
+    "musculus_gastrocnemius_caput_laterale_dx": 26,
+    "musculus_flexor_hallucis_longus_dx": 11,
+    "musculus_plantaris_dx": 5,
+    "musculus_flexor_digitorum_longus_dx": 3,
+    "musculus_fibularis_longus_dx": 2,
     "musculus_popliteus_dx": 2
    }
   },
@@ -5208,11 +5215,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 330.8,
+   "volume_cm3": 446.2,
    "encombrement_mm": [
-    351,
-    80,
-    49
+    346,
+    87,
+    55
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5220,9 +5227,9 @@
   "origine_et_terminaison": {
    "texte": "De la tête et du corps de la fibula et de la ligne du muscle soléaire au tendon calcanéen",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 8.2,
-    "fibula_sn": 12.4,
-    "calcaneus_sn": 3.5
+    "tibia_sn": 8.5,
+    "fibula_sn": 13.6,
+    "calcaneus_sn": 3.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5241,18 +5248,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 28,
+   "part_de_la_surface_pct": 27,
    "compris": "tendon calcanéen (tendon d’Achille), tendons proximaux du gastrocnémien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gastrocnemius_caput_laterale_sn": 31,
-    "musculus_gastrocnemius_caput_mediale_sn": 31,
-    "musculus_flexor_hallucis_longus_sn": 14,
-    "musculus_flexor_digitorum_longus_sn": 4,
-    "musculus_plantaris_sn": 4,
+    "musculus_gastrocnemius_caput_laterale_sn": 26,
+    "musculus_gastrocnemius_caput_mediale_sn": 26,
+    "musculus_flexor_hallucis_longus_sn": 11,
+    "musculus_plantaris_sn": 5,
     "musculus_fibularis_longus_sn": 3,
-    "musculus_fibularis_brevis_sn": 2,
+    "musculus_flexor_digitorum_longus_sn": 3,
     "musculus_popliteus_sn": 2
    }
   },
@@ -5275,11 +5281,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 60.6,
+   "volume_cm3": 81.9,
    "encombrement_mm": [
     152,
-    39,
-    23
+    45,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5287,7 +5293,7 @@
   "origine_et_terminaison": {
    "texte": "De l’épine iliaque antérosupérieure au tractus iliotibial",
    "surfaces_de_contact_cm2": {
-    "os_coxae_dx": 0.6
+    "os_coxae_dx": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5306,12 +5312,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 12,
+   "part_de_la_surface_pct": 17,
    "compris": "tendon proximal du tenseur du fascia lata"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_medius_dx": 17
+    "musculus_gluteus_medius_dx": 9
    }
   },
   "statut": "incertain",
@@ -5333,11 +5339,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 70.9,
+   "volume_cm3": 96.0,
    "encombrement_mm": [
-    154,
-    39,
-    25
+    155,
+    45,
+    28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5345,7 +5351,7 @@
   "origine_et_terminaison": {
    "texte": "De l’épine iliaque antérosupérieure au tractus iliotibial",
    "surfaces_de_contact_cm2": {
-    "os_coxae_sn": 0.5
+    "os_coxae_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5364,12 +5370,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 10,
+   "part_de_la_surface_pct": 16,
    "compris": "tendon proximal du tenseur du fascia lata"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_medius_sn": 18
+    "musculus_gluteus_medius_sn": 8,
+    "musculus_sartorius_sn": 2
    }
   },
   "statut": "extrapole",
@@ -5391,11 +5398,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 99.1,
+   "volume_cm3": 140.0,
    "encombrement_mm": [
-    394,
+    391,
     47,
-    30
+    40
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5403,11 +5410,11 @@
   "origine_et_terminaison": {
    "texte": "Du condyle latéral et de la face latérale du tibia au cunéiforme médial et au premier métatarsien",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 55.8,
-    "fibula_dx": 0.5,
-    "os_naviculare_dx": 0.9,
-    "os_cuneiforme_mediale_dx": 2.9,
-    "os_metatarsi_1_dx": 0.6
+    "tibia_dx": 55.3,
+    "fibula_dx": 0.3,
+    "os_naviculare_dx": 0.8,
+    "os_cuneiforme_mediale_dx": 2.3,
+    "os_metatarsi_1_dx": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5426,14 +5433,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 38,
+   "part_de_la_surface_pct": 36,
    "compris": "tendon du tibial antérieur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 13,
-    "musculus_tibialis_posterior_dx": 11,
-    "musculus_extensor_hallucis_longus_dx": 5
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 15,
+    "musculus_tibialis_posterior_dx": 12,
+    "musculus_extensor_hallucis_longus_dx": 4
    }
   },
   "statut": "incertain",
@@ -5455,11 +5462,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 99.5,
+   "volume_cm3": 141.0,
    "encombrement_mm": [
-    389,
-    47,
-    30
+    387,
+    48,
+    39
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5467,11 +5474,11 @@
   "origine_et_terminaison": {
    "texte": "Du condyle latéral et de la face latérale du tibia au cunéiforme médial et au premier métatarsien",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 56.9,
-    "fibula_sn": 0.5,
-    "os_naviculare_sn": 1.0,
-    "os_cuneiforme_mediale_sn": 3.8,
-    "os_metatarsi_1_sn": 0.6
+    "tibia_sn": 57.3,
+    "fibula_sn": 0.6,
+    "os_naviculare_sn": 0.9,
+    "os_cuneiforme_mediale_sn": 3.1,
+    "os_metatarsi_1_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5490,13 +5497,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 39,
+   "part_de_la_surface_pct": 37,
    "compris": "tendon du tibial antérieur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 13,
-    "musculus_tibialis_posterior_sn": 11,
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 14,
+    "musculus_tibialis_posterior_sn": 12,
     "musculus_extensor_hallucis_longus_sn": 5
    }
   },
@@ -5519,11 +5526,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 62.6,
+   "volume_cm3": 75.1,
    "encombrement_mm": [
-    374,
+    373,
     50,
-    35
+    36
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5531,10 +5538,10 @@
   "origine_et_terminaison": {
    "texte": "Du tibia, de la fibula et de la membrane interosseuse à la tubérosité de l’os naviculaire",
    "surfaces_de_contact_cm2": {
-    "tibia_dx": 26.0,
-    "fibula_dx": 15.4,
-    "os_naviculare_dx": 3.7,
-    "os_cuneiforme_mediale_dx": 2.7
+    "tibia_dx": 30.1,
+    "fibula_dx": 19.9,
+    "os_naviculare_dx": 3.0,
+    "os_cuneiforme_mediale_dx": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5553,17 +5560,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 44,
+   "part_de_la_surface_pct": 47,
    "compris": "tendon du tibial postérieur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_hallucis_longus_dx": 21,
+    "musculus_flexor_hallucis_longus_dx": 20,
     "musculus_flexor_digitorum_longus_dx": 15,
-    "musculus_tibialis_anterior_dx": 13,
-    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 5,
-    "musculus_soleus_dx": 4,
-    "musculus_extensor_hallucis_longus_dx": 3
+    "musculus_tibialis_anterior_dx": 15,
+    "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx": 6
    }
   },
   "statut": "incertain",
@@ -5585,11 +5590,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 60.7,
+   "volume_cm3": 73.2,
    "encombrement_mm": [
-    371,
-    49,
-    34
+    370,
+    48,
+    35
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5597,10 +5602,10 @@
   "origine_et_terminaison": {
    "texte": "Du tibia, de la fibula et de la membrane interosseuse à la tubérosité de l’os naviculaire",
    "surfaces_de_contact_cm2": {
-    "tibia_sn": 27.0,
-    "fibula_sn": 15.1,
-    "os_naviculare_sn": 3.5,
-    "os_cuneiforme_mediale_sn": 2.5
+    "tibia_sn": 30.6,
+    "fibula_sn": 19.9,
+    "os_naviculare_sn": 2.9,
+    "os_cuneiforme_mediale_sn": 2.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5619,17 +5624,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 45,
+   "part_de_la_surface_pct": 47,
    "compris": "tendon du tibial postérieur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_hallucis_longus_sn": 22,
+    "musculus_flexor_hallucis_longus_sn": 21,
     "musculus_flexor_digitorum_longus_sn": 15,
-    "musculus_tibialis_anterior_sn": 13,
+    "musculus_tibialis_anterior_sn": 15,
     "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn": 5,
     "musculus_extensor_hallucis_longus_sn": 3,
-    "musculus_soleus_sn": 3
+    "musculus_soleus_sn": 2
    }
   },
   "statut": "extrapole",
@@ -5651,11 +5656,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 165.1,
+   "volume_cm3": 336.7,
    "encombrement_mm": [
-    295,
-    64,
-    36
+    293,
+    86,
+    46
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5663,8 +5668,8 @@
   "origine_et_terminaison": {
    "texte": "Des faces antérieure et latérale du fémur au tendon du quadriceps",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 104.7,
-    "patella_dx": 2.5
+    "femur_dx": 105.2,
+    "patella_dx": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5683,15 +5688,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 53,
+   "part_de_la_surface_pct": 46,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_lateralis_dx": 50,
-    "musculus_vastus_medialis_dx": 32,
-    "musculus_rectus_femoris_dx": 30,
-    "musculus_adductor_brevis_dx": 2
+    "musculus_vastus_lateralis_dx": 42,
+    "musculus_vastus_medialis_dx": 26,
+    "musculus_rectus_femoris_dx": 23,
+    "musculus_adductor_brevis_dx": 3,
+    "musculus_adductor_longus_dx": 3
    }
   },
   "statut": "incertain",
@@ -5713,11 +5719,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 163.0,
+   "volume_cm3": 332.6,
    "encombrement_mm": [
-    293,
-    64,
-    35
+    291,
+    85,
+    46
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5725,8 +5731,8 @@
   "origine_et_terminaison": {
    "texte": "Des faces antérieure et latérale du fémur au tendon du quadriceps",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 103.8,
-    "patella_sn": 2.4
+    "femur_sn": 104.4,
+    "patella_sn": 2.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5745,15 +5751,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 53,
+   "part_de_la_surface_pct": 47,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_lateralis_sn": 50,
-    "musculus_vastus_medialis_sn": 32,
-    "musculus_rectus_femoris_sn": 30,
-    "musculus_adductor_brevis_sn": 2
+    "musculus_vastus_lateralis_sn": 41,
+    "musculus_vastus_medialis_sn": 26,
+    "musculus_rectus_femoris_sn": 23,
+    "musculus_adductor_brevis_sn": 3,
+    "musculus_adductor_longus_sn": 3
    }
   },
   "statut": "extrapole",
@@ -5775,11 +5782,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 496.3,
+   "volume_cm3": 1082.5,
    "encombrement_mm": [
-    335,
-    97,
-    51
+    330,
+    145,
+    67
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5787,8 +5794,8 @@
   "origine_et_terminaison": {
    "texte": "De la face latérale du fémur et de la ligne âpre à la patella",
    "surfaces_de_contact_cm2": {
-    "femur_dx": 82.5,
-    "patella_dx": 2.8
+    "femur_dx": 70.8,
+    "patella_dx": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5807,16 +5814,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 27,
+   "part_de_la_surface_pct": 22,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_intermedius_dx": 29,
-    "musculus_rectus_femoris_dx": 17,
-    "musculus_vastus_medialis_dx": 12,
-    "musculus_adductor_magnus_dx": 3,
-    "musculus_biceps_femoris_caput_breve_dx": 3
+    "musculus_vastus_intermedius_dx": 21,
+    "musculus_rectus_femoris_dx": 10,
+    "musculus_vastus_medialis_dx": 6,
+    "musculus_adductor_magnus_dx": 4,
+    "musculus_biceps_femoris_caput_breve_dx": 4
    }
   },
   "statut": "incertain",
@@ -5838,11 +5845,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 496.8,
+   "volume_cm3": 1086.1,
    "encombrement_mm": [
-    334,
-    97,
-    51
+    330,
+    144,
+    68
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5850,8 +5857,8 @@
   "origine_et_terminaison": {
    "texte": "De la face latérale du fémur et de la ligne âpre à la patella",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 81.2,
-    "patella_sn": 2.6
+    "femur_sn": 67.7,
+    "patella_sn": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5870,16 +5877,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 27,
+   "part_de_la_surface_pct": 22,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_intermedius_sn": 28,
-    "musculus_rectus_femoris_sn": 17,
-    "musculus_vastus_medialis_sn": 12,
-    "musculus_adductor_magnus_sn": 3,
-    "musculus_biceps_femoris_caput_breve_sn": 3
+    "musculus_vastus_intermedius_sn": 21,
+    "musculus_rectus_femoris_sn": 10,
+    "musculus_vastus_medialis_sn": 6,
+    "musculus_adductor_magnus_sn": 4,
+    "musculus_biceps_femoris_caput_breve_sn": 4
    }
   },
   "statut": "extrapole",
@@ -5901,11 +5908,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 244.8,
+   "volume_cm3": 502.8,
    "encombrement_mm": [
-    246,
-    78,
-    59
+    226,
+    92,
+    75
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5914,7 +5921,7 @@
    "texte": "De la ligne intertrochantérique et de la lèvre médiale de la ligne âpre à la patella",
    "surfaces_de_contact_cm2": {
     "femur_dx": 27.8,
-    "patella_dx": 2.6
+    "patella_dx": 2.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5933,17 +5940,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 35,
+   "part_de_la_surface_pct": 30,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_intermedius_dx": 33,
-    "musculus_rectus_femoris_dx": 26,
-    "musculus_vastus_lateralis_dx": 22,
-    "musculus_adductor_longus_dx": 11,
-    "musculus_adductor_magnus_dx": 5,
-    "musculus_sartorius_dx": 3
+    "musculus_vastus_intermedius_dx": 24,
+    "musculus_rectus_femoris_dx": 18,
+    "musculus_vastus_lateralis_dx": 12,
+    "musculus_adductor_magnus_dx": 9,
+    "musculus_adductor_longus_dx": 6,
+    "musculus_sartorius_dx": 5
    }
   },
   "statut": "incertain",
@@ -5965,11 +5972,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 242.6,
+   "volume_cm3": 500.3,
    "encombrement_mm": [
-    245,
-    78,
-    59
+    227,
+    92,
+    75
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5977,8 +5984,8 @@
   "origine_et_terminaison": {
    "texte": "De la ligne intertrochantérique et de la lèvre médiale de la ligne âpre à la patella",
    "surfaces_de_contact_cm2": {
-    "femur_sn": 29.1,
-    "patella_sn": 2.7
+    "femur_sn": 29.7,
+    "patella_sn": 2.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5997,17 +6004,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 35,
+   "part_de_la_surface_pct": 30,
    "compris": "tendon du quadriceps fémoral, tendon proximal du droit fémoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_vastus_intermedius_sn": 33,
-    "musculus_rectus_femoris_sn": 26,
-    "musculus_vastus_lateralis_sn": 21,
-    "musculus_adductor_longus_sn": 11,
-    "musculus_adductor_magnus_sn": 6,
-    "musculus_sartorius_sn": 3
+    "musculus_vastus_intermedius_sn": 24,
+    "musculus_rectus_femoris_sn": 18,
+    "musculus_vastus_lateralis_sn": 12,
+    "musculus_adductor_magnus_sn": 10,
+    "musculus_adductor_longus_sn": 6,
+    "musculus_sartorius_sn": 5
    }
   },
   "statut": "extrapole",

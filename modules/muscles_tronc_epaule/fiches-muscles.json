@@ -15,11 +15,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 374.3,
+   "volume_cm3": 736.5,
    "encombrement_mm": [
-    509,
-    173,
-    79
+    474,
+    183,
+    80
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -27,19 +27,19 @@
   "origine_et_terminaison": {
    "texte": "Des processus épineux de T7 à T12, du fascia thoracolombaire, de la crête iliaque et des dernières côtes au fond du sillon intertuberculaire",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_10": 0.4,
-    "vertebra_thoracica_11": 1.0,
-    "vertebra_thoracica_12": 0.6,
-    "costa_10_dx": 0.7,
-    "costa_11_dx": 3.0,
+    "vertebra_thoracica_10": 0.6,
+    "vertebra_thoracica_11": 0.8,
+    "vertebra_thoracica_12": 0.7,
+    "costa_10_dx": 0.6,
+    "costa_11_dx": 2.6,
     "vertebra_lumbalis_1": 1.0,
     "vertebra_lumbalis_2": 1.2,
     "vertebra_lumbalis_3": 1.1,
-    "vertebra_lumbalis_4": 0.8,
-    "vertebra_lumbalis_5": 0.2,
-    "os_sacrum": 12.4,
-    "os_coxae_dx": 4.4,
-    "humerus_dx": 1.8
+    "vertebra_lumbalis_4": 1.0,
+    "vertebra_lumbalis_5": 0.4,
+    "os_sacrum": 9.4,
+    "os_coxae_dx": 3.4,
+    "humerus_dx": 2.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -63,10 +63,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_longissimus_thoracis_dx": 9,
-    "musculus_serratus_posterior_inferior_dx": 9,
-    "musculi_transversospinales_dx": 6,
-    "musculus_iliocostalis_dx": 5
+    "musculus_serratus_posterior_inferior_dx": 10,
+    "musculus_longissimus_thoracis_dx": 8,
+    "musculi_transversospinales_dx": 5,
+    "musculus_iliocostalis_dx": 5,
+    "musculus_serratus_anterior_dx": 2
    }
   },
   "statut": "incertain",
@@ -88,11 +89,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 387.5,
+   "volume_cm3": 761.1,
    "encombrement_mm": [
-    523,
-    173,
-    80
+    497,
+    182,
+    90
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -100,19 +101,20 @@
   "origine_et_terminaison": {
    "texte": "Des processus épineux de T7 à T12, du fascia thoracolombaire, de la crête iliaque et des dernières côtes au fond du sillon intertuberculaire",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_10": 0.5,
-    "vertebra_thoracica_11": 1.0,
-    "vertebra_thoracica_12": 0.8,
-    "costa_10_sn": 1.0,
-    "costa_11_sn": 1.9,
-    "vertebra_lumbalis_1": 1.2,
-    "vertebra_lumbalis_2": 1.4,
-    "vertebra_lumbalis_3": 1.2,
+    "vertebra_thoracica_09": 0.2,
+    "vertebra_thoracica_10": 0.6,
+    "vertebra_thoracica_11": 0.7,
+    "vertebra_thoracica_12": 0.9,
+    "costa_10_sn": 1.2,
+    "costa_11_sn": 2.0,
+    "vertebra_lumbalis_1": 1.3,
+    "vertebra_lumbalis_2": 1.2,
+    "vertebra_lumbalis_3": 1.3,
     "vertebra_lumbalis_4": 1.0,
-    "vertebra_lumbalis_5": 0.3,
-    "os_sacrum": 13.0,
-    "os_coxae_sn": 4.0,
-    "humerus_sn": 1.7
+    "vertebra_lumbalis_5": 0.5,
+    "os_sacrum": 9.7,
+    "os_coxae_sn": 3.5,
+    "humerus_sn": 3.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -131,15 +133,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 59,
+   "part_de_la_surface_pct": 58,
    "compris": "fascia thoracolombaire, lame postérieure, tendon du grand dorsal"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_longissimus_thoracis_sn": 9,
-    "musculus_serratus_posterior_inferior_sn": 8,
-    "musculi_transversospinales_sn": 6,
-    "musculus_iliocostalis_sn": 6
+    "musculus_serratus_posterior_inferior_sn": 9,
+    "musculus_iliocostalis_sn": 6,
+    "musculi_transversospinales_sn": 5,
+    "musculus_serratus_anterior_sn": 2
    }
   },
   "statut": "extrapole",
@@ -161,11 +164,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 32.9,
+   "volume_cm3": 43.4,
    "encombrement_mm": [
-    146,
-    34,
-    23
+    147,
+    32,
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -174,9 +177,9 @@
    "texte": "Des processus transverses de C1 à C4 au bord médial de la scapula, au-dessus de l’épine",
    "surfaces_de_contact_cm2": {
     "vertebra_cervicalis_1": 0.4,
-    "vertebra_cervicalis_2": 1.3,
+    "vertebra_cervicalis_2": 1.1,
     "vertebra_cervicalis_3": 0.3,
-    "scapula_dx": 3.9
+    "scapula_dx": 5.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -189,16 +192,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 17,
+   "part_de_la_surface_pct": 18,
    "compris": "tendon de l’élévateur de la scapula"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_dx": 9,
+    "musculus_trapezius_dx": 12,
+    "musculus_longissimus_capitis_et_cervicis_dx": 8,
     "musculus_splenius_capitis_et_cervicis_dx": 8,
-    "musculus_longissimus_capitis_et_cervicis_dx": 7,
-    "musculus_supraspinatus_dx": 3,
-    "musculus_scalenus_medius_et_posterior_dx": 2
+    "musculus_supraspinatus_dx": 5,
+    "venter_posterior_musculi_digastrici_dx": 2
    }
   },
   "statut": "incertain",
@@ -220,11 +223,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 31.3,
+   "volume_cm3": 41.0,
    "encombrement_mm": [
     129,
-    34,
-    23
+    31,
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -232,10 +235,10 @@
   "origine_et_terminaison": {
    "texte": "Des processus transverses de C1 à C4 au bord médial de la scapula, au-dessus de l’épine",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.4,
-    "vertebra_cervicalis_2": 1.3,
-    "vertebra_cervicalis_3": 0.6,
-    "scapula_sn": 5.8
+    "vertebra_cervicalis_1": 0.5,
+    "vertebra_cervicalis_2": 1.2,
+    "vertebra_cervicalis_3": 0.8,
+    "scapula_sn": 6.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -248,16 +251,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 17,
+   "part_de_la_surface_pct": 18,
    "compris": "tendon de l’élévateur de la scapula"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_sn": 11,
-    "musculus_splenius_capitis_et_cervicis_sn": 5,
+    "musculus_trapezius_sn": 15,
+    "musculus_splenius_capitis_et_cervicis_sn": 7,
+    "musculus_supraspinatus_sn": 4,
     "musculus_longissimus_capitis_et_cervicis_sn": 4,
-    "musculus_scalenus_medius_et_posterior_sn": 4,
-    "musculus_supraspinatus_sn": 3
+    "venter_posterior_musculi_digastrici_sn": 2
    }
   },
   "statut": "extrapole",
@@ -279,11 +282,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 287.6,
+   "volume_cm3": 547.8,
    "encombrement_mm": [
-    229,
-    147,
-    52
+    231,
+    142,
+    66
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -304,20 +307,20 @@
   "origine_et_terminaison": {
    "texte": "De la clavicule, du sternum, des cartilages costaux et de l’aponévrose de l’oblique externe à la crête du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 1.9,
-    "costa_02_dx": 0.6,
+    "costa_01_dx": 2.1,
+    "costa_02_dx": 0.7,
     "costa_03_dx": 0.6,
-    "costa_04_dx": 0.9,
-    "cartilago_costalis_01_dx": 1.1,
-    "cartilago_costalis_02_dx": 7.1,
-    "cartilago_costalis_03_dx": 8.6,
-    "cartilago_costalis_04_dx": 10.7,
-    "cartilago_costalis_05_dx": 8.3,
-    "cartilago_costalis_06_dx": 2.1,
-    "manubrium_sterni": 11.3,
-    "corpus_sterni": 15.0,
-    "humerus_dx": 4.6,
-    "clavicula_dx": 11.1
+    "costa_04_dx": 0.8,
+    "cartilago_costalis_01_dx": 1.0,
+    "cartilago_costalis_02_dx": 6.3,
+    "cartilago_costalis_03_dx": 7.1,
+    "cartilago_costalis_04_dx": 8.5,
+    "cartilago_costalis_05_dx": 6.8,
+    "cartilago_costalis_06_dx": 1.3,
+    "manubrium_sterni": 10.1,
+    "corpus_sterni": 13.7,
+    "humerus_dx": 4.5,
+    "clavicula_dx": 9.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -336,15 +339,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 23,
+   "part_de_la_surface_pct": 29,
    "compris": "tendon du grand pectoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_externus_abdominis_dx": 5,
-    "musculus_pectoralis_minor_dx": 5,
-    "musculus_deltoideus_dx": 3,
-    "musculus_biceps_brachii_dx": 2
+    "musculus_pectoralis_minor_dx": 7,
+    "musculus_deltoideus_dx": 6,
+    "musculus_biceps_brachii_dx": 5
    }
   },
   "statut": "incertain",
@@ -366,11 +368,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 268.8,
+   "volume_cm3": 511.1,
    "encombrement_mm": [
-    228,
-    143,
-    53
+    231,
+    140,
+    67
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -391,21 +393,21 @@
   "origine_et_terminaison": {
    "texte": "De la clavicule, du sternum, des cartilages costaux et de l’aponévrose de l’oblique externe à la crête du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 1.9,
-    "costa_02_sn": 0.8,
-    "costa_03_sn": 0.6,
+    "costa_01_sn": 2.1,
+    "costa_02_sn": 1.2,
+    "costa_03_sn": 0.5,
     "costa_04_sn": 0.9,
     "costa_05_sn": 0.3,
-    "cartilago_costalis_01_sn": 1.3,
-    "cartilago_costalis_02_sn": 6.8,
-    "cartilago_costalis_03_sn": 8.6,
-    "cartilago_costalis_04_sn": 9.8,
-    "cartilago_costalis_05_sn": 7.1,
-    "cartilago_costalis_06_sn": 1.2,
-    "manubrium_sterni": 9.7,
-    "corpus_sterni": 16.0,
-    "humerus_sn": 5.0,
-    "clavicula_sn": 10.2
+    "cartilago_costalis_01_sn": 1.0,
+    "cartilago_costalis_02_sn": 5.2,
+    "cartilago_costalis_03_sn": 7.3,
+    "cartilago_costalis_04_sn": 8.4,
+    "cartilago_costalis_05_sn": 5.6,
+    "cartilago_costalis_06_sn": 0.4,
+    "manubrium_sterni": 9.2,
+    "corpus_sterni": 13.7,
+    "humerus_sn": 4.4,
+    "clavicula_sn": 9.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -424,15 +426,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 23,
+   "part_de_la_surface_pct": 28,
    "compris": "tendon du grand pectoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_externus_abdominis_sn": 5,
-    "musculus_pectoralis_minor_sn": 5,
-    "musculus_deltoideus_sn": 3,
-    "musculus_biceps_brachii_sn": 2
+    "musculus_pectoralis_minor_sn": 7,
+    "musculus_deltoideus_sn": 6,
+    "musculus_biceps_brachii_sn": 4
    }
   },
   "statut": "extrapole",
@@ -454,11 +455,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 41.1,
+   "volume_cm3": 36.0,
    "encombrement_mm": [
-    103,
+    106,
     73,
-    24
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -466,9 +467,9 @@
   "origine_et_terminaison": {
    "texte": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde",
    "surfaces_de_contact_cm2": {
-    "costa_02_dx": 11.4,
-    "costa_03_dx": 6.5,
-    "scapula_dx": 0.4
+    "costa_02_dx": 7.6,
+    "costa_03_dx": 4.6,
+    "scapula_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -487,13 +488,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 25,
+   "part_de_la_surface_pct": 29,
    "compris": "tendon du petit pectoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_dx": 23,
-    "musculus_obliquus_externus_abdominis_dx": 2
+    "musculus_pectoralis_major_dx": 38,
+    "musculus_deltoideus_dx": 5,
+    "musculus_intercostalis_externus_02_dx": 5,
+    "musculus_intercostalis_internus_02_dx": 4,
+    "musculus_intercostalis_externus_01_dx": 3
    }
   },
   "statut": "incertain",
@@ -515,11 +519,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 36.1,
+   "volume_cm3": 31.7,
    "encombrement_mm": [
-    95,
+    96,
     70,
-    22
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -527,9 +531,9 @@
   "origine_et_terminaison": {
    "texte": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde",
    "surfaces_de_contact_cm2": {
-    "costa_02_sn": 9.8,
-    "costa_03_sn": 6.2,
-    "scapula_sn": 0.4
+    "costa_02_sn": 8.6,
+    "costa_03_sn": 4.9,
+    "scapula_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -548,18 +552,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 25,
+   "part_de_la_surface_pct": 31,
    "compris": "tendon du petit pectoral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_sn": 26,
-    "musculus_intercostalis_externus_02_sn": 6,
+    "musculus_pectoralis_major_sn": 40,
+    "musculus_deltoideus_sn": 6,
+    "musculus_intercostalis_externus_02_sn": 5,
     "musculus_intercostalis_externus_01_sn": 4,
-    "musculus_intercostalis_internus_02_sn": 4,
+    "musculus_intercostalis_internus_02_sn": 3,
     "musculus_obliquus_externus_abdominis_sn": 3,
-    "musculus_deltoideus_sn": 2,
-    "musculus_intercostalis_externus_03_sn": 2,
     "musculus_intercostalis_internus_01_sn": 2
    }
   },
@@ -582,11 +585,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 54.7,
+   "volume_cm3": 66.3,
    "encombrement_mm": [
-    153,
+    134,
     78,
-    21
+    23
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -594,8 +597,7 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_04": 0.3,
-    "scapula_dx": 9.8
+    "scapula_dx": 10.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -608,16 +610,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 6,
+   "part_de_la_surface_pct": 7,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_dx": 38,
-    "musculus_longissimus_thoracis_dx": 14,
+    "musculus_trapezius_dx": 40,
+    "musculus_longissimus_thoracis_dx": 9,
     "musculi_transversospinales_dx": 6,
-    "musculus_iliocostalis_dx": 6,
-    "musculus_serratus_anterior_dx": 2
+    "musculus_iliocostalis_dx": 5,
+    "musculus_infraspinatus_dx": 3,
+    "musculus_serratus_anterior_dx": 3,
+    "musculus_subscapularis_dx": 2
    }
   },
   "statut": "incertain",
@@ -639,11 +643,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 53.5,
+   "volume_cm3": 67.7,
    "encombrement_mm": [
-    135,
-    80,
-    20
+    119,
+    82,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -652,7 +656,7 @@
    "texte": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula",
    "surfaces_de_contact_cm2": {
     "vertebra_thoracica_04": 0.2,
-    "scapula_sn": 9.4
+    "scapula_sn": 9.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -665,15 +669,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 5,
+   "part_de_la_surface_pct": 7,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_sn": 37,
-    "musculus_longissimus_thoracis_sn": 15,
-    "musculus_iliocostalis_sn": 6,
-    "musculi_transversospinales_sn": 5
+    "musculus_trapezius_sn": 40,
+    "musculus_longissimus_thoracis_sn": 11,
+    "musculi_transversospinales_sn": 6,
+    "musculus_iliocostalis_sn": 4,
+    "musculus_infraspinatus_sn": 2
    }
   },
   "statut": "extrapole",
@@ -695,11 +700,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 175.4,
+   "volume_cm3": 258.4,
    "encombrement_mm": [
-    231,
-    117,
-    44
+    225,
+    119,
+    50
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -707,16 +712,16 @@
   "origine_et_terminaison": {
    "texte": "De la face externe des huit ou neuf premières côtes à la face costale du bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 1.7,
+    "costa_01_dx": 1.8,
     "costa_02_dx": 12.9,
-    "costa_03_dx": 10.8,
-    "costa_04_dx": 13.9,
-    "costa_05_dx": 19.1,
-    "costa_06_dx": 23.9,
-    "costa_07_dx": 20.2,
-    "costa_08_dx": 11.0,
-    "costa_09_dx": 5.2,
-    "scapula_dx": 15.5
+    "costa_03_dx": 12.5,
+    "costa_04_dx": 12.2,
+    "costa_05_dx": 18.0,
+    "costa_06_dx": 23.7,
+    "costa_07_dx": 23.0,
+    "costa_08_dx": 15.8,
+    "costa_09_dx": 4.7,
+    "scapula_dx": 16.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -740,8 +745,16 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_subscapularis_dx": 9,
-    "musculus_latissimus_dorsi_dx": 3
+    "musculus_subscapularis_dx": 11,
+    "musculus_latissimus_dorsi_dx": 6,
+    "musculus_intercostalis_externus_06_dx": 5,
+    "musculus_intercostalis_externus_05_dx": 4,
+    "musculus_intercostalis_externus_07_dx": 4,
+    "musculus_intercostalis_internus_06_dx": 4,
+    "musculus_intercostalis_externus_08_dx": 3,
+    "musculus_intercostalis_internus_05_dx": 3,
+    "musculus_intercostalis_internus_07_dx": 3,
+    "musculus_intercostalis_externus_01_dx": 2
    }
   },
   "statut": "incertain",
@@ -763,11 +776,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 179.8,
+   "volume_cm3": 277.6,
    "encombrement_mm": [
-    239,
-    121,
-    48
+    237,
+    124,
+    51
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -775,16 +788,16 @@
   "origine_et_terminaison": {
    "texte": "De la face externe des huit ou neuf premières côtes à la face costale du bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 1.8,
-    "costa_02_sn": 12.8,
-    "costa_03_sn": 6.9,
-    "costa_04_sn": 10.7,
-    "costa_05_sn": 20.2,
-    "costa_06_sn": 23.7,
-    "costa_07_sn": 18.2,
-    "costa_08_sn": 11.1,
-    "costa_09_sn": 4.5,
-    "scapula_sn": 15.3
+    "costa_01_sn": 1.5,
+    "costa_02_sn": 12.9,
+    "costa_03_sn": 8.4,
+    "costa_04_sn": 9.0,
+    "costa_05_sn": 18.8,
+    "costa_06_sn": 23.8,
+    "costa_07_sn": 22.1,
+    "costa_08_sn": 14.8,
+    "costa_09_sn": 3.9,
+    "scapula_sn": 17.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -808,19 +821,16 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_subscapularis_sn": 7,
-    "musculus_intercostalis_externus_06_sn": 6,
-    "musculus_intercostalis_externus_05_sn": 5,
-    "musculus_intercostalis_externus_04_sn": 4,
-    "musculus_intercostalis_externus_07_sn": 4,
-    "musculus_intercostalis_internus_06_sn": 4,
+    "musculus_subscapularis_sn": 9,
+    "musculus_intercostalis_externus_07_sn": 5,
+    "musculus_latissimus_dorsi_sn": 5,
+    "musculus_intercostalis_externus_06_sn": 4,
+    "musculus_intercostalis_externus_05_sn": 3,
     "musculus_intercostalis_externus_08_sn": 3,
     "musculus_intercostalis_internus_05_sn": 3,
+    "musculus_intercostalis_internus_06_sn": 3,
     "musculus_intercostalis_internus_07_sn": 3,
-    "musculus_latissimus_dorsi_sn": 3,
-    "musculus_intercostalis_externus_01_sn": 2,
-    "musculus_intercostalis_externus_02_sn": 2,
-    "musculus_intercostalis_internus_04_sn": 2
+    "musculus_intercostalis_externus_04_sn": 2
    }
   },
   "statut": "extrapole",
@@ -842,10 +852,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.7,
    "encombrement_mm": [
     77,
-    15,
+    13,
     12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -855,8 +865,8 @@
    "texte": "De la première côte et de son cartilage au sillon de la face inférieure de la clavicule",
    "surfaces_de_contact_cm2": {
     "costa_01_dx": 1.3,
-    "cartilago_costalis_01_dx": 0.7,
-    "clavicula_dx": 7.2
+    "cartilago_costalis_01_dx": 0.5,
+    "clavicula_dx": 7.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -869,12 +879,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 56,
+   "part_de_la_surface_pct": 60,
    "compris": "tendon du subclavier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_dx": 9
+    "musculus_pectoralis_major_dx": 21
    }
   },
   "statut": "incertain",
@@ -898,9 +908,9 @@
    "forme": null,
    "volume_cm3": 3.8,
    "encombrement_mm": [
-    79,
-    16,
-    12
+    78,
+    13,
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -908,8 +918,8 @@
   "origine_et_terminaison": {
    "texte": "De la première côte et de son cartilage au sillon de la face inférieure de la clavicule",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 1.3,
-    "cartilago_costalis_01_sn": 1.0,
+    "costa_01_sn": 1.1,
+    "cartilago_costalis_01_sn": 0.7,
     "clavicula_sn": 6.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -923,12 +933,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 58,
+   "part_de_la_surface_pct": 62,
    "compris": "tendon du subclavier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_sn": 10
+    "musculus_pectoralis_major_sn": 18
    }
   },
   "statut": "extrapole",
@@ -950,11 +960,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 170.1,
+   "volume_cm3": 314.3,
    "encombrement_mm": [
-    324,
-    140,
-    60
+    319,
+    145,
+    65
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -981,16 +991,114 @@
   "origine_et_terminaison": {
    "texte": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_02": 0.5,
-    "vertebra_thoracica_03": 1.0,
-    "vertebra_thoracica_04": 0.8,
-    "vertebra_thoracica_05": 0.5,
+    "vertebra_thoracica_01": 0.4,
+    "vertebra_thoracica_02": 0.6,
+    "vertebra_thoracica_03": 1.4,
+    "vertebra_thoracica_04": 2.7,
+    "vertebra_thoracica_05": 0.9,
     "vertebra_thoracica_06": 0.9,
     "vertebra_thoracica_07": 0.9,
-    "vertebra_cervicalis_7": 0.3,
-    "scapula_dx": 10.5,
-    "clavicula_dx": 2.8,
+    "vertebra_thoracica_08": 0.5,
+    "vertebra_cervicalis_7": 0.5,
+    "scapula_dx": 10.8,
+    "clavicula_dx": 1.9,
     "os_occipitale": 1.4
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": [
+    {
+     "portion": null,
+     "angle_pennation_deg": 43.5,
+     "longueur_fascicules_cm": 5.0
+    }
+   ],
+   "sujets": 1,
+   "source": "ruggiero_2016",
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 25,
+   "compris": "aponévrose médiane du trapèze, lame d’insertion de la partie descendante du trapèze"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_rhomboideus_major_et_minor_dx": 13,
+    "musculus_supraspinatus_dx": 6,
+    "musculus_trapezius_sn": 5,
+    "musculus_splenius_capitis_et_cervicis_dx": 4,
+    "musculus_semispinalis_capitis_dx": 3,
+    "musculi_transversospinales_dx": 3,
+    "musculus_longissimus_thoracis_dx": 3,
+    "musculus_levator_scapulae_dx": 3,
+    "musculus_spinalis_thoracis_dx": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_trapezius_sn",
+  "identification": {
+   "terme_latin": "Musculus trapezius (sn)",
+   "terme_francais": "Muscle trapèze, côté gauche",
+   "ta2_id": 2226,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Dos",
+   "loge_ou_groupe": "muscles extrinsèques, vers le membre supérieur",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 324.6,
+   "encombrement_mm": [
+    314,
+    153,
+    71
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": [
+   {
+    "ta2_id": 2227,
+    "terme_latin": "Pars descendens",
+    "terme_francais": "Partie descendante",
+    "attache_decisive": "clavicule"
+   },
+   {
+    "ta2_id": 2228,
+    "terme_latin": "Pars transversa",
+    "terme_francais": "Partie transverse",
+    "attache_decisive": "processus épineux de C7 à T3"
+   },
+   {
+    "ta2_id": 2229,
+    "terme_latin": "Pars ascendens",
+    "terme_francais": "Partie ascendante",
+    "attache_decisive": "processus épineux de T4 à T12"
+   }
+  ],
+  "origine_et_terminaison": {
+   "texte": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula",
+   "surfaces_de_contact_cm2": {
+    "vertebra_thoracica_01": 0.6,
+    "vertebra_thoracica_02": 0.8,
+    "vertebra_thoracica_03": 1.4,
+    "vertebra_thoracica_04": 1.7,
+    "vertebra_thoracica_05": 1.1,
+    "vertebra_thoracica_06": 0.9,
+    "vertebra_thoracica_07": 0.7,
+    "vertebra_thoracica_08": 0.8,
+    "vertebra_cervicalis_7": 0.4,
+    "scapula_sn": 9.7,
+    "clavicula_sn": 2.0,
+    "os_occipitale": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1014,106 +1122,15 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rhomboideus_major_et_minor_dx": 13,
-    "musculus_splenius_capitis_et_cervicis_dx": 4,
-    "musculus_trapezius_sn": 3,
-    "musculus_semispinalis_capitis_dx": 2,
-    "musculi_transversospinales_dx": 2,
-    "musculus_longissimus_thoracis_dx": 2,
-    "musculus_spinalis_thoracis_dx": 2
-   }
-  },
-  "statut": "incertain",
-  "validation": "V2"
- },
- {
-  "id": "musculus_trapezius_sn",
-  "identification": {
-   "terme_latin": "Musculus trapezius (sn)",
-   "terme_francais": "Muscle trapèze, côté gauche",
-   "ta2_id": 2226,
-   "synonymes": null,
-   "lateralite": "gauche"
-  },
-  "classification": {
-   "region": "Dos",
-   "loge_ou_groupe": "muscles extrinsèques, vers le membre supérieur",
-   "plan": null
-  },
-  "morphologie": {
-   "forme": null,
-   "volume_cm3": 173.7,
-   "encombrement_mm": [
-    321,
-    149,
-    64
-   ],
-   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
-  },
-  "subdivisions": [
-   {
-    "ta2_id": 2227,
-    "terme_latin": "Pars descendens",
-    "terme_francais": "Partie descendante",
-    "attache_decisive": "clavicule"
-   },
-   {
-    "ta2_id": 2228,
-    "terme_latin": "Pars transversa",
-    "terme_francais": "Partie transverse",
-    "attache_decisive": "processus épineux de C7 à T3"
-   },
-   {
-    "ta2_id": 2229,
-    "terme_latin": "Pars ascendens",
-    "terme_francais": "Partie ascendante",
-    "attache_decisive": "processus épineux de T4 à T12"
-   }
-  ],
-  "origine_et_terminaison": {
-   "texte": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula",
-   "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_02": 0.7,
-    "vertebra_thoracica_03": 0.8,
-    "vertebra_thoracica_04": 1.1,
-    "vertebra_thoracica_05": 0.7,
-    "vertebra_thoracica_06": 0.9,
-    "vertebra_thoracica_07": 0.7,
-    "vertebra_cervicalis_7": 0.3,
-    "scapula_sn": 9.6,
-    "clavicula_sn": 3.0,
-    "os_occipitale": 1.4
-   },
-   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
-  },
-  "trajet": null,
-  "architecture": {
-   "mesures_publiees": [
-    {
-     "portion": null,
-     "angle_pennation_deg": 43.5,
-     "longueur_fascicules_cm": 5.0
-    }
-   ],
-   "sujets": 1,
-   "source": "ruggiero_2016",
-   "qualitatif": null,
-   "sources_qualitatif": []
-  },
-  "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 23,
-   "compris": "aponévrose médiane du trapèze, lame d’insertion de la partie descendante du trapèze"
-  },
-  "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
     "musculus_rhomboideus_major_et_minor_sn": 13,
+    "musculus_supraspinatus_sn": 6,
+    "musculus_trapezius_dx": 5,
     "musculus_splenius_capitis_et_cervicis_sn": 4,
-    "musculus_trapezius_dx": 3,
-    "musculus_semispinalis_capitis_sn": 2,
-    "musculi_transversospinales_sn": 2,
-    "musculus_longissimus_thoracis_sn": 2,
-    "musculus_spinalis_thoracis_sn": 2,
-    "musculus_levator_scapulae_sn": 2
+    "musculus_semispinalis_capitis_sn": 3,
+    "musculi_transversospinales_sn": 3,
+    "musculus_longissimus_thoracis_sn": 3,
+    "musculus_levator_scapulae_sn": 3,
+    "musculus_spinalis_thoracis_sn": 2
    }
   },
   "statut": "extrapole",

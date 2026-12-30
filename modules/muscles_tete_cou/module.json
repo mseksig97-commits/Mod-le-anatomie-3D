@@ -1,7 +1,7 @@
 {
  "id": "muscles_tete_cou",
  "titre": "Muscles, tendons et fascias de la tête et du cou",
- "type_modele": "individuel",
+ "type_modele": "reference",
  "individus": [
   {
    "id": "vh_femme",
@@ -10,7 +10,7 @@
    "source": "nlm_vhp"
   }
  ],
- "population_et_methode": null,
+ "population_et_methode": "Muscles relevés sur une femme (vh_femme), puis lissés et agrandis pour figurer un homme musclé sur ce même squelette. Facteurs de grossissement choisis. Méthode : modules/muscles_membre_superieur/reconstruction/unites/README.md.",
  "recalage": null,
  "usage_commercial": null,
  "unite": "mm",

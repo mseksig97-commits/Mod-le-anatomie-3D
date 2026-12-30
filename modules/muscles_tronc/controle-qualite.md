@@ -4,6 +4,17 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles du tronc, de face, de dos et de côté](modele/apercu.jpg)
 
+## Forme idéalisée d’un homme musclé (30 décembre 2026)
+
+24 muscles de ce module ont été lissés le long de leurs fibres et agrandis ou déplacés ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les volumes et écarts donnés dans les sections suivantes sont ceux d’avant cette étape.** Détail par muscle : [grille-controle.json](grille-controle.json) et [parametres-muscles.json](parametres-muscles.json).
+
+- Maillages : aucune arête ouverte, aucune face en double, aucune normale vers l’intérieur. Auto-intersections dans 47 muscles sur 68, non corrigées.
+- Os : 37 contacts de plus de 0,5 mm, 1,1 mm au plus.
+- Muscles voisins : 132 recouvrements de plus de 0,5 mm, dont 72 de plus de 1 mm, 4,4 mm au plus. Les chefs qui partagent un tendon sont exclus. Une même paire peut compter deux fois.
+- Attaches : os touchés par chaque muscle comparés à ceux d’avant l’étape. L’étendue des surfaces d’attache n’est pas validée.
+- Ligne blanche de 4 à 9 mm de large selon la hauteur, choisie. Le relevé du sujet donnait 9 à 48 mm.
+- Non validé : volumes, contours et architecture, faute de comparaison avec un homme musclé réel.
+
 ## Muscles unis à leurs tendons (30 décembre 2026)
 
 Les 24 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.
@@ -13,7 +24,7 @@ Les 24 muscles relevés de ce module sont maintenant d'une seule pièce avec leu
 - Surface finale comparée au relevé de droite, 12 muscles : pour la moitié d'entre eux, 95 % des points du relevé sont à moins de 3,0 mm. Plus grands écarts : transverse de l'abdomen (18 mm au plus), dentelé postéro-inférieur (16 mm) et oblique interne (25 mm), sur leurs bords libres.
 - Volume gauche par rapport au droit : de −6 à 10 %, médiane 0 %. Le plus grand écart concerne : muscle carré des lombes. Il vient du report sur des os un peu différents, pas d'une observation.
 - L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
-- Ligne blanche refaite entre les deux aponévroses, de 9 à 48 mm de large selon la hauteur. Cette largeur vient du relevé des droits, elle reste bien plus grande que dans l'étude citée plus bas.
+- Avant la forme idéalisée : ligne blanche refaite entre les deux aponévroses, de 9 à 48 mm de large selon la hauteur. Cette largeur vient du relevé des droits, elle reste bien plus grande que dans l'étude citée plus bas.
 - L'aponévrose de l'oblique externe comprend la lame antérieure de la gaine du droit.
 - Droit de l'abdomen : quatre intersections, à la hauteur lue sur les coupes à droite. Bandes et zigzag dessinés.
 - Intercostaux et nappes de gauche : portés du côté droit, puis sortis des côtes par un déplacement de 2,8 mm au plus.
@@ -60,7 +71,7 @@ Diaphragme : 283,6 cm³, valeur qui dépend de l'épaisseur choisie. Aucune vale
 | Ligne blanche, 3 cm au-dessus de l'ombilic | 38,4 mm | 13 ± 7 mm, femmes nullipares de 20 à 45 ans (`beer_2009`) |
 | Ligne arquée, part de la distance de la symphyse à l'ombilic | 70 % | 70,2 % (`loukas_2008`) |
 
-La ligne blanche est nettement plus large que dans l'étude. L'écart est lu sur les coupes, mais sa cause n'est pas établie. La hauteur de la ligne arquée a été réglée sur l'étude : son accord ne prouve rien.
+Avant la forme idéalisée, la ligne blanche était nettement plus large que dans l'étude. L'écart est lu sur les coupes, mais sa cause n'est pas établie. La hauteur de la ligne arquée a été réglée sur l'étude : son accord ne prouve rien.
 
 ## Défauts visibles
 

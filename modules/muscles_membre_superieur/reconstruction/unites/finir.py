@@ -10,7 +10,7 @@ class O:pass
 def charger(f):
     z=np.load(f);o=O();o.nom=f.split('/')[-1][:-4];o.lo=z['lo'];o.f=z['f'];o.n=o.f.shape;o.hi=o.lo+np.array(o.n)*H;o.b0=z['v'].min(0);o.b1=z['v'].max(0);return o
 def un(a):
-    f,D,BX=a;s=f[-6:-4];o=charger(f);F=o.f.astype('f4');G=F.copy();z=np.load(f)
+    f,D,BX=a;s=f[-6:-4];o=charger(f);F=o.f.astype('f4');G=F.copy();z=np.load(f);KA=cKDTree(z['v']);TA=z['T']
     for g in glob.glob(f'{D}/*.npz'):
         if g==f:continue
         b0,b1=BX[g]
@@ -26,8 +26,15 @@ def un(a):
         if ra is not None and rb is not None and ra!=rb:
             if ra>rb:G[ix]=np.minimum(G[ix],-fb[m]-.5)
             continue
-        G[ix]=np.minimum(G[ix],(F[ix]-fb[m])/2-.25)
-    if 'ame' in z.files and len(z['ame']) and fam(o.nom[:-3])==o.nom[:-3]:                         # l'âme du tendon n'est jamais coupée
+        if not len(q):continue
+        # le tendon garde sa section, la chair voisine s'écarte
+        if not meme:
+            P=q*H+o.lo
+            with np.load(g) as y:vb,Tb=y['v'],y['T']
+            c=((vb>P.min(0)-4)&(vb<P.max(0)+4)).all(1);tb=Tb[c][cKDTree(vb[c]).query(P)[1]]>.5 if c.any() else np.zeros(len(P),bool);ta=TA[KA.query(P)[1]]>.5
+        else:ta=tb=np.zeros(len(q),bool)
+        x=(F[ix]-fb[m])/2-.25;x=np.where(ta&~tb,F[ix],np.where(tb&~ta,-fb[m]-.5,x));G[ix]=np.minimum(G[ix],x)
+    if 'ame' in z.files and len(z['ame']) and True:                         # l'âme du tendon n'est jamais coupée
         sk=np.zeros(o.n,bool);i=np.round((z['ame']-o.lo)/H).astype(int);i=i[((i>=0)&(i<np.array(o.n))).all(1)];sk[tuple(i.T)]=1;G=np.maximum(G,(.95-edt.edt(np.ascontiguousarray(~sk),anisotropy=(H,)*3)).clip(-6).astype('f4'))
     m=O();m.f=G;m.lo=o.lo;v,t=Muscle.maillage(m,G);v,t=alleger(v,t);T=cKDTree(z['v']);d,i=T.query(v,k=3);w=1/(d+.05)**2;w/=w.sum(1,keepdims=True)
     q=v[t];return o.nom,v.astype('f4'),t,(z['T'][i]*w).sum(1).astype('f4'),(z['p'][i]*w[...,None]).sum(1).astype('f4'),float(np.einsum('ij,ij->',q[:,0],np.cross(q[:,1],q[:,2]))/6000)
@@ -37,6 +44,6 @@ if __name__=='__main__':
         with np.load(g) as y:BX[g]=(y['v'].min(0),y['v'].max(0))
     if len(sys.argv)>3:G_=[g for g in BX if re.search(sys.argv[3],g)]
     else:G_=list(BX)
-    with ProcessPoolExecutor(4) as X:
+    with ProcessPoolExecutor(3) as X:
         for n,v,t,T,p,V in X.map(un,[(f,D,BX) for f in sorted(G_)]):print(n,len(t),round(V,1),flush=True);R.update({n+'/v':v,n+'/t':t,n+'/T':T,n+'/p':p});ME[n]=V
     np.savez(sys.argv[2],**R);json.dump({k:round(x,1) for k,x in ME.items()},open(sys.argv[2][:-4]+'.json','w'),indent=0);print(len(ME))

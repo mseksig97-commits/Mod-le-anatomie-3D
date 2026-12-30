@@ -471,7 +471,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -489,7 +491,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.7,
+    "valeur": 3.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -497,14 +499,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 3.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 3.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -528,7 +530,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -546,7 +550,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.6,
+    "valeur": 3.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -554,14 +558,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 3.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 3.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -585,7 +589,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -603,7 +609,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.4,
+    "valeur": 6.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -611,14 +617,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 6.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 6.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -642,7 +648,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -660,7 +668,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 5.8,
+    "valeur": 5.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -668,14 +676,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 5.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 5.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -700,7 +708,9 @@
    "Deux muscles réunis en une pièce, leur limite n’étant pas visible",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -718,7 +728,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 24.6,
+    "valeur": 26.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -726,14 +736,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 24.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 26.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -758,7 +768,9 @@
    "Deux muscles réunis en une pièce, leur limite n’étant pas visible",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -776,7 +788,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 22.7,
+    "valeur": 23.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -784,14 +796,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 22.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 23.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -816,7 +828,9 @@
    "Chefs oblique et transverse non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -834,7 +848,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 13.1,
+    "valeur": 11.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -842,14 +856,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 13.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 11.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -874,7 +888,9 @@
    "Chefs oblique et transverse non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -892,7 +908,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 12.7,
+    "valeur": 10.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -900,14 +916,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 12.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 10.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -930,7 +946,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -948,7 +966,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 15.6,
+    "valeur": 18.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -956,14 +974,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 15.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 18.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -986,7 +1004,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1004,7 +1024,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 14.7,
+    "valeur": 17.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1012,14 +1032,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 14.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 17.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1045,7 +1065,9 @@
    "Expansion aponévrotique (aponeurosis bicipitalis) non représentée",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1063,7 +1085,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 120.1,
+    "valeur": 223.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1071,14 +1093,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 120.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 223.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1104,7 +1126,9 @@
    "Expansion aponévrotique (aponeurosis bicipitalis) non représentée",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1122,7 +1146,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 119.0,
+    "valeur": 220.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1130,14 +1154,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 119.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 220.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1162,7 +1186,9 @@
    "Tendon non séparé du ventre",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1180,7 +1206,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 126.9,
+    "valeur": 182.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1188,14 +1214,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 126.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 182.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1220,7 +1246,9 @@
    "Tendon non séparé du ventre",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1238,7 +1266,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 123.5,
+    "valeur": 177.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1246,14 +1274,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 123.5
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 177.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1277,7 +1305,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1295,7 +1325,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 43.9,
+    "valeur": 62.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1303,14 +1333,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 43.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 62.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1334,7 +1364,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1352,7 +1384,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 42.6,
+    "valeur": 60.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1360,14 +1392,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 42.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 60.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1391,7 +1423,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1409,7 +1443,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 21.8,
+    "valeur": 24.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1417,14 +1451,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 21.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 24.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1448,7 +1482,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1466,7 +1502,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 22.0,
+    "valeur": 24.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1474,14 +1510,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 22.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 24.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1505,7 +1541,9 @@
    "Trois parties délimitées par calcul, sans cloison",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,65 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1523,7 +1561,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 331.3,
+    "valeur": 515.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1531,14 +1569,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 331.3
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 515.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1562,7 +1600,9 @@
    "Trois parties délimitées par calcul, sans cloison",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,65 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1580,7 +1620,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 326.6,
+    "valeur": 505.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1588,14 +1628,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 326.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 505.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1619,7 +1659,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1637,7 +1679,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 20.9,
+    "valeur": 33.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1645,14 +1687,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 20.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 33.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1676,7 +1718,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1694,7 +1738,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 20.4,
+    "valeur": 32.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1702,14 +1746,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 20.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 32.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1733,7 +1777,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1751,7 +1797,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 28.5,
+    "valeur": 43.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1759,14 +1805,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 28.5
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 43.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1790,7 +1836,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1808,7 +1856,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 27.8,
+    "valeur": 43.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1816,14 +1864,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 27.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 43.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1848,7 +1896,9 @@
    "Deux chefs réunis",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1866,7 +1916,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 13.7,
+    "valeur": 22.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1874,14 +1924,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 13.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 22.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1906,7 +1956,9 @@
    "Deux chefs réunis",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -1924,7 +1976,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 13.0,
+    "valeur": 21.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1932,14 +1984,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 13.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 21.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -1963,7 +2015,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -1981,7 +2035,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 8.6,
+    "valeur": 10.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1989,14 +2043,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 8.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 10.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2020,7 +2074,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2038,7 +2094,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 8.1,
+    "valeur": 9.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2046,14 +2102,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 8.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 9.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2078,7 +2134,9 @@
    "Faisceaux des doigts non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2096,7 +2154,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 37.0,
+    "valeur": 60.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2104,14 +2162,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 37.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 60.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2136,7 +2194,9 @@
    "Faisceaux des doigts non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2154,7 +2214,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 35.4,
+    "valeur": 58.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2162,14 +2222,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 35.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 58.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2193,7 +2253,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2211,7 +2273,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.7,
+    "valeur": 2.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2219,14 +2281,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 2.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2250,7 +2312,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2268,7 +2332,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.4,
+    "valeur": 2.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2276,14 +2340,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 2.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2307,7 +2371,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2325,7 +2391,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.9,
+    "valeur": 7.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2333,14 +2399,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 6.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 7.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2364,7 +2430,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2382,7 +2450,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.3,
+    "valeur": 6.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2390,14 +2458,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 6.3
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 6.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2422,7 +2490,9 @@
    "Un petit coin musculaire voisin, peut-être le long palmaire, y est inclus",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2440,7 +2510,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 19.6,
+    "valeur": 32.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2448,14 +2518,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 19.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 32.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2480,7 +2550,9 @@
    "Un petit coin musculaire voisin, peut-être le long palmaire, y est inclus",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2498,7 +2570,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 19.4,
+    "valeur": 31.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2506,14 +2578,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 19.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 31.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2538,7 +2610,9 @@
    "Deux chefs réunis",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2556,7 +2630,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 37.4,
+    "valeur": 62.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2564,14 +2638,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 37.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 62.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2596,7 +2670,9 @@
    "Deux chefs réunis",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2614,7 +2690,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 37.6,
+    "valeur": 63.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2622,14 +2698,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 37.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 63.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2653,7 +2729,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2679,14 +2757,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
     "valeur_modele": 3.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2710,7 +2788,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -2728,7 +2808,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.5,
+    "valeur": 3.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2736,14 +2816,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 3.5
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 3.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2768,7 +2848,9 @@
    "Faisceaux des doigts non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2786,7 +2868,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 68.9,
+    "valeur": 108.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2794,14 +2876,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 68.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 108.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2826,7 +2908,9 @@
    "Faisceaux des doigts non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2844,7 +2928,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 66.7,
+    "valeur": 104.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2852,14 +2936,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 66.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 104.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2884,7 +2968,9 @@
    "Chefs et faisceaux des doigts non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2902,7 +2988,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 82.9,
+    "valeur": 129.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2910,14 +2996,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 82.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 129.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -2942,7 +3028,9 @@
    "Chefs et faisceaux des doigts non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -2960,7 +3048,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 81.4,
+    "valeur": 127.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2968,14 +3056,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 81.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 127.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3000,7 +3088,9 @@
    "Chefs superficiel et profond non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3026,14 +3116,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
     "valeur_modele": 2.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3058,7 +3148,9 @@
    "Chefs superficiel et profond non séparés",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3076,7 +3168,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.7,
+    "valeur": 2.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3084,14 +3176,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 2.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3115,7 +3207,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -3133,7 +3227,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 19.0,
+    "valeur": 24.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3141,14 +3235,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 19.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 24.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3172,7 +3266,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -3190,7 +3286,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 19.1,
+    "valeur": 23.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3198,14 +3294,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 19.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 23.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3228,7 +3324,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -3246,7 +3344,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 96.5,
+    "valeur": 143.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3254,14 +3352,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 96.5
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 143.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3284,7 +3382,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -3302,7 +3402,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 96.9,
+    "valeur": 143.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3310,14 +3410,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 96.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 143.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3341,7 +3441,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3359,7 +3461,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 9.4,
+    "valeur": 8.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3367,14 +3469,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 9.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 8.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3398,7 +3500,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3416,7 +3520,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 10.1,
+    "valeur": 9.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3424,14 +3528,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 10.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 9.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3455,7 +3559,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3473,7 +3579,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 4.6,
+    "valeur": 4.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3481,14 +3587,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 4.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 4.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3512,7 +3618,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3530,7 +3638,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 5.0,
+    "valeur": 4.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3538,14 +3646,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 5.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 4.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3569,7 +3677,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3595,14 +3705,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
     "valeur_modele": 2.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3626,7 +3736,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3644,7 +3756,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.0,
+    "valeur": 2.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3652,14 +3764,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 3.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3683,7 +3795,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3701,7 +3815,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.8,
+    "valeur": 1.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3709,14 +3823,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 1.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 1.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3740,7 +3854,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3758,7 +3874,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.8,
+    "valeur": 1.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3766,14 +3882,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 1.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 1.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3797,7 +3913,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3815,7 +3933,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.9,
+    "valeur": 1.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3823,14 +3941,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 1.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 1.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3854,7 +3972,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3872,7 +3992,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.8,
+    "valeur": 1.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3880,14 +4000,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 1.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 1.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3911,7 +4031,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3937,14 +4059,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
     "valeur_modele": 2.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -3968,7 +4090,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -3986,7 +4110,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.2,
+    "valeur": 2.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3994,14 +4118,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 2.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4025,7 +4149,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4043,7 +4169,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.5,
+    "valeur": 2.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4051,14 +4177,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 2.5
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4082,7 +4208,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4100,7 +4228,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.4,
+    "valeur": 2.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4108,14 +4236,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 2.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4139,7 +4267,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4165,14 +4295,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
     "valeur_modele": 0.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4196,7 +4326,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4214,7 +4346,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.7,
+    "valeur": 0.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4222,14 +4354,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 0.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4253,7 +4385,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4271,7 +4405,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.8,
+    "valeur": 0.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4279,14 +4413,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 0.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4310,7 +4444,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4328,7 +4464,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.8,
+    "valeur": 0.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4336,14 +4472,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 0.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4367,7 +4503,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4385,7 +4523,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.4,
+    "valeur": 0.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4393,14 +4531,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 0.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4424,7 +4562,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4442,7 +4582,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.4,
+    "valeur": 0.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4450,14 +4590,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 0.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4481,7 +4621,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4499,7 +4641,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.2,
+    "valeur": 0.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4507,14 +4649,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 0.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4538,7 +4680,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4556,7 +4700,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 0.2,
+    "valeur": 0.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4564,14 +4708,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 0.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 0.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4595,7 +4739,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4613,7 +4759,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 4.4,
+    "valeur": 4.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4621,14 +4767,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 4.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 4.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4652,7 +4798,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4670,7 +4818,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 4.4,
+    "valeur": 4.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4678,14 +4826,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 4.4
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 4.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4709,7 +4857,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4727,7 +4877,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.8,
+    "valeur": 2.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4735,14 +4885,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 2.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4766,7 +4916,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4784,7 +4936,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.5,
+    "valeur": 2.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4792,14 +4944,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 2.5
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 2.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4908,7 +5060,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4926,7 +5080,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 10.7,
+    "valeur": 9.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4934,14 +5088,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 10.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 9.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -4965,7 +5119,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
   "mesures": [
    {
@@ -4983,7 +5139,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 9.6,
+    "valeur": 8.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4991,14 +5147,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 9.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 8.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5023,7 +5179,9 @@
    "Deux chefs réunis, passage du nerf médian non représenté",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5041,7 +5199,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 27.2,
+    "valeur": 42.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5049,14 +5207,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 27.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 42.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5081,7 +5239,9 @@
    "Deux chefs réunis, passage du nerf médian non représenté",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5099,7 +5259,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 26.9,
+    "valeur": 41.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5107,14 +5267,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 26.9
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 41.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5137,7 +5297,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5155,7 +5317,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 135.2,
+    "valeur": 162.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5163,14 +5325,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 135.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 162.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5193,7 +5355,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5211,7 +5375,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 134.6,
+    "valeur": 154.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5219,14 +5383,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 134.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 154.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5251,7 +5415,9 @@
    "Deux chefs réunis, passage du rameau profond du nerf radial non représenté",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5269,7 +5435,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 20.6,
+    "valeur": 23.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5277,14 +5443,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 20.6
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 23.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5309,7 +5475,9 @@
    "Deux chefs réunis, passage du rameau profond du nerf radial non représenté",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5327,7 +5495,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 20.1,
+    "valeur": 22.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5335,14 +5503,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 20.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 22.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5365,7 +5533,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5383,7 +5553,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 43.0,
+    "valeur": 67.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5391,14 +5561,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 43.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 67.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5421,7 +5591,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5439,7 +5611,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 41.3,
+    "valeur": 63.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5447,14 +5619,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 41.3
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 63.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5477,7 +5649,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5495,7 +5669,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 82.2,
+    "valeur": 127.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5503,14 +5677,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 82.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 127.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5533,7 +5707,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5551,7 +5727,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 83.3,
+    "valeur": 129.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5559,14 +5735,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 83.3
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 129.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5589,7 +5765,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5607,7 +5785,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 16.0,
+    "valeur": 18.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5615,14 +5793,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 16.0
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 18.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5645,7 +5823,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5663,7 +5843,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 15.8,
+    "valeur": 19.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5671,14 +5851,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 15.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 19.0
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5702,7 +5882,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5720,7 +5902,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 101.1,
+    "valeur": 186.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5728,14 +5910,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 101.1
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 186.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5759,7 +5941,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5777,7 +5961,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 100.8,
+    "valeur": 187.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5785,14 +5969,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 100.8
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 187.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5816,7 +6000,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5834,7 +6020,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 121.7,
+    "valeur": 226.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5842,14 +6028,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 121.7
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 226.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5873,7 +6059,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5891,7 +6079,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 122.2,
+    "valeur": 227.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5899,14 +6087,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 122.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 227.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5930,7 +6118,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -5948,7 +6138,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 35.2,
+    "valeur": 61.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5956,14 +6146,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle",
-    "valeur_modele": 35.2
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 61.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []
@@ -5987,7 +6177,9 @@
    "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi"
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
   "mesures": [
    {
@@ -6005,7 +6197,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 35.3,
+    "valeur": 60.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -6013,14 +6205,14 @@
     "sources": [
      "nlm_vhp_cryosections"
     ],
-    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
-    "valeur_modele": 35.3
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 60.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
   },
   "validation": "V2",
   "relectures": []

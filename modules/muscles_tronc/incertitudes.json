@@ -299,17 +299,6 @@
   "resolution": null
  },
  {
-  "id": "ligne_blanche_large",
-  "structures": [
-   "linea_alba"
-  ],
-  "description": "Écart entre les bords des deux muscles droits lu sur les coupes : 38,4 mm à 3 cm au-dessus de l’ombilic, contre 13 ± 7 mm chez des femmes jeunes sans grossesse (beer_2009). Écart réel, effet de la position, ou bord mince du muscle non reconnu : non départagé.",
-  "impact": "Ne pas prendre cette largeur pour une valeur de référence.",
-  "bloquante": false,
-  "etat": "ouverte",
-  "resolution": null
- },
- {
   "id": "pieces_absentes",
   "structures": [
    "centrum_tendineum_diaphragmatis",
@@ -617,6 +606,80 @@
   "description": "Synonymes, plan, forme et trajet non renseignés dans fiches-muscles.json. La région et la loge sont un classement du projet, sans source relevée.",
   "impact": "Fiches incomplètes.",
   "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "masse_idealisee",
+  "structures": [
+   "musculi_transversospinales_dx",
+   "musculi_transversospinales_sn",
+   "musculus_coccygeus_dx",
+   "musculus_coccygeus_sn",
+   "musculus_iliocostalis_dx",
+   "musculus_iliocostalis_sn",
+   "musculus_levator_ani_dx",
+   "musculus_levator_ani_sn",
+   "musculus_longissimus_thoracis_dx",
+   "musculus_longissimus_thoracis_sn",
+   "musculus_obliquus_externus_abdominis_dx",
+   "musculus_obliquus_externus_abdominis_sn",
+   "musculus_obliquus_internus_abdominis_dx",
+   "musculus_obliquus_internus_abdominis_sn",
+   "musculus_quadratus_lumborum_dx",
+   "musculus_quadratus_lumborum_sn",
+   "musculus_rectus_abdominis_dx",
+   "musculus_rectus_abdominis_sn",
+   "musculus_serratus_posterior_inferior_dx",
+   "musculus_serratus_posterior_inferior_sn",
+   "musculus_spinalis_thoracis_dx",
+   "musculus_spinalis_thoracis_sn",
+   "musculus_transversus_abdominis_dx",
+   "musculus_transversus_abdominis_sn"
+  ],
+  "description": "Relief lissé et volumes agrandis pour figurer un homme musclé, sur le squelette d’une femme. Les facteurs de grossissement sont choisis, sans mesure publiée.",
+  "impact": "Ne plus lire ici la musculature du sujet. Volumes, épaisseurs, contours et rapports fins ne sont pas ceux d’une personne réelle.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "fascias_reposes",
+  "structures": [
+   "fascia_transversalis_dx",
+   "fascia_transversalis_sn",
+   "lamina_posterior_vaginae_musculi_recti_abdominis_dx",
+   "lamina_posterior_vaginae_musculi_recti_abdominis_sn",
+   "linea_alba"
+  ],
+  "description": "Pièces déplacées avec les muscles agrandis, puis repoussées hors d’eux par calcul. Les cloisons profondes et les fascias de la scapula restent en partie traversés par les muscles.",
+  "impact": "Contact entre fascia et muscle non fiable.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "ligne_blanche_choisie",
+  "structures": [
+   "linea_alba"
+  ],
+  "description": "Largeur choisie, de 4 à 9 mm. Le relevé du sujet donnait de 9 à 48 mm. Les études lues donnent en moyenne 7 à 13 mm chez des femmes jeunes sans grossesse (beer_2009) et des médianes de 3 à 25 mm chez des adultes des deux sexes (kaufmann_2022).",
+  "impact": "Ne pas prendre cette largeur pour une mesure.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "paroi_abdominale_choisie",
+  "structures": [
+   "musculus_rectus_abdominis_dx",
+   "musculus_rectus_abdominis_sn",
+   "musculus_obliquus_externus_abdominis_dx",
+   "musculus_obliquus_externus_abdominis_sn"
+  ],
+  "description": "Trous du relevé de l’oblique externe comblés, haut du droit de l’abdomen et de sa gaine construit jusqu’aux cartilages 5 à 7, ventre rendu moins saillant, creux dessinés aux intersections tendineuses.",
+  "impact": "Bords, épaisseur et profondeur des creux non observés.",
+  "bloquante": true,
   "etat": "ouverte",
   "resolution": null
  }
