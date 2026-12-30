@@ -4,6 +4,19 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles de la tête et du cou, de face, de côté, de dos et de trois quarts](modele/apercu.jpg)
 
+## Muscles unis à leurs tendons (30 décembre 2026)
+
+Les 46 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.
+
+- Lancer de rayons sur un échantillon de points de chaque pièce et de chaque os : aucune pièce refaite ou reportée n'entre de plus de 1 mm dans un os, sauf le point signalé plus bas.
+- Os touchés par chaque muscle, à droite et à gauche, comparés à l'insertion attendue : les tendons coupés avant l'os ont été repris.
+- Surface finale comparée au relevé de droite, 23 muscles : pour la moitié d'entre eux, 95 % des points du relevé sont à moins de 1,8 mm. Plus grands écarts : muscles splénius (16 mm au plus), sur leur bord médial.
+- Volume gauche par rapport au droit : de −24 à 5 %, médiane −3 %. Le plus grand écart concerne : ventre inférieur du muscle omo-hyoïdien. Il vient du report sur des os un peu différents, pas d'une observation.
+- L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
+- Le mylo-hyoïdien droit a un point isolé compté dans l'os alvéolaire (7 mm au plus, un sommet sur mille). Non expliqué.
+- Le temporal gauche, incomplet au relevé, est remplacé par le report du droit.
+- Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
+
 ## Calage et limites
 
 - Crâne calé d'un bloc, mandibule, os hyoïde et vertèbres C1 à T2 un par un : contours superposés aux os visibles sur les coupes, à l'œil. L'os hyoïde a été ajusté à la main.

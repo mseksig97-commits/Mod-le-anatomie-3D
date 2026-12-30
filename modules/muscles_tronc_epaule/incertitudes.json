@@ -2,14 +2,10 @@
  {
   "id": "aucune_relecture",
   "structures": [
-   "aponeurosis_musculi_trapezii_dx",
-   "aponeurosis_musculi_trapezii_sn",
    "fascia_clavipectoralis_dx",
    "fascia_clavipectoralis_sn",
    "fascia_pectoralis_dx",
    "fascia_pectoralis_sn",
-   "fascia_thoracolumbalis_dx",
-   "fascia_thoracolumbalis_sn",
    "musculus_latissimus_dorsi_dx",
    "musculus_latissimus_dorsi_sn",
    "musculus_levator_scapulae_dx",
@@ -25,19 +21,7 @@
    "musculus_subclavius_dx",
    "musculus_subclavius_sn",
    "musculus_trapezius_dx",
-   "musculus_trapezius_sn",
-   "tendo_latissimus_dorsi_dx",
-   "tendo_latissimus_dorsi_sn",
-   "tendo_levator_scapulae_dx",
-   "tendo_levator_scapulae_sn",
-   "tendo_pectoralis_major_dx",
-   "tendo_pectoralis_major_sn",
-   "tendo_pectoralis_minor_dx",
-   "tendo_pectoralis_minor_sn",
-   "tendo_subclavius_dx",
-   "tendo_subclavius_sn",
-   "tendo_trapezii_pars_descendens_dx",
-   "tendo_trapezii_pars_descendens_sn"
+   "musculus_trapezius_sn"
   ],
   "description": "Aucun anatomiste n’a relu cette pièce.",
   "impact": "Forme, limite ou insertion possiblement erronée.",
@@ -72,52 +56,12 @@
   "resolution": null
  },
  {
-  "id": "construit_par_calcul",
-  "structures": [
-   "tendo_latissimus_dorsi_dx",
-   "tendo_latissimus_dorsi_sn",
-   "tendo_levator_scapulae_dx",
-   "tendo_levator_scapulae_sn",
-   "tendo_pectoralis_major_dx",
-   "tendo_pectoralis_major_sn",
-   "tendo_pectoralis_minor_dx",
-   "tendo_pectoralis_minor_sn",
-   "tendo_subclavius_dx",
-   "tendo_subclavius_sn",
-   "tendo_trapezii_pars_descendens_dx",
-   "tendo_trapezii_pars_descendens_sn"
-  ],
-  "description": "Tendon ou lame construit par calcul entre le muscle relevé et l’os. Son épaisseur est choisie.",
-  "impact": "Ne pas mesurer ni planifier un geste sur cette pièce.",
-  "bloquante": true,
-  "etat": "ouverte",
-  "resolution": null
- },
- {
-  "id": "hauteur_insertion_choisie",
-  "structures": [
-   "tendo_latissimus_dorsi_dx",
-   "tendo_latissimus_dorsi_sn",
-   "tendo_pectoralis_major_dx",
-   "tendo_pectoralis_major_sn"
-  ],
-  "description": "Hauteur d’insertion réglée sur des études d’autres sujets. Sur les coupes du sujet, le muscle grand pectoral touche bien l’humérus dans cette zone, mais le bord inférieur n’y a pas été mesuré.",
-  "impact": "L’accord avec les études ne prouve rien ; hauteur réelle chez ce sujet inconnue.",
-  "bloquante": false,
-  "etat": "ouverte",
-  "resolution": null
- },
- {
   "id": "fascia_calcule",
   "structures": [
-   "aponeurosis_musculi_trapezii_dx",
-   "aponeurosis_musculi_trapezii_sn",
    "fascia_clavipectoralis_dx",
    "fascia_clavipectoralis_sn",
    "fascia_pectoralis_dx",
-   "fascia_pectoralis_sn",
-   "fascia_thoracolumbalis_dx",
-   "fascia_thoracolumbalis_sn"
+   "fascia_pectoralis_sn"
   ],
   "description": "Nappe calculée. Son épaisseur, ses bords et ses continuités sont choisis.",
   "impact": "Adhérences et épaisseur réelles inconnues ; ne pas y lire un plan de dissection.",
@@ -141,9 +85,7 @@
   "id": "haut_du_trapeze",
   "structures": [
    "musculus_trapezius_dx",
-   "musculus_trapezius_sn",
-   "tendo_trapezii_pars_descendens_dx",
-   "tendo_trapezii_pars_descendens_sn"
+   "musculus_trapezius_sn"
   ],
   "description": "Au cou, le trapèze n’est plus qu’une couche mince. Il a été relu sur les coupes 1166 à 1257 avec le module muscles_tete_cou ; au-dessus, il se perd dans le tissu voisin. La tête du sujet n’a pas la même position sur les coupes et sur le scanner.",
   "impact": "Lame construite, sans muscle, sur les derniers centimètres jusqu’à l’occiput.",
@@ -196,16 +138,14 @@
   "description": "Volume de 1,75 cm³ à droite et 3,99 cm³ à gauche.",
   "impact": "L’écart peut venir du tracé, le muscle étant proche de la résolution des images.",
   "bloquante": false,
-  "etat": "ouverte",
-  "resolution": null
+  "etat": "levee",
+  "resolution": "Depuis le 30 décembre 2026, chaque muscle gauche est le report du muscle droit : le modèle ne montre plus cet écart, qui reste sans explication."
  },
  {
   "id": "grand_rond_et_grand_dorsal",
   "structures": [
    "musculus_latissimus_dorsi_dx",
-   "musculus_latissimus_dorsi_sn",
-   "tendo_latissimus_dorsi_dx",
-   "tendo_latissimus_dorsi_sn"
+   "musculus_latissimus_dorsi_sn"
   ],
   "description": "Limite avec le grand rond suivie sur une cloison visible près de l’angle inférieur de la scapula, moins nette vers l’humérus. Les deux tendons sont souvent unis en partie ; ici ils sont séparés.",
   "impact": "Partage approximatif près de l’humérus.",
@@ -216,14 +156,10 @@
  {
   "id": "pieces_absentes",
   "structures": [
-   "aponeurosis_musculi_trapezii_dx",
-   "aponeurosis_musculi_trapezii_sn",
    "fascia_clavipectoralis_dx",
    "fascia_clavipectoralis_sn",
    "fascia_pectoralis_dx",
    "fascia_pectoralis_sn",
-   "fascia_thoracolumbalis_dx",
-   "fascia_thoracolumbalis_sn",
    "musculus_latissimus_dorsi_dx",
    "musculus_latissimus_dorsi_sn",
    "musculus_levator_scapulae_dx",
@@ -239,19 +175,7 @@
    "musculus_subclavius_dx",
    "musculus_subclavius_sn",
    "musculus_trapezius_dx",
-   "musculus_trapezius_sn",
-   "tendo_latissimus_dorsi_dx",
-   "tendo_latissimus_dorsi_sn",
-   "tendo_levator_scapulae_dx",
-   "tendo_levator_scapulae_sn",
-   "tendo_pectoralis_major_dx",
-   "tendo_pectoralis_major_sn",
-   "tendo_pectoralis_minor_dx",
-   "tendo_pectoralis_minor_sn",
-   "tendo_subclavius_dx",
-   "tendo_subclavius_sn",
-   "tendo_trapezii_pars_descendens_dx",
-   "tendo_trapezii_pars_descendens_sn"
+   "musculus_trapezius_sn"
   ],
   "description": "Fascia axillaire, bourses et arcs tendineux non représentés.",
   "impact": "Rapports incomplets au creux axillaire et à la nuque.",
@@ -260,8 +184,10 @@
   "resolution": null
  },
  {
-  "id": "cote_gauche_reporte",
+  "id": "cote_gauche_symetrique",
   "structures": [
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_sn",
    "musculus_latissimus_dorsi_sn",
    "musculus_levator_scapulae_sn",
    "musculus_pectoralis_major_sn",
@@ -271,8 +197,60 @@
    "musculus_subclavius_sn",
    "musculus_trapezius_sn"
   ],
-  "description": "Repères reportés du côté droit en miroir, puis limites cherchées sur les coupes du côté gauche. Repères relus et repris pour le dentelé antérieur, l’élévateur, les rhomboïdes et une partie du grand dorsal.",
-  "impact": "Une asymétrie réelle a pu être sous-estimée.",
+  "description": "Le côté gauche est le report du côté droit, os par os. Il ne montre plus ce qui se voit à gauche sur les coupes du sujet.",
+  "impact": "Différences réelles entre les deux côtés effacées.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "extremites_prolongees",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Les extrémités du ventre, coupées avant l’os au relevé, sont prolongées par calcul jusqu’à l’insertion décrite dans les sources.",
+  "impact": "Contour exact de l’insertion et forme du passage au tendon non observés.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "partie_tendineuse_choisie",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Longueur du tendon et de l’aponévrose à la surface du muscle choisie d’après les descriptions, sans mesure publiée. Fibres calculées de l’origine à la terminaison, non observées.",
+  "impact": "Limite entre chair et tendon indicative ; ne pas mesurer une longueur de fibre ou un angle de pennation sur ce modèle.",
   "bloquante": false,
   "etat": "ouverte",
   "resolution": null

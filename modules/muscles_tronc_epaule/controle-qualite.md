@@ -4,6 +4,18 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles du tronc et des membres supérieurs, de face, de dos et de côté](modele/apercu.jpg)
 
+## Muscles unis à leurs tendons (30 décembre 2026)
+
+Les 16 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.
+
+- Lancer de rayons sur un échantillon de points de chaque pièce et de chaque os : aucune pièce refaite ou reportée n'entre de plus de 1 mm dans un os.
+- Os touchés par chaque muscle, à droite et à gauche, comparés à l'insertion attendue : les tendons coupés avant l'os ont été repris.
+- Surface finale comparée au relevé de droite, 8 muscles : pour la moitié d'entre eux, 95 % des points du relevé sont à moins de 2,7 mm. Plus grands écarts : muscle grand dorsal (13 mm au plus) et dentelé antérieur (12 mm).
+- Volume gauche par rapport au droit : de −12 à 4 %, médiane −1 %. Le plus grand écart concerne : muscle petit pectoral. Il vient du report sur des os un peu différents, pas d'une observation.
+- L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
+- L'aponévrose du grand dorsal comprend la lame postérieure du fascia thoracolombaire. Elle garde deux petits trous près de la crête iliaque.
+- Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
+
 ## Calage et limites
 
 - Côtes, vertèbres C3 à L5, sternum, sacrum et os coxaux calés un par un sur les coupes : contours superposés aux os visibles, à l'œil. **Erreur corrigée le même jour** : C3 à C7 étaient calées environ 13 à 15 mm trop haut ou trop bas, soit un étage de vertèbre. Elles ont été recalées avec le module `muscles_tete_cou`, et le trapèze, l'élévateur, les rhomboïdes et leurs attaches ont été refaits.

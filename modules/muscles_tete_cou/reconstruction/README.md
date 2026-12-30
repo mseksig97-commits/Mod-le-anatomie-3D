@@ -11,3 +11,7 @@ Suite de la méthode de `muscles_tronc`, dont ces scripts reprennent les outils.
 7. `fiche.py` écrit les fiches, `exporter.py` les exports. `chaine.sh` enchaîne les étapes 4 à 6.
 
 Les scripts gardent les chemins de travail de l'auteur (`/tmp/...`).
+
+## Dernière étape : muscles unis à leurs tendons
+
+Les ventres et les tendons obtenus ici ne sont plus les pièces finales. Ils sont réunis, prolongés jusqu’à l’os et reportés à gauche par les scripts communs aux cinq modules ([méthode et limites](../../muscles_membre_superieur/reconstruction/unites/README.md)).

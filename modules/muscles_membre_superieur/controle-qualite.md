@@ -4,6 +4,18 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles et tendons de l'avant-bras et de la main](modele/apercu.jpg)
 
+## Muscles unis à leurs tendons (30 décembre 2026)
+
+Les 96 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.
+
+- Lancer de rayons sur un échantillon de points de chaque pièce et de chaque os : aucune pièce refaite ou reportée n'entre de plus de 1 mm dans un os.
+- Os touchés par chaque muscle, à droite et à gauche, comparés à l'insertion attendue : les tendons coupés avant l'os ont été repris.
+- Surface finale comparée au relevé de droite, 48 muscles : pour la moitié d'entre eux, 95 % des points du relevé sont à moins de 2,1 mm. Plus grands écarts : muscle grand rond (10 mm au plus).
+- Volume gauche par rapport au droit : de −11 à 9 %, médiane −2 %. Le plus grand écart concerne : muscle extenseur de l’index. Il vient du report sur des os un peu différents, pas d'une observation.
+- L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
+- Le court abducteur du pouce gauche s'arrête à environ 6 mm de la phalange proximale ; il atteint les sésamoïdes.
+- Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
+
 ## Calage et limites
 
 - Les os du modèle, placés sur les coupes anatomiques par recalage rigide os par os, suivent les os visibles, à l'œil.

@@ -12,3 +12,7 @@ Suite de la méthode du module `muscles_membre_superieur`, dont ces scripts impo
 8. `fiche.py` écrit les fiches, `exporter.py` les exports.
 
 Les scripts gardent les chemins de travail de l'auteur (`/tmp/...`).
+
+## Dernière étape : muscles unis à leurs tendons
+
+Les ventres et les tendons obtenus ici ne sont plus les pièces finales. Ils sont réunis, prolongés jusqu’à l’os et reportés à gauche par les scripts communs aux cinq modules ([méthode et limites](../../muscles_membre_superieur/reconstruction/unites/README.md)).

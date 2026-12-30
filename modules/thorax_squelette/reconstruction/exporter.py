@@ -52,11 +52,14 @@ def poser_uv(m, t, uv, tour):
     m.uv_layers.new(name="fibres").data.foreach_set("uv", coins.astype(np.float32).ravel())
 
 
-def objet(nom, v, t, comble):
+def objet(nom, v, t, comble, tendon=None):
     m = bpy.data.meshes.new(nom)
     m.from_pydata(v.tolist(), [], t.tolist())
     m.polygons.foreach_set("use_smooth", np.ones(len(t), bool))
     m.materials.append(bpy.data.materials.get(nom) or bpy.data.materials[nom.split("_")[0]])
+    if tendon is not None:              # muscle et tendon d'une seule pièce : deux matières sur la même surface
+        m.materials.append(bpy.data.materials["tendo"])
+        m.polygons.foreach_set("material_index", (tendon[t].mean(1) > .5).astype(np.int32))
     # Traçabilité : sommets issus du comblement et du lissage local, visibles dans Blender.
     m.attributes.new("zone_comblee", "BOOLEAN", "POINT").data.foreach_set("value", comble)
     m.update()
@@ -107,7 +110,8 @@ def main(travail, structures, sortie, nom="thorax_squelette", couleurs=COULEURS,
         a, b, c = (mz[f"{n}/v"][t[:, i]].astype(float) for i in range(3))
         if np.einsum("ij,ij->i", a, np.cross(b, c)).sum() < 0:
             t = t[:, ::-1]              # normales vers l'extérieur
-        objets[n] = objet(n, mz[f"{n}/v"], t, mz[f"{n}/comble"])
+        objets[n] = objet(n, mz[f"{n}/v"], t, mz[f"{n}/comble"],
+                          mz[f"{n}/T"] if f"{n}/T" in mz.files else None)
         if f"{n}/uv" in mz.files:
             poser_uv(objets[n].data, t, mz[f"{n}/uv"], mz[f"{n}/tour"])
     for i, s in arbre.items():

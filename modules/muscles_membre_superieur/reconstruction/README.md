@@ -10,3 +10,7 @@
 8. `fiche.py` écrit les fiches, `exporter.py` les exports ; `voir.py`, `ovl.py`, `vs.py`, `vam.py`, `zoom.py` et `vues*.py` donnent les vues de contrôle.
 
 Les scripts gardent les chemins de travail de l'auteur (`/tmp/...`) et importent `vue.py` du module `ligaments`.
+
+## Dernière étape : muscles unis à leurs tendons
+
+Les ventres et les tendons obtenus ici ne sont plus les pièces finales. Ils sont réunis, prolongés jusqu’à l’os et reportés à gauche par les scripts communs aux cinq modules ([méthode et limites](unites/README.md)).

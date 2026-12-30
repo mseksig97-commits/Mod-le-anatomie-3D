@@ -70,256 +70,6 @@
   "mesures": []
  },
  {
-  "id": "aponeurosis_erectoris_spinae_dx",
-  "terme_latin": "Aponeurosis erectoris spinae (dx)",
-  "terme_francais": "Aponévrose du muscle érecteur du rachis, côté droit",
-  "ta2_id": 2255,
-  "hors_ta2": null,
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Lame tendineuse à l’arrière des muscles lombaires, attachée au sacrum et aux épines. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_dos"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Étendue choisie"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_erectoris_spinae_sn",
-  "terme_latin": "Aponeurosis erectoris spinae (sn)",
-  "terme_francais": "Aponévrose du muscle érecteur du rachis, côté gauche",
-  "ta2_id": 2255,
-  "hors_ta2": null,
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Lame tendineuse à l’arrière des muscles lombaires, attachée au sacrum et aux épines. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_dos"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Étendue choisie"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_obliqui_externi_abdominis_dx",
-  "terme_latin": "Aponeurosis musculi obliqui externi abdominis (dx)",
-  "terme_francais": "Aponévrose du muscle oblique externe, côté droit",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle et du ligament inguinal à la gaine du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Anneau inguinal superficiel non représenté"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_obliqui_externi_abdominis_sn",
-  "terme_latin": "Aponeurosis musculi obliqui externi abdominis (sn)",
-  "terme_francais": "Aponévrose du muscle oblique externe, côté gauche",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle et du ligament inguinal à la gaine du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Anneau inguinal superficiel non représenté"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_obliqui_interni_abdominis_dx",
-  "terme_latin": "Aponeurosis musculi obliqui interni abdominis (dx)",
-  "terme_francais": "Aponévrose du muscle oblique interne, côté droit",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Dédoublement autour du muscle droit confondu avec la gaine"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_obliqui_interni_abdominis_sn",
-  "terme_latin": "Aponeurosis musculi obliqui interni abdominis (sn)",
-  "terme_francais": "Aponévrose du muscle oblique interne, côté gauche",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Dédoublement autour du muscle droit confondu avec la gaine"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_serrati_posterioris_inferioris_dx",
-  "terme_latin": "Aponeurosis musculi serrati posterioris inferioris (dx)",
-  "terme_francais": "Aponévrose du muscle dentelé postéro-inférieur, côté droit",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle aux épines de T11 à L2 ou L3. Épaisseur de 0,5 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_thorax"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Fusion avec le fascia thoracolombaire non représentée"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_serrati_posterioris_inferioris_sn",
-  "terme_latin": "Aponeurosis musculi serrati posterioris inferioris (sn)",
-  "terme_francais": "Aponévrose du muscle dentelé postéro-inférieur, côté gauche",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle aux épines de T11 à L2 ou L3. Épaisseur de 0,5 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_thorax"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Fusion avec le fascia thoracolombaire non représentée"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_transversi_abdominis_dx",
-  "terme_latin": "Aponeurosis musculi transversi abdominis (dx)",
-  "terme_francais": "Aponévrose du muscle transverse de l’abdomen, côté droit",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Passage devant le muscle droit sous la ligne arquée non représenté"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "aponeurosis_musculi_transversi_abdominis_sn",
-  "terme_latin": "Aponeurosis musculi transversi abdominis (sn)",
-  "terme_francais": "Aponévrose du muscle transverse de l’abdomen, côté gauche",
-  "ta2_id": null,
-  "hors_ta2": "Terme absent de la TA2",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Du bord du muscle au bord latéral du muscle droit. Épaisseur de 0,6 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante",
-   "Passage devant le muscle droit sous la ligne arquée non représenté"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
   "id": "centrum_tendineum_diaphragmatis",
   "terme_latin": "Centrum tendineum diaphragmatis",
   "terme_francais": "Centre tendineux du diaphragme",
@@ -415,113 +165,14 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
-   "Anneau inguinal profond non représenté"
+   "Anneau inguinal profond non représenté",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "intersectiones_tendineae_musculi_recti_abdominis_dx",
-  "terme_latin": "Intersectiones tendineae musculi recti abdominis (dx)",
-  "terme_francais": "Intersections tendineuses du muscle droit de l’abdomen, côté droit",
-  "ta2_id": 2358,
-  "hors_ta2": null,
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Bandes fibreuses entre les segments charnus. Placées là où le muscle s’interrompt sur les coupes.",
-  "sources": [
-   "gray_1918_abdomen",
-   "nlm_vhp_cryosections"
-  ],
-  "simplifications": [
-   "Remplissage par calcul de l’intervalle entre deux segments"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Intervalle entre les segments charnus relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "intersectiones_tendineae_musculi_recti_abdominis_sn",
-  "terme_latin": "Intersectiones tendineae musculi recti abdominis (sn)",
-  "terme_francais": "Intersections tendineuses du muscle droit de l’abdomen, côté gauche",
-  "ta2_id": 2358,
-  "hors_ta2": null,
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Bandes fibreuses entre les segments charnus. Placées là où le muscle s’interrompt sur les coupes.",
-  "sources": [
-   "gray_1918_abdomen",
-   "nlm_vhp_cryosections"
-  ],
-  "simplifications": [
-   "Remplissage par calcul de l’intervalle entre deux segments"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Intervalle entre les segments charnus relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "lamina_anterior_vaginae_musculi_recti_abdominis_dx",
-  "terme_latin": "Lamina anterior vaginae musculi recti abdominis (dx)",
-  "terme_francais": "Lame antérieure de la gaine du muscle droit de l’abdomen, côté droit",
-  "ta2_id": 2360,
-  "hors_ta2": null,
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Devant le muscle, du pubis aux cartilages costaux. Épaisseur de 0,7 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen",
-   "nlm_vhp_cryosections"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "lamina_anterior_vaginae_musculi_recti_abdominis_sn",
-  "terme_latin": "Lamina anterior vaginae musculi recti abdominis (sn)",
-  "terme_francais": "Lame antérieure de la gaine du muscle droit de l’abdomen, côté gauche",
-  "ta2_id": 2360,
-  "hors_ta2": null,
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Devant le muscle, du pubis aux cartilages costaux. Épaisseur de 0,7 mm choisie par le projet.",
-  "sources": [
-   "gray_1918_abdomen",
-   "nlm_vhp_cryosections"
-  ],
-  "simplifications": [
-   "Nappe d’épaisseur constante"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -581,11 +232,12 @@
   ],
   "simplifications": [
    "Nappe d’épaisseur constante",
-   "Ligne arquée placée à une hauteur choisie, bord droit"
+   "Ligne arquée placée à une hauteur choisie, bord droit",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [
    {
-    "nom": "Hauteur de la ligne arquée, en part de la distance de la symphyse à l’ombilic",
+    "nom": "Hauteur de la ligne arquée, en part de la distance de la symphyse à l’ombilic, relevé à gauche avant le report",
     "valeur": 70.2,
     "unite": "%",
     "dispersion": "67,3 à 75,2",
@@ -595,13 +247,13 @@
      "loukas_2008"
     ],
     "justification": "Autres sujets ; étude lue en résumé. Valeur utilisée pour placer la ligne",
-    "valeur_modele": 70
+    "valeur_modele": null
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée sur la surface et les bords des muscles relevés"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -658,6 +310,7 @@
   "justification": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
@@ -665,11 +318,14 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Trois couches réunies en une pièce",
    "Muscles interépineux et intertransversaires non séparés",
-   "Prolongés jusqu’à C2 avec le relevé du module muscles_tete_cou"
+   "Prolongés jusqu’à C2 avec le relevé du module muscles_tete_cou",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 195.5,
     "unite": "cm³",
     "dispersion": null,
@@ -679,13 +335,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 195.5
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 217.4,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 217.4
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -697,10 +366,11 @@
   "ta2_id": 2275,
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
-  "statut": "incertain",
+  "statut": "extrapole",
   "justification": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
@@ -708,11 +378,14 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Trois couches réunies en une pièce",
    "Muscles interépineux et intertransversaires non séparés",
-   "Prolongés jusqu’à C2 avec le relevé du module muscles_tete_cou"
+   "Prolongés jusqu’à C2 avec le relevé du module muscles_tete_cou",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 185.57,
     "unite": "cm³",
     "dispersion": null,
@@ -722,13 +395,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 185.57
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 216.2,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 216.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -744,17 +430,21 @@
   "justification": "De l’épine ischiatique au bord du coccyx et du bas du sacrum. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_bassin",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Trait médian lu à l’œil sur des coupes espacées, épaissi par calcul",
    "Surface lissée ; graisse comprise dans le volume",
    "Épaisseur réglée à l’œil sur les coupes",
-   "Extrémités arrondies par calcul"
+   "Extrémités arrondies par calcul",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 4.53,
     "unite": "cm³",
     "dispersion": null,
@@ -764,13 +454,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 4.53
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 6.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 6.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -782,21 +485,25 @@
   "ta2_id": 2412,
   "hors_ta2": null,
   "parent": "diaphragma_pelvis_module",
-  "statut": "incertain",
+  "statut": "extrapole",
   "justification": "De l’épine ischiatique au bord du coccyx et du bas du sacrum. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_bassin",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Trait médian lu à l’œil sur des coupes espacées, épaissi par calcul",
    "Surface lissée ; graisse comprise dans le volume",
    "Épaisseur réglée à l’œil sur les coupes",
-   "Extrémités arrondies par calcul"
+   "Extrémités arrondies par calcul",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 4.86,
     "unite": "cm³",
     "dispersion": null,
@@ -806,13 +513,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 4.86
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 6.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 6.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -825,9 +545,10 @@
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
   "statut": "incertain",
-  "justification": "Du sacrum et de la crête iliaque aux angles des côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "Du sacrum et de la crête iliaque aux angles des côtes. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle érecteur du rachis.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
@@ -835,11 +556,13 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Parties lombaire et thoracique réunies",
    "Limite avec le longissimus en partie choisie dans la région lombaire",
-   "Coupé en haut vers T2"
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 124.61,
     "unite": "cm³",
     "dispersion": null,
@@ -849,13 +572,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 124.61
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 129.2,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 129.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -867,10 +603,11 @@
   "ta2_id": 2257,
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
-  "statut": "incertain",
-  "justification": "Du sacrum et de la crête iliaque aux angles des côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "Du sacrum et de la crête iliaque aux angles des côtes. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle érecteur du rachis.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
@@ -878,11 +615,13 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Parties lombaire et thoracique réunies",
    "Limite avec le longissimus en partie choisie dans la région lombaire",
-   "Coupé en haut vers T2"
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 117.27,
     "unite": "cm³",
     "dispersion": null,
@@ -892,13 +631,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 117.27
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 130.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 130.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -944,13 +696,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -996,13 +749,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1048,13 +802,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1100,13 +855,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1152,13 +908,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1204,13 +961,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1256,13 +1014,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1308,13 +1067,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1360,13 +1120,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1412,13 +1173,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1464,13 +1226,14 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1518,13 +1281,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1572,13 +1336,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1626,13 +1391,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1680,13 +1446,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1734,13 +1501,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1788,13 +1556,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1842,13 +1611,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1896,13 +1666,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -1950,13 +1721,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -2004,13 +1776,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -2058,13 +1831,14 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Forme du côté gauche reprise du côté droit"
   ],
   "mesures": [],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Nappe calculée entre deux côtes voisines"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
   },
   "validation": "V2",
   "relectures": []
@@ -2080,6 +1854,7 @@
   "justification": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_bassin",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
@@ -2087,11 +1862,14 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Parties puborectale, pubococcygienne et iliococcygienne réunies",
    "Épaisseur réglée à l’œil sur les coupes",
-   "Arc tendineux non représenté : le muscle ne touche pas la paroi du bassin partout"
+   "Arc tendineux non représenté : le muscle ne touche pas la paroi du bassin partout",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 11.76,
     "unite": "cm³",
     "dispersion": null,
@@ -2101,13 +1879,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 11.76
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 12.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 12.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2119,10 +1910,11 @@
   "ta2_id": 2403,
   "hors_ta2": null,
   "parent": "diaphragma_pelvis_module",
-  "statut": "incertain",
+  "statut": "extrapole",
   "justification": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_bassin",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
@@ -2130,11 +1922,14 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Parties puborectale, pubococcygienne et iliococcygienne réunies",
    "Épaisseur réglée à l’œil sur les coupes",
-   "Arc tendineux non représenté : le muscle ne touche pas la paroi du bassin partout"
+   "Arc tendineux non représenté : le muscle ne touche pas la paroi du bassin partout",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 11.04,
     "unite": "cm³",
     "dispersion": null,
@@ -2144,13 +1939,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 11.04
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 12.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 12.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Trait médian lu sur les coupes, ramené sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2163,20 +1971,23 @@
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
   "statut": "incertain",
-  "justification": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle érecteur du rachis.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Limite avec l’iliocostal en partie choisie dans la région lombaire",
-   "Coupé en haut vers T2"
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 277.73,
     "unite": "cm³",
     "dispersion": null,
@@ -2186,13 +1997,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 277.73
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 284.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 284.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2204,21 +2028,24 @@
   "ta2_id": 2263,
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
-  "statut": "incertain",
-  "justification": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle érecteur du rachis.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Limite avec l’iliocostal en partie choisie dans la région lombaire",
-   "Coupé en haut vers T2"
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 272.87,
     "unite": "cm³",
     "dispersion": null,
@@ -2228,13 +2055,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 272.87
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 286.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 286.7
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2247,20 +2087,24 @@
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
   "statut": "incertain",
-  "justification": "Des huit dernières côtes à la crête iliaque et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "Des huit dernières côtes à la crête iliaque et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle oblique externe, lame antérieure de la gaine du muscle droit de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Languettes costales réunies en une lame",
-   "Limite avec les intercostaux posée par calcul"
+   "Limite avec les intercostaux posée par calcul",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 189.71,
     "unite": "cm³",
     "dispersion": null,
@@ -2270,13 +2114,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 189.71
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 325.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 325.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2288,21 +2145,25 @@
   "ta2_id": 2364,
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
-  "statut": "incertain",
-  "justification": "Des huit dernières côtes à la crête iliaque et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "Des huit dernières côtes à la crête iliaque et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle oblique externe, lame antérieure de la gaine du muscle droit de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Languettes costales réunies en une lame",
-   "Limite avec les intercostaux posée par calcul"
+   "Limite avec les intercostaux posée par calcul",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 178.5,
     "unite": "cm³",
     "dispersion": null,
@@ -2312,13 +2173,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 178.5
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 310.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 310.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2331,20 +2205,24 @@
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
   "statut": "incertain",
-  "justification": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle oblique interne.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Attaches costales non détaillées",
-   "Muscle crémaster non recherché"
+   "Muscle crémaster non recherché",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 94.9,
     "unite": "cm³",
     "dispersion": null,
@@ -2354,13 +2232,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 94.9
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 103.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 103.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2372,21 +2263,25 @@
   "ta2_id": 2373,
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
-  "statut": "incertain",
-  "justification": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle oblique interne.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Attaches costales non détaillées",
-   "Muscle crémaster non recherché"
+   "Muscle crémaster non recherché",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 107.22,
     "unite": "cm³",
     "dispersion": null,
@@ -2396,13 +2291,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 107.22
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 111.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 111.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2418,16 +2326,20 @@
   "justification": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Languettes vertébrales non séparées"
+   "Languettes vertébrales non séparées",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 43.78,
     "unite": "cm³",
     "dispersion": null,
@@ -2437,13 +2349,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 43.78
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 46.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 46.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2455,20 +2380,24 @@
   "ta2_id": 2382,
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
-  "statut": "incertain",
+  "statut": "extrapole",
   "justification": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Languettes vertébrales non séparées"
+   "Languettes vertébrales non séparées",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 41.29,
     "unite": "cm³",
     "dispersion": null,
@@ -2478,13 +2407,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 41.29
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 51.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 51.5
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2497,19 +2439,22 @@
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
   "statut": "incertain",
-  "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Bord supérieur coupé à la coupe 1472 : attaches aux cartilages costaux non détaillées"
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 121.41,
     "unite": "cm³",
     "dispersion": null,
@@ -2519,13 +2464,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 121.41
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 130.1,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 130.1
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2537,20 +2495,23 @@
   "ta2_id": 2357,
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
-  "statut": "incertain",
-  "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "Du pubis aux cartilages des côtes 5 à 7. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Bord supérieur coupé à la coupe 1472 : attaches aux cartilages costaux non détaillées"
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 115.25,
     "unite": "cm³",
     "dispersion": null,
@@ -2560,13 +2521,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 115.25
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 122.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 122.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2579,20 +2553,24 @@
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
   "statut": "incertain",
-  "justification": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle dentelé postéro-inférieur.",
   "sources": [
    "gray_1918_thorax",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Quatre languettes réunies",
-   "Extrémité haute lue 40 mm plus haut à droite qu’à gauche : limite avec les tissus voisins peu nette"
+   "Extrémité haute lue 40 mm plus haut à droite qu’à gauche : limite avec les tissus voisins peu nette",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 21.19,
     "unite": "cm³",
     "dispersion": null,
@@ -2602,13 +2580,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 21.19
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 29.8,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 29.8
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2620,21 +2611,25 @@
   "ta2_id": 2235,
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
-  "statut": "incertain",
-  "justification": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle dentelé postéro-inférieur.",
   "sources": [
    "gray_1918_thorax",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Quatre languettes réunies",
-   "Extrémité haute lue 40 mm plus haut à droite qu’à gauche : limite avec les tissus voisins peu nette"
+   "Extrémité haute lue 40 mm plus haut à droite qu’à gauche : limite avec les tissus voisins peu nette",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 18.8,
     "unite": "cm³",
     "dispersion": null,
@@ -2644,13 +2639,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 18.8
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 29.3,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 29.3
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2666,16 +2674,20 @@
   "justification": "Des épines de T11 à L2 aux épines thoraciques hautes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Vu seulement de la coupe 1360 à la coupe 1487 ; attaches non représentées"
+   "Vu seulement de la coupe 1360 à la coupe 1487 ; attaches non représentées",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 7.49,
     "unite": "cm³",
     "dispersion": null,
@@ -2685,13 +2697,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 7.49
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 5.2,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 5.2
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2703,20 +2728,24 @@
   "ta2_id": 2268,
   "hors_ta2": null,
   "parent": "musculi_dorsi_module",
-  "statut": "incertain",
+  "statut": "extrapole",
   "justification": "Des épines de T11 à L2 aux épines thoraciques hautes. Limites du ventre relevées sur les coupes anatomiques du sujet.",
   "sources": [
    "gray_1918_dos",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Vu seulement de la coupe 1360 à la coupe 1487 ; attaches non représentées"
+   "Vu seulement de la coupe 1360 à la coupe 1487 ; attaches non représentées",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 8.58,
     "unite": "cm³",
     "dispersion": null,
@@ -2726,13 +2755,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 8.58
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 5.6,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 5.6
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []
@@ -2745,20 +2787,24 @@
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
   "statut": "incertain",
-  "justification": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "justification": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle transverse de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Partie haute, sous les cartilages, absente au-dessus de la coupe 1550",
-   "Faux inguinale non représentée"
+   "Faux inguinale non représentée",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes",
     "valeur": 58.8,
     "unite": "cm³",
     "dispersion": null,
@@ -2768,13 +2814,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 58.8
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 73.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle",
+    "valeur_modele": 73.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions"
   },
   "validation": "V2",
   "relectures": []
@@ -2786,21 +2845,25 @@
   "ta2_id": 2375,
   "hors_ta2": null,
   "parent": "musculi_abdominis_module",
-  "statut": "incertain",
-  "justification": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "statut": "extrapole",
+  "justification": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose du muscle transverse de l’abdomen.",
   "sources": [
    "gray_1918_abdomen",
+   "cours_complementaires",
    "nlm_vhp_cryosections"
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Partie haute, sous les cartilages, absente au-dessus de la coupe 1550",
-   "Faux inguinale non représentée"
+   "Faux inguinale non représentée",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre",
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
     "valeur": 48.64,
     "unite": "cm³",
     "dispersion": null,
@@ -2810,61 +2873,26 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": 48.64
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 70.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle ; forme reportée du côté droit",
+    "valeur_modele": 70.9
    }
   ],
   "geometrie": {
    "source": "nlm_vhp_cryosections",
    "individu": "vh_femme",
-   "methode": "Segmentation semi-automatique des coupes anatomiques, ramenée sur les os du modèle"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "tendo_musculi_recti_abdominis_dx",
-  "terme_latin": "Tendo musculi recti abdominis (dx)",
-  "terme_francais": "Tendon du muscle droit de l’abdomen, côté droit",
-  "ta2_id": null,
-  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Attache au pubis.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Deux chefs réunis"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Construit par calcul entre le ventre relevé et l’os"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "tendo_musculi_recti_abdominis_sn",
-  "terme_latin": "Tendo musculi recti abdominis (sn)",
-  "terme_francais": "Tendon du muscle droit de l’abdomen, côté gauche",
-  "ta2_id": null,
-  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
-  "parent": "aponeuroses_trunci",
-  "statut": "extrapole",
-  "justification": "Attache au pubis.",
-  "sources": [
-   "gray_1918_abdomen"
-  ],
-  "simplifications": [
-   "Deux chefs réunis"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp_cryosections",
-   "individu": "vh_femme",
-   "methode": "Construit par calcul entre le ventre relevé et l’os"
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul"
   },
   "validation": "V2",
   "relectures": []

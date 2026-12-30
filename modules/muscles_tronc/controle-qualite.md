@@ -4,6 +4,21 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles du tronc, de face, de dos et de côté](modele/apercu.jpg)
 
+## Muscles unis à leurs tendons (30 décembre 2026)
+
+Les 24 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.
+
+- Lancer de rayons sur un échantillon de points de chaque pièce et de chaque os : aucune pièce refaite ou reportée n'entre de plus de 1 mm dans un os.
+- Os touchés par chaque muscle, à droite et à gauche, comparés à l'insertion attendue : les tendons coupés avant l'os ont été repris.
+- Surface finale comparée au relevé de droite, 12 muscles : pour la moitié d'entre eux, 95 % des points du relevé sont à moins de 3,0 mm. Plus grands écarts : transverse de l'abdomen (18 mm au plus), dentelé postéro-inférieur (16 mm) et oblique interne (25 mm), sur leurs bords libres.
+- Volume gauche par rapport au droit : de −6 à 10 %, médiane 0 %. Le plus grand écart concerne : muscle carré des lombes. Il vient du report sur des os un peu différents, pas d'une observation.
+- L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
+- Ligne blanche refaite entre les deux aponévroses, de 9 à 48 mm de large selon la hauteur. Cette largeur vient du relevé des droits, elle reste bien plus grande que dans l'étude citée plus bas.
+- L'aponévrose de l'oblique externe comprend la lame antérieure de la gaine du droit.
+- Droit de l'abdomen : quatre intersections, à la hauteur lue sur les coupes à droite. Bandes et zigzag dessinés.
+- Intercostaux et nappes de gauche : portés du côté droit, puis sortis des côtes par un déplacement de 2,8 mm au plus.
+- Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
+
 ## Calage et limites
 
 - Côtes et vertèbres recalées une par une sur les coupes, avec un calage revu pour ce module.

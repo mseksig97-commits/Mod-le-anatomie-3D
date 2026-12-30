@@ -22,7 +22,7 @@ LAR={s['id'] for s in json.load(open(R+'larynx/structures.json'))};LAL={n for n 
 PLATS=('linea','aponeurosis_musculi_obl','aponeurosis_musculi_trans')     # tendons plats du ventre : rangés avec les tendons, donc affichés d'emblée
 for f in('12','13','14','15'):
     for k,x in np.load(f'/tmp/mus/nappes{f}.npz').items():
-        if not k.startswith(('tendo','platysma','venter')) and not(f=='14' and k.startswith(PLATS)):Z[k]=x
+        if not k.startswith(('tendo','platysma','venter','aponeurosis','tractus','galea','linea','centrum')) and not(f=='14' and k.startswith(PLATS)):Z[k]=x
 from scipy.spatial import cKDTree as _K
 MIN={s['id'] for s in json.load(open(R+'muscles_membre_inferieur/structures.json')) if not s.get('groupe')}
 # muscles de la hanche dont les fibres convergent vers un tendon ; tendons qui ne portent pas le nom du muscle
@@ -60,7 +60,9 @@ def fondu(n,q):
     return np.round(np.clip(_K(np.concatenate(t)).query(q)[0]/14,0,1)*255).astype('u1') if t else np.full(len(q),255,'u1')
 TRO={s['id'] for s in json.load(open(R+'muscles_tronc_epaule/structures.json'))}
 def rm(n):return ([1] if TET[n] in('musculi_colli_module','musculi_nuchae_module') or 'cervicalis' in n or TET[n].startswith('tend') and Z[n+'/v'][:,2].mean()<-200 else [0]) if n in TET else ([4] if 'levator_ani' in n or 'coccyg' in n else [1] if any(x in n for x in('spin','costalis_d','costalis_s','longiss','lumborum','serrat')) and 'interc' not in n else [2]) if n in TRC else [4] if n in MIN else [3] if n not in TRO else [1] if 'thoracolumb' in n or 'trapezii' in n else [2]
+APO=('aponeurosis','tractus','galea','linea','centrum')              # épaisses et visibles d'emblée ; les autres nappes restent dans les fascias, masqués
 def grp(n):
+    if n.startswith(APO):return 11
     if n.startswith(('muscul','diaphragma','venter','platysma')):return 10
     if n in TRC:return 11 if n.startswith(('tendo','centrum','inters',*PLATS)) else 12
     if n.startswith(('tendo_','tendines_')):return 11
@@ -90,13 +92,17 @@ def _os():
 KO,PO,NO=_os()
 def hauteur(q):                                                   # hauteur signée au-dessus de l'os le plus proche, 0 à 3 mm sur un octet
     d,i=KO.query(q,k=4,distance_upper_bound=8);j=np.minimum(i,len(PO)-1);h=np.median(((q[:,None]-PO[j])*NO[j]).sum(2),1);h[~np.isfinite(d).all(1)]=9;return np.round(np.clip((h+.6)/3,0,1)*255).astype('u1')
-noms=sorted({k.split('/')[0] for k in Z});assert set(noms)<=set(S),set(noms)-set(S)
+# muscles unis à leurs tendons : teinte tendineuse et coordonnée de fibre par point ; les tendons fondus dans un muscle ne sont plus servis à part
+_u=np.load('/tmp/mu/corps.npz');U={k:_u[k] for k in _u.files};FONDUS=set(json.load(open('/tmp/mu/fondus.json')))
+for k in U:
+    if k[-2:] in('/v','/t'):Z[k]=U[k]
+noms=sorted({k.split('/')[0] for k in Z}-FONDUS);assert set(noms)<=set(S),set(noms)-set(S)
 B=float(sys.argv[1]);buf=[];off=0;out=[];E=[];T=0;textes=[]
 for n in noms:
     v,t=Z[n+'/v'].astype(np.float32),Z[n+'/t'].astype(np.int32)
     a,b,c=(v[t[:,i]].astype(float) for i in range(3));tex=n+'/uv' in Z;uv=None
     if np.einsum('ij,ij->i',a,np.cross(b,c)).sum()<0 and not tex:t=t[:,::-1].copy()
-    aire=np.linalg.norm(np.cross(b-a,c-a),axis=1).sum()/2;cible=int(np.clip(B*aire**.75,1500 if 'articulationis' in n or 'interpub' in n else 3000,40000))
+    aire=np.linalg.norm(np.cross(b-a,c-a),axis=1).sum()/2;cible=int(np.clip(B*aire**.75,1500 if 'articulationis' in n or 'interpub' in n else 3000,40000)*(.8 if n+'/T' in U else 1))
     def simplifie(q,f):
         for ag in(4,)if grp(n)==12 and n in MIN|TRC|set(TET) or n.startswith(PLATS) else(4,7,10):    # cloisons étroites : un allègement plus fort efface leurs pointes
             if cible<len(f)*.95:q,f=fs.simplify(np.ascontiguousarray(q,np.float32),np.ascontiguousarray(f,np.int32),target_count=cible,agg=ag)
@@ -107,16 +113,19 @@ for n in noms:
     lo,hi=q.min(0),q.max(0);e=np.maximum(hi-lo,1e-6);Q=np.round((q-lo)/e*65535).astype('<u2')
     # ecart : sommets detailles -> surface allegee
     bv=BVHTree.FromPolygons((Q/65535*e+lo).tolist(),f.tolist());p=v[::max(1,len(v)//1500)];d=np.array([bv.find_nearest(Vector(x))[3] for x in p.tolist()]);E.append((np.percentile(d,95),d.max(),n))
-    by=Q.tobytes()
+    by=Q.tobytes();fib=None
+    if n+'/T' in U:
+        d,i=_K(U[n+'/v']).query(q,k=3);w=1/(d+.05)**2;w/=w.sum(1,keepdims=True);P_=(U[n+'/p'][i]*w[...,None]).sum(1);pl=P_.min(0);pe=np.maximum(np.ptp(P_,axis=0),1e-6);fib=[round(float(x),2) for x in(*pl,*pe)]
+        by+=np.round((P_-pl)/pe*65535).astype('<u2').tobytes()+np.round(np.clip((U[n+'/T'][i]*w).sum(1),0,1)*255).astype('u1').tobytes();by+=b'\0'*(len(by)%2)
     if tex:tm=uv.min(0);te=np.maximum(np.ptp(uv,axis=0),1e-6);by+=np.round((uv-tm)/te*65535).astype('<u2').tobytes()
     ht=tex and Z[n+'/tour'][3]>0 and max(Z[n+'/tour'][[4,6]])>0
     if ht:by+=hauteur(q.astype(float)).tobytes();by+=b'\0'*(len(by)%2)
-    if grp(n)==10:by+=fondu(n,q).tobytes();by+=b'\0'*(len(by)%2)
+    if grp(n)==10 and fib is None:by+=fondu(n,q).tobytes();by+=b'\0'*(len(by)%2)
     by+=f.astype('<u2').tobytes();by+=b'\0'*(-len(by)%4);buf.append(by);s=S[n];k=[]
     for x in I.get(n,[]):
         if x not in textes:textes.append(x)
         k.append(textes.index(x))
-    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(h=1) if ht or grp(n)==10 else {}),**(dict(p=[round(x,1) for x in pole(n)],r=rm(n)) if grp(n) in(10,11) else dict(r=rm(n)) if grp(n)==12 else {}),**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in Z[n+'/tour'][2:]]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
+    out.append(dict(id=n,la=s['terme_latin'],fr=s['terme_francais'],g=grp(n),o=off,v=len(q),t=len(f),lo=[round(float(x),4) for x in lo],e=[round(float(x),4) for x in e],i=k,**(dict(h=1) if ht or grp(n)==10 and fib is None else {}),**(dict(f=fib) if fib else {}),**(dict(r=rm(n)) if fib else dict(p=[round(x,1) for x in pole(n)],r=rm(n)) if grp(n) in(10,11) else dict(r=rm(n)) if grp(n)==12 else {}),**(dict(x=[round(float(a),4) for a in(*tm,*te)],b=[round(float(a),3) for a in Z[n+'/tour'][2:]]) if tex else {}),**({'r':[reg(n)]} if grp(n)==9 else {'r':[8]} if n in LAL else {'r':LI[n]} if n in LIG else {'r':[1 if 'vertebr' in n else 0 if 'temporo' in n else 3 if n[0]=='d' and 'pubic' not in n else 4]} if grp(n)==7 else {})));off+=len(by);T+=len(f)
 buf=b''.join(buf);M_=20_000_000;F=[f'squelette-{i+1}.bin' for i in range(-(-off//M_))]                    # 32 Mo au plus par fichier servi
 for i,f in enumerate(F):open('p/'+f,'wb').write(buf[i*M_:(i+1)*M_])
 json.dump(dict(taille=off,fichiers=F,textes=textes,os=out),open('p/os.json','w'),ensure_ascii=False,separators=(',',':'))

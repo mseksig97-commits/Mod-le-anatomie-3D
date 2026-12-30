@@ -4,6 +4,18 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 ![Muscles et tendons des membres inférieurs, de face, de dos et de côté](modele/apercu.jpg)
 
+## Muscles unis à leurs tendons (30 décembre 2026)
+
+Les 96 muscles relevés de ce module sont maintenant d'une seule pièce avec leurs tendons ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les sections suivantes décrivent le relevé d'avant cette étape** : leurs volumes sont ceux des ventres seuls.
+
+- Lancer de rayons sur un échantillon de points de chaque pièce et de chaque os : aucune pièce refaite ou reportée n'entre de plus de 1 mm dans un os.
+- Os touchés par chaque muscle, à droite et à gauche, comparés à l'insertion attendue : les tendons coupés avant l'os ont été repris.
+- Surface finale comparée au relevé de droite, 48 muscles : pour la moitié d'entre eux, 95 % des points du relevé sont à moins de 2,2 mm. Plus grands écarts : muscle grand adducteur (12 mm au plus).
+- Volume gauche par rapport au droit : de −8 à 17 %, médiane 0 %. Le plus grand écart concerne : muscle tenseur du fascia lata. Il vient du report sur des os un peu différents, pas d'une observation.
+- L'écart de 0,5 mm entre voisins n'a pas été mesuré après l'allègement des maillages.
+- Quadriceps, biceps fémoral et triceps sural : chaque chef garde le tendon commun jusqu'à l'os, donc leurs volumes ne s'additionnent pas.
+- Non contrôlé : superposition directe des nouvelles pièces aux coupes, angles de pennation, longueurs de fibre et de tendon.
+
 ## Calage et limites
 
 - Vertèbres, sacrum, os coxaux, fémurs, tibias, fibulas, talus, calcanéus, os du tarse et métatarsiens calés un par un sur les coupes : contours superposés aux os visibles, à l'œil. La patella et les phalanges des orteils n'ont pas été calées.
