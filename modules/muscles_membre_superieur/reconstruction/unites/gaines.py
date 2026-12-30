@@ -3,7 +3,7 @@ import sys,re,numpy as np,open3d as o3d
 from scipy.spatial import cKDTree as K
 from champ import scene
 OS=dict(np.load('/tmp/ep/lisse.npz'));A=dict(np.load(sys.argv[1]));F=np.load(sys.argv[2]);M=[(k[:-2],F[k],F[k[:-1]+'t']) for k in F.files if k.endswith('/v')]
-for k in [k for k in A if k.endswith('/v') and re.search('fascia|aponeurosis|retinac|tractus|platysma|intercostalis|frontalis|septum|lamina',k)]:
+for k in [k for k in A if k.endswith('/v') and re.search('fascia|aponeurosis|retinac|tractus|platysma|frontalis|septum|lamina',k)]:
     v=A[k].astype(float);v0=v.copy();N=[(a,b) for _,a,b in M if (a.max(0)>v.min(0)-8).all() and (a.min(0)<v.max(0)+8).all()]
     if 'intercostalis' in k:N+=[(OS[b],OS[b[:-1]+'t']) for b in OS if b.endswith('/v') and 'cost' in b and (OS[b].max(0)>v.min(0)-3).all() and (OS[b].min(0)<v.max(0)+3).all()]
     if not N:continue

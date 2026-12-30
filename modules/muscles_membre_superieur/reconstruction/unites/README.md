@@ -40,9 +40,13 @@ Ajoutée le 30 décembre 2026, à la demande du responsable du projet. Le squele
 | 5 | `volumiser.py`, `ames.py`, `ponts.py`, `finir.py` | Écarte les voisins de 0,5 mm ; la chair s'écarte autour des tendons, un tendon coupé est relié |
 | 6 | `rattacher.py`, `sortir.py` | Remet les attaches au contact de l'os, puis sort des os les points entrés |
 | 7 | `suivre_u.py`, `gaines.py`, `assembler.py` | Reposent fascias et intercostaux, refont la ligne blanche, réunissent les pièces |
-| 8 | `grille.py`, `grille_modules.py`, `declarer_masse.py` | Contrôlent les maillages sans rendu ; écrivent `grille-controle.json`, `parametres-muscles.json` et les déclarations |
+| 8 | `tendons.py`, `restituer.py` | Cherchent les morceaux de tendon perdus pendant l'agrandissement et les réunissent au muscle par union de solides |
+| 9 | `ecarter.py`, `appliquer.py` | Écartent les voisins qui se chevauchent encore, la chair cédant plus que les tendons et les attaches, et réparent les faces qui se recoupent, de 0,8 mm au plus par retouche ; puis `gaines.py` et `assembler.py` à nouveau |
+| 10 | `grille.py`, `grille_modules.py`, `declarer_masse.py` | Contrôlent les maillages sans rendu ; écrivent `grille-controle.json`, `parametres-muscles.json` et les déclarations |
 
 Volumes visés : pour les fessiers, la cuisse et une partie de la jambe, moyennes de 31 sprinteurs (Miller 2024, doi:10.1152/japplphysiol.00009.2023), par groupe, multipliées par (1,70 / 1,78)³. Pour tous les autres muscles, facteurs choisis, de 1,15 à 1,9. Creux aux intersections tendineuses du droit de l'abdomen : profondeur choisie, hauteur lue sur les coupes. Des planches d'atlas ont été regardées pour l'aspect général ; aucune n'a été décalquée ni versée ici.
+
+`raccrocher.py`, qui tirait les points les plus proches vers une attache perdue, a déformé le splénius et le court fléchisseur des orteils : essai gardé pour mémoire, corrections remplacées par `restituer.py`. Les autres muscles qu'il a touchés (oblique externe, court fléchisseur du pouce) gardent sa correction.
 
 Régénération : deux lissages de trois muscles à partir des mêmes données donnent le même maillage. La chaîne entière n'a pas été relancée deux fois. `pages.py` ne change que la couleur sur la page web : la gaine du droit y prend la teinte du muscle qu'elle recouvre.
 

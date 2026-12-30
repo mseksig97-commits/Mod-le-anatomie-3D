@@ -18,12 +18,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 6.1,
+    "cm3": 5.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": -3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -31,13 +31,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_obturatorius_internus_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -68,12 +62,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 6.0,
+    "cm3": 5.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": -3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -81,13 +75,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_obturatorius_internus_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.2
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -118,12 +106,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 13.3,
+    "cm3": 13.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": -3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -131,18 +119,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculi_lumbricales_pedis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -166,19 +143,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 13.0,
+    "cm3": 12.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": -3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -186,18 +163,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculi_lumbricales_pedis_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -228,12 +194,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1.0,
+    "cm3": 0.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": 12
    },
    "collisions_os": {
     "statut": "mesure",
@@ -241,33 +207,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculi_interossei_pedis_dx",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.4
-     },
-     {
-      "piece": "musculus_flexor_hallucis_brevis_dx",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculus_flexor_digitorum_longus_dx",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_adductor_hallucis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_flexor_digitorum_brevis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -298,12 +238,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1.0,
+    "cm3": 0.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": 12
    },
    "collisions_os": {
     "statut": "mesure",
@@ -313,24 +253,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_flexor_hallucis_brevis_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.5
-     },
-     {
       "piece": "musculi_interossei_pedis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculus_adductor_hallucis_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_flexor_digitorum_longus_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -356,19 +281,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 11.8,
+    "cm3": 11.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -376,13 +301,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digiti_minimi_brevis_pedis_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -406,7 +325,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -418,7 +337,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -457,12 +376,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 15.1,
+    "cm3": 14.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": 1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -470,18 +389,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_longus_dx",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_flexor_hallucis_brevis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -512,12 +420,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 15.1,
+    "cm3": 15.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": 1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -525,18 +433,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_hallucis_brevis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_flexor_digitorum_longus_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -560,7 +457,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 6,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -604,7 +501,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -655,12 +552,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 7.6,
+    "cm3": 7.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 5
+    "ecart_volume_gauche_droite_pct": 7
    },
    "collisions_os": {
     "statut": "mesure",
@@ -668,13 +565,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_fibularis_longus_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -705,12 +596,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 8.0,
+    "cm3": 7.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 5
+    "ecart_volume_gauche_droite_pct": 7
    },
    "collisions_os": {
     "statut": "mesure",
@@ -742,14 +633,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 144.0,
+    "cm3": 143.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -786,7 +677,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -830,14 +721,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 6,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 704.0,
+    "cm3": 703.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -850,13 +741,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_obturatorius_externus_dx",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -880,14 +765,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 8,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 700.5,
+    "cm3": 699.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -900,18 +785,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_femoris_caput_breve_sn",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_obturatorius_externus_sn",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -935,19 +809,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 112.6,
+    "cm3": 111.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -958,11 +832,6 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_gastrocnemius_caput_laterale_dx",
-      "profondeur_mm": 2.4,
-      "points_pct": 0.7
-     },
-     {
-      "piece": "musculus_plantaris_dx",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
@@ -992,19 +861,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 113.5,
+    "cm3": 111.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1015,11 +884,6 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_gastrocnemius_caput_laterale_sn",
-      "profondeur_mm": 2.6,
-      "points_pct": 1.0
-     },
-     {
-      "piece": "musculus_plantaris_sn",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
@@ -1056,7 +920,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 299.0,
+    "cm3": 298.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1102,7 +966,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 298.8,
+    "cm3": 298.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1115,13 +979,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_semitendinosus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": [
      "musculus_biceps_femoris_caput_breve_sn"
     ]
@@ -1148,18 +1006,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 7,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 4.2,
+    "cm3": 4.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1167,23 +1025,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_hallucis_longus_dx",
-      "profondeur_mm": 1.5,
-      "points_pct": 0.3
-     },
-     {
-      "piece": "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculi_interossei_pedis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1214,12 +1056,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 4.1,
+    "cm3": 4.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1230,18 +1072,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_extensor_hallucis_longus_sn",
-      "profondeur_mm": 2.2,
-      "points_pct": 1.4
+      "profondeur_mm": 0.8,
+      "points_pct": 0.0
      },
      {
       "piece": "musculi_interossei_pedis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.3
-     },
-     {
-      "piece": "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.2
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1267,19 +1104,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 68.2,
+    "cm3": 67.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1287,13 +1124,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_brevis_et_hallucis_brevis_dx",
-      "profondeur_mm": 1.7,
-      "points_pct": 0.3
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1317,19 +1148,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 67.3,
+    "cm3": 67.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1337,18 +1168,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_brevis_et_hallucis_brevis_sn",
-      "profondeur_mm": 1.6,
-      "points_pct": 0.2
-     },
-     {
-      "piece": "musculus_extensor_hallucis_longus_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.2
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1379,12 +1199,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 10.6,
+    "cm3": 11.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 8
+    "ecart_volume_gauche_droite_pct": -13
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1394,9 +1214,14 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_tibialis_anterior_dx",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.2
+      "piece": "musculus_tibialis_posterior_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1423,18 +1248,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 2,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 11.4,
+    "cm3": 10.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 8
+    "ecart_volume_gauche_droite_pct": -13
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1442,28 +1267,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_tibialis_anterior_sn",
-      "profondeur_mm": 2.7,
-      "points_pct": 0.7
-     },
-     {
-      "piece": "musculus_tibialis_posterior_sn",
-      "profondeur_mm": 2.0,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculus_fibularis_brevis_sn",
-      "profondeur_mm": 1.1,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1494,12 +1298,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 63.8,
+    "cm3": 63.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": 1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1507,13 +1311,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_fibularis_longus_dx",
-      "profondeur_mm": 1.4,
-      "points_pct": 0.2
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1544,12 +1342,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 63.8,
+    "cm3": 63.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": 1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1557,18 +1355,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_hallucis_longus_sn",
-      "profondeur_mm": 1.4,
-      "points_pct": 0.3
-     },
-     {
-      "piece": "musculus_fibularis_longus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1592,14 +1379,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 37.8,
+    "cm3": 37.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1612,13 +1399,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_fibularis_brevis_dx",
-      "profondeur_mm": 1.6,
-      "points_pct": 0.3
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1642,14 +1423,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 37.5,
+    "cm3": 37.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1662,13 +1443,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_fibularis_brevis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1712,13 +1487,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_abductor_digiti_minimi_pedis_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1787,18 +1556,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 9,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 11.2,
+    "cm3": 12.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": -1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1809,13 +1578,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_flexor_digitorum_longus_dx",
-      "profondeur_mm": 1.4,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculi_lumbricales_pedis_dx",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.7
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1842,18 +1606,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 44,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 11.4,
+    "cm3": 12.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": -1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1863,14 +1627,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculi_lumbricales_pedis_sn",
-      "profondeur_mm": 1.6,
-      "points_pct": 0.4
-     },
-     {
       "piece": "musculus_flexor_digitorum_longus_sn",
-      "profondeur_mm": 1.6,
-      "points_pct": 1.8
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1896,19 +1655,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 29.8,
+    "cm3": 29.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": -1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1918,23 +1677,8 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_flexor_hallucis_longus_dx",
-      "profondeur_mm": 1.9,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculus_abductor_hallucis_dx",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.2
-     },
-     {
       "piece": "musculus_flexor_digitorum_brevis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_tibialis_posterior_dx",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -1961,19 +1705,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 29.7,
+    "cm3": 29.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": -1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1983,24 +1727,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_flexor_hallucis_longus_sn",
-      "profondeur_mm": 2.0,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculus_abductor_hallucis_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
-     },
-     {
       "piece": "musculus_flexor_digitorum_brevis_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_tibialis_posterior_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -2038,7 +1767,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -8
+    "ecart_volume_gauche_droite_pct": -12
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2049,11 +1778,6 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_flexor_hallucis_longus_dx",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.3
-     },
-     {
-      "piece": "musculi_lumbricales_pedis_dx",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
@@ -2088,12 +1812,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 4.4,
+    "cm3": 4.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -8
+    "ecart_volume_gauche_droite_pct": -12
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2104,13 +1828,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_flexor_hallucis_longus_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.5
-     },
-     {
-      "piece": "musculus_abductor_hallucis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -2136,14 +1855,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 6,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 91.8,
+    "cm3": 91.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2156,13 +1875,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_longus_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2186,14 +1899,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 89.0,
+    "cm3": 88.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2206,23 +1919,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_longus_sn",
-      "profondeur_mm": 1.4,
-      "points_pct": 0.2
-     },
-     {
-      "piece": "musculus_quadratus_plantae_sn",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_flexor_hallucis_brevis_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2246,19 +1943,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
-    "auto_intersections": 44,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 119.3,
+    "cm3": 118.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": -2
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2266,13 +1963,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_femoris_caput_breve_dx",
-      "profondeur_mm": 2.1,
-      "points_pct": 0.5
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": [
      "musculus_soleus_dx",
      "musculus_gastrocnemius_caput_mediale_dx",
@@ -2300,19 +1991,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
-    "auto_intersections": 24,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 117.7,
+    "cm3": 116.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": -2
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2323,8 +2014,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_biceps_femoris_caput_breve_sn",
-      "profondeur_mm": 3.2,
-      "points_pct": 1.2
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": [
@@ -2354,14 +2045,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 6,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 247.8,
+    "cm3": 247.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2401,14 +2092,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 6,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 246.4,
+    "cm3": 246.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2448,14 +2139,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 4,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1162.6,
+    "cm3": 1162.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2492,14 +2183,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 7,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1165.7,
+    "cm3": 1165.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2536,19 +2227,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 339.7,
+    "cm3": 339.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2580,19 +2271,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 348.1,
+    "cm3": 347.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2624,14 +2315,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 126.5,
+    "cm3": 126.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2644,18 +2335,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_gluteus_medius_dx",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_piriformis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2679,14 +2359,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 120.8,
+    "cm3": 120.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2699,18 +2379,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_gluteus_medius_sn",
-      "profondeur_mm": 1.1,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_piriformis_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2778,14 +2447,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 92.3,
+    "cm3": 92.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2822,14 +2491,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 4,
-    "auto_intersections": 4,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 215.9,
+    "cm3": 215.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2842,13 +2511,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_quadratus_femoris_dx",
-      "profondeur_mm": 2.2,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2872,14 +2535,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 3,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 224.0,
+    "cm3": 223.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2892,23 +2555,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_quadratus_femoris_sn",
-      "profondeur_mm": 1.9,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_pectineus_sn",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_psoas_major_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2939,7 +2586,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 35.3,
+    "cm3": 34.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2952,18 +2599,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_iliacus_dx",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_adductor_magnus_dx",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2994,7 +2630,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 36.6,
+    "cm3": 36.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3007,13 +2643,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_adductor_magnus_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3037,14 +2667,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 50.3,
+    "cm3": 50.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3060,8 +2690,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculi_gemelli_dx",
-      "profondeur_mm": 2.8,
-      "points_pct": 0.4
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -3094,7 +2724,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 49.5,
+    "cm3": 49.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3107,13 +2737,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculi_gemelli_sn",
-      "profondeur_mm": 2.3,
-      "points_pct": 0.5
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3137,19 +2761,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 3,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 62.5,
+    "cm3": 62.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3181,19 +2805,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 63.6,
+    "cm3": 63.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3201,13 +2825,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_iliacus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3231,7 +2849,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -3243,7 +2861,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": -2
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3251,13 +2869,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_gluteus_minimus_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3288,12 +2900,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 43.8,
+    "cm3": 43.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": -2
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3301,13 +2913,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_gluteus_minimus_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.3
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3338,7 +2944,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 8.8,
+    "cm3": 8.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3351,18 +2957,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_popliteus_dx",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_biceps_femoris_caput_breve_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": [
      "musculus_soleus_dx",
      "musculus_gastrocnemius_caput_laterale_dx",
@@ -3397,7 +2992,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 8.9,
+    "cm3": 8.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3410,13 +3005,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_femoris_caput_breve_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": [
      "musculus_soleus_sn",
      "musculus_gastrocnemius_caput_laterale_sn",
@@ -3444,19 +3033,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 16.5,
+    "cm3": 16.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
+    "ecart_volume_gauche_droite_pct": -3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3464,13 +3053,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_plantaris_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3494,7 +3077,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -3506,7 +3089,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
+    "ecart_volume_gauche_droite_pct": -3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3538,7 +3121,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -3582,14 +3165,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 289.7,
+    "cm3": 289.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3602,13 +3185,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_iliacus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3639,7 +3216,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 38.4,
+    "cm3": 38.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3654,9 +3231,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_iliacus_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
+      "piece": "musculus_adductor_magnus_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -3689,7 +3266,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 41.0,
+    "cm3": 40.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3702,7 +3279,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_adductor_magnus_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3733,12 +3316,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 9.0,
+    "cm3": 8.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 6
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3746,13 +3329,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_hallucis_longus_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3783,12 +3360,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 9.5,
+    "cm3": 9.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 6
+    "ecart_volume_gauche_droite_pct": 3
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3796,13 +3373,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_hallucis_longus_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3826,7 +3397,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 5,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -3874,7 +3445,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 7,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -3922,14 +3493,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 189.9,
+    "cm3": 189.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3942,13 +3513,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_iliacus_dx",
-      "profondeur_mm": 4.2,
-      "points_pct": 0.1
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3972,14 +3537,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 5,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 192.2,
+    "cm3": 192.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3992,13 +3557,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_iliacus_sn",
-      "profondeur_mm": 1.1,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4022,19 +3581,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 3,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 339.7,
+    "cm3": 338.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4042,13 +3601,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_semitendinosus_dx",
-      "profondeur_mm": 2.1,
-      "points_pct": 0.5
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4079,12 +3632,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 337.9,
+    "cm3": 337.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4092,13 +3645,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_semitendinosus_sn",
-      "profondeur_mm": 2.3,
-      "points_pct": 0.3
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4122,14 +3669,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 156.9,
+    "cm3": 155.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4142,23 +3689,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_semimembranosus_dx",
-      "profondeur_mm": 2.2,
-      "points_pct": 0.9
-     },
-     {
-      "piece": "musculus_biceps_femoris_caput_longum_dx",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_gracilis_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4182,14 +3713,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 2
    },
    "volume": {
     "statut": "estime",
-    "cm3": 155.2,
+    "cm3": 154.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4202,28 +3733,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_femoris_caput_longum_sn",
-      "profondeur_mm": 1.7,
-      "points_pct": 0.3
-     },
-     {
-      "piece": "musculus_semimembranosus_sn",
-      "profondeur_mm": 1.7,
-      "points_pct": 0.6
-     },
-     {
-      "piece": "musculus_gracilis_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_gluteus_maximus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4247,7 +3757,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 10,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -4295,14 +3805,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 446.2,
+    "cm3": 446.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4343,7 +3853,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -4387,7 +3897,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 1,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -4438,7 +3948,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 140.0,
+    "cm3": 139.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4451,13 +3961,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_hallucis_longus_dx",
-      "profondeur_mm": 1.4,
-      "points_pct": 0.4
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4481,14 +3985,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 7,
-    "auto_intersections": 17,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 141.0,
+    "cm3": 140.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4501,13 +4005,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_hallucis_longus_sn",
-      "profondeur_mm": 1.8,
-      "points_pct": 0.4
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4538,7 +4036,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 75.1,
+    "cm3": 74.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4553,9 +4051,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_flexor_digitorum_longus_dx",
-      "profondeur_mm": 1.5,
-      "points_pct": 0.2
+      "piece": "musculus_extensor_hallucis_longus_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -4588,7 +4086,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 73.2,
+    "cm3": 72.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4604,13 +4102,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_extensor_hallucis_longus_sn",
-      "profondeur_mm": 2.9,
-      "points_pct": 0.6
-     },
-     {
-      "piece": "musculus_flexor_digitorum_longus_sn",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.2
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -4636,7 +4129,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 2,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -4684,7 +4177,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 3,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -4732,14 +4225,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 4,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 2
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1082.5,
+    "cm3": 1082.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4780,14 +4273,14 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 6,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 2
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1086.1,
+    "cm3": 1086.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4828,7 +4321,7 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 3,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
@@ -4840,7 +4333,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": -1
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4876,19 +4369,19 @@
     "aretes_non_varietes": 0,
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
-    "faces_nulles": 3,
+    "faces_nulles": 0,
     "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 500.3,
+    "cm3": 500.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
+    "ecart_volume_gauche_droite_pct": -1
    },
    "collisions_os": {
     "statut": "mesure",

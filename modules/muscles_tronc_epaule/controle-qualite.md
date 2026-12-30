@@ -8,9 +8,9 @@ Contrôles du 30 décembre 2026, par l'auteur du modèle seulement. **Aucune rel
 
 16 muscles de ce module ont été lissés le long de leurs fibres et agrandis ou déplacés ([méthode](../muscles_membre_superieur/reconstruction/unites/README.md)). **Les volumes et écarts donnés dans les sections suivantes sont ceux d’avant cette étape.** Détail par muscle : [grille-controle.json](grille-controle.json) et [parametres-muscles.json](parametres-muscles.json).
 
-- Maillages : aucune arête ouverte, aucune face en double, aucune normale vers l’intérieur. Auto-intersections dans 4 muscles sur 16, non corrigées.
+- Maillages : aucune arête ouverte, aucune face en double, aucune normale vers l’intérieur. Aucune auto-intersection.
 - Os : aucun muscle n’entre de plus de 0,5 mm dans un os.
-- Muscles voisins : 31 recouvrements de plus de 0,5 mm, dont 9 de plus de 1 mm, 4,6 mm au plus. Les chefs qui partagent un tendon sont exclus. Une même paire peut compter deux fois.
+- Muscles voisins, après écartement : 2 recouvrements de plus de 0,5 mm, dont 0 de plus de 1 mm, 0,8 mm au plus. Les chefs qui partagent un tendon sont exclus et se recouvrent davantage. Une même paire peut compter deux fois.
 - Attaches : os touchés par chaque muscle comparés à ceux d’avant l’étape. L’étendue des surfaces d’attache n’est pas validée.
 - Non validé : volumes, contours et architecture, faute de comparaison avec un homme musclé réel.
 
