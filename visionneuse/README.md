@@ -6,4 +6,4 @@ Chaque muscle est servi avec ses tendons. `preparer.py` joint à chaque point sa
 
 Quand un os est isolé, la page liste ses reliefs, pose un numéro sur chacun et colore celui qu'on choisit. Les données viennent de `reliefs/reliefs.json`, à servir à côté de `index.html` ([méthode et limites](reliefs/README.md)).
 
-Quand un muscle est isolé, la page montre sa fiche (`fiches.json`, écrit par `fiches_standard.py`) et, pour quatre muscles, ses parties (`portions.json`, écrit par `preparer.py`). Dans la partie acromiale du deltoïde, les stries sont obliques entre quatre bandes : leur place et leur angle sont choisis.
+Quand un muscle est isolé, la page montre sa fiche (`fiches.json`, écrit par `fiches_standard.py`) et, pour quatre muscles, ses parties (`portions.json`, écrit par `preparer.py`). Dans la partie acromiale du deltoïde, les stries sont obliques entre quatre bandes : leur place et leur angle sont choisis. Sur la page seulement, la gaine du droit de l’abdomen prend la teinte du muscle qu’elle recouvre : elle reste une nappe fibreuse dans les fichiers exportés.

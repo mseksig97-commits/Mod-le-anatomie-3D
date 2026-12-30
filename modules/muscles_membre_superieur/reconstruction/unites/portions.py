@@ -28,7 +28,10 @@ def ept(L):
 def pennes(v,p,l,k=1,bandes=4,angle=20.):
     """partie acromiale du deltoïde : fibres obliques entre quatre bandes tendineuses (Lorne 2001). Places égales et angle choisis, faute de mesure. Ne change que la coordonnée des stries."""
     m=l==k;q=p[m];c=q.mean(0);w,V=np.linalg.eigh(np.cov((q-c).T));e=V[:,2];s=(q-c)@e;lo,hi=np.percentile(s,[1,99]);b=(hi-lo)/bandes;x=np.abs(((s-lo)/b)%1-.5)*b
-    d=v[m]-q;a=np.linalg.norm(d,axis=1)*np.sign(-d[:,2]);r=p.copy();r[m]=q+e*((x-a*np.tan(np.radians(angle)))-s)[:,None];return r
+    d=v[m]-q;a=np.linalg.norm(d,axis=1)*np.sign(-d[:,2]);r=p.copy();r[m]=q+e*((x-a*np.tan(np.radians(angle)))-s)[:,None]
+    h,i=K(v).query(v,k=60);w=np.exp(-(h/6.)**2/2);w/=w.sum(1,keepdims=True)      # moyenne locale (6 mm) : pas de stries brisées
+    for _ in range(2):r=np.einsum('ij,ijk->ik',w,r[i])
+    return r
 def etiqueter(v,t,p,G,d0=5.):
     D=np.stack([K(g).query(v)[0] for g in G],1);m=D.min(1);l=D.argmin(1);s=m<d0
     for k in range(len(G)):                                              # attache par un tendon étroit : au moins 40 points
