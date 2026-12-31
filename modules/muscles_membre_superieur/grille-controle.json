@@ -194,7 +194,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 16.6,
+    "cm3": 16.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -206,13 +206,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "os_trapezium_sn",
-      "profondeur_mm": 1.4,
+      "profondeur_mm": 1.6,
       "points_pct": 0.1
      },
      {
       "piece": "os_metacarpi_1_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "profondeur_mm": 0.5,
+      "points_pct": 0.1
      }
     ]
    },
@@ -658,7 +658,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 109.4,
+    "cm3": 109.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -708,7 +708,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 109.4,
+    "cm3": 109.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1104,7 +1104,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1148,7 +1148,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1386,7 +1386,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 15.2,
+    "cm3": 15.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1430,7 +1430,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 15.2,
+    "cm3": 15.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1486,7 +1486,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "ulna_dx",
-      "profondeur_mm": 1.7,
+      "profondeur_mm": 1.0,
       "points_pct": 0.0
      },
      {
@@ -1547,7 +1547,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "ulna_sn",
-      "profondeur_mm": 1.7,
+      "profondeur_mm": 1.0,
       "points_pct": 0.0
      },
      {
@@ -1798,7 +1798,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 3,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1816,13 +1816,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "ulna_sn",
-      "profondeur_mm": 1.2,
+      "profondeur_mm": 1.0,
       "points_pct": 0.3
-     },
-     {
-      "piece": "radius_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
      }
     ]
    },
@@ -1835,12 +1830,12 @@
       "points_pct": 0.3
      },
      {
-      "piece": "musculus_anconeus_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
+      "piece": "musculus_extensor_pollicis_longus_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      },
      {
-      "piece": "musculus_extensor_pollicis_longus_sn",
+      "piece": "musculus_anconeus_sn",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      },
@@ -1874,7 +1869,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 3,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1898,11 +1893,6 @@
       "piece": "musculus_extensor_carpi_ulnaris_dx",
       "profondeur_mm": 0.9,
       "points_pct": 0.2
-     },
-     {
-      "piece": "musculus_supinator_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1929,7 +1919,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 3,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1953,11 +1943,6 @@
       "piece": "musculus_extensor_carpi_ulnaris_sn",
       "profondeur_mm": 0.9,
       "points_pct": 0.2
-     },
-     {
-      "piece": "musculus_supinator_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -2094,13 +2079,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 4,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 106.6,
+    "cm3": 106.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2138,13 +2123,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 4,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 106.6,
+    "cm3": 106.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2622,7 +2607,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -2666,7 +2651,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -2716,7 +2701,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 26.3,
+    "cm3": 26.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2725,13 +2710,7 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "scapula_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ]
+    "plus_de_0_5_mm": []
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2766,7 +2745,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 26.3,
+    "cm3": 26.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2775,13 +2754,7 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "scapula_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ]
+    "plus_de_0_5_mm": []
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -3124,7 +3097,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 52.0,
+    "cm3": 51.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3168,7 +3141,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 52.0,
+    "cm3": 51.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3224,8 +3197,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "os_scaphoideum_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
+      "profondeur_mm": 0.8,
+      "points_pct": 0.0
      },
      {
       "piece": "os_trapezium_sn",
@@ -3235,12 +3208,7 @@
      {
       "piece": "os_trapezoideum_sn",
       "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "os_metacarpi_1_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "points_pct": 0.1
      }
     ]
    },
@@ -3293,7 +3261,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 59.9,
+    "cm3": 59.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3337,7 +3305,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 59.9,
+    "cm3": 59.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3492,7 +3460,7 @@
      {
       "piece": "musculus_serratus_anterior_dx",
       "profondeur_mm": 2.2,
-      "points_pct": 0.5
+      "points_pct": 0.6
      }
     ],
     "tendon_commun": []
@@ -3548,7 +3516,7 @@
      {
       "piece": "musculus_serratus_anterior_sn",
       "profondeur_mm": 2.2,
-      "points_pct": 0.5
+      "points_pct": 0.6
      }
     ],
     "tendon_commun": []
@@ -4121,7 +4089,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 87.0,
+    "cm3": 86.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4171,7 +4139,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 87.0,
+    "cm3": 86.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4408,7 +4376,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 16.6,
+    "cm3": 16.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4420,13 +4388,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "os_trapezium_dx",
-      "profondeur_mm": 1.4,
+      "profondeur_mm": 1.6,
       "points_pct": 0.1
      },
      {
       "piece": "os_metacarpi_1_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "profondeur_mm": 0.5,
+      "points_pct": 0.1
      }
     ]
    },
@@ -4523,7 +4491,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 3,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -4541,13 +4509,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "ulna_dx",
-      "profondeur_mm": 1.2,
+      "profondeur_mm": 1.0,
       "points_pct": 0.3
-     },
-     {
-      "piece": "radius_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
      }
     ]
    },
@@ -4560,12 +4523,12 @@
       "points_pct": 0.3
      },
      {
-      "piece": "musculus_anconeus_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
+      "piece": "musculus_extensor_pollicis_longus_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      },
      {
-      "piece": "musculus_extensor_pollicis_longus_dx",
+      "piece": "musculus_anconeus_dx",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      },
@@ -4617,8 +4580,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "os_scaphoideum_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
+      "profondeur_mm": 0.8,
+      "points_pct": 0.0
      },
      {
       "piece": "os_trapezium_dx",
@@ -4628,12 +4591,7 @@
      {
       "piece": "os_trapezoideum_dx",
       "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "os_metacarpi_1_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "points_pct": 0.1
      }
     ]
    },

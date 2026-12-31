@@ -27,19 +27,19 @@
   "origine_et_terminaison": {
    "texte": "Des processus épineux de T7 à T12, du fascia thoracolombaire, de la crête iliaque et des dernières côtes au fond du sillon intertuberculaire",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_10": 0.6,
-    "vertebra_thoracica_11": 0.8,
-    "vertebra_thoracica_12": 0.7,
-    "costa_10_dx": 3.2,
-    "costa_11_dx": 3.8,
-    "vertebra_lumbalis_1": 1.0,
-    "vertebra_lumbalis_2": 1.0,
+    "os_coxae_dx": 3.1,
+    "os_sacrum": 13.6,
+    "vertebra_lumbalis_5": 0.2,
     "vertebra_lumbalis_3": 1.0,
     "vertebra_lumbalis_4": 0.6,
-    "vertebra_lumbalis_5": 0.3,
-    "os_sacrum": 14.0,
-    "os_coxae_dx": 3.2,
-    "humerus_dx": 3.6
+    "vertebra_lumbalis_2": 1.0,
+    "vertebra_lumbalis_1": 1.0,
+    "vertebra_thoracica_12": 0.7,
+    "vertebra_thoracica_11": 0.7,
+    "vertebra_thoracica_10": 0.6,
+    "costa_10_dx": 3.3,
+    "costa_11_dx": 3.6,
+    "humerus_dx": 3.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -101,19 +101,19 @@
   "origine_et_terminaison": {
    "texte": "Des processus épineux de T7 à T12, du fascia thoracolombaire, de la crête iliaque et des dernières côtes au fond du sillon intertuberculaire",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_10": 0.6,
-    "vertebra_thoracica_11": 0.8,
-    "vertebra_thoracica_12": 0.7,
-    "costa_10_sn": 3.2,
-    "costa_11_sn": 3.8,
-    "vertebra_lumbalis_1": 1.0,
-    "vertebra_lumbalis_2": 1.0,
+    "os_sacrum": 13.5,
+    "vertebra_lumbalis_5": 0.2,
     "vertebra_lumbalis_3": 1.0,
     "vertebra_lumbalis_4": 0.6,
-    "vertebra_lumbalis_5": 0.3,
-    "os_sacrum": 14.0,
-    "os_coxae_sn": 3.2,
-    "humerus_sn": 3.6
+    "vertebra_lumbalis_2": 1.0,
+    "vertebra_lumbalis_1": 1.0,
+    "vertebra_thoracica_12": 0.7,
+    "vertebra_thoracica_11": 0.8,
+    "vertebra_thoracica_10": 0.5,
+    "os_coxae_sn": 3.1,
+    "costa_10_sn": 3.3,
+    "costa_11_sn": 3.6,
+    "humerus_sn": 3.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -163,11 +163,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 42.6,
+   "volume_cm3": 42.7,
    "encombrement_mm": [
     139,
     32,
-    26
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -175,10 +175,9 @@
   "origine_et_terminaison": {
    "texte": "Des processus transverses de C1 à C4 au bord médial de la scapula, au-dessus de l’épine",
    "surfaces_de_contact_cm2": {
+    "scapula_dx": 4.9,
     "vertebra_cervicalis_1": 0.4,
-    "vertebra_cervicalis_2": 0.9,
-    "vertebra_cervicalis_3": 0.3,
-    "scapula_dx": 4.9
+    "vertebra_cervicalis_2": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -221,11 +220,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 42.6,
+   "volume_cm3": 42.7,
    "encombrement_mm": [
     139,
     32,
-    26
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -234,8 +233,7 @@
    "texte": "Des processus transverses de C1 à C4 au bord médial de la scapula, au-dessus de l’épine",
    "surfaces_de_contact_cm2": {
     "vertebra_cervicalis_1": 0.4,
-    "vertebra_cervicalis_2": 0.9,
-    "vertebra_cervicalis_3": 0.3,
+    "vertebra_cervicalis_2": 0.8,
     "scapula_sn": 4.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -279,7 +277,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 578.9,
+   "volume_cm3": 581.6,
    "encombrement_mm": [
     238,
     140,
@@ -304,20 +302,18 @@
   "origine_et_terminaison": {
    "texte": "De la clavicule, du sternum, des cartilages costaux et de l’aponévrose de l’oblique externe à la crête du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "manubrium_sterni": 9.5,
-    "corpus_sterni": 13.4,
-    "costa_01_dx": 2.1,
+    "cartilago_costalis_01_dx": 1.1,
+    "cartilago_costalis_02_dx": 5.9,
+    "cartilago_costalis_03_dx": 7.5,
+    "cartilago_costalis_04_dx": 8.9,
+    "cartilago_costalis_05_dx": 6.3,
+    "cartilago_costalis_06_dx": 1.3,
+    "clavicula_dx": 8.9,
+    "costa_04_dx": 0.3,
+    "costa_03_dx": 0.5,
     "costa_02_dx": 0.6,
-    "costa_03_dx": 0.4,
-    "costa_04_dx": 0.6,
-    "costa_05_dx": 0.2,
-    "cartilago_costalis_01_dx": 0.8,
-    "cartilago_costalis_02_dx": 6.0,
-    "cartilago_costalis_03_dx": 7.2,
-    "cartilago_costalis_04_dx": 8.2,
-    "cartilago_costalis_05_dx": 6.0,
-    "cartilago_costalis_06_dx": 1.1,
-    "clavicula_dx": 8.8,
+    "corpus_sterni": 12.7,
+    "manubrium_sterni": 9.3,
     "humerus_dx": 4.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -366,7 +362,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 578.9,
+   "volume_cm3": 581.6,
    "encombrement_mm": [
     238,
     140,
@@ -391,20 +387,18 @@
   "origine_et_terminaison": {
    "texte": "De la clavicule, du sternum, des cartilages costaux et de l’aponévrose de l’oblique externe à la crête du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "manubrium_sterni": 9.5,
-    "corpus_sterni": 13.4,
-    "costa_01_sn": 2.1,
+    "cartilago_costalis_01_sn": 1.1,
+    "cartilago_costalis_02_sn": 5.9,
+    "cartilago_costalis_03_sn": 7.5,
+    "cartilago_costalis_04_sn": 8.9,
+    "cartilago_costalis_05_sn": 6.3,
+    "cartilago_costalis_06_sn": 1.3,
+    "corpus_sterni": 12.6,
+    "manubrium_sterni": 9.3,
+    "clavicula_sn": 8.9,
+    "costa_04_sn": 0.3,
+    "costa_03_sn": 0.5,
     "costa_02_sn": 0.6,
-    "costa_03_sn": 0.4,
-    "costa_04_sn": 0.6,
-    "costa_05_sn": 0.2,
-    "cartilago_costalis_01_sn": 0.8,
-    "cartilago_costalis_02_sn": 6.0,
-    "cartilago_costalis_03_sn": 7.2,
-    "cartilago_costalis_04_sn": 8.2,
-    "cartilago_costalis_05_sn": 6.0,
-    "cartilago_costalis_06_sn": 1.1,
-    "clavicula_sn": 8.8,
     "humerus_sn": 4.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -465,9 +459,9 @@
   "origine_et_terminaison": {
    "texte": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde",
    "surfaces_de_contact_cm2": {
-    "costa_02_dx": 7.5,
-    "costa_03_dx": 3.9,
-    "costa_04_dx": 0.2
+    "costa_04_dx": 0.2,
+    "costa_03_dx": 3.7,
+    "costa_02_dx": 7.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -491,10 +485,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_dx": 39,
+    "musculus_pectoralis_major_dx": 38,
     "musculus_deltoideus_dx": 5,
-    "musculus_intercostalis_externus_01_dx": 4,
-    "musculus_intercostalis_externus_02_dx": 4,
+    "musculus_intercostalis_externus_02_dx": 5,
+    "musculus_intercostalis_externus_01_dx": 3,
     "musculus_intercostalis_internus_02_dx": 3
    }
   },
@@ -529,9 +523,9 @@
   "origine_et_terminaison": {
    "texte": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde",
    "surfaces_de_contact_cm2": {
-    "costa_02_sn": 7.5,
-    "costa_03_sn": 3.9,
-    "costa_04_sn": 0.2
+    "costa_04_sn": 0.2,
+    "costa_03_sn": 3.7,
+    "costa_02_sn": 7.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -555,10 +549,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_sn": 39,
+    "musculus_pectoralis_major_sn": 38,
     "musculus_deltoideus_sn": 5,
-    "musculus_intercostalis_externus_01_sn": 4,
-    "musculus_intercostalis_externus_02_sn": 4,
+    "musculus_intercostalis_externus_02_sn": 5,
+    "musculus_intercostalis_externus_01_sn": 3,
     "musculus_intercostalis_internus_02_sn": 3
    }
   },
@@ -581,10 +575,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 64.0,
+   "volume_cm3": 64.2,
    "encombrement_mm": [
     129,
-    78,
+    79,
     23
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -593,7 +587,8 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 9.9
+    "scapula_dx": 9.8,
+    "vertebra_thoracica_04": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -638,10 +633,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 64.0,
+   "volume_cm3": 64.2,
    "encombrement_mm": [
     129,
-    78,
+    79,
     23
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -650,7 +645,8 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 9.9
+    "vertebra_thoracica_04": 0.2,
+    "scapula_sn": 9.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -695,7 +691,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 271.5,
+   "volume_cm3": 271.7,
    "encombrement_mm": [
     233,
     131,
@@ -707,16 +703,16 @@
   "origine_et_terminaison": {
    "texte": "De la face externe des huit ou neuf premières côtes à la face costale du bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 1.9,
-    "costa_02_dx": 12.9,
-    "costa_03_dx": 12.5,
-    "costa_04_dx": 16.5,
-    "costa_05_dx": 20.1,
-    "costa_06_dx": 24.9,
-    "costa_07_dx": 24.7,
-    "costa_08_dx": 17.8,
-    "costa_09_dx": 5.8,
-    "scapula_dx": 14.2
+    "scapula_dx": 14.2,
+    "costa_07_dx": 23.9,
+    "costa_06_dx": 24.2,
+    "costa_08_dx": 17.0,
+    "costa_09_dx": 5.5,
+    "costa_05_dx": 19.8,
+    "costa_04_dx": 16.4,
+    "costa_03_dx": 12.2,
+    "costa_02_dx": 12.8,
+    "costa_01_dx": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -771,7 +767,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 271.5,
+   "volume_cm3": 271.7,
    "encombrement_mm": [
     233,
     131,
@@ -783,16 +779,16 @@
   "origine_et_terminaison": {
    "texte": "De la face externe des huit ou neuf premières côtes à la face costale du bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 1.9,
-    "costa_02_sn": 12.9,
-    "costa_03_sn": 12.5,
-    "costa_04_sn": 16.5,
-    "costa_05_sn": 20.1,
-    "costa_06_sn": 24.9,
-    "costa_07_sn": 24.7,
-    "costa_08_sn": 17.8,
-    "costa_09_sn": 5.8,
-    "scapula_sn": 14.2
+    "scapula_sn": 14.2,
+    "costa_07_sn": 23.9,
+    "costa_06_sn": 24.2,
+    "costa_08_sn": 17.0,
+    "costa_09_sn": 5.5,
+    "costa_05_sn": 19.8,
+    "costa_04_sn": 16.4,
+    "costa_03_sn": 12.2,
+    "costa_02_sn": 12.8,
+    "costa_01_sn": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -847,10 +843,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.7,
    "encombrement_mm": [
     77,
-    13,
+    12,
     12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -859,9 +855,9 @@
   "origine_et_terminaison": {
    "texte": "De la première côte et de son cartilage au sillon de la face inférieure de la clavicule",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 1.1,
-    "cartilago_costalis_01_dx": 0.5,
-    "clavicula_dx": 7.1
+    "cartilago_costalis_01_dx": 0.2,
+    "clavicula_dx": 7.1,
+    "costa_01_dx": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -874,12 +870,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 60,
+   "part_de_la_surface_pct": 59,
    "compris": "tendon du subclavier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_dx": 20
+    "musculus_pectoralis_major_dx": 23
    }
   },
   "statut": "incertain",
@@ -901,10 +897,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.7,
    "encombrement_mm": [
     77,
-    13,
+    12,
     12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -913,9 +909,9 @@
   "origine_et_terminaison": {
    "texte": "De la première côte et de son cartilage au sillon de la face inférieure de la clavicule",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 1.1,
-    "cartilago_costalis_01_sn": 0.5,
-    "clavicula_sn": 7.1
+    "cartilago_costalis_01_sn": 0.2,
+    "clavicula_sn": 7.1,
+    "costa_01_sn": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -928,12 +924,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 60,
+   "part_de_la_surface_pct": 59,
    "compris": "tendon du subclavier"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pectoralis_major_sn": 20
+    "musculus_pectoralis_major_sn": 23
    }
   },
   "statut": "extrapole",
@@ -955,9 +951,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 306.8,
+   "volume_cm3": 306.9,
    "encombrement_mm": [
-    318,
+    317,
     148,
     67
    ],
@@ -987,17 +983,17 @@
    "texte": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula",
    "surfaces_de_contact_cm2": {
     "os_occipitale": 1.4,
-    "vertebra_thoracica_01": 0.4,
-    "vertebra_thoracica_02": 0.6,
-    "vertebra_thoracica_03": 1.4,
-    "vertebra_thoracica_04": 1.1,
-    "vertebra_thoracica_05": 0.9,
-    "vertebra_thoracica_06": 0.9,
+    "scapula_dx": 2.0,
+    "vertebra_thoracica_08": 0.2,
+    "clavicula_dx": 1.8,
     "vertebra_thoracica_07": 0.8,
-    "vertebra_thoracica_08": 0.3,
-    "vertebra_cervicalis_7": 0.5,
-    "scapula_dx": 2.2,
-    "clavicula_dx": 1.9
+    "vertebra_thoracica_06": 0.9,
+    "vertebra_thoracica_05": 0.7,
+    "vertebra_thoracica_04": 1.0,
+    "vertebra_thoracica_03": 1.4,
+    "vertebra_thoracica_02": 0.6,
+    "vertebra_thoracica_01": 0.3,
+    "vertebra_cervicalis_7": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1050,9 +1046,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 306.8,
+   "volume_cm3": 306.9,
    "encombrement_mm": [
-    318,
+    317,
     148,
     67
    ],
@@ -1082,17 +1078,17 @@
    "texte": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula",
    "surfaces_de_contact_cm2": {
     "os_occipitale": 1.4,
-    "vertebra_thoracica_01": 0.4,
-    "vertebra_thoracica_02": 0.6,
-    "vertebra_thoracica_03": 1.4,
-    "vertebra_thoracica_04": 1.1,
-    "vertebra_thoracica_05": 0.9,
-    "vertebra_thoracica_06": 0.9,
+    "vertebra_thoracica_08": 0.2,
     "vertebra_thoracica_07": 0.8,
-    "vertebra_thoracica_08": 0.3,
-    "vertebra_cervicalis_7": 0.5,
-    "scapula_sn": 2.2,
-    "clavicula_sn": 1.9
+    "vertebra_thoracica_06": 0.9,
+    "vertebra_thoracica_05": 0.7,
+    "vertebra_thoracica_04": 1.0,
+    "vertebra_thoracica_03": 1.3,
+    "vertebra_thoracica_02": 0.6,
+    "vertebra_thoracica_01": 0.3,
+    "vertebra_cervicalis_7": 0.4,
+    "scapula_sn": 2.0,
+    "clavicula_sn": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },

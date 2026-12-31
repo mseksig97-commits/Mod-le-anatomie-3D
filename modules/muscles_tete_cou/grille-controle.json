@@ -194,7 +194,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 12.8,
+    "cm3": 13.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -238,7 +238,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 12.8,
+    "cm3": 13.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -458,7 +458,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 62.8,
+    "cm3": 62.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -502,7 +502,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 62.8,
+    "cm3": 62.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -743,7 +743,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "os_hyoideum",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -787,7 +793,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "os_hyoideum",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -910,7 +922,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 4.8,
+    "cm3": 4.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -954,7 +966,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 4.8,
+    "cm3": 4.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -998,7 +1010,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 2.3,
+    "cm3": 2.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1042,7 +1054,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 2.3,
+    "cm3": 2.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1051,7 +1063,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "vertebra_cervicalis_1",
+      "profondeur_mm": 1.1,
+      "points_pct": 0.2
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -1777,7 +1795,7 @@
      {
       "piece": "pars_alveolaris_mandibulae",
       "profondeur_mm": 7.8,
-      "points_pct": 0.2
+      "points_pct": 0.3
      }
     ]
    },
@@ -2114,8 +2132,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "os_hyoideum",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.1
+      "profondeur_mm": 1.4,
+      "points_pct": 0.3
      }
     ]
    },
@@ -2152,7 +2170,7 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.8,
+    "cm3": 4.9,
     "note": "Aucune comparaison"
    },
    "symetrie": {
@@ -2161,13 +2179,7 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "pars_alveolaris_mandibulae",
-      "profondeur_mm": 9.5,
-      "points_pct": 0.1
-     }
-    ]
+    "plus_de_0_5_mm": []
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2202,7 +2214,7 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 77.6,
+    "cm3": 77.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {

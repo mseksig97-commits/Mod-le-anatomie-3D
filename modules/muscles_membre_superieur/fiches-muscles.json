@@ -28,7 +28,7 @@
    "texte": "De l’os pisiforme au côté ulnaire de la base de la phalange proximale du petit doigt",
    "surfaces_de_contact_cm2": {
     "os_triquetrum_dx": 0.3,
-    "os_pisiforme_dx": 3.4
+    "os_pisiforme_dx": 3.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -82,7 +82,7 @@
    "texte": "De l’os pisiforme au côté ulnaire de la base de la phalange proximale du petit doigt",
    "surfaces_de_contact_cm2": {
     "os_triquetrum_sn": 0.3,
-    "os_pisiforme_sn": 3.4
+    "os_pisiforme_sn": 3.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -135,10 +135,10 @@
   "origine_et_terminaison": {
    "texte": "Du rétinaculum des fléchisseurs, du scaphoïde et du trapèze au côté radial de la base de la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "os_trapezium_dx": 0.8,
     "os_metacarpi_1_dx": 0.4,
-    "os_sesamoideum_pollicis_ulnare_dx": 1.3,
-    "phalanx_proximalis_manus_1_dx": 0.2
+    "phalanx_proximalis_manus_1_dx": 0.2,
+    "os_trapezium_dx": 0.8,
+    "os_sesamoideum_pollicis_ulnare_dx": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -191,10 +191,10 @@
   "origine_et_terminaison": {
    "texte": "Du rétinaculum des fléchisseurs, du scaphoïde et du trapèze au côté radial de la base de la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "os_trapezium_sn": 0.8,
     "os_metacarpi_1_sn": 0.4,
-    "os_sesamoideum_pollicis_ulnare_sn": 1.3,
-    "phalanx_proximalis_manus_1_sn": 0.2
+    "phalanx_proximalis_manus_1_sn": 0.2,
+    "os_trapezium_sn": 0.8,
+    "os_sesamoideum_pollicis_ulnare_sn": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -235,11 +235,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 16.6,
+   "volume_cm3": 16.8,
    "encombrement_mm": [
     225,
     32,
-    30
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -247,12 +247,12 @@
   "origine_et_terminaison": {
    "texte": "De l’ulna, du radius et de la membrane interosseuse au premier métacarpien et à la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 6.8,
-    "radius_dx": 28.7,
-    "os_scaphoideum_dx": 0.6,
-    "os_trapezium_dx": 1.9,
-    "os_metacarpi_1_dx": 6.5,
-    "phalanx_proximalis_manus_1_dx": 0.2
+    "ulna_dx": 5.9,
+    "radius_dx": 28.0,
+    "os_metacarpi_1_dx": 6.6,
+    "os_scaphoideum_dx": 0.5,
+    "phalanx_proximalis_manus_1_dx": 0.2,
+    "os_trapezium_dx": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -275,7 +275,7 @@
     "musculus_extensor_carpi_ulnaris_dx": 10,
     "musculus_extensor_pollicis_longus_dx": 10,
     "musculus_extensor_carpi_radialis_brevis_dx": 9,
-    "musculus_flexor_pollicis_longus_dx": 3,
+    "musculus_flexor_pollicis_longus_dx": 4,
     "musculus_extensor_carpi_radialis_longus_dx": 2
    }
   },
@@ -298,11 +298,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 16.6,
+   "volume_cm3": 16.8,
    "encombrement_mm": [
     225,
     32,
-    30
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -310,12 +310,12 @@
   "origine_et_terminaison": {
    "texte": "De l’ulna, du radius et de la membrane interosseuse au premier métacarpien et à la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 6.8,
-    "radius_sn": 28.7,
-    "os_scaphoideum_sn": 0.6,
-    "os_trapezium_sn": 1.9,
-    "os_metacarpi_1_sn": 6.5,
-    "phalanx_proximalis_manus_1_sn": 0.2
+    "ulna_sn": 5.9,
+    "radius_sn": 28.0,
+    "os_metacarpi_1_sn": 6.6,
+    "os_scaphoideum_sn": 0.5,
+    "phalanx_proximalis_manus_1_sn": 0.2,
+    "os_trapezium_sn": 1.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -338,7 +338,7 @@
     "musculus_extensor_carpi_ulnaris_sn": 10,
     "musculus_extensor_pollicis_longus_sn": 10,
     "musculus_extensor_carpi_radialis_brevis_sn": 9,
-    "musculus_flexor_pollicis_longus_sn": 3,
+    "musculus_flexor_pollicis_longus_sn": 4,
     "musculus_extensor_carpi_radialis_longus_sn": 2
    }
   },
@@ -373,13 +373,13 @@
   "origine_et_terminaison": {
    "texte": "Du capitatum et des deuxième et troisième métacarpiens au côté ulnaire de la base de la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "os_trapezoideum_dx": 0.3,
-    "os_capitatum_dx": 0.2,
+    "os_metacarpi_3_dx": 5.1,
+    "os_metacarpi_2_dx": 1.0,
     "os_metacarpi_1_dx": 0.4,
-    "os_metacarpi_2_dx": 1.1,
-    "os_metacarpi_3_dx": 5.2,
     "os_metacarpi_4_dx": 0.2,
-    "phalanx_proximalis_manus_1_dx": 0.5
+    "os_capitatum_dx": 0.2,
+    "phalanx_proximalis_manus_1_dx": 0.4,
+    "os_trapezoideum_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -442,13 +442,13 @@
   "origine_et_terminaison": {
    "texte": "Du capitatum et des deuxième et troisième métacarpiens au côté ulnaire de la base de la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "os_trapezoideum_sn": 0.3,
-    "os_capitatum_sn": 0.2,
+    "os_metacarpi_3_sn": 5.1,
+    "os_metacarpi_2_sn": 1.0,
     "os_metacarpi_1_sn": 0.4,
-    "os_metacarpi_2_sn": 1.1,
-    "os_metacarpi_3_sn": 5.2,
     "os_metacarpi_4_sn": 0.2,
-    "phalanx_proximalis_manus_1_sn": 0.5
+    "os_capitatum_sn": 0.2,
+    "phalanx_proximalis_manus_1_sn": 0.4,
+    "os_trapezoideum_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -511,9 +511,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à l’olécrâne et au quart supérieur de la face postérieure de l’ulna",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 3.6,
-    "ulna_dx": 19.7,
-    "radius_dx": 3.9
+    "ulna_dx": 19.8,
+    "radius_dx": 3.4,
+    "humerus_dx": 3.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -538,8 +538,8 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_carpi_ulnaris_dx": 17,
-    "musculus_supinator_dx": 3,
-    "musculus_extensor_digiti_minimi_dx": 2
+    "musculus_extensor_digiti_minimi_dx": 3,
+    "musculus_supinator_dx": 3
    }
   },
   "statut": "incertain",
@@ -573,9 +573,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à l’olécrâne et au quart supérieur de la face postérieure de l’ulna",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 3.6,
-    "ulna_sn": 19.7,
-    "radius_sn": 3.9
+    "ulna_sn": 19.8,
+    "radius_sn": 3.4,
+    "humerus_sn": 3.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -600,8 +600,8 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_carpi_ulnaris_sn": 17,
-    "musculus_supinator_sn": 3,
-    "musculus_extensor_digiti_minimi_sn": 2
+    "musculus_extensor_digiti_minimi_sn": 3,
+    "musculus_supinator_sn": 3
    }
   },
   "statut": "extrapole",
@@ -635,9 +635,9 @@
   "origine_et_terminaison": {
    "texte": "Chef court depuis le processus coracoïde, chef long depuis le tubercule supraglénoïdal, par le sillon intertuberculaire ; terminaison sur la tubérosité du radius",
    "surfaces_de_contact_cm2": {
+    "radius_dx": 0.4,
     "scapula_dx": 0.2,
-    "humerus_dx": 2.9,
-    "radius_dx": 0.4
+    "humerus_dx": 2.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -703,9 +703,9 @@
   "origine_et_terminaison": {
    "texte": "Chef court depuis le processus coracoïde, chef long depuis le tubercule supraglénoïdal, par le sillon intertuberculaire ; terminaison sur la tubérosité du radius",
    "surfaces_de_contact_cm2": {
+    "radius_sn": 0.4,
     "scapula_sn": 0.2,
-    "humerus_sn": 2.9,
-    "radius_sn": 0.4
+    "humerus_sn": 2.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -771,9 +771,9 @@
   "origine_et_terminaison": {
    "texte": "De la moitié distale de la face antérieure de l’humérus à la tubérosité de l’ulna",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 24.4,
-    "ulna_dx": 1.8,
-    "radius_dx": 0.7
+    "ulna_dx": 1.7,
+    "radius_dx": 0.7,
+    "humerus_dx": 24.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -832,9 +832,9 @@
   "origine_et_terminaison": {
    "texte": "De la moitié distale de la face antérieure de l’humérus à la tubérosité de l’ulna",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 24.4,
-    "ulna_sn": 1.8,
-    "radius_sn": 0.7
+    "ulna_sn": 1.7,
+    "radius_sn": 0.7,
+    "humerus_sn": 24.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -893,8 +893,8 @@
   "origine_et_terminaison": {
    "texte": "De la crête supraépicondylaire latérale de l’humérus à la base du processus styloïde du radius",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 5.4,
-    "radius_dx": 0.9
+    "radius_dx": 0.9,
+    "humerus_dx": 5.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -955,8 +955,8 @@
   "origine_et_terminaison": {
    "texte": "De la crête supraépicondylaire latérale de l’humérus à la base du processus styloïde du radius",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 5.4,
-    "radius_sn": 0.9
+    "radius_sn": 0.9,
+    "humerus_sn": 5.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1018,7 +1018,7 @@
    "texte": "De la pointe du processus coracoïde au bord médial de l’humérus, à mi-diaphyse",
    "surfaces_de_contact_cm2": {
     "scapula_dx": 0.8,
-    "humerus_dx": 3.2
+    "humerus_dx": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1077,7 +1077,7 @@
    "texte": "De la pointe du processus coracoïde au bord médial de l’humérus, à mi-diaphyse",
    "surfaces_de_contact_cm2": {
     "scapula_sn": 0.8,
-    "humerus_sn": 3.2
+    "humerus_sn": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1155,8 +1155,8 @@
    "texte": "Du tiers latéral de la clavicule, de l’acromion et de l’épine de la scapula à la tubérosité deltoïdienne",
    "surfaces_de_contact_cm2": {
     "scapula_dx": 21.0,
-    "clavicula_dx": 9.8,
-    "humerus_dx": 18.9
+    "clavicula_dx": 9.7,
+    "humerus_dx": 18.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1249,8 +1249,8 @@
    "texte": "Du tiers latéral de la clavicule, de l’acromion et de l’épine de la scapula à la tubérosité deltoïdienne",
    "surfaces_de_contact_cm2": {
     "scapula_sn": 21.0,
-    "clavicula_sn": 9.8,
-    "humerus_sn": 18.9
+    "clavicula_sn": 9.7,
+    "humerus_sn": 18.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1323,11 +1323,11 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à la base du troisième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 0.6,
-    "radius_dx": 11.5,
-    "os_trapezoideum_dx": 0.6,
+    "radius_dx": 11.3,
+    "os_metacarpi_3_dx": 0.3,
     "os_capitatum_dx": 0.2,
-    "os_metacarpi_3_dx": 0.4
+    "os_trapezoideum_dx": 0.6,
+    "humerus_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1390,11 +1390,11 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à la base du troisième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 0.6,
-    "radius_sn": 11.5,
-    "os_trapezoideum_sn": 0.6,
+    "radius_sn": 11.3,
+    "os_metacarpi_3_sn": 0.3,
     "os_capitatum_sn": 0.2,
-    "os_metacarpi_3_sn": 0.4
+    "os_trapezoideum_sn": 0.6,
+    "humerus_sn": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1457,10 +1457,10 @@
   "origine_et_terminaison": {
    "texte": "De la crête supraépicondylaire latérale à la base du deuxième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 3.1,
-    "radius_dx": 3.8,
-    "os_trapezoideum_dx": 0.3,
-    "os_metacarpi_2_dx": 0.9
+    "radius_dx": 3.7,
+    "os_metacarpi_2_dx": 0.9,
+    "os_trapezoideum_dx": 0.2,
+    "humerus_dx": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1519,10 +1519,10 @@
   "origine_et_terminaison": {
    "texte": "De la crête supraépicondylaire latérale à la base du deuxième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 3.1,
-    "radius_sn": 3.8,
-    "os_trapezoideum_sn": 0.3,
-    "os_metacarpi_2_sn": 0.9
+    "radius_sn": 3.7,
+    "os_metacarpi_2_sn": 0.9,
+    "os_trapezoideum_sn": 0.2,
+    "humerus_sn": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1581,11 +1581,11 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral et du bord postérieur de l’ulna à la base du cinquième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 0.2,
-    "ulna_dx": 27.2,
-    "radius_dx": 2.9,
+    "ulna_dx": 26.6,
+    "radius_dx": 2.7,
+    "os_metacarpi_5_dx": 0.3,
     "os_triquetrum_dx": 0.6,
-    "os_metacarpi_5_dx": 0.3
+    "humerus_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1649,11 +1649,11 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral et du bord postérieur de l’ulna à la base du cinquième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 0.2,
-    "ulna_sn": 27.2,
-    "radius_sn": 2.9,
+    "ulna_sn": 26.6,
+    "radius_sn": 2.7,
+    "os_metacarpi_5_sn": 0.3,
     "os_triquetrum_sn": 0.6,
-    "os_metacarpi_5_sn": 0.3
+    "humerus_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1717,11 +1717,11 @@
   "origine_et_terminaison": {
    "texte": "Du tendon commun des extenseurs à l’aponévrose dorsale du petit doigt",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 2.1,
-    "radius_dx": 3.9,
-    "os_hamatum_dx": 0.8,
+    "ulna_dx": 2.0,
+    "radius_dx": 3.8,
     "os_metacarpi_4_dx": 0.3,
     "os_metacarpi_5_dx": 2.2,
+    "os_hamatum_dx": 0.8,
     "phalanx_proximalis_manus_5_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1785,11 +1785,11 @@
   "origine_et_terminaison": {
    "texte": "Du tendon commun des extenseurs à l’aponévrose dorsale du petit doigt",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 2.1,
-    "radius_sn": 3.9,
-    "os_hamatum_sn": 0.8,
+    "ulna_sn": 2.0,
+    "radius_sn": 3.8,
     "os_metacarpi_4_sn": 0.3,
     "os_metacarpi_5_sn": 2.2,
+    "os_hamatum_sn": 0.8,
     "phalanx_proximalis_manus_5_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1841,7 +1841,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 52.0,
+   "volume_cm3": 51.9,
    "encombrement_mm": [
     389,
     70,
@@ -1853,26 +1853,24 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à l’aponévrose dorsale des doigts 2 à 5",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 0.6,
-    "radius_dx": 10.6,
-    "os_capitatum_dx": 0.8,
-    "os_hamatum_dx": 0.6,
-    "os_metacarpi_2_dx": 2.1,
+    "radius_dx": 10.4,
     "os_metacarpi_3_dx": 4.0,
-    "os_metacarpi_4_dx": 3.2,
+    "os_metacarpi_2_dx": 2.0,
+    "os_metacarpi_4_dx": 3.1,
     "os_metacarpi_5_dx": 0.8,
-    "phalanx_proximalis_manus_2_dx": 3.3,
-    "phalanx_media_manus_2_dx": 2.2,
-    "phalanx_distalis_manus_2_dx": 0.2,
     "phalanx_proximalis_manus_3_dx": 3.8,
-    "phalanx_media_manus_3_dx": 2.8,
-    "phalanx_distalis_manus_3_dx": 0.2,
+    "phalanx_proximalis_manus_2_dx": 3.2,
+    "os_hamatum_dx": 0.6,
     "phalanx_proximalis_manus_4_dx": 3.3,
-    "phalanx_media_manus_4_dx": 2.9,
-    "phalanx_distalis_manus_4_dx": 0.2,
+    "os_capitatum_dx": 0.8,
     "phalanx_proximalis_manus_5_dx": 2.5,
+    "phalanx_media_manus_3_dx": 2.7,
+    "phalanx_media_manus_4_dx": 2.8,
+    "phalanx_media_manus_2_dx": 2.1,
     "phalanx_media_manus_5_dx": 2.4,
-    "phalanx_distalis_manus_5_dx": 0.2
+    "phalanx_distalis_manus_3_dx": 0.2,
+    "phalanx_distalis_manus_5_dx": 0.2,
+    "humerus_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1906,7 +1904,7 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 59,
+   "part_de_la_surface_pct": 60,
    "compris": "tendon de l’extenseur des doigts, doigt 2, tendon de l’extenseur des doigts, doigt 3, tendon de l’extenseur des doigts, doigt 4, tendon de l’extenseur des doigts, doigt 5, tendon commun des extenseurs"
   },
   "rapports": {
@@ -1938,7 +1936,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 52.0,
+   "volume_cm3": 51.9,
    "encombrement_mm": [
     389,
     70,
@@ -1950,26 +1948,24 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à l’aponévrose dorsale des doigts 2 à 5",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 0.6,
-    "radius_sn": 10.6,
-    "os_capitatum_sn": 0.8,
-    "os_hamatum_sn": 0.6,
-    "os_metacarpi_2_sn": 2.1,
+    "radius_sn": 10.4,
     "os_metacarpi_3_sn": 4.0,
-    "os_metacarpi_4_sn": 3.2,
+    "os_metacarpi_2_sn": 2.0,
+    "os_metacarpi_4_sn": 3.1,
     "os_metacarpi_5_sn": 0.8,
-    "phalanx_proximalis_manus_2_sn": 3.3,
-    "phalanx_media_manus_2_sn": 2.2,
-    "phalanx_distalis_manus_2_sn": 0.2,
     "phalanx_proximalis_manus_3_sn": 3.8,
-    "phalanx_media_manus_3_sn": 2.8,
-    "phalanx_distalis_manus_3_sn": 0.2,
+    "phalanx_proximalis_manus_2_sn": 3.2,
+    "os_hamatum_sn": 0.6,
     "phalanx_proximalis_manus_4_sn": 3.3,
-    "phalanx_media_manus_4_sn": 2.9,
-    "phalanx_distalis_manus_4_sn": 0.2,
+    "os_capitatum_sn": 0.8,
     "phalanx_proximalis_manus_5_sn": 2.5,
+    "phalanx_media_manus_3_sn": 2.7,
+    "phalanx_media_manus_4_sn": 2.8,
+    "phalanx_media_manus_2_sn": 2.1,
     "phalanx_media_manus_5_sn": 2.4,
-    "phalanx_distalis_manus_5_sn": 0.2
+    "phalanx_distalis_manus_3_sn": 0.2,
+    "phalanx_distalis_manus_5_sn": 0.2,
+    "humerus_sn": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2003,7 +1999,7 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 59,
+   "part_de_la_surface_pct": 60,
    "compris": "tendon de l’extenseur des doigts, doigt 2, tendon de l’extenseur des doigts, doigt 3, tendon de l’extenseur des doigts, doigt 4, tendon de l’extenseur des doigts, doigt 5, tendon commun des extenseurs"
   },
   "rapports": {
@@ -2047,10 +2043,10 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’ulna, sous le long extenseur du pouce, au tendon extenseur de l’index",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 6.9,
-    "radius_dx": 1.9,
-    "os_metacarpi_2_dx": 1.8,
-    "os_metacarpi_3_dx": 0.4
+    "ulna_dx": 6.8,
+    "radius_dx": 1.8,
+    "os_metacarpi_3_dx": 0.4,
+    "os_metacarpi_2_dx": 1.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2075,7 +2071,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_digiti_minimi_dx": 29,
-    "musculus_extensor_carpi_ulnaris_dx": 26,
+    "musculus_extensor_carpi_ulnaris_dx": 27,
     "musculus_extensor_digitorum_dx": 26,
     "musculus_extensor_pollicis_longus_dx": 21,
     "musculus_pronator_quadratus_dx": 17,
@@ -2114,10 +2110,10 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’ulna, sous le long extenseur du pouce, au tendon extenseur de l’index",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 6.9,
-    "radius_sn": 1.9,
-    "os_metacarpi_2_sn": 1.8,
-    "os_metacarpi_3_sn": 0.4
+    "ulna_sn": 6.8,
+    "radius_sn": 1.8,
+    "os_metacarpi_3_sn": 0.4,
+    "os_metacarpi_2_sn": 1.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2142,7 +2138,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_digiti_minimi_sn": 29,
-    "musculus_extensor_carpi_ulnaris_sn": 26,
+    "musculus_extensor_carpi_ulnaris_sn": 27,
     "musculus_extensor_digitorum_sn": 26,
     "musculus_extensor_pollicis_longus_sn": 21,
     "musculus_pronator_quadratus_sn": 17,
@@ -2181,12 +2177,11 @@
   "origine_et_terminaison": {
    "texte": "Du tiers moyen de la face postérieure de l’ulna à la phalange distale du pouce",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 9.7,
-    "radius_dx": 4.1,
-    "os_trapezoideum_dx": 0.5,
+    "ulna_dx": 9.1,
+    "radius_dx": 4.0,
     "os_metacarpi_1_dx": 0.9,
-    "phalanx_proximalis_manus_1_dx": 1.5,
-    "phalanx_distalis_manus_1_dx": 0.3
+    "phalanx_proximalis_manus_1_dx": 1.6,
+    "os_trapezoideum_dx": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2251,12 +2246,11 @@
   "origine_et_terminaison": {
    "texte": "Du tiers moyen de la face postérieure de l’ulna à la phalange distale du pouce",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 9.7,
-    "radius_sn": 4.1,
-    "os_trapezoideum_sn": 0.5,
+    "ulna_sn": 9.1,
+    "radius_sn": 4.0,
     "os_metacarpi_1_sn": 0.9,
-    "phalanx_proximalis_manus_1_sn": 1.5,
-    "phalanx_distalis_manus_1_sn": 0.3
+    "phalanx_proximalis_manus_1_sn": 1.6,
+    "os_trapezoideum_sn": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2321,13 +2315,12 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial à la base du deuxième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 0.2,
-    "os_scaphoideum_dx": 2.3,
-    "os_trapezium_dx": 5.4,
-    "os_trapezoideum_dx": 2.1,
+    "os_metacarpi_2_dx": 0.5,
     "os_metacarpi_1_dx": 0.7,
-    "os_metacarpi_2_dx": 0.6,
-    "os_metacarpi_3_dx": 0.4
+    "os_scaphoideum_dx": 2.2,
+    "os_trapezium_dx": 5.0,
+    "os_trapezoideum_dx": 1.8,
+    "humerus_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2386,13 +2379,12 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial à la base du deuxième métacarpien",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 0.2,
-    "os_scaphoideum_sn": 2.3,
-    "os_trapezium_sn": 5.4,
-    "os_trapezoideum_sn": 2.1,
+    "os_metacarpi_2_sn": 0.5,
     "os_metacarpi_1_sn": 0.7,
-    "os_metacarpi_2_sn": 0.6,
-    "os_metacarpi_3_sn": 0.4
+    "os_scaphoideum_sn": 2.2,
+    "os_trapezium_sn": 5.0,
+    "os_trapezoideum_sn": 1.8,
+    "humerus_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2439,7 +2431,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 59.9,
+   "volume_cm3": 59.8,
    "encombrement_mm": [
     232,
     58,
@@ -2451,7 +2443,7 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial, de l’olécrâne et du bord postérieur de l’ulna à l’os pisiforme",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 10.3,
+    "ulna_dx": 10.2,
     "os_pisiforme_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2499,7 +2491,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 59.9,
+   "volume_cm3": 59.8,
    "encombrement_mm": [
     232,
     58,
@@ -2511,7 +2503,7 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial, de l’olécrâne et du bord postérieur de l’ulna à l’os pisiforme",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 10.3,
+    "ulna_sn": 10.2,
     "os_pisiforme_sn": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2669,7 +2661,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 106.6,
+   "volume_cm3": 106.7,
    "encombrement_mm": [
     352,
     71,
@@ -2681,26 +2673,26 @@
   "origine_et_terminaison": {
    "texte": "De l’ulna et de la membrane interosseuse aux bases des phalanges distales des doigts 2 à 5",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 21.5,
+    "ulna_dx": 20.6,
     "radius_dx": 0.3,
-    "os_lunatum_dx": 1.7,
-    "os_triquetrum_dx": 0.7,
-    "os_capitatum_dx": 1.0,
-    "os_hamatum_dx": 1.0,
     "os_metacarpi_4_dx": 0.2,
     "os_metacarpi_5_dx": 0.2,
-    "phalanx_proximalis_manus_2_dx": 1.0,
-    "phalanx_media_manus_2_dx": 0.6,
-    "phalanx_distalis_manus_2_dx": 0.3,
     "phalanx_proximalis_manus_3_dx": 1.2,
-    "phalanx_media_manus_3_dx": 0.6,
-    "phalanx_distalis_manus_3_dx": 0.3,
-    "phalanx_proximalis_manus_4_dx": 1.2,
-    "phalanx_media_manus_4_dx": 0.2,
-    "phalanx_distalis_manus_4_dx": 0.3,
+    "phalanx_proximalis_manus_2_dx": 1.0,
+    "os_hamatum_dx": 0.9,
+    "phalanx_proximalis_manus_4_dx": 1.1,
+    "os_capitatum_dx": 1.0,
     "phalanx_proximalis_manus_5_dx": 0.5,
+    "phalanx_media_manus_3_dx": 0.6,
+    "phalanx_media_manus_4_dx": 0.2,
+    "os_lunatum_dx": 1.7,
+    "phalanx_media_manus_2_dx": 0.5,
+    "os_triquetrum_dx": 0.7,
     "phalanx_media_manus_5_dx": 0.4,
-    "phalanx_distalis_manus_5_dx": 0.3
+    "phalanx_distalis_manus_2_dx": 0.3,
+    "phalanx_distalis_manus_4_dx": 0.3,
+    "phalanx_distalis_manus_3_dx": 0.3,
+    "phalanx_distalis_manus_5_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2764,7 +2756,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 106.6,
+   "volume_cm3": 106.7,
    "encombrement_mm": [
     352,
     71,
@@ -2776,26 +2768,26 @@
   "origine_et_terminaison": {
    "texte": "De l’ulna et de la membrane interosseuse aux bases des phalanges distales des doigts 2 à 5",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 21.5,
+    "ulna_sn": 20.6,
     "radius_sn": 0.3,
-    "os_lunatum_sn": 1.7,
-    "os_triquetrum_sn": 0.7,
-    "os_capitatum_sn": 1.0,
-    "os_hamatum_sn": 1.0,
     "os_metacarpi_4_sn": 0.2,
     "os_metacarpi_5_sn": 0.2,
-    "phalanx_proximalis_manus_2_sn": 1.0,
-    "phalanx_media_manus_2_sn": 0.6,
-    "phalanx_distalis_manus_2_sn": 0.3,
     "phalanx_proximalis_manus_3_sn": 1.2,
-    "phalanx_media_manus_3_sn": 0.6,
-    "phalanx_distalis_manus_3_sn": 0.3,
-    "phalanx_proximalis_manus_4_sn": 1.2,
-    "phalanx_media_manus_4_sn": 0.2,
-    "phalanx_distalis_manus_4_sn": 0.3,
+    "phalanx_proximalis_manus_2_sn": 1.0,
+    "os_hamatum_sn": 0.9,
+    "phalanx_proximalis_manus_4_sn": 1.1,
+    "os_capitatum_sn": 1.0,
     "phalanx_proximalis_manus_5_sn": 0.5,
+    "phalanx_media_manus_3_sn": 0.6,
+    "phalanx_media_manus_4_sn": 0.2,
+    "os_lunatum_sn": 1.7,
+    "phalanx_media_manus_2_sn": 0.5,
+    "os_triquetrum_sn": 0.7,
     "phalanx_media_manus_5_sn": 0.4,
-    "phalanx_distalis_manus_5_sn": 0.3
+    "phalanx_distalis_manus_2_sn": 0.3,
+    "phalanx_distalis_manus_4_sn": 0.3,
+    "phalanx_distalis_manus_3_sn": 0.3,
+    "phalanx_distalis_manus_5_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2859,7 +2851,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 109.4,
+   "volume_cm3": 109.5,
    "encombrement_mm": [
     370,
     67,
@@ -2871,17 +2863,17 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial, du processus coronoïde et du radius aux côtés des phalanges moyennes des doigts 2 à 5",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 0.6,
     "ulna_dx": 0.4,
-    "os_hamatum_dx": 0.5,
-    "phalanx_proximalis_manus_2_dx": 0.5,
-    "phalanx_media_manus_2_dx": 1.0,
     "phalanx_proximalis_manus_3_dx": 0.3,
-    "phalanx_media_manus_3_dx": 1.2,
+    "phalanx_proximalis_manus_2_dx": 0.5,
+    "os_hamatum_dx": 0.4,
     "phalanx_proximalis_manus_4_dx": 0.4,
-    "phalanx_media_manus_4_dx": 1.2,
     "phalanx_proximalis_manus_5_dx": 0.2,
-    "phalanx_media_manus_5_dx": 0.9
+    "phalanx_media_manus_3_dx": 1.2,
+    "phalanx_media_manus_4_dx": 1.2,
+    "phalanx_media_manus_2_dx": 1.0,
+    "phalanx_media_manus_5_dx": 0.9,
+    "humerus_dx": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2945,7 +2937,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 109.4,
+   "volume_cm3": 109.5,
    "encombrement_mm": [
     370,
     67,
@@ -2957,17 +2949,17 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial, du processus coronoïde et du radius aux côtés des phalanges moyennes des doigts 2 à 5",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 0.6,
     "ulna_sn": 0.4,
-    "os_hamatum_sn": 0.5,
-    "phalanx_proximalis_manus_2_sn": 0.5,
-    "phalanx_media_manus_2_sn": 1.0,
     "phalanx_proximalis_manus_3_sn": 0.3,
-    "phalanx_media_manus_3_sn": 1.2,
+    "phalanx_proximalis_manus_2_sn": 0.5,
+    "os_hamatum_sn": 0.4,
     "phalanx_proximalis_manus_4_sn": 0.4,
-    "phalanx_media_manus_4_sn": 1.2,
     "phalanx_proximalis_manus_5_sn": 0.2,
-    "phalanx_media_manus_5_sn": 0.9
+    "phalanx_media_manus_3_sn": 1.2,
+    "phalanx_media_manus_4_sn": 1.2,
+    "phalanx_media_manus_2_sn": 1.0,
+    "phalanx_media_manus_5_sn": 0.9,
+    "humerus_sn": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3043,8 +3035,8 @@
   "origine_et_terminaison": {
    "texte": "Du rétinaculum des fléchisseurs et du trapèze à la base de la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "os_trapezium_dx": 1.3,
-    "os_metacarpi_1_dx": 0.4
+    "os_metacarpi_1_dx": 0.4,
+    "os_trapezium_dx": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3101,8 +3093,8 @@
   "origine_et_terminaison": {
    "texte": "Du rétinaculum des fléchisseurs et du trapèze à la base de la phalange proximale du pouce",
    "surfaces_de_contact_cm2": {
-    "os_trapezium_sn": 1.3,
-    "os_metacarpi_1_sn": 0.4
+    "os_metacarpi_1_sn": 0.4,
+    "os_trapezium_sn": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3151,7 +3143,7 @@
    "encombrement_mm": [
     245,
     31,
-    28
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3159,12 +3151,11 @@
   "origine_et_terminaison": {
    "texte": "De la face antérieure du radius et de la membrane interosseuse à la phalange distale du pouce",
    "surfaces_de_contact_cm2": {
-    "radius_dx": 11.2,
+    "radius_dx": 11.1,
     "os_scaphoideum_dx": 0.6,
-    "os_trapezium_dx": 0.4,
-    "os_sesamoideum_pollicis_radiale_dx": 0.3,
     "phalanx_proximalis_manus_1_dx": 1.1,
-    "phalanx_distalis_manus_1_dx": 0.5
+    "os_trapezium_dx": 0.4,
+    "os_sesamoideum_pollicis_radiale_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3183,16 +3174,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 53,
    "compris": "tendon du long fléchisseur du pouce"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_flexor_digitorum_superficialis_dx": 6,
+    "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx": 4,
     "musculus_adductor_pollicis_dx": 4,
     "musculus_flexor_pollicis_brevis_dx": 4,
     "musculus_pronator_quadratus_dx": 4,
-    "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx": 3,
     "musculus_brachioradialis_dx": 2
    }
   },
@@ -3219,7 +3210,7 @@
    "encombrement_mm": [
     245,
     31,
-    28
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3227,12 +3218,11 @@
   "origine_et_terminaison": {
    "texte": "De la face antérieure du radius et de la membrane interosseuse à la phalange distale du pouce",
    "surfaces_de_contact_cm2": {
-    "radius_sn": 11.2,
+    "radius_sn": 11.1,
     "os_scaphoideum_sn": 0.6,
-    "os_trapezium_sn": 0.4,
-    "os_sesamoideum_pollicis_radiale_sn": 0.3,
     "phalanx_proximalis_manus_1_sn": 1.1,
-    "phalanx_distalis_manus_1_sn": 0.5
+    "os_trapezium_sn": 0.4,
+    "os_sesamoideum_pollicis_radiale_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3251,16 +3241,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 53,
    "compris": "tendon du long fléchisseur du pouce"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_flexor_digitorum_superficialis_sn": 6,
+    "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn": 4,
     "musculus_adductor_pollicis_sn": 4,
     "musculus_flexor_pollicis_brevis_sn": 4,
     "musculus_pronator_quadratus_sn": 4,
-    "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn": 3,
     "musculus_brachioradialis_sn": 2
    }
   },
@@ -3295,7 +3285,7 @@
   "origine_et_terminaison": {
    "texte": "De la fosse infra-épineuse à la facette moyenne du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 64.6,
+    "scapula_dx": 64.5,
     "humerus_dx": 9.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3356,7 +3346,7 @@
   "origine_et_terminaison": {
    "texte": "De la fosse infra-épineuse à la facette moyenne du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 64.6,
+    "scapula_sn": 64.5,
     "humerus_sn": 9.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3417,8 +3407,8 @@
   "origine_et_terminaison": {
    "texte": "Des métacarpiens 1 et 2 à la phalange proximale et à l’aponévrose dorsale du doigt 2, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_1_dx": 2.7,
     "os_metacarpi_2_dx": 5.2,
+    "os_metacarpi_1_dx": 2.7,
     "phalanx_proximalis_manus_2_dx": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3438,7 +3428,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_adductor_pollicis_dx": 26,
-    "musculus_lumbricalis_manus_1_dx": 8,
+    "musculus_lumbricalis_manus_1_dx": 7,
     "musculus_interosseus_palmaris_1_dx": 6,
     "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx": 4,
     "musculus_extensor_pollicis_longus_dx": 3,
@@ -3477,8 +3467,8 @@
   "origine_et_terminaison": {
    "texte": "Des métacarpiens 1 et 2 à la phalange proximale et à l’aponévrose dorsale du doigt 2, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_1_sn": 2.7,
     "os_metacarpi_2_sn": 5.2,
+    "os_metacarpi_1_sn": 2.7,
     "phalanx_proximalis_manus_2_sn": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3498,7 +3488,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_adductor_pollicis_sn": 26,
-    "musculus_lumbricalis_manus_1_sn": 8,
+    "musculus_lumbricalis_manus_1_sn": 7,
     "musculus_interosseus_palmaris_1_sn": 6,
     "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn": 4,
     "musculus_extensor_pollicis_longus_sn": 3,
@@ -3528,7 +3518,7 @@
    "volume_cm3": 3.3,
    "encombrement_mm": [
     77,
-    19,
+    18,
     19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3537,8 +3527,8 @@
   "origine_et_terminaison": {
    "texte": "Des métacarpiens 2 et 3 à la phalange proximale et à l’aponévrose dorsale du doigt 3, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_2_dx": 6.4,
     "os_metacarpi_3_dx": 5.6,
+    "os_metacarpi_2_dx": 6.4,
     "phalanx_proximalis_manus_3_dx": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3587,7 +3577,7 @@
    "volume_cm3": 3.3,
    "encombrement_mm": [
     77,
-    19,
+    18,
     19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3596,8 +3586,8 @@
   "origine_et_terminaison": {
    "texte": "Des métacarpiens 2 et 3 à la phalange proximale et à l’aponévrose dorsale du doigt 3, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_2_sn": 6.4,
     "os_metacarpi_3_sn": 5.6,
+    "os_metacarpi_2_sn": 6.4,
     "phalanx_proximalis_manus_3_sn": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3656,7 +3646,7 @@
    "texte": "Des métacarpiens 3 et 4 à la phalange proximale et à l’aponévrose dorsale du doigt 3, côté ulnaire",
    "surfaces_de_contact_cm2": {
     "os_metacarpi_3_dx": 4.5,
-    "os_metacarpi_4_dx": 4.3,
+    "os_metacarpi_4_dx": 4.2,
     "phalanx_proximalis_manus_3_dx": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3712,7 +3702,7 @@
    "texte": "Des métacarpiens 3 et 4 à la phalange proximale et à l’aponévrose dorsale du doigt 3, côté ulnaire",
    "surfaces_de_contact_cm2": {
     "os_metacarpi_3_sn": 4.5,
-    "os_metacarpi_4_sn": 4.3,
+    "os_metacarpi_4_sn": 4.2,
     "phalanx_proximalis_manus_3_sn": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3999,7 +3989,7 @@
   "origine_et_terminaison": {
    "texte": "Du métacarpien 4 à la phalange proximale et à l’aponévrose dorsale du doigt 4, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_3_dx": 0.5,
+    "os_metacarpi_3_dx": 0.6,
     "os_metacarpi_4_dx": 3.0,
     "phalanx_proximalis_manus_4_dx": 0.8
    },
@@ -4058,7 +4048,7 @@
   "origine_et_terminaison": {
    "texte": "Du métacarpien 4 à la phalange proximale et à l’aponévrose dorsale du doigt 4, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_3_sn": 0.5,
+    "os_metacarpi_3_sn": 0.6,
     "os_metacarpi_4_sn": 3.0,
     "phalanx_proximalis_manus_4_sn": 0.8
    },
@@ -4117,8 +4107,8 @@
   "origine_et_terminaison": {
    "texte": "Du métacarpien 5 à la phalange proximale et à l’aponévrose dorsale du doigt 5, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_4_dx": 0.7,
-    "os_metacarpi_5_dx": 2.7,
+    "os_metacarpi_4_dx": 0.6,
+    "os_metacarpi_5_dx": 2.6,
     "phalanx_proximalis_manus_4_dx": 0.2,
     "phalanx_proximalis_manus_5_dx": 0.3
    },
@@ -4141,7 +4131,7 @@
     "musculus_interosseus_dorsalis_manus_4_dx": 37,
     "musculus_opponens_digiti_minimi_manus_dx": 24,
     "musculus_flexor_digitorum_profundus_dx": 23,
-    "musculus_interosseus_palmaris_2_dx": 17,
+    "musculus_interosseus_palmaris_2_dx": 16,
     "musculus_lumbricalis_manus_4_dx": 10
    }
   },
@@ -4176,8 +4166,8 @@
   "origine_et_terminaison": {
    "texte": "Du métacarpien 5 à la phalange proximale et à l’aponévrose dorsale du doigt 5, côté radial",
    "surfaces_de_contact_cm2": {
-    "os_metacarpi_4_sn": 0.7,
-    "os_metacarpi_5_sn": 2.7,
+    "os_metacarpi_4_sn": 0.6,
+    "os_metacarpi_5_sn": 2.6,
     "phalanx_proximalis_manus_4_sn": 0.2,
     "phalanx_proximalis_manus_5_sn": 0.3
    },
@@ -4200,7 +4190,7 @@
     "musculus_interosseus_dorsalis_manus_4_sn": 37,
     "musculus_opponens_digiti_minimi_manus_sn": 24,
     "musculus_flexor_digitorum_profundus_sn": 23,
-    "musculus_interosseus_palmaris_2_sn": 17,
+    "musculus_interosseus_palmaris_2_sn": 16,
     "musculus_lumbricalis_manus_4_sn": 10
    }
   },
@@ -4235,8 +4225,8 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 2",
    "surfaces_de_contact_cm2": {
-    "os_sesamoideum_indicis_dx": 0.4,
-    "phalanx_proximalis_manus_2_dx": 1.1
+    "phalanx_proximalis_manus_2_dx": 1.0,
+    "os_sesamoideum_indicis_dx": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4290,8 +4280,8 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 2",
    "surfaces_de_contact_cm2": {
-    "os_sesamoideum_indicis_sn": 0.4,
-    "phalanx_proximalis_manus_2_sn": 1.1
+    "phalanx_proximalis_manus_2_sn": 1.0,
+    "os_sesamoideum_indicis_sn": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4345,8 +4335,8 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 3",
    "surfaces_de_contact_cm2": {
-    "phalanx_proximalis_manus_2_dx": 0.2,
-    "phalanx_proximalis_manus_3_dx": 1.1
+    "phalanx_proximalis_manus_3_dx": 1.1,
+    "phalanx_proximalis_manus_2_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4367,7 +4357,7 @@
     "musculus_flexor_digitorum_profundus_dx": 27,
     "musculus_flexor_digitorum_superficialis_dx": 26,
     "musculus_interosseus_dorsalis_manus_2_dx": 20,
-    "musculus_adductor_pollicis_dx": 18,
+    "musculus_adductor_pollicis_dx": 19,
     "musculus_interosseus_palmaris_1_dx": 8
    }
   },
@@ -4402,8 +4392,8 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 3",
    "surfaces_de_contact_cm2": {
-    "phalanx_proximalis_manus_2_sn": 0.2,
-    "phalanx_proximalis_manus_3_sn": 1.1
+    "phalanx_proximalis_manus_3_sn": 1.1,
+    "phalanx_proximalis_manus_2_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4424,7 +4414,7 @@
     "musculus_flexor_digitorum_profundus_sn": 27,
     "musculus_flexor_digitorum_superficialis_sn": 26,
     "musculus_interosseus_dorsalis_manus_2_sn": 20,
-    "musculus_adductor_pollicis_sn": 18,
+    "musculus_adductor_pollicis_sn": 19,
     "musculus_interosseus_palmaris_1_sn": 8
    }
   },
@@ -4459,7 +4449,7 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 4",
    "surfaces_de_contact_cm2": {
-    "phalanx_proximalis_manus_4_dx": 1.1
+    "phalanx_proximalis_manus_4_dx": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4514,7 +4504,7 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 4",
    "surfaces_de_contact_cm2": {
-    "phalanx_proximalis_manus_4_sn": 1.1
+    "phalanx_proximalis_manus_4_sn": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4569,7 +4559,7 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 5",
    "surfaces_de_contact_cm2": {
-    "phalanx_proximalis_manus_5_dx": 0.6
+    "phalanx_proximalis_manus_5_dx": 0.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4622,7 +4612,7 @@
   "origine_et_terminaison": {
    "texte": "Des tendons du fléchisseur profond au côté radial de l’aponévrose dorsale du doigt 5",
    "surfaces_de_contact_cm2": {
-    "phalanx_proximalis_manus_5_sn": 0.6
+    "phalanx_proximalis_manus_5_sn": 0.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4675,9 +4665,8 @@
   "origine_et_terminaison": {
    "texte": "De l’hamulus de l’hamatum et du rétinaculum des fléchisseurs au bord ulnaire du cinquième métacarpien",
    "surfaces_de_contact_cm2": {
-    "os_hamatum_dx": 1.3,
-    "os_metacarpi_4_dx": 0.2,
-    "os_metacarpi_5_dx": 6.5
+    "os_metacarpi_5_dx": 6.4,
+    "os_hamatum_dx": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4690,15 +4679,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 29,
+   "part_de_la_surface_pct": 28,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digiti_minimi_brevis_manus_dx": 24,
+    "musculus_flexor_digiti_minimi_brevis_manus_dx": 25,
     "musculus_abductor_digiti_minimi_manus_dx": 19,
     "musculus_interosseus_palmaris_3_dx": 15,
-    "musculus_flexor_digitorum_profundus_dx": 9,
+    "musculus_flexor_digitorum_profundus_dx": 10,
     "musculus_flexor_digitorum_superficialis_dx": 8
    }
   },
@@ -4733,9 +4722,8 @@
   "origine_et_terminaison": {
    "texte": "De l’hamulus de l’hamatum et du rétinaculum des fléchisseurs au bord ulnaire du cinquième métacarpien",
    "surfaces_de_contact_cm2": {
-    "os_hamatum_sn": 1.3,
-    "os_metacarpi_4_sn": 0.2,
-    "os_metacarpi_5_sn": 6.5
+    "os_metacarpi_5_sn": 6.4,
+    "os_hamatum_sn": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4748,15 +4736,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 29,
+   "part_de_la_surface_pct": 28,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_digiti_minimi_brevis_manus_sn": 24,
+    "musculus_flexor_digiti_minimi_brevis_manus_sn": 25,
     "musculus_abductor_digiti_minimi_manus_sn": 19,
     "musculus_interosseus_palmaris_3_sn": 15,
-    "musculus_flexor_digitorum_profundus_sn": 9,
+    "musculus_flexor_digitorum_profundus_sn": 10,
     "musculus_flexor_digitorum_superficialis_sn": 8
    }
   },
@@ -4791,8 +4779,8 @@
   "origine_et_terminaison": {
    "texte": "Du trapèze et du rétinaculum des fléchisseurs au bord radial du premier métacarpien",
    "surfaces_de_contact_cm2": {
-    "os_trapezium_dx": 0.2,
-    "os_metacarpi_1_dx": 8.1
+    "os_metacarpi_1_dx": 8.1,
+    "os_trapezium_dx": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4810,7 +4798,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_pollicis_brevis_dx": 26,
+    "musculus_flexor_pollicis_brevis_dx": 27,
     "musculus_abductor_pollicis_brevis_dx": 19,
     "musculus_adductor_pollicis_dx": 16,
     "musculus_extensor_pollicis_longus_dx": 4,
@@ -4848,8 +4836,8 @@
   "origine_et_terminaison": {
    "texte": "Du trapèze et du rétinaculum des fléchisseurs au bord radial du premier métacarpien",
    "surfaces_de_contact_cm2": {
-    "os_trapezium_sn": 0.2,
-    "os_metacarpi_1_sn": 8.1
+    "os_metacarpi_1_sn": 8.1,
+    "os_trapezium_sn": 0.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4867,7 +4855,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_flexor_pollicis_brevis_sn": 26,
+    "musculus_flexor_pollicis_brevis_sn": 27,
     "musculus_abductor_pollicis_brevis_sn": 19,
     "musculus_adductor_pollicis_sn": 16,
     "musculus_extensor_pollicis_longus_sn": 4,
@@ -4997,7 +4985,7 @@
    "encombrement_mm": [
     56,
     39,
-    18
+    17
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5006,7 +4994,7 @@
    "texte": "De la face antérieure de l’ulna distale à celle du radius distal",
    "surfaces_de_contact_cm2": {
     "ulna_dx": 5.0,
-    "radius_dx": 7.3
+    "radius_dx": 7.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5025,7 +5013,7 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 34,
+   "part_de_la_surface_pct": 33,
    "compris": null
   },
   "rapports": {
@@ -5060,7 +5048,7 @@
    "encombrement_mm": [
     56,
     39,
-    18
+    17
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5069,7 +5057,7 @@
    "texte": "De la face antérieure de l’ulna distale à celle du radius distal",
    "surfaces_de_contact_cm2": {
     "ulna_sn": 5.0,
-    "radius_sn": 7.3
+    "radius_sn": 7.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5088,7 +5076,7 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 34,
+   "part_de_la_surface_pct": 33,
    "compris": null
   },
   "rapports": {
@@ -5131,7 +5119,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial et du processus coronoïde au milieu de la face latérale du radius",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 1.5
+    "radius_dx": 0.2,
+    "humerus_dx": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5192,7 +5181,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle médial et du processus coronoïde au milieu de la face latérale du radius",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 1.5
+    "radius_sn": 0.2,
+    "humerus_sn": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5241,7 +5231,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 87.0,
+   "volume_cm3": 86.9,
    "encombrement_mm": [
     163,
     92,
@@ -5253,8 +5243,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse subscapulaire au tubercule mineur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 71.2,
-    "humerus_dx": 13.5
+    "scapula_dx": 71.1,
+    "humerus_dx": 13.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5302,7 +5292,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 87.0,
+   "volume_cm3": 86.9,
    "encombrement_mm": [
     163,
     92,
@@ -5314,8 +5304,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse subscapulaire au tubercule mineur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 71.2,
-    "humerus_sn": 13.5
+    "scapula_sn": 71.1,
+    "humerus_sn": 13.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5376,7 +5366,7 @@
    "texte": "De l’épicondyle latéral, des ligaments voisins et de la crête du supinateur à la partie proximale du radius",
    "surfaces_de_contact_cm2": {
     "ulna_dx": 6.4,
-    "radius_dx": 23.4
+    "radius_dx": 23.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5402,7 +5392,7 @@
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_carpi_radialis_brevis_dx": 16,
     "musculus_extensor_digitorum_dx": 13,
-    "musculus_extensor_carpi_ulnaris_dx": 9,
+    "musculus_extensor_carpi_ulnaris_dx": 10,
     "musculus_extensor_digiti_minimi_dx": 9,
     "musculus_anconeus_dx": 2,
     "musculus_biceps_brachii_dx": 2
@@ -5440,7 +5430,7 @@
    "texte": "De l’épicondyle latéral, des ligaments voisins et de la crête du supinateur à la partie proximale du radius",
    "surfaces_de_contact_cm2": {
     "ulna_sn": 6.4,
-    "radius_sn": 23.4
+    "radius_sn": 23.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5466,7 +5456,7 @@
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_carpi_radialis_brevis_sn": 16,
     "musculus_extensor_digitorum_sn": 13,
-    "musculus_extensor_carpi_ulnaris_sn": 9,
+    "musculus_extensor_carpi_ulnaris_sn": 10,
     "musculus_extensor_digiti_minimi_sn": 9,
     "musculus_anconeus_sn": 2,
     "musculus_biceps_brachii_sn": 2
@@ -5491,7 +5481,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 26.3,
+   "volume_cm3": 26.2,
    "encombrement_mm": [
     142,
     34,
@@ -5503,7 +5493,7 @@
   "origine_et_terminaison": {
    "texte": "De la fosse supra-épineuse à la facette supérieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 30.5,
+    "scapula_dx": 30.2,
     "humerus_dx": 6.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -5552,7 +5542,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 26.3,
+   "volume_cm3": 26.2,
    "encombrement_mm": [
     142,
     34,
@@ -5564,7 +5554,7 @@
   "origine_et_terminaison": {
    "texte": "De la fosse supra-épineuse à la facette supérieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 30.5,
+    "scapula_sn": 30.2,
     "humerus_sn": 6.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -5625,8 +5615,8 @@
   "origine_et_terminaison": {
    "texte": "De la face dorsale de l’angle inférieur de la scapula à la crête du tubercule mineur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 8.2,
-    "humerus_dx": 2.9
+    "scapula_dx": 8.1,
+    "humerus_dx": 2.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5687,8 +5677,8 @@
   "origine_et_terminaison": {
    "texte": "De la face dorsale de l’angle inférieur de la scapula à la crête du tubercule mineur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 8.2,
-    "humerus_sn": 2.9
+    "scapula_sn": 8.1,
+    "humerus_sn": 2.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5737,7 +5727,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 15.2,
+   "volume_cm3": 15.1,
    "encombrement_mm": [
     98,
     36,
@@ -5749,7 +5739,7 @@
   "origine_et_terminaison": {
    "texte": "Du bord latéral de la scapula, face dorsale, à la facette inférieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 6.8,
+    "scapula_dx": 6.7,
     "humerus_dx": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -5799,7 +5789,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 15.2,
+   "volume_cm3": 15.1,
    "encombrement_mm": [
     98,
     36,
@@ -5811,7 +5801,7 @@
   "origine_et_terminaison": {
    "texte": "Du bord latéral de la scapula, face dorsale, à la facette inférieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 6.8,
+    "scapula_sn": 6.7,
     "humerus_sn": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -5873,8 +5863,8 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 6.5,
-    "ulna_dx": 0.3
+    "ulna_dx": 0.3,
+    "humerus_dx": 6.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5899,7 +5889,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_triceps_brachii_caput_mediale_dx": 22,
-    "musculus_triceps_brachii_caput_longum_dx": 9,
+    "musculus_triceps_brachii_caput_longum_dx": 10,
     "musculus_deltoideus_dx": 3
    }
   },
@@ -5934,8 +5924,8 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 6.5,
-    "ulna_sn": 0.3
+    "ulna_sn": 0.3,
+    "humerus_sn": 6.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5960,7 +5950,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_triceps_brachii_caput_mediale_sn": 22,
-    "musculus_triceps_brachii_caput_longum_sn": 9,
+    "musculus_triceps_brachii_caput_longum_sn": 10,
     "musculus_deltoideus_sn": 3
    }
   },
@@ -5995,8 +5985,8 @@
   "origine_et_terminaison": {
    "texte": "Du tubercule infraglénoïdal à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 0.5,
-    "ulna_dx": 1.1
+    "ulna_dx": 1.1,
+    "scapula_dx": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -6057,8 +6047,8 @@
   "origine_et_terminaison": {
    "texte": "Du tubercule infraglénoïdal à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 0.5,
-    "ulna_sn": 1.1
+    "ulna_sn": 1.1,
+    "scapula_sn": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -6119,8 +6109,8 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’humérus, au-dessous du sillon du nerf radial, à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "humerus_dx": 23.1,
-    "ulna_dx": 1.0
+    "ulna_dx": 1.0,
+    "humerus_dx": 22.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -6179,8 +6169,8 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’humérus, au-dessous du sillon du nerf radial, à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "humerus_sn": 23.1,
-    "ulna_sn": 1.0
+    "ulna_sn": 1.0,
+    "humerus_sn": 22.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
