@@ -15,7 +15,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 726.7,
+   "volume_cm3": 726.5,
    "encombrement_mm": [
     487,
     186,
@@ -65,7 +65,7 @@
    "muscles_voisins_pct_de_la_surface": {
     "musculus_serratus_posterior_inferior_dx": 10,
     "musculus_longissimus_thoracis_dx": 7,
-    "musculi_transversospinales_dx": 6,
+    "musculi_transversospinales_dx": 5,
     "musculus_iliocostalis_dx": 4,
     "musculus_serratus_anterior_dx": 3
    }
@@ -89,7 +89,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 726.7,
+   "volume_cm3": 726.5,
    "encombrement_mm": [
     487,
     186,
@@ -139,7 +139,7 @@
    "muscles_voisins_pct_de_la_surface": {
     "musculus_serratus_posterior_inferior_sn": 10,
     "musculus_longissimus_thoracis_sn": 7,
-    "musculi_transversospinales_sn": 6,
+    "musculi_transversospinales_sn": 5,
     "musculus_iliocostalis_sn": 4,
     "musculus_serratus_anterior_sn": 3
    }
@@ -281,7 +281,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 578.5,
+   "volume_cm3": 578.0,
    "encombrement_mm": [
     238,
     140,
@@ -317,7 +317,7 @@
     "cartilago_costalis_02_dx": 6.0,
     "cartilago_costalis_03_dx": 7.2,
     "cartilago_costalis_04_dx": 8.2,
-    "cartilago_costalis_05_dx": 6.1,
+    "cartilago_costalis_05_dx": 6.0,
     "cartilago_costalis_06_dx": 1.1,
     "clavicula_dx": 9.0,
     "humerus_dx": 4.2
@@ -368,7 +368,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 578.5,
+   "volume_cm3": 578.0,
    "encombrement_mm": [
     238,
     140,
@@ -404,7 +404,7 @@
     "cartilago_costalis_02_sn": 6.0,
     "cartilago_costalis_03_sn": 7.2,
     "cartilago_costalis_04_sn": 8.2,
-    "cartilago_costalis_05_sn": 6.1,
+    "cartilago_costalis_05_sn": 6.0,
     "cartilago_costalis_06_sn": 1.1,
     "clavicula_sn": 9.0,
     "humerus_sn": 4.2
@@ -455,7 +455,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 34.9,
+   "volume_cm3": 34.8,
    "encombrement_mm": [
     101,
     72,
@@ -468,7 +468,7 @@
    "texte": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde",
    "surfaces_de_contact_cm2": {
     "costa_02_dx": 7.5,
-    "costa_03_dx": 4.0,
+    "costa_03_dx": 3.9,
     "costa_04_dx": 0.2,
     "scapula_dx": 0.3
    },
@@ -520,7 +520,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 34.9,
+   "volume_cm3": 34.8,
    "encombrement_mm": [
     101,
     72,
@@ -533,7 +533,7 @@
    "texte": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde",
    "surfaces_de_contact_cm2": {
     "costa_02_sn": 7.5,
-    "costa_03_sn": 4.0,
+    "costa_03_sn": 3.9,
     "costa_04_sn": 0.2,
     "scapula_sn": 0.3
    },
@@ -585,9 +585,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 64.7,
+   "volume_cm3": 64.6,
    "encombrement_mm": [
-    130,
+    129,
     80,
     23
    ],
@@ -597,8 +597,6 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_03": 0.2,
-    "vertebra_thoracica_04": 0.2,
     "scapula_dx": 10.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -618,7 +616,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_trapezius_dx": 41,
-    "musculus_longissimus_thoracis_dx": 10,
+    "musculus_longissimus_thoracis_dx": 11,
     "musculi_transversospinales_dx": 7,
     "musculus_iliocostalis_dx": 7,
     "musculus_infraspinatus_dx": 3,
@@ -645,9 +643,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 64.7,
+   "volume_cm3": 64.6,
    "encombrement_mm": [
-    130,
+    129,
     80,
     23
    ],
@@ -657,8 +655,6 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_03": 0.2,
-    "vertebra_thoracica_04": 0.2,
     "scapula_sn": 10.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -678,7 +674,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_trapezius_sn": 41,
-    "musculus_longissimus_thoracis_sn": 10,
+    "musculus_longissimus_thoracis_sn": 11,
     "musculi_transversospinales_sn": 7,
     "musculus_iliocostalis_sn": 7,
     "musculus_infraspinatus_sn": 3,
@@ -705,7 +701,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 276.3,
+   "volume_cm3": 276.2,
    "encombrement_mm": [
     233,
     130,
@@ -720,7 +716,7 @@
     "costa_01_dx": 1.9,
     "costa_02_dx": 12.2,
     "costa_03_dx": 11.9,
-    "costa_04_dx": 16.7,
+    "costa_04_dx": 16.8,
     "costa_05_dx": 20.1,
     "costa_06_dx": 23.8,
     "costa_07_dx": 24.8,
@@ -781,7 +777,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 276.3,
+   "volume_cm3": 276.2,
    "encombrement_mm": [
     233,
     130,
@@ -796,7 +792,7 @@
     "costa_01_sn": 1.9,
     "costa_02_sn": 12.2,
     "costa_03_sn": 11.9,
-    "costa_04_sn": 16.7,
+    "costa_04_sn": 16.8,
     "costa_05_sn": 20.1,
     "costa_06_sn": 23.8,
     "costa_07_sn": 24.8,
@@ -965,7 +961,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 312.1,
+   "volume_cm3": 312.0,
    "encombrement_mm": [
     317,
     148,
@@ -1061,7 +1057,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 312.1,
+   "volume_cm3": 312.0,
    "encombrement_mm": [
     317,
     148,

@@ -475,13 +475,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_longus_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -525,13 +519,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_longus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1818,7 +1806,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 11.4,
+    "cm3": 11.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1831,18 +1819,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_longus_et_fibularis_tertius_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_tibialis_posterior_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1873,7 +1850,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 11.4,
+    "cm3": 11.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1886,18 +1863,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_longus_et_fibularis_tertius_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_tibialis_posterior_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1944,7 +1910,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_flexor_hallucis_longus_dx",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -1994,7 +1960,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_flexor_hallucis_longus_sn",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -2122,7 +2088,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 196.2,
+    "cm3": 196.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2166,7 +2132,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 196.2,
+    "cm3": 196.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2314,8 +2280,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_latissimus_dorsi_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -2364,8 +2330,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_latissimus_dorsi_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -2574,7 +2540,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 73.0,
+    "cm3": 72.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2590,7 +2556,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_extensor_hallucis_longus_dx",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -2624,7 +2590,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 73.0,
+    "cm3": 72.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2640,7 +2606,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_extensor_hallucis_longus_sn",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -3302,7 +3268,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 29.4,
+    "cm3": 29.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3315,13 +3281,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_brevis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3352,7 +3312,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 29.4,
+    "cm3": 29.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3365,13 +3325,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_flexor_digitorum_brevis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3415,13 +3369,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_femoris_caput_breve_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": [
      "musculus_soleus_dx",
      "musculus_gastrocnemius_caput_mediale_dx",
@@ -3469,13 +3417,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_femoris_caput_breve_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": [
      "musculus_soleus_sn",
      "musculus_gastrocnemius_caput_mediale_sn",
@@ -3510,7 +3452,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1175.9,
+    "cm3": 1175.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3554,7 +3496,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1175.9,
+    "cm3": 1175.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3878,7 +3820,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_rectus_abdominis_dx",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -3928,7 +3870,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_rectus_abdominis_sn",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],

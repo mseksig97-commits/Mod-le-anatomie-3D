@@ -21,13 +21,13 @@
  },
  "lamina_posterior_vaginae_musculi_recti_abdominis_dx": {
   "triangles": 2854,
-  "p95_mm": 0.09,
-  "max_mm": 0.162
+  "p95_mm": 0.088,
+  "max_mm": 0.217
  },
  "lamina_posterior_vaginae_musculi_recti_abdominis_sn": {
   "triangles": 2854,
-  "p95_mm": 0.09,
-  "max_mm": 0.162
+  "p95_mm": 0.088,
+  "max_mm": 0.217
  },
  "linea_alba": {
   "triangles": 5124,
@@ -37,12 +37,12 @@
  "musculi_transversospinales_dx": {
   "triangles": 49292,
   "p95_mm": 0.021,
-  "max_mm": 0.063
+  "max_mm": 0.052
  },
  "musculi_transversospinales_sn": {
   "triangles": 49292,
   "p95_mm": 0.021,
-  "max_mm": 0.063
+  "max_mm": 0.06
  },
  "musculus_coccygeus_dx": {
   "triangles": 1500,
@@ -55,14 +55,14 @@
   "max_mm": 0.101
  },
  "musculus_iliocostalis_dx": {
-  "triangles": 9232,
-  "p95_mm": 0.073,
-  "max_mm": 0.162
+  "triangles": 36180,
+  "p95_mm": 0.021,
+  "max_mm": 0.048
  },
  "musculus_iliocostalis_sn": {
-  "triangles": 9232,
-  "p95_mm": 0.071,
-  "max_mm": 0.147
+  "triangles": 36180,
+  "p95_mm": 0.021,
+  "max_mm": 0.048
  },
  "musculus_intercostalis_externus_01_dx": {
   "triangles": 1502,
@@ -286,68 +286,68 @@
  },
  "musculus_levator_ani_dx": {
   "triangles": 2148,
-  "p95_mm": 0.064,
-  "max_mm": 0.097
+  "p95_mm": 0.062,
+  "max_mm": 0.092
  },
  "musculus_levator_ani_sn": {
   "triangles": 2148,
-  "p95_mm": 0.066,
-  "max_mm": 0.098
+  "p95_mm": 0.068,
+  "max_mm": 0.096
  },
  "musculus_longissimus_thoracis_dx": {
   "triangles": 52990,
   "p95_mm": 0.016,
-  "max_mm": 0.036
+  "max_mm": 0.039
  },
  "musculus_longissimus_thoracis_sn": {
   "triangles": 52990,
   "p95_mm": 0.016,
-  "max_mm": 0.037
+  "max_mm": 0.045
  },
  "musculus_obliquus_externus_abdominis_dx": {
   "triangles": 36282,
   "p95_mm": 0.02,
-  "max_mm": 0.053
+  "max_mm": 0.047
  },
  "musculus_obliquus_externus_abdominis_sn": {
   "triangles": 36282,
-  "p95_mm": 0.021,
-  "max_mm": 0.053
+  "p95_mm": 0.02,
+  "max_mm": 0.043
  },
  "musculus_obliquus_internus_abdominis_dx": {
   "triangles": 9216,
-  "p95_mm": 0.031,
-  "max_mm": 0.064
+  "p95_mm": 0.032,
+  "max_mm": 0.07
  },
  "musculus_obliquus_internus_abdominis_sn": {
   "triangles": 9216,
-  "p95_mm": 0.03,
+  "p95_mm": 0.032,
   "max_mm": 0.064
  },
  "musculus_quadratus_lumborum_dx": {
-  "triangles": 2952,
-  "p95_mm": 0.099,
-  "max_mm": 0.177
+  "triangles": 13302,
+  "p95_mm": 0.023,
+  "max_mm": 0.051
  },
  "musculus_quadratus_lumborum_sn": {
-  "triangles": 2952,
-  "p95_mm": 0.104,
-  "max_mm": 0.166
+  "triangles": 2962,
+  "p95_mm": 0.108,
+  "max_mm": 0.207
  },
  "musculus_rectus_abdominis_dx": {
   "triangles": 57016,
   "p95_mm": 0.019,
-  "max_mm": 0.054
+  "max_mm": 0.043
  },
  "musculus_rectus_abdominis_sn": {
   "triangles": 57016,
   "p95_mm": 0.019,
-  "max_mm": 0.054
+  "max_mm": 0.05
  },
  "musculus_serratus_posterior_inferior_dx": {
   "triangles": 6030,
   "p95_mm": 0.027,
-  "max_mm": 0.048
+  "max_mm": 0.054
  },
  "musculus_serratus_posterior_inferior_sn": {
   "triangles": 6030,
@@ -367,11 +367,11 @@
  "musculus_transversus_abdominis_dx": {
   "triangles": 10122,
   "p95_mm": 0.044,
-  "max_mm": 0.133
+  "max_mm": 0.087
  },
  "musculus_transversus_abdominis_sn": {
   "triangles": 10122,
-  "p95_mm": 0.045,
-  "max_mm": 0.133
+  "p95_mm": 0.046,
+  "max_mm": 0.087
  }
 }

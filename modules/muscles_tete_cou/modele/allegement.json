@@ -26,13 +26,13 @@
  },
  "lamina_prevertebralis_fasciae_cervicalis": {
   "triangles": 5334,
-  "p95_mm": 0.118,
+  "p95_mm": 0.121,
   "max_mm": 0.251
  },
  "lamina_superficialis_fasciae_cervicalis": {
   "triangles": 3858,
-  "p95_mm": 0.091,
-  "max_mm": 0.164
+  "p95_mm": 0.09,
+  "max_mm": 0.168
  },
  "musculi_constrictores_pharyngis": {
   "triangles": 2094,
@@ -101,13 +101,13 @@
  },
  "musculus_longissimus_capitis_et_cervicis_dx": {
   "triangles": 1500,
-  "p95_mm": 0.117,
-  "max_mm": 0.2
+  "p95_mm": 0.115,
+  "max_mm": 0.199
  },
  "musculus_longissimus_capitis_et_cervicis_sn": {
   "triangles": 1500,
-  "p95_mm": 0.121,
-  "max_mm": 0.195
+  "p95_mm": 0.11,
+  "max_mm": 0.172
  },
  "musculus_longus_capitis_dx": {
   "triangles": 1500,
@@ -121,12 +121,12 @@
  },
  "musculus_longus_colli_dx": {
   "triangles": 1500,
-  "p95_mm": 0.061,
+  "p95_mm": 0.064,
   "max_mm": 0.091
  },
  "musculus_longus_colli_sn": {
   "triangles": 1500,
-  "p95_mm": 0.061,
+  "p95_mm": 0.066,
   "max_mm": 0.089
  },
  "musculus_masseter_dx": {
@@ -196,13 +196,13 @@
  },
  "musculus_pterygoideus_lateralis_dx": {
   "triangles": 1500,
-  "p95_mm": 0.052,
-  "max_mm": 0.076
+  "p95_mm": 0.048,
+  "max_mm": 0.077
  },
  "musculus_pterygoideus_lateralis_sn": {
   "triangles": 1500,
-  "p95_mm": 0.049,
-  "max_mm": 0.073
+  "p95_mm": 0.046,
+  "max_mm": 0.09
  },
  "musculus_pterygoideus_medialis_dx": {
   "triangles": 1500,
@@ -301,38 +301,38 @@
  },
  "musculus_semispinalis_capitis_sn": {
   "triangles": 4110,
-  "p95_mm": 0.049,
-  "max_mm": 0.104
+  "p95_mm": 0.047,
+  "max_mm": 0.085
  },
  "musculus_splenius_capitis_et_cervicis_dx": {
   "triangles": 15262,
-  "p95_mm": 0.017,
-  "max_mm": 0.037
+  "p95_mm": 0.016,
+  "max_mm": 0.046
  },
  "musculus_splenius_capitis_et_cervicis_sn": {
   "triangles": 15262,
   "p95_mm": 0.016,
-  "max_mm": 0.037
+  "max_mm": 0.046
  },
  "musculus_sternocleidomastoideus_dx": {
-  "triangles": 3862,
-  "p95_mm": 0.052,
-  "max_mm": 0.104
+  "triangles": 3866,
+  "p95_mm": 0.056,
+  "max_mm": 0.132
  },
  "musculus_sternocleidomastoideus_sn": {
-  "triangles": 3862,
+  "triangles": 3866,
   "p95_mm": 0.058,
-  "max_mm": 0.116
+  "max_mm": 0.132
  },
  "musculus_temporalis_dx": {
   "triangles": 19094,
   "p95_mm": 0.021,
-  "max_mm": 0.042
+  "max_mm": 0.05
  },
  "musculus_temporalis_sn": {
   "triangles": 19094,
   "p95_mm": 0.021,
-  "max_mm": 0.042
+  "max_mm": 0.048
  },
  "musculus_thyrohyoideus_dx": {
   "triangles": 1040,
@@ -406,12 +406,12 @@
  },
  "venter_posterior_musculi_digastrici_dx": {
   "triangles": 1500,
-  "p95_mm": 0.067,
-  "max_mm": 0.113
+  "p95_mm": 0.061,
+  "max_mm": 0.076
  },
  "venter_posterior_musculi_digastrici_sn": {
   "triangles": 1500,
-  "p95_mm": 0.06,
-  "max_mm": 0.099
+  "p95_mm": 0.063,
+  "max_mm": 0.105
  }
 }

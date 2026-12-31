@@ -383,18 +383,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "venter_posterior_musculi_digastrici_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_longissimus_capitis_et_cervicis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -438,18 +427,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "venter_posterior_musculi_digastrici_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_longissimus_capitis_et_cervicis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -665,17 +643,17 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_splenius_capitis_et_cervicis_dx",
+      "piece": "os_temporale_dx",
       "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
-    ],
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -715,17 +693,17 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_splenius_capitis_et_cervicis_sn",
+      "piece": "os_temporale_sn",
       "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
-    ],
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -857,13 +835,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_splenius_capitis_et_cervicis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -907,13 +879,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_splenius_capitis_et_cervicis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1307,7 +1273,7 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "mandibula",
+      "piece": "os_frontale",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
@@ -1357,7 +1323,7 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "mandibula",
+      "piece": "os_frontale",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }

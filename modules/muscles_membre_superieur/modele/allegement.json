@@ -1,73 +1,73 @@
 {
  "aponeurosis_bicipitalis_dx": {
   "triangles": 1726,
-  "p95_mm": 0.035,
-  "max_mm": 0.053
+  "p95_mm": 0.036,
+  "max_mm": 0.056
  },
  "aponeurosis_bicipitalis_sn": {
   "triangles": 1726,
-  "p95_mm": 0.036,
-  "max_mm": 0.053
+  "p95_mm": 0.038,
+  "max_mm": 0.066
  },
  "aponeurosis_palmaris_dx": {
   "triangles": 3278,
   "p95_mm": 0.031,
-  "max_mm": 0.064
+  "max_mm": 0.065
  },
  "aponeurosis_palmaris_sn": {
   "triangles": 3278,
-  "p95_mm": 0.032,
+  "p95_mm": 0.03,
   "max_mm": 0.065
  },
  "fascia_antebrachii_dx": {
   "triangles": 26940,
   "p95_mm": 0.042,
-  "max_mm": 0.089
+  "max_mm": 0.105
  },
  "fascia_antebrachii_sn": {
   "triangles": 26940,
-  "p95_mm": 0.042,
-  "max_mm": 0.1
+  "p95_mm": 0.043,
+  "max_mm": 0.141
  },
  "fascia_brachii_dx": {
   "triangles": 37182,
-  "p95_mm": 0.044,
+  "p95_mm": 0.045,
   "max_mm": 0.15
  },
  "fascia_brachii_sn": {
   "triangles": 37182,
-  "p95_mm": 0.044,
+  "p95_mm": 0.045,
   "max_mm": 0.15
  },
  "fascia_deltoidea_dx": {
   "triangles": 38804,
-  "p95_mm": 0.049,
-  "max_mm": 0.147
+  "p95_mm": 0.05,
+  "max_mm": 0.188
  },
  "fascia_deltoidea_sn": {
   "triangles": 38804,
   "p95_mm": 0.049,
-  "max_mm": 0.147
+  "max_mm": 0.188
  },
  "fascia_infraspinata_dx": {
   "triangles": 17378,
-  "p95_mm": 0.097,
-  "max_mm": 0.22
+  "p95_mm": 0.106,
+  "max_mm": 0.246
  },
  "fascia_infraspinata_sn": {
   "triangles": 17378,
-  "p95_mm": 0.098,
-  "max_mm": 0.22
+  "p95_mm": 0.106,
+  "max_mm": 0.217
  },
  "fascia_supraspinata_dx": {
   "triangles": 7208,
-  "p95_mm": 0.09,
-  "max_mm": 0.201
+  "p95_mm": 0.101,
+  "max_mm": 0.267
  },
  "fascia_supraspinata_sn": {
   "triangles": 7208,
-  "p95_mm": 0.092,
-  "max_mm": 0.201
+  "p95_mm": 0.101,
+  "max_mm": 0.267
  },
  "musculus_abductor_digiti_minimi_manus_dx": {
   "triangles": 1500,
@@ -81,23 +81,23 @@
  },
  "musculus_abductor_pollicis_brevis_dx": {
   "triangles": 1500,
-  "p95_mm": 0.074,
-  "max_mm": 0.135
+  "p95_mm": 0.071,
+  "max_mm": 0.099
  },
  "musculus_abductor_pollicis_brevis_sn": {
   "triangles": 1500,
-  "p95_mm": 0.075,
-  "max_mm": 0.135
+  "p95_mm": 0.071,
+  "max_mm": 0.093
  },
  "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx": {
-  "triangles": 10282,
-  "p95_mm": 0.063,
-  "max_mm": 0.139
+  "triangles": 3166,
+  "p95_mm": 0.147,
+  "max_mm": 0.263
  },
  "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn": {
-  "triangles": 10282,
-  "p95_mm": 0.062,
-  "max_mm": 0.139
+  "triangles": 3166,
+  "p95_mm": 0.158,
+  "max_mm": 0.279
  },
  "musculus_adductor_pollicis_dx": {
   "triangles": 1500,
@@ -110,59 +110,59 @@
   "max_mm": 0.122
  },
  "musculus_anconeus_dx": {
-  "triangles": 1610,
+  "triangles": 1608,
   "p95_mm": 0.14,
-  "max_mm": 0.175
+  "max_mm": 0.212
  },
  "musculus_anconeus_sn": {
-  "triangles": 1610,
-  "p95_mm": 0.125,
-  "max_mm": 0.249
+  "triangles": 1608,
+  "p95_mm": 0.133,
+  "max_mm": 0.277
  },
  "musculus_biceps_brachii_dx": {
-  "triangles": 31604,
-  "p95_mm": 0.027,
-  "max_mm": 0.077
+  "triangles": 9716,
+  "p95_mm": 0.062,
+  "max_mm": 0.129
  },
  "musculus_biceps_brachii_sn": {
-  "triangles": 31604,
-  "p95_mm": 0.027,
-  "max_mm": 0.06
+  "triangles": 9716,
+  "p95_mm": 0.063,
+  "max_mm": 0.129
  },
  "musculus_brachialis_dx": {
-  "triangles": 7066,
-  "p95_mm": 0.056,
-  "max_mm": 0.097
+  "triangles": 7072,
+  "p95_mm": 0.057,
+  "max_mm": 0.118
  },
  "musculus_brachialis_sn": {
-  "triangles": 7066,
+  "triangles": 7072,
   "p95_mm": 0.055,
-  "max_mm": 0.111
+  "max_mm": 0.096
  },
  "musculus_brachioradialis_dx": {
-  "triangles": 4638,
+  "triangles": 4630,
   "p95_mm": 0.063,
-  "max_mm": 0.136
+  "max_mm": 0.095
  },
  "musculus_brachioradialis_sn": {
-  "triangles": 4638,
-  "p95_mm": 0.066,
-  "max_mm": 0.121
+  "triangles": 4630,
+  "p95_mm": 0.068,
+  "max_mm": 0.139
  },
  "musculus_coracobrachialis_dx": {
-  "triangles": 2376,
-  "p95_mm": 0.124,
-  "max_mm": 0.216
+  "triangles": 2440,
+  "p95_mm": 0.122,
+  "max_mm": 0.207
  },
  "musculus_coracobrachialis_sn": {
-  "triangles": 2376,
-  "p95_mm": 0.129,
-  "max_mm": 0.19
+  "triangles": 2442,
+  "p95_mm": 0.124,
+  "max_mm": 0.211
  },
  "musculus_deltoideus_dx": {
   "triangles": 55394,
   "p95_mm": 0.019,
-  "max_mm": 0.045
+  "max_mm": 0.048
  },
  "musculus_deltoideus_sn": {
   "triangles": 55394,
@@ -170,94 +170,94 @@
   "max_mm": 0.046
  },
  "musculus_extensor_carpi_radialis_brevis_dx": {
-  "triangles": 12840,
-  "p95_mm": 0.042,
-  "max_mm": 0.104
+  "triangles": 13482,
+  "p95_mm": 0.036,
+  "max_mm": 0.07
  },
  "musculus_extensor_carpi_radialis_brevis_sn": {
-  "triangles": 12840,
-  "p95_mm": 0.042,
-  "max_mm": 0.113
+  "triangles": 13482,
+  "p95_mm": 0.036,
+  "max_mm": 0.072
  },
  "musculus_extensor_carpi_radialis_longus_dx": {
   "triangles": 14018,
   "p95_mm": 0.027,
-  "max_mm": 0.056
+  "max_mm": 0.072
  },
  "musculus_extensor_carpi_radialis_longus_sn": {
   "triangles": 14018,
   "p95_mm": 0.027,
-  "max_mm": 0.056
+  "max_mm": 0.071
  },
  "musculus_extensor_carpi_ulnaris_dx": {
-  "triangles": 9620,
-  "p95_mm": 0.055,
-  "max_mm": 0.098
+  "triangles": 10102,
+  "p95_mm": 0.044,
+  "max_mm": 0.104
  },
  "musculus_extensor_carpi_ulnaris_sn": {
-  "triangles": 9620,
-  "p95_mm": 0.055,
-  "max_mm": 0.127
+  "triangles": 10102,
+  "p95_mm": 0.046,
+  "max_mm": 0.082
  },
  "musculus_extensor_digiti_minimi_dx": {
-  "triangles": 7710,
-  "p95_mm": 0.045,
-  "max_mm": 0.132
+  "triangles": 2162,
+  "p95_mm": 0.12,
+  "max_mm": 0.219
  },
  "musculus_extensor_digiti_minimi_sn": {
-  "triangles": 7710,
-  "p95_mm": 0.046,
-  "max_mm": 0.092
+  "triangles": 2162,
+  "p95_mm": 0.122,
+  "max_mm": 0.166
  },
  "musculus_extensor_digitorum_dx": {
   "triangles": 24402,
-  "p95_mm": 0.041,
-  "max_mm": 0.109
+  "p95_mm": 0.042,
+  "max_mm": 0.118
  },
  "musculus_extensor_digitorum_sn": {
   "triangles": 24402,
   "p95_mm": 0.042,
-  "max_mm": 0.103
+  "max_mm": 0.095
  },
  "musculus_extensor_indicis_dx": {
   "triangles": 1500,
-  "p95_mm": 0.121,
-  "max_mm": 0.16
+  "p95_mm": 0.11,
+  "max_mm": 0.186
  },
  "musculus_extensor_indicis_sn": {
   "triangles": 1500,
-  "p95_mm": 0.123,
-  "max_mm": 0.203
+  "p95_mm": 0.111,
+  "max_mm": 0.186
  },
  "musculus_extensor_pollicis_longus_dx": {
   "triangles": 5910,
-  "p95_mm": 0.056,
-  "max_mm": 0.101
+  "p95_mm": 0.057,
+  "max_mm": 0.127
  },
  "musculus_extensor_pollicis_longus_sn": {
   "triangles": 5910,
-  "p95_mm": 0.056,
-  "max_mm": 0.101
+  "p95_mm": 0.058,
+  "max_mm": 0.127
  },
  "musculus_flexor_carpi_radialis_dx": {
-  "triangles": 3336,
-  "p95_mm": 0.085,
-  "max_mm": 0.14
+  "triangles": 2248,
+  "p95_mm": 0.09,
+  "max_mm": 0.132
  },
  "musculus_flexor_carpi_radialis_sn": {
-  "triangles": 10146,
-  "p95_mm": 0.03,
-  "max_mm": 0.054
+  "triangles": 2248,
+  "p95_mm": 0.094,
+  "max_mm": 0.155
  },
  "musculus_flexor_carpi_ulnaris_dx": {
   "triangles": 15124,
   "p95_mm": 0.02,
-  "max_mm": 0.052
+  "max_mm": 0.041
  },
  "musculus_flexor_carpi_ulnaris_sn": {
   "triangles": 15124,
   "p95_mm": 0.02,
-  "max_mm": 0.052
+  "max_mm": 0.044
  },
  "musculus_flexor_digiti_minimi_brevis_manus_dx": {
   "triangles": 1500,
@@ -271,8 +271,8 @@
  },
  "musculus_flexor_digitorum_profundus_dx": {
   "triangles": 28252,
-  "p95_mm": 0.032,
-  "max_mm": 0.066
+  "p95_mm": 0.033,
+  "max_mm": 0.068
  },
  "musculus_flexor_digitorum_profundus_sn": {
   "triangles": 28252,
@@ -281,23 +281,23 @@
  },
  "musculus_flexor_digitorum_superficialis_dx": {
   "triangles": 29362,
-  "p95_mm": 0.03,
-  "max_mm": 0.063
+  "p95_mm": 0.029,
+  "max_mm": 0.066
  },
  "musculus_flexor_digitorum_superficialis_sn": {
   "triangles": 29362,
-  "p95_mm": 0.03,
-  "max_mm": 0.065
+  "p95_mm": 0.029,
+  "max_mm": 0.066
  },
  "musculus_flexor_pollicis_brevis_dx": {
   "triangles": 1500,
-  "p95_mm": 0.073,
-  "max_mm": 0.113
+  "p95_mm": 0.074,
+  "max_mm": 0.124
  },
  "musculus_flexor_pollicis_brevis_sn": {
   "triangles": 1500,
-  "p95_mm": 0.073,
-  "max_mm": 0.113
+  "p95_mm": 0.072,
+  "max_mm": 0.106
  },
  "musculus_flexor_pollicis_longus_dx": {
   "triangles": 10546,
@@ -306,38 +306,38 @@
  },
  "musculus_flexor_pollicis_longus_sn": {
   "triangles": 10546,
-  "p95_mm": 0.032,
-  "max_mm": 0.063
+  "p95_mm": 0.031,
+  "max_mm": 0.062
  },
  "musculus_infraspinatus_dx": {
   "triangles": 5492,
-  "p95_mm": 0.081,
-  "max_mm": 0.131
+  "p95_mm": 0.079,
+  "max_mm": 0.152
  },
  "musculus_infraspinatus_sn": {
   "triangles": 5492,
-  "p95_mm": 0.076,
-  "max_mm": 0.139
+  "p95_mm": 0.073,
+  "max_mm": 0.121
  },
  "musculus_interosseus_dorsalis_manus_1_dx": {
   "triangles": 1500,
   "p95_mm": 0.082,
-  "max_mm": 0.124
+  "max_mm": 0.128
  },
  "musculus_interosseus_dorsalis_manus_1_sn": {
   "triangles": 1500,
-  "p95_mm": 0.077,
-  "max_mm": 0.12
+  "p95_mm": 0.081,
+  "max_mm": 0.152
  },
  "musculus_interosseus_dorsalis_manus_2_dx": {
   "triangles": 1500,
-  "p95_mm": 0.119,
-  "max_mm": 0.205
+  "p95_mm": 0.112,
+  "max_mm": 0.189
  },
  "musculus_interosseus_dorsalis_manus_2_sn": {
   "triangles": 1500,
-  "p95_mm": 0.114,
-  "max_mm": 0.175
+  "p95_mm": 0.113,
+  "max_mm": 0.202
  },
  "musculus_interosseus_dorsalis_manus_3_dx": {
   "triangles": 1500,
@@ -372,12 +372,12 @@
  "musculus_interosseus_palmaris_2_dx": {
   "triangles": 1500,
   "p95_mm": 0.044,
-  "max_mm": 0.13
+  "max_mm": 0.075
  },
  "musculus_interosseus_palmaris_2_sn": {
   "triangles": 1500,
   "p95_mm": 0.043,
-  "max_mm": 0.13
+  "max_mm": 0.074
  },
  "musculus_interosseus_palmaris_3_dx": {
   "triangles": 1500,
@@ -411,13 +411,13 @@
  },
  "musculus_lumbricalis_manus_3_dx": {
   "triangles": 638,
-  "p95_mm": 0.052,
-  "max_mm": 0.086
+  "p95_mm": 0.048,
+  "max_mm": 0.084
  },
  "musculus_lumbricalis_manus_3_sn": {
   "triangles": 638,
   "p95_mm": 0.052,
-  "max_mm": 0.086
+  "max_mm": 0.063
  },
  "musculus_lumbricalis_manus_4_dx": {
   "triangles": 364,
@@ -461,43 +461,43 @@
  },
  "musculus_pronator_quadratus_dx": {
   "triangles": 1500,
-  "p95_mm": 0.087,
-  "max_mm": 0.142
+  "p95_mm": 0.09,
+  "max_mm": 0.141
  },
  "musculus_pronator_quadratus_sn": {
   "triangles": 1500,
-  "p95_mm": 0.09,
-  "max_mm": 0.142
+  "p95_mm": 0.095,
+  "max_mm": 0.135
  },
  "musculus_pronator_teres_dx": {
   "triangles": 9670,
-  "p95_mm": 0.023,
-  "max_mm": 0.042
+  "p95_mm": 0.029,
+  "max_mm": 0.059
  },
  "musculus_pronator_teres_sn": {
   "triangles": 9670,
-  "p95_mm": 0.022,
-  "max_mm": 0.05
+  "p95_mm": 0.03,
+  "max_mm": 0.059
  },
  "musculus_subscapularis_dx": {
   "triangles": 7090,
-  "p95_mm": 0.087,
-  "max_mm": 0.13
+  "p95_mm": 0.086,
+  "max_mm": 0.168
  },
  "musculus_subscapularis_sn": {
   "triangles": 7090,
-  "p95_mm": 0.086,
+  "p95_mm": 0.084,
   "max_mm": 0.175
  },
  "musculus_supinator_dx": {
-  "triangles": 2520,
-  "p95_mm": 0.142,
-  "max_mm": 0.198
+  "triangles": 2528,
+  "p95_mm": 0.138,
+  "max_mm": 0.229
  },
  "musculus_supinator_sn": {
-  "triangles": 9820,
-  "p95_mm": 0.043,
-  "max_mm": 0.114
+  "triangles": 2528,
+  "p95_mm": 0.153,
+  "max_mm": 0.241
  },
  "musculus_supraspinatus_dx": {
   "triangles": 3312,
@@ -510,83 +510,83 @@
   "max_mm": 0.176
  },
  "musculus_teres_major_dx": {
-  "triangles": 5020,
-  "p95_mm": 0.097,
-  "max_mm": 0.164
+  "triangles": 5016,
+  "p95_mm": 0.094,
+  "max_mm": 0.148
  },
  "musculus_teres_major_sn": {
-  "triangles": 5020,
-  "p95_mm": 0.099,
-  "max_mm": 0.151
+  "triangles": 5016,
+  "p95_mm": 0.096,
+  "max_mm": 0.219
  },
  "musculus_teres_minor_dx": {
-  "triangles": 1796,
-  "p95_mm": 0.127,
-  "max_mm": 0.203
+  "triangles": 1798,
+  "p95_mm": 0.111,
+  "max_mm": 0.173
  },
  "musculus_teres_minor_sn": {
   "triangles": 1794,
-  "p95_mm": 0.126,
-  "max_mm": 0.209
+  "p95_mm": 0.122,
+  "max_mm": 0.203
  },
  "musculus_triceps_brachii_caput_laterale_dx": {
-  "triangles": 6642,
-  "p95_mm": 0.059,
-  "max_mm": 0.1
+  "triangles": 6590,
+  "p95_mm": 0.045,
+  "max_mm": 0.074
  },
  "musculus_triceps_brachii_caput_laterale_sn": {
-  "triangles": 6642,
-  "p95_mm": 0.059,
-  "max_mm": 0.121
+  "triangles": 6590,
+  "p95_mm": 0.046,
+  "max_mm": 0.083
  },
  "musculus_triceps_brachii_caput_longum_dx": {
-  "triangles": 8174,
-  "p95_mm": 0.066,
-  "max_mm": 0.117
+  "triangles": 8100,
+  "p95_mm": 0.043,
+  "max_mm": 0.077
  },
  "musculus_triceps_brachii_caput_longum_sn": {
-  "triangles": 8174,
-  "p95_mm": 0.067,
-  "max_mm": 0.133
+  "triangles": 8100,
+  "p95_mm": 0.041,
+  "max_mm": 0.079
  },
  "musculus_triceps_brachii_caput_mediale_dx": {
-  "triangles": 15100,
-  "p95_mm": 0.018,
-  "max_mm": 0.041
+  "triangles": 3610,
+  "p95_mm": 0.054,
+  "max_mm": 0.089
  },
  "musculus_triceps_brachii_caput_mediale_sn": {
-  "triangles": 15100,
-  "p95_mm": 0.018,
-  "max_mm": 0.041
+  "triangles": 3610,
+  "p95_mm": 0.054,
+  "max_mm": 0.099
  },
  "retinaculum_extensorium_manus_dx": {
   "triangles": 1810,
   "p95_mm": 0.034,
-  "max_mm": 0.052
+  "max_mm": 0.055
  },
  "retinaculum_extensorium_manus_sn": {
   "triangles": 1810,
-  "p95_mm": 0.034,
-  "max_mm": 0.052
+  "p95_mm": 0.035,
+  "max_mm": 0.059
  },
  "septum_intermusculare_laterale_brachii_dx": {
-  "triangles": 5164,
-  "p95_mm": 0.292,
-  "max_mm": 0.652
+  "triangles": 5276,
+  "p95_mm": 0.305,
+  "max_mm": 0.982
  },
  "septum_intermusculare_laterale_brachii_sn": {
-  "triangles": 5166,
-  "p95_mm": 0.287,
-  "max_mm": 0.613
+  "triangles": 5276,
+  "p95_mm": 0.305,
+  "max_mm": 0.982
  },
  "septum_intermusculare_mediale_brachii_dx": {
   "triangles": 2184,
-  "p95_mm": 0.186,
-  "max_mm": 0.299
+  "p95_mm": 0.201,
+  "max_mm": 0.432
  },
  "septum_intermusculare_mediale_brachii_sn": {
   "triangles": 2184,
-  "p95_mm": 0.186,
-  "max_mm": 0.299
+  "p95_mm": 0.201,
+  "max_mm": 0.432
  }
 }

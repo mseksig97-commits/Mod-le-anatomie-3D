@@ -1317,5 +1317,21 @@
   "bloquante": true,
   "etat": "ouverte",
   "resolution": null
+ },
+ {
+  "id": "muscles_avant_bras_redessines",
+  "structures": [
+   "musculus_flexor_carpi_radialis_dx",
+   "musculus_flexor_carpi_radialis_sn",
+   "musculus_extensor_carpi_ulnaris_dx",
+   "musculus_extensor_carpi_ulnaris_sn",
+   "musculus_biceps_brachii_dx",
+   "musculus_biceps_brachii_sn"
+  ],
+  "description": "Pièces abîmées par la mise en position anatomique puis redessinées : fléchisseur radial du carpe en fuseau à sections elliptiques, tendon de l’extenseur ulnaire du carpe, tendon du chef long et bas du biceps. Rayons des tendons choisis par le projet.",
+  "impact": "Forme et épaisseur de ces parties ne sont pas mesurées.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
  }
 ]

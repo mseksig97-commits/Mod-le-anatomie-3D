@@ -2,32 +2,32 @@
  "fascia_clavipectoralis_dx": {
   "triangles": 1222,
   "p95_mm": 0.084,
-  "max_mm": 0.145
+  "max_mm": 0.122
  },
  "fascia_clavipectoralis_sn": {
   "triangles": 1222,
-  "p95_mm": 0.085,
-  "max_mm": 0.145
+  "p95_mm": 0.084,
+  "max_mm": 0.122
  },
  "fascia_pectoralis_dx": {
   "triangles": 18570,
-  "p95_mm": 0.044,
-  "max_mm": 0.084
+  "p95_mm": 0.043,
+  "max_mm": 0.085
  },
  "fascia_pectoralis_sn": {
   "triangles": 18570,
   "p95_mm": 0.044,
-  "max_mm": 0.084
+  "max_mm": 0.085
  },
  "musculus_latissimus_dorsi_dx": {
-  "triangles": 30784,
+  "triangles": 30780,
   "p95_mm": 0.04,
-  "max_mm": 0.097
+  "max_mm": 0.103
  },
  "musculus_latissimus_dorsi_sn": {
-  "triangles": 30784,
-  "p95_mm": 0.04,
-  "max_mm": 0.087
+  "triangles": 30780,
+  "p95_mm": 0.041,
+  "max_mm": 0.094
  },
  "musculus_levator_scapulae_dx": {
   "triangles": 2542,
@@ -42,32 +42,32 @@
  "musculus_pectoralis_major_dx": {
   "triangles": 16526,
   "p95_mm": 0.062,
-  "max_mm": 0.13
+  "max_mm": 0.152
  },
  "musculus_pectoralis_major_sn": {
   "triangles": 16526,
-  "p95_mm": 0.06,
-  "max_mm": 0.125
+  "p95_mm": 0.062,
+  "max_mm": 0.152
  },
  "musculus_pectoralis_minor_dx": {
   "triangles": 11068,
-  "p95_mm": 0.025,
+  "p95_mm": 0.024,
   "max_mm": 0.05
  },
  "musculus_pectoralis_minor_sn": {
   "triangles": 11068,
-  "p95_mm": 0.025,
+  "p95_mm": 0.024,
   "max_mm": 0.05
  },
  "musculus_rhomboideus_major_et_minor_dx": {
-  "triangles": 4118,
-  "p95_mm": 0.058,
-  "max_mm": 0.109
+  "triangles": 4112,
+  "p95_mm": 0.062,
+  "max_mm": 0.11
  },
  "musculus_rhomboideus_major_et_minor_sn": {
-  "triangles": 4118,
-  "p95_mm": 0.058,
-  "max_mm": 0.128
+  "triangles": 4112,
+  "p95_mm": 0.063,
+  "max_mm": 0.134
  },
  "musculus_serratus_anterior_dx": {
   "triangles": 46768,
@@ -90,13 +90,13 @@
   "max_mm": 0.096
  },
  "musculus_trapezius_dx": {
-  "triangles": 12880,
-  "p95_mm": 0.045,
-  "max_mm": 0.107
+  "triangles": 44666,
+  "p95_mm": 0.01,
+  "max_mm": 0.021
  },
  "musculus_trapezius_sn": {
-  "triangles": 12880,
-  "p95_mm": 0.045,
-  "max_mm": 0.101
+  "triangles": 44666,
+  "p95_mm": 0.01,
+  "max_mm": 0.02
  }
 }
