@@ -320,7 +320,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 16,
+    "auto_intersections": 15,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -358,7 +358,7 @@
      },
      {
       "piece": "musculus_infraspinatus_dx",
-      "profondeur_mm": 0.8,
+      "profondeur_mm": 0.9,
       "points_pct": 0.0
      }
     ],
@@ -386,7 +386,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 16,
+    "auto_intersections": 15,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -424,7 +424,7 @@
      },
      {
       "piece": "musculus_infraspinatus_sn",
-      "profondeur_mm": 0.8,
+      "profondeur_mm": 0.9,
       "points_pct": 0.0
      }
     ],
@@ -546,7 +546,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 578.6,
+    "cm3": 578.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -563,7 +563,7 @@
      {
       "piece": "musculus_deltoideus_dx",
       "profondeur_mm": 4.0,
-      "points_pct": 0.9
+      "points_pct": 0.8
      },
      {
       "piece": "musculus_latissimus_dorsi_dx",
@@ -606,7 +606,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 578.6,
+    "cm3": 578.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -623,7 +623,7 @@
      {
       "piece": "musculus_deltoideus_sn",
       "profondeur_mm": 4.0,
-      "points_pct": 0.9
+      "points_pct": 0.8
      },
      {
       "piece": "musculus_latissimus_dorsi_sn",

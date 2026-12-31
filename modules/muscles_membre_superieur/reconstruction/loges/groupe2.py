@@ -37,7 +37,7 @@ def construire(n,avant):
             w=O[b+'/v']
             if ((w.max(0)>lo)&(w.min(0)<hi)).all():d=np.maximum(d,.2-dehors(w,O[b+'/t'].astype(int),q))
         for a in avant:
-            if ((a[0].max(0)>lo)&(a[0].min(0)<hi)).all():d=np.maximum(d,.35-dehors(a[0],a[1],q))
+            if ((a[0].max(0)>lo)&(a[0].min(0)<hi)).all():d=np.maximum(d,.4-dehors(a[0],a[1],q))
         return d
     q3=gr(3.);d=tout(q3);q=gr(PAS);z=map_coordinates(d,((q-lo)/3.).reshape(-1,3).T,order=1,mode='nearest').reshape(q.shape[:-1]);m=np.abs(z)<4;z[m]=tout(q[m]);v,t=mailler(gaussian_filter(z,.7/PAS),PAS,lo)
     # attributs : teinte du tendon, coordonnée constante le long des fibres

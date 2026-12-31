@@ -26,7 +26,7 @@
  },
  "musculus_latissimus_dorsi_sn": {
   "triangles": 30732,
-  "p95_mm": 0.04,
+  "p95_mm": 0.041,
   "max_mm": 0.117
  },
  "musculus_levator_scapulae_dx": {
@@ -40,14 +40,14 @@
   "max_mm": 0.116
  },
  "musculus_pectoralis_major_dx": {
-  "triangles": 16634,
+  "triangles": 16642,
   "p95_mm": 0.063,
-  "max_mm": 0.113
+  "max_mm": 0.124
  },
  "musculus_pectoralis_major_sn": {
-  "triangles": 16634,
-  "p95_mm": 0.062,
-  "max_mm": 0.129
+  "triangles": 16642,
+  "p95_mm": 0.064,
+  "max_mm": 0.152
  },
  "musculus_pectoralis_minor_dx": {
   "triangles": 11068,
@@ -61,8 +61,8 @@
  },
  "musculus_rhomboideus_major_et_minor_dx": {
   "triangles": 4082,
-  "p95_mm": 0.062,
-  "max_mm": 0.141
+  "p95_mm": 0.063,
+  "max_mm": 0.105
  },
  "musculus_rhomboideus_major_et_minor_sn": {
   "triangles": 4082,
@@ -72,7 +72,7 @@
  "musculus_serratus_anterior_dx": {
   "triangles": 46768,
   "p95_mm": 0.013,
-  "max_mm": 0.029
+  "max_mm": 0.034
  },
  "musculus_serratus_anterior_sn": {
   "triangles": 46768,

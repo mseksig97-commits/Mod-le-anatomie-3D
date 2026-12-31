@@ -50,6 +50,7 @@ def construire(n,avant,h=None,fin=True):
         def tout(q):
             d=remplir(n,q,dehors(V,f,q))
             if n=='infraspinatus':x=q[...,0];w=sg(-x,88,104)*sg(x,-164,-150)*sg(q[...,2],-362,-342);d=(1-w)*d+w*map_coordinates(A,((q-lo)/2.).reshape(-1,3).T,order=1,mode='nearest').reshape(d.shape)
+            if n=='subscapularis':d=np.minimum(d,np.maximum(lire(OSF,q)-2.2,np.linalg.norm(q-np.array([-167,-13,-310.]),axis=-1)-9))      # lame mince sur le tubercule mineur : bouche une fente
             d=np.maximum(d,.25-lire(OSF,q))
             for a in avant:d=np.maximum(d,.35-dehors(a[0],a[1],q))
             return d

@@ -348,7 +348,7 @@
    },
    "facteur_de_volume_vise": 1.65,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 491.8,
+   "volume_final_cm3": 490.9,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -361,7 +361,7 @@
    },
    "facteur_de_volume_vise": 1.65,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 491.8,
+   "volume_final_cm3": 490.9,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -621,7 +621,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 181.1,
+   "volume_final_cm3": 181.4,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -959,7 +959,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 181.1,
+   "volume_final_cm3": 181.4,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -1048,42 +1048,42 @@
    "famille": "dessiné sur les os",
    "construction": "loges/muscles.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 18.4
+   "volume_final_cm3": 15.2
   },
   {
    "id": "musculus_teres_minor_sn",
    "famille": "dessiné sur les os",
    "construction": "loges/muscles.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 18.4
+   "volume_final_cm3": 15.2
   },
   {
    "id": "musculus_subscapularis_dx",
    "famille": "dessiné sur les os",
    "construction": "loges/muscles.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 87.6
+   "volume_final_cm3": 87.8
   },
   {
    "id": "musculus_subscapularis_sn",
    "famille": "dessiné sur les os",
    "construction": "loges/muscles.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 87.6
+   "volume_final_cm3": 87.8
   },
   {
    "id": "musculus_teres_major_dx",
    "famille": "dessiné sur les os",
    "construction": "loges/groupe2.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 57.5
+   "volume_final_cm3": 58.0
   },
   {
    "id": "musculus_teres_major_sn",
    "famille": "dessiné sur les os",
    "construction": "loges/groupe2.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 57.5
+   "volume_final_cm3": 58.0
   },
   {
    "id": "musculus_coracobrachialis_dx",
@@ -1132,14 +1132,14 @@
    "famille": "dessiné sur les os",
    "construction": "loges/groupe2.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 90.7
+   "volume_final_cm3": 91.0
   },
   {
    "id": "musculus_triceps_brachii_caput_longum_sn",
    "famille": "dessiné sur les os",
    "construction": "loges/groupe2.py",
    "facteur_de_volume_vise": null,
-   "volume_final_cm3": 90.7
+   "volume_final_cm3": 91.0
   }
  ]
 }
