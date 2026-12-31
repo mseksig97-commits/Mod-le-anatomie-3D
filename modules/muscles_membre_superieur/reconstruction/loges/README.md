@@ -24,7 +24,7 @@ Ordre : `muscles.py infraspinatus teres_minor`, `muscles.py supraspinatus`, `mus
 
 `fosses.py`, à la demande du commanditaire : le supra-épineux comble l'espace entre le fond de la fosse et l'épine, avec un dessus presque plat qui ne dépasse plus l'épine. L'infra-épineux remonte jusque sous l'épine et l'acromion. Le petit rond est aplati de la même façon : sa face superficielle prolonge celle de l'infra-épineux, qu'il dépassait de 5 à 13 mm. Des sections sagittales choisies d'après l'os sont interpolées, puis l'os est soustrait. Contact du supra-épineux avec la scapula : 28 cm², contre 22 avant.
 
-## Étape 2 : grand rond, coracobrachial, biceps brachial, brachial, chef long du triceps
+## Étape 2 : grand rond, coracobrachial, biceps brachial, brachial, triceps brachial
 
 `groupe2.py` : chaque chef est un fuseau. Des stations donnent le centre, la largeur, l'épaisseur et la part de tendon ; une courbe lisse les relie, de l'origine à la terminaison. Les deux chefs du biceps sont réunis sans arête. Le volume est soustrait des os, de la coiffe et des muscles déjà construits. Le supra-épineux est ensuite refait autour du nouveau tendon du chef long du biceps.
 
@@ -32,10 +32,10 @@ Ordre : `groupe2.py`, `muscles.py supraspinatus`, `reunir.py`, `controle.py coif
 
 Le brachial, prévu plus tard, a été refait dans la même étape : l'ancien traversait le nouveau biceps de 12 mm.
 
-Trajets, largeurs et épaisseurs sont choisis. Aucune mesure publiée n'a servi à les fixer. Volumes obtenus : grand rond 58 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118).
+Trajets, largeurs et épaisseurs sont choisis. Aucune mesure publiée n'a servi à les fixer. Volumes obtenus : grand rond 58 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118), chef latéral 80, chef médial 34. Les trois tendons du triceps restent trois pièces jointives jusqu'à l'olécrâne, sans tendon commun fusionné.
 
 ## Restes
 
-- Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, chef latéral du triceps, deltoïde, grand pectoral. Leur forme est provisoire.
+- Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, deltoïde, grand pectoral, brachioradial, anconé. Leur forme est provisoire.
 - Le dentelé antérieur entre encore dans le subscapulaire (4,9 mm au plus).
 - Aponévrose bicipitale non raccordée au nouveau biceps. Tendons intramusculaires et faisceaux profonds non modélisés.

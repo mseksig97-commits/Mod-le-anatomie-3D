@@ -205,11 +205,7 @@
    "musculus_pronator_teres_dx",
    "musculus_pronator_teres_sn",
    "musculus_supinator_dx",
-   "musculus_supinator_sn",
-   "musculus_triceps_brachii_caput_laterale_dx",
-   "musculus_triceps_brachii_caput_laterale_sn",
-   "musculus_triceps_brachii_caput_mediale_dx",
-   "musculus_triceps_brachii_caput_mediale_sn"
+   "musculus_supinator_sn"
   ],
   "description": "Limites du muscle posées à l’œil sur ses coupes anatomiques, puis complétées par calcul. Aucune mesure de reproductibilité.",
   "impact": "Erreur de quelques millimètres possible entre muscles voisins.",
@@ -618,11 +614,7 @@
    "musculus_pronator_teres_dx",
    "musculus_pronator_teres_sn",
    "musculus_supinator_dx",
-   "musculus_supinator_sn",
-   "musculus_triceps_brachii_caput_laterale_dx",
-   "musculus_triceps_brachii_caput_laterale_sn",
-   "musculus_triceps_brachii_caput_mediale_dx",
-   "musculus_triceps_brachii_caput_mediale_sn"
+   "musculus_supinator_sn"
   ],
   "description": "Les extrémités du ventre, coupées avant l’os au relevé, sont prolongées par calcul jusqu’à l’insertion décrite dans les sources.",
   "impact": "Contour exact de l’insertion et forme du passage au tendon non observés.",
@@ -1208,11 +1200,7 @@
    "musculus_pronator_teres_dx",
    "musculus_pronator_teres_sn",
    "musculus_supinator_dx",
-   "musculus_supinator_sn",
-   "musculus_triceps_brachii_caput_laterale_dx",
-   "musculus_triceps_brachii_caput_laterale_sn",
-   "musculus_triceps_brachii_caput_mediale_dx",
-   "musculus_triceps_brachii_caput_mediale_sn"
+   "musculus_supinator_sn"
   ],
   "description": "Relief lissé et volumes agrandis pour figurer un homme musclé, sur le squelette d’une femme. Les facteurs de grossissement sont choisis, sans mesure publiée.",
   "impact": "Ne plus lire ici la musculature du sujet. Volumes, épaisseurs, contours et rapports fins ne sont pas ceux d’une personne réelle.",
@@ -1294,9 +1282,13 @@
    "musculus_brachialis_dx",
    "musculus_brachialis_sn",
    "musculus_triceps_brachii_caput_longum_dx",
-   "musculus_triceps_brachii_caput_longum_sn"
+   "musculus_triceps_brachii_caput_longum_sn",
+   "musculus_triceps_brachii_caput_laterale_dx",
+   "musculus_triceps_brachii_caput_laterale_sn",
+   "musculus_triceps_brachii_caput_mediale_dx",
+   "musculus_triceps_brachii_caput_mediale_sn"
   ],
-  "description": "Grand rond, coracobrachial, biceps brachial, brachial et chef long du triceps dessinés sur les os, sans relevé. Trajets et épaisseurs choisis, aucune mesure publiée n’a servi à les fixer.",
+  "description": "Grand rond, coracobrachial, biceps brachial, brachial et triceps brachial dessinés sur les os, sans relevé. Trajets et épaisseurs choisis, aucune mesure publiée n’a servi à les fixer.",
   "impact": "Forme, volume et limite entre les chefs non mesurés.",
   "bloquante": true,
   "etat": "ouverte",
@@ -1309,10 +1301,10 @@
    "musculus_subscapularis_sn",
    "musculus_deltoideus_dx",
    "musculus_deltoideus_sn",
-   "musculus_triceps_brachii_caput_laterale_dx",
-   "musculus_triceps_brachii_caput_laterale_sn",
-   "musculus_triceps_brachii_caput_mediale_dx",
-   "musculus_triceps_brachii_caput_mediale_sn"
+   "musculus_brachioradialis_dx",
+   "musculus_brachioradialis_sn",
+   "musculus_anconeus_dx",
+   "musculus_anconeus_sn"
   ],
   "description": "Les muscles voisins, pas encore refaits, ont été écartés des nouveaux muscles. Le dentelé antérieur entre encore dans le subscapulaire (4,9 mm au plus).",
   "impact": "Forme et rapports de ces voisins provisoires.",
