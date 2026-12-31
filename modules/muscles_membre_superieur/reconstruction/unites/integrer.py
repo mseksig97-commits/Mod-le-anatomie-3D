@@ -3,9 +3,9 @@ import sys,json,numpy as np
 from scipy import ndimage as nd
 L=dict(np.load(sys.argv[1]));C0=np.array([0.,-5.]);DT=np.radians(.7);DZ=1.5;Z0=-940
 f=sys.argv[2];q=dict(np.load(f));J=json.load(open(f[:-4]+'.json'))
-for k in L:
+for k in [k for k in L if k[0]=='_' or 'abdominis' in k]:
     if k[0]!='_':q[k]=L[k]
-for n in {k.split('/')[0] for k in L if k[0]!='_'}:p=q[n+'/v'][q[n+'/t']].astype(float);J[n]=round(abs(float(np.einsum('ij,ij->',p[:,0],np.cross(p[:,1],p[:,2]))))/6000,1)
+for n in {k.split('/')[0] for k in L if k[0]!='_' and 'abdominis' in k}:p=q[n+'/v'][q[n+'/t']].astype(float);J[n]=round(abs(float(np.einsum('ij,ij->',p[:,0],np.cross(p[:,1],p[:,2]))))/6000,1)
 np.savez(f,**q);json.dump(J,open(f[:-4]+'.json','w'),indent=0)
 for f in sys.argv[3:]:
     q=dict(np.load(f))

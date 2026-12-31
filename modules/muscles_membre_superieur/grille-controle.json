@@ -18,12 +18,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 3.6,
+    "cm3": 3.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -67,7 +67,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -106,12 +106,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 6.0,
+    "cm3": 6.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -10
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -150,12 +150,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 5.4,
+    "cm3": 6.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -10
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -188,26 +188,48 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 47,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 25.9,
+    "cm3": 17.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -9
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "radius_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_extensor_carpi_ulnaris_dx",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_extensor_carpi_radialis_brevis_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_extensor_digitorum_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.2
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -232,208 +254,48 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 47,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 23.6,
+    "cm3": 17.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -9
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "radius_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_opponens_pollicis_sn",
-      "profondeur_mm": 0.5,
+      "piece": "musculus_extensor_carpi_ulnaris_sn",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_extensor_carpi_radialis_brevis_sn",
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_extensor_digitorum_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.2
      }
     ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_adductor_pollicis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 11.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_adductor_pollicis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 10.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_anconeus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 18.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_anconeus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 17.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -458,18 +320,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 209,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 223.0,
+    "cm3": 207.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -477,7 +339,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_brachialis_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -502,18 +370,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 209,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 221.5,
+    "cm3": 207.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -523,8 +391,8 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_coracobrachialis_sn",
-      "profondeur_mm": 1.4,
+      "piece": "musculus_brachialis_sn",
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
     ],
@@ -558,12 +426,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 182.7,
+    "cm3": 176.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -602,282 +470,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 177.3,
+    "cm3": 176.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_brachioradialis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 62.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_brachioradialis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 60.1,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_coracobrachialis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 21.9,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -8
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_coracobrachialis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 20.1,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -8
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_biceps_brachii_sn",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.1
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_deltoideus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 514.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_deltoideus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 504.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -910,18 +508,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 160,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 32.9,
+    "cm3": 33.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -954,18 +552,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 160,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 32.5,
+    "cm3": 33.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1004,12 +602,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 43.6,
+    "cm3": 43.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1048,12 +646,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 43.0,
+    "cm3": 43.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1062,376 +660,6 @@
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_carpi_ulnaris_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 22.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_carpi_ulnaris_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 21.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_digiti_minimi_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 10.0,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_digiti_minimi_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 9.4,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_digitorum_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 59.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_digitorum_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 57.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_indicis_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_indicis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -9
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.1
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_extensor_indicis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.0,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -9
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.2
-     }
-    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1462,12 +690,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 6.9,
+    "cm3": 5.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -10
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1475,7 +703,18 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_extensor_carpi_ulnaris_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1506,12 +745,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 6.2,
+    "cm3": 5.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -10
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1521,387 +760,16 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_extensor_carpi_radialis_longus_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_carpi_radialis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 2
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 32.1,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
+      "piece": "musculus_extensor_carpi_ulnaris_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
      {
-      "piece": "os_trapezium_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     }
-    ]
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_pronator_teres_dx",
+      "piece": "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn",
       "profondeur_mm": 0.7,
       "points_pct": 0.1
      }
     ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_carpi_radialis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 31.9,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "os_trapezium_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
-     }
-    ]
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_pronator_teres_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_carpi_ulnaris_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 62.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_carpi_ulnaris_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 63.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_digiti_minimi_brevis_manus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 3.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_digiti_minimi_brevis_manus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 3.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_digitorum_profundus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 107.0,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_digitorum_profundus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 103.7,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1932,12 +800,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 128.3,
+    "cm3": 112.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1945,7 +813,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_flexor_carpi_radialis_dx",
+      "profondeur_mm": 1.0,
+      "points_pct": 0.2
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1976,12 +850,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 126.6,
+    "cm3": 112.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1991,9 +865,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_flexor_digitorum_profundus_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
+      "piece": "musculus_flexor_carpi_radialis_sn",
+      "profondeur_mm": 1.0,
+      "points_pct": 0.2
      }
     ],
     "tendon_commun": []
@@ -2013,452 +887,6 @@
   },
   {
    "id": "musculus_flexor_pollicis_brevis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.7,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -7
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_pollicis_brevis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.5,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -7
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_pollicis_longus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 24.4,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_flexor_pollicis_longus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 23.7,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -3
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_infraspinatus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 143.4,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_infraspinatus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 143.7,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_dorsalis_manus_1_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 8.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 9
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_dorsalis_manus_1_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 9.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 9
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_dorsalis_manus_2_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 3.4,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_extensor_digitorum_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_dorsalis_manus_2_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 3.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_dorsalis_manus_3_dx",
    "maillage": {
     "statut": "mesure",
     "aretes_ouvertes": 0,
@@ -2502,7 +930,7 @@
    }
   },
   {
-   "id": "musculus_interosseus_dorsalis_manus_3_sn",
+   "id": "musculus_flexor_pollicis_brevis_sn",
    "maillage": {
     "statut": "mesure",
     "aretes_ouvertes": 0,
@@ -2565,7 +993,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2604,276 +1032,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 1.5,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_palmaris_1_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 1.7,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_palmaris_1_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
     "cm3": 1.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_palmaris_2_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_palmaris_2_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.1,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_palmaris_3_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_interosseus_palmaris_3_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2912,12 +1076,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 0.7,
+    "cm3": 0.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -14
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2957,182 +1121,6 @@
    "volume": {
     "statut": "estime",
     "cm3": 0.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -14
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_lumbricalis_manus_2_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 0.5,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_lumbricalis_manus_2_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 0.5,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_lumbricalis_manus_3_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 0.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_lumbricalis_manus_3_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 0.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3250,182 +1238,6 @@
    }
   },
   {
-   "id": "musculus_opponens_digiti_minimi_manus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 4.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_opponens_digiti_minimi_manus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 4.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_opponens_pollicis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -12
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_opponens_pollicis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 2.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -12
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
    "id": "musculus_pronator_quadratus_dx",
    "maillage": {
     "statut": "mesure",
@@ -3445,7 +1257,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3484,188 +1296,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 8.3,
+    "cm3": 9.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -12
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_pronator_teres_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 38.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_pronator_teres_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 39.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_subscapularis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 162.0,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_subscapularis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 153.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3704,12 +1340,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 23.6,
+    "cm3": 22.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3748,100 +1384,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 22.2,
+    "cm3": 22.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -6
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_supraspinatus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 67.6,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -7
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_supraspinatus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 63.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -7
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3880,12 +1428,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 127.4,
+    "cm3": 120.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3896,7 +1444,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_latissimus_dorsi_dx",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.7,
       "points_pct": 0.0
      }
     ],
@@ -3930,12 +1478,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 129.5,
+    "cm3": 120.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3943,7 +1491,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_latissimus_dorsi_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3974,12 +1528,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 18.6,
+    "cm3": 16.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4018,12 +1572,1322 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 19.0,
+    "cm3": 16.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_anconeus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 16.8,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "ulna_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.2
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_anconeus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 16.8,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "ulna_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.2
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_coracobrachialis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 19.5,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_coracobrachialis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 19.5,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_deltoideus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 500.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_deltoideus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 500.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_carpi_ulnaris_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 80,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 16.1,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "ulna_dx",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "radius_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.3
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_extensor_pollicis_longus_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_carpi_ulnaris_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 80,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 16.1,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "ulna_sn",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "radius_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.3
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_extensor_pollicis_longus_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_digiti_minimi_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 8.5,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "radius_dx",
+      "profondeur_mm": 1.3,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "ulna_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_digiti_minimi_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 8.5,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "radius_sn",
+      "profondeur_mm": 1.3,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "ulna_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_indicis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 1.4,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_indicis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 1.4,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_digitorum_profundus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 106.6,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_digitorum_profundus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 106.6,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_pollicis_longus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 24.4,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_pollicis_longus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 24.4,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_dorsalis_manus_2_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 3.4,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_dorsalis_manus_2_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 3.4,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_dorsalis_manus_3_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_dorsalis_manus_3_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_palmaris_2_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.2,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_palmaris_2_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.2,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_palmaris_3_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_palmaris_3_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_lumbricalis_manus_2_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 0.5,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_lumbricalis_manus_2_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 0.5,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_supraspinatus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 66.1,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_supraspinatus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 66.1,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4056,13 +2920,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 27,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 186.9,
+    "cm3": 184.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4103,13 +2967,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 27,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 187.3,
+    "cm3": 184.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4150,13 +3014,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 29,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 226.1,
+    "cm3": 219.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4197,13 +3061,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 29,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 227.2,
+    "cm3": 219.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4244,18 +3108,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 33,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 61.2,
+    "cm3": 59.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4291,18 +3155,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 33,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 60.8,
+    "cm3": 59.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -4315,6 +3179,1294 @@
      "musculus_triceps_brachii_caput_laterale_sn",
      "musculus_triceps_brachii_caput_longum_sn"
     ]
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_adductor_pollicis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 11.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_adductor_pollicis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 11.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_brachioradialis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 66.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_brachioradialis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 66.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_digitorum_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 52.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_extensor_digitorum_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 52.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_abductor_pollicis_longus_et_extensor_pollicis_brevis_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_carpi_radialis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 238,
+    "normales_vers_exterieur": true,
+    "morceaux": 2
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 24.2,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "os_scaphoideum_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "os_trapezium_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_flexor_digitorum_superficialis_dx",
+      "profondeur_mm": 1.4,
+      "points_pct": 0.5
+     },
+     {
+      "piece": "musculus_pronator_teres_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_carpi_radialis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 238,
+    "normales_vers_exterieur": true,
+    "morceaux": 2
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 24.2,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "os_scaphoideum_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "os_trapezium_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_flexor_digitorum_superficialis_sn",
+      "profondeur_mm": 1.4,
+      "points_pct": 0.5
+     },
+     {
+      "piece": "musculus_pronator_teres_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_carpi_ulnaris_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 59.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_carpi_ulnaris_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 59.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_digiti_minimi_brevis_manus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 3.2,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_flexor_digiti_minimi_brevis_manus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 3.2,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_infraspinatus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 136.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_infraspinatus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 136.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_dorsalis_manus_1_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 8.8,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_dorsalis_manus_1_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 8.8,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_palmaris_1_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 1.8,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_interosseus_palmaris_1_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 1.8,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_lumbricalis_manus_3_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 0.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_lumbricalis_manus_3_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 0.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_opponens_digiti_minimi_manus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 4.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_opponens_digiti_minimi_manus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 4.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_opponens_pollicis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_opponens_pollicis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 2.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_pronator_teres_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 39.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_pronator_teres_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 39.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_subscapularis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 167.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_subscapularis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 167.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
    },
    "origines_et_terminaisons": {
     "statut": "estime",

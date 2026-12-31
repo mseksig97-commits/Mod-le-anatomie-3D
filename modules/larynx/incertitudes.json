@@ -1,240 +1,283 @@
 [
-  {
-    "id": "aucune_relecture",
-    "structures": [
-      "cartilago_arytenoidea_dx",
-      "cartilago_arytenoidea_sn",
-      "cartilago_corniculata_dx",
-      "cartilago_corniculata_sn",
-      "cartilago_cricoidea",
-      "cartilago_cuneiformis_dx",
-      "cartilago_cuneiformis_sn",
-      "cartilago_epiglottica",
-      "cartilago_thyreoidea",
-      "cartilago_triticea_dx",
-      "cartilago_triticea_sn",
-      "conus_elasticus_dx",
-      "conus_elasticus_sn",
-      "ligamentum_ceratocricoideum_dx",
-      "ligamentum_ceratocricoideum_sn",
-      "ligamentum_cricoarytenoideum_dx",
-      "ligamentum_cricoarytenoideum_sn",
-      "ligamentum_cricothyreoideum_medianum",
-      "ligamentum_hyoepiglotticum",
-      "ligamentum_thyreoepiglotticum",
-      "ligamentum_thyreohyoideum_laterale_dx",
-      "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
-      "ligamentum_thyreohyoideum_laterale_sn",
-      "ligamentum_thyreohyoideum_medianum",
-      "ligamentum_vestibulare_dx",
-      "ligamentum_vestibulare_sn",
-      "ligamentum_vocale_dx",
-      "ligamentum_vocale_sn",
-      "membrana_quadrangularis_dx",
-      "membrana_quadrangularis_sn",
-      "membrana_thyreohyoidea_dx",
-      "membrana_thyreohyoidea_sn"
-    ],
-    "description": "Aucun anatomiste n’a relu cette pièce.",
-    "impact": "Contour, insertion ou identification possiblement erronés.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "contours_main",
-    "structures": [
-      "cartilago_arytenoidea_dx",
-      "cartilago_arytenoidea_sn",
-      "cartilago_corniculata_dx",
-      "cartilago_corniculata_sn",
-      "cartilago_cricoidea",
-      "cartilago_cuneiformis_dx",
-      "cartilago_cuneiformis_sn",
-      "cartilago_epiglottica",
-      "cartilago_thyreoidea"
-    ],
-    "description": "Contours tracés à la main par l’auteur du modèle seul, à 0,33 mm par pixel.",
-    "impact": "Forme et épaisseur approximatives à quelques dixièmes de millimètre ; une lésion n’a pas été recherchée.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "ligaments_construits",
-    "structures": [
-      "conus_elasticus_dx",
-      "conus_elasticus_sn",
-      "ligamentum_ceratocricoideum_dx",
-      "ligamentum_ceratocricoideum_sn",
-      "ligamentum_cricoarytenoideum_dx",
-      "ligamentum_cricoarytenoideum_sn",
-      "ligamentum_cricothyreoideum_medianum",
-      "ligamentum_hyoepiglotticum",
-      "ligamentum_thyreoepiglotticum",
-      "ligamentum_thyreohyoideum_laterale_dx",
-      "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
-      "ligamentum_thyreohyoideum_laterale_sn",
-      "ligamentum_thyreohyoideum_medianum",
-      "ligamentum_vestibulare_dx",
-      "ligamentum_vestibulare_sn",
-      "ligamentum_vocale_dx",
-      "ligamentum_vocale_sn",
-      "membrana_quadrangularis_dx",
-      "membrana_quadrangularis_sn",
-      "membrana_thyreohyoidea_dx",
-      "membrana_thyreohyoidea_sn"
-    ],
-    "description": "Pièce construite par calcul entre deux cartilages. Les images servent au plus de guide pour le trajet.",
-    "impact": "Forme, largeur et épaisseur réelles du sujet inconnues ; ne pas mesurer ni planifier un geste sur ces pièces.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "position_etage_superieur",
-    "structures": [
-      "cartilago_corniculata_dx",
-      "cartilago_corniculata_sn",
-      "cartilago_cuneiformis_dx",
-      "cartilago_cuneiformis_sn",
-      "cartilago_epiglottica",
-      "ligamentum_hyoepiglotticum",
-      "ligamentum_thyreoepiglotticum",
-      "ligamentum_thyreohyoideum_laterale_dx",
-      "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
-      "ligamentum_thyreohyoideum_laterale_sn",
-      "ligamentum_thyreohyoideum_medianum",
-      "membrana_quadrangularis_dx",
-      "membrana_quadrangularis_sn",
-      "membrana_thyreohyoidea_dx",
-      "membrana_thyreohyoidea_sn"
-    ],
-    "description": "Le larynx est placé d’un bloc sur le scanner. L’os hyoïde et le haut du cou ont un peu bougé entre les deux séries d’images : 2 à 3 mm au niveau du corps triticé gauche.",
-    "impact": "Position de l’épiglotte et des attaches hyoïdiennes à 2 ou 3 mm près.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "corne_superieure_gauche",
-    "structures": [
-      "cartilago_thyreoidea",
-      "cartilago_triticea_sn",
-      "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
-      "ligamentum_thyreohyoideum_laterale_sn"
-    ],
-    "description": "La corne supérieure gauche du cartilage thyroïde est absente. Un corps calcifié isolé de 12 mm se trouve derrière la grande corne gauche de l’os hyoïde : grand cartilage triticé, ou corne détachée ; les images ne tranchent pas.",
-    "impact": "Nom et ligament gauches à confirmer.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "triticea_droit",
-    "structures": [
-      "cartilago_triticea_dx"
-    ],
-    "description": "Corps calcifié de 3 mm près de la pointe de la grande corne droite, interprété comme un cartilage triticé.",
-    "impact": "Identification à confirmer.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "cavite_preepiglottique",
-    "structures": [
-      "ligamentum_hyoepiglotticum",
-      "ligamentum_thyreoepiglotticum",
-      "ligamentum_thyreohyoideum_medianum",
-      "membrana_thyreohyoidea_dx",
-      "membrana_thyreohyoidea_sn"
-    ],
-    "description": "Une formation arrondie brune, d’environ 10 × 13 mm sur 13 mm de haut, occupe l’espace entre l’os hyoïde, l’incisure thyroïdienne et la graisse préépiglottique. Sa nature n’est pas établie ; elle n’est pas modélisée.",
-    "impact": "Le ligament thyrohyoïdien médian la traverse dans le modèle, alors qu’elle doit le refouler. À faire voir à un spécialiste.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "angle_thyroide",
-    "structures": [
-      "cartilago_thyreoidea"
-    ],
-    "description": "Angle des lames de 77,5°, contre 98,6 ± 5,8° et 103 ± 14,8° chez des femmes dans deux études. L’angle est visible tel quel sur les coupes et sur le scanner. Hauteur médiane plus faible aussi (16,1 contre 22,6 mm), avec des repères de mesure peut-être différents.",
-    "impact": "Particularité du sujet ou différence de méthode ; ne pas prendre cet angle comme valeur moyenne.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "limite_corniculee",
-    "structures": [
-      "cartilago_arytenoidea_dx",
-      "cartilago_arytenoidea_sn",
-      "cartilago_corniculata_dx",
-      "cartilago_corniculata_sn"
-    ],
-    "description": "La limite entre cartilage corniculé et cartilage aryténoïde n’est pas visible : elle est conventionnelle.",
-    "impact": "Hauteur des deux pièces à 1 mm près ; elles se recouvrent d’environ 1,5 mm³.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "ligament_vestibulaire_non_distingue",
-    "structures": [
-      "ligamentum_vestibulare_dx",
-      "ligamentum_vestibulare_sn",
-      "membrana_quadrangularis_dx",
-      "membrana_quadrangularis_sn"
-    ],
-    "description": "Le ligament vestibulaire et la membrane quadrangulaire ne se distinguent pas de la graisse et des glandes voisines sur les coupes.",
-    "impact": "Trajet indicatif.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "pieces_manquantes",
-    "structures": [
-      "cartilago_cricoidea"
-    ],
-    "description": "Non modélisés : ligament cricotrachéal et ligament cricopharyngien, car ni la trachée ni le pharynx ne sont dans le modèle ; capsules cricothyroïdiennes et cricoaryténoïdiennes.",
-    "impact": "Liste des ligaments du larynx incomplète.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "insertions_prolongees",
-    "structures": [
-      "conus_elasticus_dx",
-      "conus_elasticus_sn",
-      "ligamentum_ceratocricoideum_dx",
-      "ligamentum_ceratocricoideum_sn",
-      "ligamentum_cricoarytenoideum_dx",
-      "ligamentum_cricoarytenoideum_sn",
-      "ligamentum_cricothyreoideum_medianum",
-      "ligamentum_hyoepiglotticum",
-      "ligamentum_thyreoepiglotticum",
-      "ligamentum_thyreohyoideum_laterale_dx",
-      "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
-      "ligamentum_thyreohyoideum_laterale_sn",
-      "ligamentum_thyreohyoideum_medianum",
-      "ligamentum_vestibulare_dx",
-      "ligamentum_vestibulare_sn",
-      "ligamentum_vocale_dx",
-      "ligamentum_vocale_sn",
-      "membrana_quadrangularis_dx",
-      "membrana_quadrangularis_sn",
-      "membrana_thyreohyoidea_dx",
-      "membrana_thyreohyoidea_sn"
-    ],
-    "description": "Chaque extrémité a été prolongée de 2,6 mm au plus sur la surface de l'os, amincie, puis enfoncée d'environ 0,5 mm, pour qu'elle épouse l'os. La longueur et la forme de ce raccord sont choisies, sans mesure publiée.",
-    "impact": "Ne pas mesurer la surface d'insertion sur ce modèle. Les longueurs publiées dans le module sont celles d'avant le raccord.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  }
+ {
+  "id": "aucune_relecture",
+  "structures": [
+   "cartilago_arytenoidea_dx",
+   "cartilago_arytenoidea_sn",
+   "cartilago_corniculata_dx",
+   "cartilago_corniculata_sn",
+   "cartilago_cricoidea",
+   "cartilago_cuneiformis_dx",
+   "cartilago_cuneiformis_sn",
+   "cartilago_epiglottica",
+   "cartilago_thyreoidea",
+   "cartilago_triticea_dx",
+   "cartilago_triticea_sn",
+   "conus_elasticus_dx",
+   "conus_elasticus_sn",
+   "ligamentum_ceratocricoideum_dx",
+   "ligamentum_ceratocricoideum_sn",
+   "ligamentum_cricoarytenoideum_dx",
+   "ligamentum_cricoarytenoideum_sn",
+   "ligamentum_cricothyreoideum_medianum",
+   "ligamentum_hyoepiglotticum",
+   "ligamentum_thyreoepiglotticum",
+   "ligamentum_thyreohyoideum_laterale_dx",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+   "ligamentum_thyreohyoideum_laterale_sn",
+   "ligamentum_thyreohyoideum_medianum",
+   "ligamentum_vestibulare_dx",
+   "ligamentum_vestibulare_sn",
+   "ligamentum_vocale_dx",
+   "ligamentum_vocale_sn",
+   "membrana_quadrangularis_dx",
+   "membrana_quadrangularis_sn",
+   "membrana_thyreohyoidea_dx",
+   "membrana_thyreohyoidea_sn"
+  ],
+  "description": "Aucun anatomiste n’a relu cette pièce.",
+  "impact": "Contour, insertion ou identification possiblement erronés.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "contours_main",
+  "structures": [
+   "cartilago_arytenoidea_dx",
+   "cartilago_arytenoidea_sn",
+   "cartilago_corniculata_dx",
+   "cartilago_corniculata_sn",
+   "cartilago_cricoidea",
+   "cartilago_cuneiformis_dx",
+   "cartilago_cuneiformis_sn",
+   "cartilago_epiglottica",
+   "cartilago_thyreoidea"
+  ],
+  "description": "Contours tracés à la main par l’auteur du modèle seul, à 0,33 mm par pixel.",
+  "impact": "Forme et épaisseur approximatives à quelques dixièmes de millimètre ; une lésion n’a pas été recherchée.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "ligaments_construits",
+  "structures": [
+   "conus_elasticus_dx",
+   "conus_elasticus_sn",
+   "ligamentum_ceratocricoideum_dx",
+   "ligamentum_ceratocricoideum_sn",
+   "ligamentum_cricoarytenoideum_dx",
+   "ligamentum_cricoarytenoideum_sn",
+   "ligamentum_cricothyreoideum_medianum",
+   "ligamentum_hyoepiglotticum",
+   "ligamentum_thyreoepiglotticum",
+   "ligamentum_thyreohyoideum_laterale_dx",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+   "ligamentum_thyreohyoideum_laterale_sn",
+   "ligamentum_thyreohyoideum_medianum",
+   "ligamentum_vestibulare_dx",
+   "ligamentum_vestibulare_sn",
+   "ligamentum_vocale_dx",
+   "ligamentum_vocale_sn",
+   "membrana_quadrangularis_dx",
+   "membrana_quadrangularis_sn",
+   "membrana_thyreohyoidea_dx",
+   "membrana_thyreohyoidea_sn"
+  ],
+  "description": "Pièce construite par calcul entre deux cartilages. Les images servent au plus de guide pour le trajet.",
+  "impact": "Forme, largeur et épaisseur réelles du sujet inconnues ; ne pas mesurer ni planifier un geste sur ces pièces.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "position_etage_superieur",
+  "structures": [
+   "cartilago_corniculata_dx",
+   "cartilago_corniculata_sn",
+   "cartilago_cuneiformis_dx",
+   "cartilago_cuneiformis_sn",
+   "cartilago_epiglottica",
+   "ligamentum_hyoepiglotticum",
+   "ligamentum_thyreoepiglotticum",
+   "ligamentum_thyreohyoideum_laterale_dx",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+   "ligamentum_thyreohyoideum_laterale_sn",
+   "ligamentum_thyreohyoideum_medianum",
+   "membrana_quadrangularis_dx",
+   "membrana_quadrangularis_sn",
+   "membrana_thyreohyoidea_dx",
+   "membrana_thyreohyoidea_sn"
+  ],
+  "description": "Le larynx est placé d’un bloc sur le scanner. L’os hyoïde et le haut du cou ont un peu bougé entre les deux séries d’images : 2 à 3 mm au niveau du corps triticé gauche.",
+  "impact": "Position de l’épiglotte et des attaches hyoïdiennes à 2 ou 3 mm près.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "corne_superieure_gauche",
+  "structures": [
+   "cartilago_thyreoidea",
+   "cartilago_triticea_sn",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+   "ligamentum_thyreohyoideum_laterale_sn"
+  ],
+  "description": "La corne supérieure gauche du cartilage thyroïde est absente. Un corps calcifié isolé de 12 mm se trouve derrière la grande corne gauche de l’os hyoïde : grand cartilage triticé, ou corne détachée ; les images ne tranchent pas.",
+  "impact": "Nom et ligament gauches à confirmer.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "triticea_droit",
+  "structures": [
+   "cartilago_triticea_dx"
+  ],
+  "description": "Corps calcifié de 3 mm près de la pointe de la grande corne droite, interprété comme un cartilage triticé.",
+  "impact": "Identification à confirmer.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "cavite_preepiglottique",
+  "structures": [
+   "ligamentum_hyoepiglotticum",
+   "ligamentum_thyreoepiglotticum",
+   "ligamentum_thyreohyoideum_medianum",
+   "membrana_thyreohyoidea_dx",
+   "membrana_thyreohyoidea_sn"
+  ],
+  "description": "Une formation arrondie brune, d’environ 10 × 13 mm sur 13 mm de haut, occupe l’espace entre l’os hyoïde, l’incisure thyroïdienne et la graisse préépiglottique. Sa nature n’est pas établie ; elle n’est pas modélisée.",
+  "impact": "Le ligament thyrohyoïdien médian la traverse dans le modèle, alors qu’elle doit le refouler. À faire voir à un spécialiste.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "angle_thyroide",
+  "structures": [
+   "cartilago_thyreoidea"
+  ],
+  "description": "Angle des lames de 77,5°, contre 98,6 ± 5,8° et 103 ± 14,8° chez des femmes dans deux études. L’angle est visible tel quel sur les coupes et sur le scanner. Hauteur médiane plus faible aussi (16,1 contre 22,6 mm), avec des repères de mesure peut-être différents.",
+  "impact": "Particularité du sujet ou différence de méthode ; ne pas prendre cet angle comme valeur moyenne.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "limite_corniculee",
+  "structures": [
+   "cartilago_arytenoidea_dx",
+   "cartilago_arytenoidea_sn",
+   "cartilago_corniculata_dx",
+   "cartilago_corniculata_sn"
+  ],
+  "description": "La limite entre cartilage corniculé et cartilage aryténoïde n’est pas visible : elle est conventionnelle.",
+  "impact": "Hauteur des deux pièces à 1 mm près ; elles se recouvrent d’environ 1,5 mm³.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "ligament_vestibulaire_non_distingue",
+  "structures": [
+   "ligamentum_vestibulare_dx",
+   "ligamentum_vestibulare_sn",
+   "membrana_quadrangularis_dx",
+   "membrana_quadrangularis_sn"
+  ],
+  "description": "Le ligament vestibulaire et la membrane quadrangulaire ne se distinguent pas de la graisse et des glandes voisines sur les coupes.",
+  "impact": "Trajet indicatif.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "pieces_manquantes",
+  "structures": [
+   "cartilago_cricoidea"
+  ],
+  "description": "Non modélisés : ligament cricotrachéal et ligament cricopharyngien, car ni la trachée ni le pharynx ne sont dans le modèle ; capsules cricothyroïdiennes et cricoaryténoïdiennes.",
+  "impact": "Liste des ligaments du larynx incomplète.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "insertions_prolongees",
+  "structures": [
+   "conus_elasticus_dx",
+   "conus_elasticus_sn",
+   "ligamentum_ceratocricoideum_dx",
+   "ligamentum_ceratocricoideum_sn",
+   "ligamentum_cricoarytenoideum_dx",
+   "ligamentum_cricoarytenoideum_sn",
+   "ligamentum_cricothyreoideum_medianum",
+   "ligamentum_hyoepiglotticum",
+   "ligamentum_thyreoepiglotticum",
+   "ligamentum_thyreohyoideum_laterale_dx",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+   "ligamentum_thyreohyoideum_laterale_sn",
+   "ligamentum_thyreohyoideum_medianum",
+   "ligamentum_vestibulare_dx",
+   "ligamentum_vestibulare_sn",
+   "ligamentum_vocale_dx",
+   "ligamentum_vocale_sn",
+   "membrana_quadrangularis_dx",
+   "membrana_quadrangularis_sn",
+   "membrana_thyreohyoidea_dx",
+   "membrana_thyreohyoidea_sn"
+  ],
+  "description": "Chaque extrémité a été prolongée de 2,6 mm au plus sur la surface de l'os, amincie, puis enfoncée d'environ 0,5 mm, pour qu'elle épouse l'os. La longueur et la forme de ce raccord sont choisies, sans mesure publiée.",
+  "impact": "Ne pas mesurer la surface d'insertion sur ce modèle. Les longueurs publiées dans le module sont celles d'avant le raccord.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "squelette_symetrise",
+  "structures": [
+   "cartilago_arytenoidea_dx",
+   "cartilago_arytenoidea_sn",
+   "cartilago_corniculata_dx",
+   "cartilago_corniculata_sn",
+   "cartilago_cricoidea",
+   "cartilago_cuneiformis_dx",
+   "cartilago_cuneiformis_sn",
+   "cartilago_epiglottica",
+   "cartilago_thyreoidea",
+   "cartilago_triticea_dx",
+   "cartilago_triticea_sn",
+   "conus_elasticus_dx",
+   "conus_elasticus_sn",
+   "ligamentum_ceratocricoideum_dx",
+   "ligamentum_ceratocricoideum_sn",
+   "ligamentum_cricoarytenoideum_dx",
+   "ligamentum_cricoarytenoideum_sn",
+   "ligamentum_cricothyreoideum_medianum",
+   "ligamentum_hyoepiglotticum",
+   "ligamentum_thyreoepiglotticum",
+   "ligamentum_thyreohyoideum_laterale_dx",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_sn",
+   "ligamentum_thyreohyoideum_laterale_pars_superior_dx",
+   "ligamentum_thyreohyoideum_laterale_sn",
+   "ligamentum_thyreohyoideum_medianum",
+   "ligamentum_vestibulare_dx",
+   "ligamentum_vestibulare_sn",
+   "ligamentum_vocale_dx",
+   "ligamentum_vocale_sn",
+   "membrana_quadrangularis_dx",
+   "membrana_quadrangularis_sn",
+   "membrana_thyreohyoidea_dx",
+   "membrana_thyreohyoidea_sn"
+  ],
+  "description": "Modèle symétrisé à la demande du commanditaire (31 décembre 2026). Os : moyenne de forme et de position entre le côté droit et le miroir du gauche, gauche égal au miroir du droit ; humérus, avant-bras et main repris du seul côté droit. Une des six vertèbres de type lombal du sujet, la troisième, est retirée et le bassin remonte de 36 mm. Membres supérieurs tournés en position anatomique (coudes étendus, avant-bras en supination, doigts allongés), pieds à plat, jambes écartées de 2,5 degrés. Les parties molles suivent par calcul ; les pièces fibreuses médianes gardent une asymétrie de 2 mm au plus.",
+  "impact": "Ce module ne décrit plus l’anatomie du sujet et ne doit pas servir à la mesurer. Les mesures et contrôles antérieurs à cette date portent sur le modèle d’avant.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ }
 ]

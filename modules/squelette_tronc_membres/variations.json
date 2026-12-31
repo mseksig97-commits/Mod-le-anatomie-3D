@@ -3,7 +3,7 @@
   "id": "six_vertebres_lombales",
   "structures": [
    "vertebrae_lumbales",
-   "vertebra_lumbalis_6",
+   "vertebra_lumbalis_5",
    "os_sacrum"
   ],
   "description": "Six vertèbres de type lombal, sans côte, sous douze vertèbres portant des côtes. Présente chez ce sujet.",
@@ -16,7 +16,7 @@
  {
   "id": "vertebre_transition_lombosacrale",
   "structures": [
-   "vertebra_lumbalis_6",
+   "vertebra_lumbalis_5",
    "os_sacrum"
   ],
   "description": "Vertèbre de transition lombosacrale",
@@ -28,9 +28,7 @@
  },
  {
   "id": "cinquieme_orteil_deux_phalanges",
-  "structures": [
-   "phalanx_media_distalis_pedis_5_dx"
-  ],
+  "structures": [],
   "description": "Cinquième orteil à deux phalanges, moyenne et distale soudées. Présente à droite chez ce sujet, absente à gauche.",
   "frequence": "41,39 %, n = 913",
   "population": "913 adultes",

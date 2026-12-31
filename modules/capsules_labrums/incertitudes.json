@@ -1,166 +1,192 @@
 [
-  {
-    "id": "aucune_relecture",
-    "structures": [
-      "capsula_coxae_dx",
-      "capsula_coxae_sn",
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn",
-      "capsula_genus_dx",
-      "capsula_genus_sn",
-      "capsula_glenohumeralis_dx",
-      "capsula_glenohumeralis_sn",
-      "capsula_talocruralis_dx",
-      "capsula_talocruralis_sn",
-      "labrum_acetabuli_dx",
-      "labrum_acetabuli_sn",
-      "labrum_glenoideum_dx",
-      "labrum_glenoideum_sn",
-      "zona_orbicularis_dx",
-      "zona_orbicularis_sn"
-    ],
-    "description": "Aucun anatomiste n’a relu cette pièce.",
-    "impact": "Insertion ou forme possiblement erronée.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "construit_par_calcul",
-    "structures": [
-      "capsula_coxae_dx",
-      "capsula_coxae_sn",
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn",
-      "capsula_genus_dx",
-      "capsula_genus_sn",
-      "capsula_glenohumeralis_dx",
-      "capsula_glenohumeralis_sn",
-      "capsula_talocruralis_dx",
-      "capsula_talocruralis_sn",
-      "labrum_acetabuli_dx",
-      "labrum_acetabuli_sn",
-      "labrum_glenoideum_dx",
-      "labrum_glenoideum_sn",
-      "zona_orbicularis_dx",
-      "zona_orbicularis_sn"
-    ],
-    "description": "Pièce construite par calcul sur les os. Elle n’est pas segmentée sur les images du sujet.",
-    "impact": "Forme, tension et épaisseur réelles inconnues ; ne pas mesurer ni planifier un geste sur cette pièce.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "non_superpose_aux_coupes",
-    "structures": [
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn",
-      "capsula_genus_dx",
-      "capsula_genus_sn",
-      "capsula_talocruralis_dx",
-      "capsula_talocruralis_sn"
-    ],
-    "description": "Pièce non superposée aux coupes anatomiques, contrairement à la hanche et à l’épaule.",
-    "impact": "Écart avec les tissus du sujet inconnu.",
-    "bloquante": true,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "superposition_ligaments",
-    "structures": [
-      "capsula_coxae_dx",
-      "capsula_coxae_sn",
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn",
-      "capsula_genus_dx",
-      "capsula_genus_sn",
-      "capsula_glenohumeralis_dx",
-      "capsula_glenohumeralis_sn",
-      "capsula_talocruralis_dx",
-      "capsula_talocruralis_sn"
-    ],
-    "description": "Les ligaments voisins épaississent la capsule dans la réalité. Ici, ils sont des pièces séparées qui la traversent en partie : jusqu’à 83 % de leur volume pour la partie profonde du ligament collatéral tibial, 74 % pour le ligament pubofémoral.",
-    "impact": "Capsule et ligaments ne forment pas un plan de dissection réaliste.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "orifices",
-    "structures": [
-      "capsula_coxae_dx",
-      "capsula_coxae_sn",
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn",
-      "capsula_genus_dx",
-      "capsula_genus_sn",
-      "capsula_glenohumeralis_dx",
-      "capsula_glenohumeralis_sn",
-      "capsula_talocruralis_dx",
-      "capsula_talocruralis_sn"
-    ],
-    "description": "Orifices et prolongements non représentés : tendon du long biceps, bourse du subscapulaire, bourse suprapatellaire, tendon du poplité, bourse de l’iliopsoas.",
-    "impact": "Capsule plus fermée que dans la réalité.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "insertion_coronoide",
-    "structures": [
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn"
-    ],
-    "description": "Deux études donnent des distances différentes entre la pointe du processus coronoïde et l’insertion : 2,36 et 5,9 mm. Le modèle se place entre les deux.",
-    "impact": "Insertion à quelques millimètres près.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "capsule_coude_os",
-    "structures": [
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn"
-    ],
-    "description": "La capsule entre par endroits dans l’humérus près de l’épicondyle médial : 0,4 % de la surface à droite, 3,7 mm au plus.",
-    "impact": "Contact local non réaliste.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "ligament_croise_posterieur",
-    "structures": [
-      "capsula_genus_dx",
-      "capsula_genus_sn"
-    ],
-    "description": "La capsule recouvre environ 19 % du ligament croisé postérieur près du tibia.",
-    "impact": "Rapport entre capsule et ligament croisé postérieur approximatif.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  },
-  {
-    "id": "insertions_prolongees",
-    "structures": [
-      "capsula_coxae_dx",
-      "capsula_coxae_sn",
-      "capsula_cubiti_dx",
-      "capsula_cubiti_sn",
-      "capsula_genus_dx",
-      "capsula_genus_sn",
-      "capsula_glenohumeralis_dx",
-      "capsula_glenohumeralis_sn",
-      "capsula_talocruralis_dx",
-      "capsula_talocruralis_sn"
-    ],
-    "description": "Chaque extrémité a été prolongée de 5,9 mm au plus sur la surface de l'os, amincie, puis enfoncée d'environ 0,5 mm, pour qu'elle épouse l'os. La longueur et la forme de ce raccord sont choisies, sans mesure publiée.",
-    "impact": "Ne pas mesurer la surface d'insertion sur ce modèle. Les longueurs publiées dans le module sont celles d'avant le raccord.",
-    "bloquante": false,
-    "etat": "ouverte",
-    "resolution": null
-  }
+ {
+  "id": "aucune_relecture",
+  "structures": [
+   "capsula_coxae_dx",
+   "capsula_coxae_sn",
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_glenohumeralis_dx",
+   "capsula_glenohumeralis_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn",
+   "labrum_acetabuli_dx",
+   "labrum_acetabuli_sn",
+   "labrum_glenoideum_dx",
+   "labrum_glenoideum_sn",
+   "zona_orbicularis_dx",
+   "zona_orbicularis_sn"
+  ],
+  "description": "Aucun anatomiste n’a relu cette pièce.",
+  "impact": "Insertion ou forme possiblement erronée.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "construit_par_calcul",
+  "structures": [
+   "capsula_coxae_dx",
+   "capsula_coxae_sn",
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_glenohumeralis_dx",
+   "capsula_glenohumeralis_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn",
+   "labrum_acetabuli_dx",
+   "labrum_acetabuli_sn",
+   "labrum_glenoideum_dx",
+   "labrum_glenoideum_sn",
+   "zona_orbicularis_dx",
+   "zona_orbicularis_sn"
+  ],
+  "description": "Pièce construite par calcul sur les os. Elle n’est pas segmentée sur les images du sujet.",
+  "impact": "Forme, tension et épaisseur réelles inconnues ; ne pas mesurer ni planifier un geste sur cette pièce.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "non_superpose_aux_coupes",
+  "structures": [
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn"
+  ],
+  "description": "Pièce non superposée aux coupes anatomiques, contrairement à la hanche et à l’épaule.",
+  "impact": "Écart avec les tissus du sujet inconnu.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "superposition_ligaments",
+  "structures": [
+   "capsula_coxae_dx",
+   "capsula_coxae_sn",
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_glenohumeralis_dx",
+   "capsula_glenohumeralis_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn"
+  ],
+  "description": "Les ligaments voisins épaississent la capsule dans la réalité. Ici, ils sont des pièces séparées qui la traversent en partie : jusqu’à 83 % de leur volume pour la partie profonde du ligament collatéral tibial, 74 % pour le ligament pubofémoral.",
+  "impact": "Capsule et ligaments ne forment pas un plan de dissection réaliste.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "orifices",
+  "structures": [
+   "capsula_coxae_dx",
+   "capsula_coxae_sn",
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_glenohumeralis_dx",
+   "capsula_glenohumeralis_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn"
+  ],
+  "description": "Orifices et prolongements non représentés : tendon du long biceps, bourse du subscapulaire, bourse suprapatellaire, tendon du poplité, bourse de l’iliopsoas.",
+  "impact": "Capsule plus fermée que dans la réalité.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "insertion_coronoide",
+  "structures": [
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn"
+  ],
+  "description": "Deux études donnent des distances différentes entre la pointe du processus coronoïde et l’insertion : 2,36 et 5,9 mm. Le modèle se place entre les deux.",
+  "impact": "Insertion à quelques millimètres près.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "capsule_coude_os",
+  "structures": [
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn"
+  ],
+  "description": "La capsule entre par endroits dans l’humérus près de l’épicondyle médial : 0,4 % de la surface à droite, 3,7 mm au plus.",
+  "impact": "Contact local non réaliste.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "ligament_croise_posterieur",
+  "structures": [
+   "capsula_genus_dx",
+   "capsula_genus_sn"
+  ],
+  "description": "La capsule recouvre environ 19 % du ligament croisé postérieur près du tibia.",
+  "impact": "Rapport entre capsule et ligament croisé postérieur approximatif.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "insertions_prolongees",
+  "structures": [
+   "capsula_coxae_dx",
+   "capsula_coxae_sn",
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_glenohumeralis_dx",
+   "capsula_glenohumeralis_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn"
+  ],
+  "description": "Chaque extrémité a été prolongée de 5,9 mm au plus sur la surface de l'os, amincie, puis enfoncée d'environ 0,5 mm, pour qu'elle épouse l'os. La longueur et la forme de ce raccord sont choisies, sans mesure publiée.",
+  "impact": "Ne pas mesurer la surface d'insertion sur ce modèle. Les longueurs publiées dans le module sont celles d'avant le raccord.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "squelette_symetrise",
+  "structures": [
+   "capsula_coxae_dx",
+   "capsula_coxae_sn",
+   "capsula_cubiti_dx",
+   "capsula_cubiti_sn",
+   "capsula_genus_dx",
+   "capsula_genus_sn",
+   "capsula_glenohumeralis_dx",
+   "capsula_glenohumeralis_sn",
+   "capsula_talocruralis_dx",
+   "capsula_talocruralis_sn",
+   "labrum_acetabuli_dx",
+   "labrum_acetabuli_sn",
+   "labrum_glenoideum_dx",
+   "labrum_glenoideum_sn",
+   "zona_orbicularis_dx",
+   "zona_orbicularis_sn"
+  ],
+  "description": "Modèle symétrisé à la demande du commanditaire (31 décembre 2026). Os : moyenne de forme et de position entre le côté droit et le miroir du gauche, gauche égal au miroir du droit ; humérus, avant-bras et main repris du seul côté droit. Une des six vertèbres de type lombal du sujet, la troisième, est retirée et le bassin remonte de 36 mm. Membres supérieurs tournés en position anatomique (coudes étendus, avant-bras en supination, doigts allongés), pieds à plat, jambes écartées de 2,5 degrés. Les parties molles suivent par calcul ; les pièces fibreuses médianes gardent une asymétrie de 2 mm au plus.",
+  "impact": "Ce module ne décrit plus l’anatomie du sujet et ne doit pas servir à la mesurer. Les mesures et contrôles antérieurs à cette date portent sur le modèle d’avant.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ }
 ]

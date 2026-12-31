@@ -10,7 +10,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "épaisseur",
-   "volume_final_cm3": 734.4,
+   "volume_final_cm3": 726.7,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -23,7 +23,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "épaisseur",
-   "volume_final_cm3": 759.3,
+   "volume_final_cm3": 726.7,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -36,7 +36,7 @@
    },
    "facteur_de_volume_vise": 1.35,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 43.3,
+   "volume_final_cm3": 42.7,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -49,7 +49,85 @@
    },
    "facteur_de_volume_vise": 1.35,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 41.0,
+   "volume_final_cm3": 42.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_rhomboideus_major_et_minor_dx",
+   "famille": "nappe",
+   "lissage": {
+    "le_long_des_fibres_mm": 150,
+    "en_travers_mm": "30 à 60"
+   },
+   "facteur_de_volume_vise": 1.35,
+   "croissance": "épaisseur",
+   "volume_final_cm3": 64.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_rhomboideus_major_et_minor_sn",
+   "famille": "nappe",
+   "lissage": {
+    "le_long_des_fibres_mm": 150,
+    "en_travers_mm": "30 à 60"
+   },
+   "facteur_de_volume_vise": 1.35,
+   "croissance": "épaisseur",
+   "volume_final_cm3": 64.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_serratus_anterior_dx",
+   "famille": "nappe",
+   "lissage": {
+    "le_long_des_fibres_mm": 150,
+    "en_travers_mm": "30 à 60"
+   },
+   "facteur_de_volume_vise": 1.6,
+   "croissance": "épaisseur",
+   "volume_final_cm3": 276.3,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_serratus_anterior_sn",
+   "famille": "nappe",
+   "lissage": {
+    "le_long_des_fibres_mm": 150,
+    "en_travers_mm": "30 à 60"
+   },
+   "facteur_de_volume_vise": 1.6,
+   "croissance": "épaisseur",
+   "volume_final_cm3": 276.3,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_trapezius_dx",
+   "famille": "nappe",
+   "lissage": {
+    "le_long_des_fibres_mm": 150,
+    "en_travers_mm": "30 à 60"
+   },
+   "facteur_de_volume_vise": 1.9,
+   "croissance": "épaisseur",
+   "volume_final_cm3": 312.1,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_trapezius_sn",
+   "famille": "nappe",
+   "lissage": {
+    "le_long_des_fibres_mm": 150,
+    "en_travers_mm": "30 à 60"
+   },
+   "facteur_de_volume_vise": 1.9,
+   "croissance": "épaisseur",
+   "volume_final_cm3": 312.1,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -62,7 +140,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "épaisseur",
-   "volume_final_cm3": 544.7,
+   "volume_final_cm3": 578.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -75,7 +153,7 @@
    },
    "facteur_de_volume_vise": 1.9,
    "croissance": "épaisseur",
-   "volume_final_cm3": 509.1,
+   "volume_final_cm3": 578.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -101,59 +179,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 31.0,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_rhomboideus_major_et_minor_dx",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.35,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 66.0,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_rhomboideus_major_et_minor_sn",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.35,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 67.5,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_serratus_anterior_dx",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.6,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 271.4,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_serratus_anterior_sn",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.6,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 291.2,
+   "volume_final_cm3": 34.9,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -166,7 +192,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.7,
+   "volume_final_cm3": 3.8,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -179,33 +205,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.7,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_trapezius_dx",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.9,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 313.9,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_trapezius_sn",
-   "famille": "nappe",
-   "lissage": {
-    "le_long_des_fibres_mm": 150,
-    "en_travers_mm": "30 à 60"
-   },
-   "facteur_de_volume_vise": 1.9,
-   "croissance": "épaisseur",
-   "volume_final_cm3": 324.4,
+   "volume_final_cm3": 3.8,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   }

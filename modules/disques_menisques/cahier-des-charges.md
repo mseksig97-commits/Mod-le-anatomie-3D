@@ -6,7 +6,7 @@ Rédigé le 29 décembre 2026, non relu. Suite de la demande d'ajouter les tissu
 
 37 pièces séparées, dans le repère des autres modules :
 
-- **24 disques intervertébraux**, de C2-C3 à L6-S1. Ce sujet a six vertèbres de type lombal.
+- **24 disques intervertébraux**, de C2-C3 à L6-S1. Ce sujet a six vertèbres de type lombal. Depuis le 31 décembre 2026, le modèle n'en a plus que cinq, donc 23 disques, de C2-C3 à L5-S1.
 - **4 ménisques**, médial et latéral, à droite et à gauche.
 - **8 disques articulaires** : temporomandibulaires, sternoclaviculaires, acromioclaviculaires et radio-ulnaires distaux.
 - **Disque interpubien**.

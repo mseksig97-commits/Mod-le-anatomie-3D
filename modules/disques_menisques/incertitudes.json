@@ -24,8 +24,7 @@
    "discus_intervertebralis_l2_l3",
    "discus_intervertebralis_l3_l4",
    "discus_intervertebralis_l4_l5",
-   "discus_intervertebralis_l5_l6",
-   "discus_intervertebralis_l6_s1",
+   "discus_intervertebralis_l5_s1",
    "meniscus_medialis_dx",
    "meniscus_medialis_sn",
    "meniscus_lateralis_dx",
@@ -71,8 +70,7 @@
    "discus_intervertebralis_l2_l3",
    "discus_intervertebralis_l3_l4",
    "discus_intervertebralis_l4_l5",
-   "discus_intervertebralis_l5_l6",
-   "discus_intervertebralis_l6_s1"
+   "discus_intervertebralis_l5_s1"
   ],
   "description": "Le bord du disque ne se distingue pas des tissus voisins au scanner : le contour suit l’étendue commune des deux plateaux.",
   "impact": "Une hernie ou un bombement réel de ce sujet ne serait pas représenté.",
@@ -100,7 +98,7 @@
   "structures": [
    "discus_intervertebralis_c2_c3",
    "discus_intervertebralis_c3_c4",
-   "discus_intervertebralis_l6_s1"
+   "discus_intervertebralis_l5_s1"
   ],
   "description": "Contour coupé à la main : débord derrière l’uncus gauche en C2-C3 et C3-C4, cornes postérolatérales en L6-S1.",
   "impact": "Bord postérolatéral approximatif.",
@@ -111,8 +109,7 @@
  {
   "id": "six_lombales_disques",
   "structures": [
-   "discus_intervertebralis_l5_l6",
-   "discus_intervertebralis_l6_s1"
+   "discus_intervertebralis_l5_s1"
   ],
   "description": "Ce sujet a six vertèbres de type lombal.",
   "impact": "Étages non comparables un à un aux études à cinq vertèbres lombales.",
@@ -242,6 +239,52 @@
   "description": "Contour et épaisseur déduits de l’espace entre les deux os ; cartilage et fente centrale non séparés.",
   "impact": "Une saillie réelle du disque ne serait pas représentée.",
   "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "squelette_symetrise",
+  "structures": [
+   "discus_intervertebralis_c2_c3",
+   "discus_intervertebralis_c3_c4",
+   "discus_intervertebralis_c4_c5",
+   "discus_intervertebralis_c5_c6",
+   "discus_intervertebralis_c6_c7",
+   "discus_intervertebralis_c7_t01",
+   "discus_intervertebralis_t01_t02",
+   "discus_intervertebralis_t02_t03",
+   "discus_intervertebralis_t03_t04",
+   "discus_intervertebralis_t04_t05",
+   "discus_intervertebralis_t05_t06",
+   "discus_intervertebralis_t06_t07",
+   "discus_intervertebralis_t07_t08",
+   "discus_intervertebralis_t08_t09",
+   "discus_intervertebralis_t09_t10",
+   "discus_intervertebralis_t10_t11",
+   "discus_intervertebralis_t11_t12",
+   "discus_intervertebralis_t12_l1",
+   "discus_intervertebralis_l1_l2",
+   "discus_intervertebralis_l2_l3",
+   "discus_intervertebralis_l3_l4",
+   "discus_intervertebralis_l4_l5",
+   "discus_intervertebralis_l5_s1",
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn",
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_temporomandibularis_sn",
+   "discus_articulationis_sternoclavicularis_sn",
+   "discus_articulationis_acromioclavicularis_sn",
+   "discus_articulationis_radioulnaris_distalis_sn",
+   "discus_interpubicus"
+  ],
+  "description": "Modèle symétrisé à la demande du commanditaire (31 décembre 2026). Os : moyenne de forme et de position entre le côté droit et le miroir du gauche, gauche égal au miroir du droit ; humérus, avant-bras et main repris du seul côté droit. Une des six vertèbres de type lombal du sujet, la troisième, est retirée et le bassin remonte de 36 mm. Membres supérieurs tournés en position anatomique (coudes étendus, avant-bras en supination, doigts allongés), pieds à plat, jambes écartées de 2,5 degrés. Les parties molles suivent par calcul ; les pièces fibreuses médianes gardent une asymétrie de 2 mm au plus.",
+  "impact": "Ce module ne décrit plus l’anatomie du sujet et ne doit pas servir à la mesurer. Les mesures et contrôles antérieurs à cette date portent sur le modèle d’avant.",
+  "bloquante": true,
   "etat": "ouverte",
   "resolution": null
  }

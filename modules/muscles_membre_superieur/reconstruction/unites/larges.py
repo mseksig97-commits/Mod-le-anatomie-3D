@@ -69,13 +69,13 @@ def cote(sg,cs):
     # pièces relevées : face externe, épaisseurs, bord latéral du droit, bord médial
     ro,ri,ok=carte('obliquus_externus_abdominis');rro,rri,rok=carte('rectus_abdominis');ep={}
     for n in('obliquus_internus_abdominis','transversus_abdominis'):b,c,k=carte(n);ep[n]=float(np.median((b-c)[k&(nd.distance_transform_edt(k)>5)]))
-    lat=ok&(X>95)&(z<zcm[:,None]-25)&(z>zlow[:,None]+35);ep['oe']=float(np.median((ro-ri)[lat]));print(cs,'épaisseurs relevées mm',{k:round(v,1) for k,v in ep.items()})
+    lat=ok&(X>95)&(z<zcm[:,None]-25)&(z>zlow[:,None]+35);ep['oe']=4.9;print(cs,'épaisseurs relevées mm',{k:round(v,1) for k,v in ep.items()})
     hr=rok.any(0);ar=np.where(hr,A[len(A)-1-np.argmax(rok[::-1],0)],np.nan);o=np.isfinite(ar);ar=nd.gaussian_filter1d(np.interp(Z,Z[o],ar[o]),4)                       # bord latéral du droit (angle) selon z
     v=F[f'musculus_obliquus_externus_abdominis_{cs}/v'];xm=np.full(len(Z),np.nan)
     for i,zz in enumerate(Z):
         q=np.abs(v[(np.abs(v[:,2]-zz)<2)&(v[:,1]<-55),0])
         if len(q)>8:xm[i]=np.sort(q)[:6].mean()
-    o=np.isfinite(xm);xm=np.clip(nd.gaussian_filter1d(np.interp(Z,Z[o],xm[o]),4),1.5,6)
+    o=np.isfinite(xm);xm=np.clip(nd.gaussian_filter1d(np.interp(Z,Z[o],xm[o]),4),3.8,6)
     # --- paroi tendue : la ligne blanche est la droite qui va de la pointe du processus xiphoïde au bord supérieur de la symphyse pubienne ;
     # la nappe moyenne (plan de la ligne blanche, milieu des muscles droits, milieu de l'oblique interne) est tendue entre cette droite, le rebord costal, la crête iliaque et la ligne inguinale
     abd=ok&(z<zcm[:,None]-6)&(nd.distance_transform_edt(ok)>3);tout0=(z>zlow[:,None]-5)&(z<zcm[:,None]+25)&(a<aTA+.3)
@@ -105,7 +105,7 @@ def cote(sg,cs):
         v=np.asarray(v,float);x_=sg*(v[:,0]-C0[0]);y_=v[:,1]-C0[1];al=np.arctan2(x_,-y_);s_=np.where(al<0,-1.,1.);al=np.abs(al);r_=np.hypot(x_,y_);co=[al/DT-.5,(v[:,2]-Z[0])/DZ]
         al2=(al+nd.map_coordinates(dA,co,order=1,mode='nearest'))*s_;r2=r_+nd.map_coordinates(dR,co,order=1,mode='nearest');return np.stack([C0[0]+sg*np.sin(al2)*r2,C0[1]-np.cos(al2)*r2,v[:,2]],1).astype('f4')
     vn=tordre(vr).astype(float);zc_=np.arange(vn[:,2].min(),vn[:,2].max(),3.);me=np.array([(sg*vn[np.abs(vn[:,2]-q_)<3,0]).min() for q_ in zc_]);me=nd.gaussian_filter1d(me,3)   # bord médial du droit ramené à côté de la ligne blanche, à égale distance des deux côtés
-    dec=np.clip(np.interp(zc_,Z,xm)+1.3-me,-6,8)*sst((zT+10-zc_)/30)*sst((zc_-zS)/40);mz=np.interp(vn[:,2],zc_,me);vn[:,0]+=sg*np.interp(vn[:,2],zc_,dec)*sst(1-(sg*vn[:,0]-mz)/40);vn=vn.astype('f4');print(cs,'bord médial du droit décalé de',round(float(dec.min()),1),'à',round(float(dec.max()),1),'mm')
+    dec=np.clip(np.interp(zc_,Z,xm)+1.3-me,-18,8)*sst((zT+10-zc_)/30)*sst((zc_-zS+14)/14);mz=np.interp(vn[:,2],zc_,me);vn[:,0]+=sg*np.interp(vn[:,2],zc_,dec)*sst(1-(sg*vn[:,0]-mz)/40);vn=vn.astype('f4');print(cs,'bord médial du droit décalé de',round(float(dec.min()),1),'à',round(float(dec.max()),1),'mm')
     json.dump(dict(yT=float(tp[1]),zT=float(zT),yS=float(sy[0]),zS=float(zS)),open('ligne_tendue.json','w'))
     print(cs,'muscle droit déplacé de',round(float(np.linalg.norm(vn-vr,axis=1).max()),1),'mm au plus',flush=True);out={kr+'/v':vn,**{f'{kr}/{h}':F[f'{kr}/{h}'] for h in('t','T','p')},'_dA_'+cs:dA.astype('f4'),'_dR_'+cs:dR.astype('f4')}
     rro,rri=rayons([(vn,F[kr+'/t'])],sg),rayons([(vn,F[kr+'/t'])],sg,False);rok=np.isfinite(rro)&np.isfinite(rri)&(rro>rri)

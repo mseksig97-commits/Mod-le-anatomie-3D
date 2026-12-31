@@ -1,5 +1,7 @@
 # Rapport de contrôle qualité
 
+> **Modèle symétrisé le 31 décembre 2026.** Les mesures et contrôles datés d'avant portent sur le modèle d'avant : asymétrique, à six vertèbres lombales, coudes fléchis. Méthode, contrôles et limites : [squelette symétrique](reconstruction/symetrie/README.md). Le modèle ne décrit plus l'anatomie du sujet.
+
 ## Vérification multidirectionnelle
 
 Vues antérieure, latérale gauche et postérieure, vues rapprochées du bassin, des épaules, d'une main et des pieds, et plan propre de chaque doigt et orteil : 28 et 29 décembre 2026, examen par l'auteur du modèle seulement. **Aucune relecture par un autre rôle.**

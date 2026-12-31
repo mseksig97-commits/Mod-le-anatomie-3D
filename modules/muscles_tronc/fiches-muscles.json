@@ -15,11 +15,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 282.8,
+   "volume_cm3": 256.7,
    "encombrement_mm": [
-    259,
-    179,
-    153
+    254,
+    163,
+    147
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -27,25 +27,22 @@
   "origine_et_terminaison": {
    "texte": "Du processus xiphoïde, des six derniers cartilages costaux et des vertèbres lombaires au centre tendineux",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_10": 4.1,
-    "vertebra_thoracica_11": 3.8,
-    "vertebra_thoracica_12": 5.2,
-    "costa_08_dx": 1.0,
-    "costa_09_dx": 3.2,
-    "costa_09_sn": 17.0,
-    "costa_10_dx": 1.2,
-    "costa_10_sn": 2.0,
-    "costa_11_dx": 1.8,
-    "costa_12_dx": 20.1,
-    "costa_12_sn": 8.2,
-    "cartilago_costalis_07_dx": 0.4,
-    "cartilago_costalis_07_sn": 0.5,
-    "cartilago_costalis_08_dx": 0.4,
-    "cartilago_costalis_08_sn": 0.3,
-    "cartilago_costalis_09_dx": 0.6,
-    "cartilago_costalis_09_sn": 2.7,
-    "vertebra_lumbalis_1": 5.2,
-    "vertebra_lumbalis_2": 1.7
+    "costa_09_dx": 3.3,
+    "costa_09_sn": 3.5,
+    "costa_10_dx": 0.9,
+    "costa_10_sn": 0.8,
+    "costa_11_dx": 0.4,
+    "costa_11_sn": 0.8,
+    "costa_12_dx": 12.1,
+    "costa_12_sn": 14.4,
+    "cartilago_costalis_07_dx": 7.3,
+    "cartilago_costalis_07_sn": 8.0,
+    "cartilago_costalis_08_dx": 1.7,
+    "cartilago_costalis_08_sn": 1.7,
+    "cartilago_costalis_09_dx": 0.7,
+    "cartilago_costalis_09_sn": 0.7,
+    "vertebra_lumbalis_1": 1.4,
+    "vertebra_lumbalis_2": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -62,9 +59,7 @@
    "compris": null
   },
   "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_externus_abdominis_sn": 2
-   }
+   "muscles_voisins_pct_de_la_surface": {}
   },
   "statut": "incertain",
   "validation": "V2"
@@ -85,11 +80,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 202.3,
+   "volume_cm3": 187.3,
    "encombrement_mm": [
-    593,
-    76,
-    39
+    557,
+    71,
+    38
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -97,31 +92,30 @@
   "origine_et_terminaison": {
    "texte": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_01": 5.3,
-    "vertebra_thoracica_02": 5.8,
-    "vertebra_thoracica_03": 6.6,
-    "vertebra_thoracica_04": 5.7,
-    "vertebra_thoracica_05": 7.4,
-    "vertebra_thoracica_06": 9.2,
-    "vertebra_thoracica_07": 9.8,
-    "vertebra_thoracica_08": 8.4,
-    "vertebra_thoracica_09": 5.7,
-    "vertebra_thoracica_10": 3.0,
-    "vertebra_thoracica_11": 3.7,
-    "vertebra_thoracica_12": 7.7,
-    "vertebra_lumbalis_1": 10.5,
-    "vertebra_lumbalis_2": 11.8,
-    "vertebra_lumbalis_3": 12.9,
-    "vertebra_lumbalis_4": 11.2,
-    "vertebra_lumbalis_5": 3.3,
-    "vertebra_lumbalis_6": 1.8,
-    "os_sacrum": 11.5,
-    "vertebra_cervicalis_2": 1.3,
-    "vertebra_cervicalis_3": 3.0,
-    "vertebra_cervicalis_4": 4.7,
+    "vertebra_thoracica_01": 5.7,
+    "vertebra_thoracica_02": 6.2,
+    "vertebra_thoracica_03": 6.7,
+    "vertebra_thoracica_04": 6.0,
+    "vertebra_thoracica_05": 7.5,
+    "vertebra_thoracica_06": 9.1,
+    "vertebra_thoracica_07": 9.7,
+    "vertebra_thoracica_08": 8.5,
+    "vertebra_thoracica_09": 6.0,
+    "vertebra_thoracica_10": 3.1,
+    "vertebra_thoracica_11": 3.8,
+    "vertebra_thoracica_12": 7.6,
+    "vertebra_lumbalis_1": 10.2,
+    "vertebra_lumbalis_2": 13.6,
+    "vertebra_lumbalis_3": 10.7,
+    "vertebra_lumbalis_4": 3.2,
+    "vertebra_lumbalis_5": 1.5,
+    "os_sacrum": 10.6,
+    "vertebra_cervicalis_2": 1.5,
+    "vertebra_cervicalis_3": 3.1,
+    "vertebra_cervicalis_4": 4.6,
     "vertebra_cervicalis_5": 5.8,
-    "vertebra_cervicalis_6": 7.0,
-    "vertebra_cervicalis_7": 6.1
+    "vertebra_cervicalis_6": 7.1,
+    "vertebra_cervicalis_7": 6.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -134,16 +128,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 38,
+   "part_de_la_surface_pct": 37,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_longissimus_thoracis_dx": 19,
-    "musculus_latissimus_dorsi_dx": 13,
-    "musculi_transversospinales_sn": 7,
+    "musculus_longissimus_thoracis_dx": 18,
+    "musculus_latissimus_dorsi_dx": 15,
     "musculus_semispinalis_capitis_dx": 6,
-    "musculus_trapezius_dx": 3,
+    "musculi_transversospinales_sn": 6,
+    "musculus_trapezius_dx": 4,
+    "musculus_spinalis_thoracis_dx": 2,
     "musculus_rhomboideus_major_et_minor_dx": 2
    }
   },
@@ -166,11 +161,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 200.4,
+   "volume_cm3": 187.3,
    "encombrement_mm": [
-    591,
-    72,
-    40
+    557,
+    71,
+    38
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -178,31 +173,30 @@
   "origine_et_terminaison": {
    "texte": "Multifides, semi-épineux du thorax et rotateurs : des processus transverses et du sacrum aux processus épineux situés plus haut",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_01": 6.0,
-    "vertebra_thoracica_02": 6.4,
-    "vertebra_thoracica_03": 6.9,
-    "vertebra_thoracica_04": 6.2,
-    "vertebra_thoracica_05": 8.2,
-    "vertebra_thoracica_06": 9.0,
-    "vertebra_thoracica_07": 9.3,
-    "vertebra_thoracica_08": 8.4,
-    "vertebra_thoracica_09": 5.9,
-    "vertebra_thoracica_10": 3.3,
-    "vertebra_thoracica_11": 3.5,
-    "vertebra_thoracica_12": 7.8,
-    "vertebra_lumbalis_1": 9.9,
-    "vertebra_lumbalis_2": 11.2,
-    "vertebra_lumbalis_3": 12.2,
-    "vertebra_lumbalis_4": 10.8,
-    "vertebra_lumbalis_5": 3.4,
-    "vertebra_lumbalis_6": 2.1,
-    "os_sacrum": 10.9,
-    "vertebra_cervicalis_2": 1.6,
-    "vertebra_cervicalis_3": 2.8,
-    "vertebra_cervicalis_4": 4.0,
-    "vertebra_cervicalis_5": 5.6,
-    "vertebra_cervicalis_6": 6.4,
-    "vertebra_cervicalis_7": 6.0
+    "vertebra_thoracica_01": 5.7,
+    "vertebra_thoracica_02": 6.2,
+    "vertebra_thoracica_03": 6.7,
+    "vertebra_thoracica_04": 6.0,
+    "vertebra_thoracica_05": 7.5,
+    "vertebra_thoracica_06": 9.1,
+    "vertebra_thoracica_07": 9.7,
+    "vertebra_thoracica_08": 8.5,
+    "vertebra_thoracica_09": 6.0,
+    "vertebra_thoracica_10": 3.1,
+    "vertebra_thoracica_11": 3.8,
+    "vertebra_thoracica_12": 7.6,
+    "vertebra_lumbalis_1": 10.2,
+    "vertebra_lumbalis_2": 13.6,
+    "vertebra_lumbalis_3": 10.7,
+    "vertebra_lumbalis_4": 3.2,
+    "vertebra_lumbalis_5": 1.5,
+    "os_sacrum": 10.6,
+    "vertebra_cervicalis_2": 1.5,
+    "vertebra_cervicalis_3": 3.1,
+    "vertebra_cervicalis_4": 4.6,
+    "vertebra_cervicalis_5": 5.8,
+    "vertebra_cervicalis_6": 7.1,
+    "vertebra_cervicalis_7": 6.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -215,16 +209,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 36,
+   "part_de_la_surface_pct": 37,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_longissimus_thoracis_sn": 18,
-    "musculus_latissimus_dorsi_sn": 13,
-    "musculi_transversospinales_dx": 7,
+    "musculus_latissimus_dorsi_sn": 15,
     "musculus_semispinalis_capitis_sn": 6,
-    "musculus_trapezius_sn": 3,
+    "musculi_transversospinales_dx": 6,
+    "musculus_trapezius_sn": 4,
     "musculus_spinalis_thoracis_sn": 2,
     "musculus_rhomboideus_major_et_minor_sn": 2
    }
@@ -248,10 +242,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.9,
+   "volume_cm3": 6.6,
    "encombrement_mm": [
-    76,
-    32,
+    77,
+    31,
     11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -260,8 +254,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine ischiatique au bord du coccyx et du bas du sacrum",
    "surfaces_de_contact_cm2": {
-    "os_sacrum": 1.9,
-    "os_coccygis": 0.4,
+    "os_sacrum": 1.8,
+    "os_coccygis": 0.3,
     "os_coxae_dx": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -303,11 +297,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.8,
+   "volume_cm3": 6.6,
    "encombrement_mm": [
-    78,
-    30,
-    10
+    77,
+    31,
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -315,9 +309,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épine ischiatique au bord du coccyx et du bas du sacrum",
    "surfaces_de_contact_cm2": {
-    "os_sacrum": 1.9,
-    "os_coccygis": 0.4,
-    "os_coxae_sn": 0.8
+    "os_sacrum": 1.8,
+    "os_coccygis": 0.3,
+    "os_coxae_sn": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -330,13 +324,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 6,
+   "part_de_la_surface_pct": 7,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_gluteus_maximus_sn": 14,
-    "musculus_obturatorius_internus_sn": 3
+    "musculus_gluteus_maximus_sn": 9,
+    "musculus_obturatorius_internus_sn": 2
    }
   },
   "statut": "extrapole",
@@ -358,11 +352,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 204.1,
+   "volume_cm3": 184.0,
    "encombrement_mm": [
-    393,
+    362,
     60,
-    44
+    45
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -370,17 +364,17 @@
   "origine_et_terminaison": {
    "texte": "Du sacrum et de la crête iliaque aux angles des côtes",
    "surfaces_de_contact_cm2": {
-    "costa_05_dx": 1.4,
-    "costa_06_dx": 4.0,
-    "costa_07_dx": 3.7,
-    "costa_08_dx": 4.9,
-    "costa_09_dx": 4.4,
-    "costa_10_dx": 4.5,
-    "costa_11_dx": 5.7,
-    "costa_12_dx": 1.1,
-    "vertebra_lumbalis_3": 0.2,
-    "vertebra_lumbalis_4": 0.3,
-    "os_coxae_dx": 5.6
+    "costa_04_dx": 0.3,
+    "costa_05_dx": 2.1,
+    "costa_06_dx": 3.7,
+    "costa_07_dx": 4.1,
+    "costa_08_dx": 5.3,
+    "costa_09_dx": 4.7,
+    "costa_10_dx": 4.9,
+    "costa_11_dx": 6.0,
+    "costa_12_dx": 1.4,
+    "vertebra_lumbalis_3": 0.3,
+    "os_coxae_dx": 5.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -393,15 +387,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 14,
+   "part_de_la_surface_pct": 15,
    "compris": "aponévrose du muscle érecteur du rachis"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_longissimus_thoracis_dx": 23,
-    "musculus_latissimus_dorsi_dx": 15,
-    "musculus_serratus_posterior_inferior_dx": 11,
-    "musculus_quadratus_lumborum_dx": 8
+    "musculus_longissimus_thoracis_dx": 24,
+    "musculus_latissimus_dorsi_dx": 14,
+    "musculus_serratus_posterior_inferior_dx": 13,
+    "musculus_quadratus_lumborum_dx": 7,
+    "musculus_intercostalis_externus_11_dx": 3,
+    "musculus_rhomboideus_major_et_minor_dx": 3,
+    "musculus_intercostalis_externus_10_dx": 2
    }
   },
   "statut": "incertain",
@@ -423,11 +420,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 203.2,
+   "volume_cm3": 184.0,
    "encombrement_mm": [
-    385,
-    56,
-    44
+    362,
+    60,
+    45
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -435,16 +432,17 @@
   "origine_et_terminaison": {
    "texte": "Du sacrum et de la crête iliaque aux angles des côtes",
    "surfaces_de_contact_cm2": {
-    "costa_05_sn": 1.8,
+    "costa_04_sn": 0.3,
+    "costa_05_sn": 2.1,
     "costa_06_sn": 3.7,
-    "costa_07_sn": 3.8,
-    "costa_08_sn": 5.1,
-    "costa_09_sn": 4.4,
-    "costa_10_sn": 4.6,
-    "costa_11_sn": 6.1,
-    "costa_12_sn": 1.3,
-    "vertebra_lumbalis_4": 0.4,
-    "os_coxae_sn": 4.5
+    "costa_07_sn": 4.1,
+    "costa_08_sn": 5.3,
+    "costa_09_sn": 4.7,
+    "costa_10_sn": 4.9,
+    "costa_11_sn": 6.0,
+    "costa_12_sn": 1.4,
+    "vertebra_lumbalis_3": 0.3,
+    "os_coxae_sn": 5.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -457,16 +455,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 14,
+   "part_de_la_surface_pct": 15,
    "compris": "aponévrose du muscle érecteur du rachis"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_longissimus_thoracis_sn": 24,
-    "musculus_latissimus_dorsi_sn": 18,
-    "musculus_serratus_posterior_inferior_sn": 11,
-    "musculus_quadratus_lumborum_sn": 8,
-    "musculus_rhomboideus_major_et_minor_sn": 2
+    "musculus_latissimus_dorsi_sn": 14,
+    "musculus_serratus_posterior_inferior_sn": 13,
+    "musculus_quadratus_lumborum_sn": 7,
+    "musculus_intercostalis_externus_11_sn": 3,
+    "musculus_rhomboideus_major_et_minor_sn": 3,
+    "musculus_intercostalis_externus_10_sn": 2
    }
   },
   "statut": "extrapole",
@@ -491,8 +491,8 @@
    "volume_cm3": 1.4,
    "encombrement_mm": [
     98,
-    56,
-    10
+    55,
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -500,8 +500,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 5.1,
-    "costa_02_dx": 6.2
+    "costa_01_dx": 4.5,
+    "costa_02_dx": 6.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -544,11 +544,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.2,
+   "volume_cm3": 1.4,
    "encombrement_mm": [
-    102,
-    61,
-    13
+    98,
+    55,
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -556,8 +556,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 5.7,
-    "costa_02_sn": 8.7
+    "costa_01_sn": 4.5,
+    "costa_02_sn": 6.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -575,9 +575,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_01_sn": 57,
-    "musculus_serratus_anterior_sn": 20,
-    "musculus_pectoralis_minor_sn": 5
+    "musculus_intercostalis_internus_01_sn": 63,
+    "musculus_serratus_anterior_sn": 13,
+    "musculus_pectoralis_minor_sn": 9,
+    "musculus_pectoralis_major_sn": 3
    }
   },
   "statut": "extrapole",
@@ -599,9 +600,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.5,
+   "volume_cm3": 2.4,
    "encombrement_mm": [
-    134,
+    135,
     93,
     16
    ],
@@ -611,8 +612,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_02_dx": 4.7,
-    "costa_03_dx": 9.1
+    "costa_02_dx": 3.8,
+    "costa_03_dx": 8.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -630,9 +631,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_02_dx": 70,
+    "musculus_intercostalis_internus_02_dx": 69,
     "musculus_pectoralis_minor_dx": 11,
-    "musculus_serratus_anterior_dx": 7
+    "musculus_serratus_anterior_dx": 8
    }
   },
   "statut": "extrapole",
@@ -654,11 +655,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.9,
+   "volume_cm3": 2.4,
    "encombrement_mm": [
     135,
-    94,
-    18
+    93,
+    16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -666,8 +667,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_02_sn": 7.1,
-    "costa_03_sn": 6.8
+    "costa_02_sn": 3.8,
+    "costa_03_sn": 8.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -685,11 +686,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_02_sn": 66,
-    "musculus_serratus_anterior_sn": 9,
-    "musculus_pectoralis_minor_sn": 8,
-    "musculus_subscapularis_sn": 4,
-    "musculus_pectoralis_major_sn": 3
+    "musculus_intercostalis_internus_02_sn": 69,
+    "musculus_pectoralis_minor_sn": 11,
+    "musculus_serratus_anterior_sn": 8
    }
   },
   "statut": "extrapole",
@@ -711,9 +710,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.9,
+   "volume_cm3": 3.0,
    "encombrement_mm": [
-    158,
+    160,
     97,
     25
    ],
@@ -723,8 +722,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_03_dx": 7.8,
-    "costa_04_dx": 10.5
+    "costa_03_dx": 6.7,
+    "costa_04_dx": 10.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -743,8 +742,8 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_03_dx": 53,
-    "musculus_serratus_anterior_dx": 20,
-    "musculus_subscapularis_dx": 5,
+    "musculus_serratus_anterior_dx": 21,
+    "musculus_subscapularis_dx": 6,
     "musculus_pectoralis_major_dx": 4,
     "musculus_pectoralis_minor_dx": 2
    }
@@ -768,11 +767,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.3,
+   "volume_cm3": 3.0,
    "encombrement_mm": [
-    162,
-    89,
-    23
+    160,
+    97,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -780,8 +779,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_03_sn": 7.4,
-    "costa_04_sn": 6.6
+    "costa_03_sn": 6.7,
+    "costa_04_sn": 10.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -799,10 +798,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_03_sn": 60,
-    "musculus_pectoralis_major_sn": 11,
-    "musculus_serratus_anterior_sn": 11,
-    "musculus_subscapularis_sn": 9
+    "musculus_intercostalis_internus_03_sn": 53,
+    "musculus_serratus_anterior_sn": 21,
+    "musculus_subscapularis_sn": 6,
+    "musculus_pectoralis_major_sn": 4,
+    "musculus_pectoralis_minor_sn": 2
    }
   },
   "statut": "extrapole",
@@ -824,11 +824,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.4,
+   "volume_cm3": 3.8,
    "encombrement_mm": [
-    176,
+    179,
     78,
-    19
+    20
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -836,8 +836,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_04_dx": 9.8,
-    "costa_05_dx": 10.2
+    "costa_04_dx": 8.6,
+    "costa_05_dx": 9.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -856,9 +856,8 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_04_dx": 63,
-    "musculus_serratus_anterior_dx": 24,
-    "musculus_subscapularis_dx": 3,
-    "musculus_pectoralis_major_dx": 2
+    "musculus_serratus_anterior_dx": 25,
+    "musculus_subscapularis_dx": 3
    }
   },
   "statut": "extrapole",
@@ -880,11 +879,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.3,
+   "volume_cm3": 3.8,
    "encombrement_mm": [
     179,
-    79,
-    24
+    78,
+    20
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -892,8 +891,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_04_sn": 13.2,
-    "costa_05_sn": 10.4
+    "costa_04_sn": 8.6,
+    "costa_05_sn": 9.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -911,9 +910,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_04_sn": 65,
-    "musculus_serratus_anterior_sn": 21,
-    "musculus_subscapularis_sn": 6
+    "musculus_intercostalis_internus_04_sn": 63,
+    "musculus_serratus_anterior_sn": 25,
+    "musculus_subscapularis_sn": 3
    }
   },
   "statut": "extrapole",
@@ -935,11 +934,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.6,
+   "volume_cm3": 3.7,
    "encombrement_mm": [
-    182,
+    185,
     78,
-    21
+    20
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -947,8 +946,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_05_dx": 10.6,
-    "costa_06_dx": 9.5
+    "costa_05_dx": 10.4,
+    "costa_06_dx": 8.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -966,10 +965,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_05_dx": 70,
-    "musculus_serratus_anterior_dx": 36,
-    "musculus_iliocostalis_dx": 4,
-    "musculus_longissimus_thoracis_dx": 3
+    "musculus_intercostalis_internus_05_dx": 71,
+    "musculus_serratus_anterior_dx": 35,
+    "musculus_iliocostalis_dx": 5,
+    "musculus_longissimus_thoracis_dx": 4
    }
   },
   "statut": "extrapole",
@@ -991,11 +990,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.1,
+   "volume_cm3": 3.7,
    "encombrement_mm": [
-    182,
-    79,
-    21
+    185,
+    78,
+    20
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1003,8 +1002,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_05_sn": 10.0,
-    "costa_06_sn": 9.9
+    "costa_05_sn": 10.4,
+    "costa_06_sn": 8.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1022,8 +1021,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_05_sn": 73,
-    "musculus_serratus_anterior_sn": 29
+    "musculus_intercostalis_internus_05_sn": 71,
+    "musculus_serratus_anterior_sn": 35,
+    "musculus_iliocostalis_sn": 5,
+    "musculus_longissimus_thoracis_sn": 4
    }
   },
   "statut": "extrapole",
@@ -1045,10 +1046,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.2,
+   "volume_cm3": 4.4,
    "encombrement_mm": [
-    186,
-    75,
+    189,
+    76,
     28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -1057,8 +1058,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_06_dx": 9.9,
-    "costa_07_dx": 10.7
+    "costa_06_dx": 9.4,
+    "costa_07_dx": 10.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1078,9 +1079,9 @@
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_06_dx": 60,
     "musculus_serratus_anterior_dx": 42,
-    "musculus_longissimus_thoracis_dx": 5,
-    "musculus_iliocostalis_dx": 4,
-    "musculus_rectus_abdominis_dx": 3
+    "musculus_iliocostalis_dx": 6,
+    "musculus_longissimus_thoracis_dx": 6,
+    "musculus_rectus_abdominis_dx": 6
    }
   },
   "statut": "extrapole",
@@ -1102,11 +1103,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.5,
+   "volume_cm3": 4.4,
    "encombrement_mm": [
-    194,
-    78,
-    26
+    189,
+    76,
+    28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1114,8 +1115,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_06_sn": 10.1,
-    "costa_07_sn": 8.8
+    "costa_06_sn": 9.4,
+    "costa_07_sn": 10.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1133,10 +1134,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_06_sn": 69,
-    "musculus_serratus_anterior_sn": 30,
-    "musculus_iliocostalis_sn": 4,
-    "musculus_longissimus_thoracis_sn": 3
+    "musculus_intercostalis_internus_06_sn": 60,
+    "musculus_serratus_anterior_sn": 42,
+    "musculus_iliocostalis_sn": 6,
+    "musculus_longissimus_thoracis_sn": 6,
+    "musculus_rectus_abdominis_sn": 6
    }
   },
   "statut": "extrapole",
@@ -1158,11 +1160,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.8,
+   "volume_cm3": 5.0,
    "encombrement_mm": [
-    197,
+    199,
     67,
-    28
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1170,8 +1172,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_07_dx": 12.9,
-    "costa_08_dx": 6.4
+    "costa_07_dx": 12.4,
+    "costa_08_dx": 6.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1189,12 +1191,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_07_dx": 65,
-    "musculus_serratus_anterior_dx": 32,
-    "musculus_obliquus_externus_abdominis_dx": 9,
-    "diaphragma": 3,
-    "musculus_iliocostalis_dx": 3,
-    "musculus_longissimus_thoracis_dx": 3
+    "musculus_intercostalis_internus_07_dx": 64,
+    "musculus_serratus_anterior_dx": 33,
+    "musculus_obliquus_externus_abdominis_dx": 12,
+    "musculus_iliocostalis_dx": 4,
+    "musculus_longissimus_thoracis_dx": 4
    }
   },
   "statut": "extrapole",
@@ -1216,10 +1217,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.9,
+   "volume_cm3": 5.0,
    "encombrement_mm": [
-    201,
-    68,
+    199,
+    67,
     29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -1228,8 +1229,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_07_sn": 14.6,
-    "costa_08_sn": 5.7
+    "costa_07_sn": 12.4,
+    "costa_08_sn": 6.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1247,11 +1248,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_07_sn": 65,
+    "musculus_intercostalis_internus_07_sn": 64,
     "musculus_serratus_anterior_sn": 33,
+    "musculus_obliquus_externus_abdominis_sn": 12,
     "musculus_iliocostalis_sn": 4,
-    "musculus_obliquus_externus_abdominis_sn": 3,
-    "musculus_longissimus_thoracis_sn": 2
+    "musculus_longissimus_thoracis_sn": 4
    }
   },
   "statut": "extrapole",
@@ -1275,7 +1276,7 @@
    "forme": null,
    "volume_cm3": 4.9,
    "encombrement_mm": [
-    195,
+    196,
     75,
     34
    ],
@@ -1285,8 +1286,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_08_dx": 12.3,
-    "costa_09_dx": 5.0
+    "costa_08_dx": 12.2,
+    "costa_09_dx": 5.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1305,10 +1306,11 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_08_dx": 72,
+    "musculus_obliquus_externus_abdominis_dx": 32,
     "musculus_serratus_anterior_dx": 27,
-    "musculus_obliquus_externus_abdominis_dx": 24,
+    "musculus_iliocostalis_dx": 7,
     "diaphragma": 5,
-    "musculus_iliocostalis_dx": 5
+    "musculus_longissimus_thoracis_dx": 2
    }
   },
   "statut": "extrapole",
@@ -1330,11 +1332,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.8,
+   "volume_cm3": 4.9,
    "encombrement_mm": [
-    197,
-    74,
-    35
+    196,
+    75,
+    34
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1342,8 +1344,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_08_sn": 13.9,
-    "costa_09_sn": 5.0
+    "costa_08_sn": 12.2,
+    "costa_09_sn": 5.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1361,11 +1363,12 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_08_sn": 66,
-    "musculus_serratus_anterior_sn": 20,
-    "musculus_obliquus_externus_abdominis_sn": 19,
-    "diaphragma": 6,
-    "musculus_iliocostalis_sn": 3
+    "musculus_intercostalis_internus_08_sn": 72,
+    "musculus_obliquus_externus_abdominis_sn": 32,
+    "musculus_serratus_anterior_sn": 27,
+    "musculus_iliocostalis_sn": 7,
+    "diaphragma": 4,
+    "musculus_longissimus_thoracis_sn": 2
    }
   },
   "statut": "extrapole",
@@ -1387,11 +1390,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 7.1,
+   "volume_cm3": 6.7,
    "encombrement_mm": [
-    198,
+    196,
     62,
-    28
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1399,8 +1402,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_09_dx": 6.8,
-    "costa_10_dx": 7.6,
+    "costa_09_dx": 6.9,
+    "costa_10_dx": 7.4,
     "cartilago_costalis_10_dx": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1419,11 +1422,12 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_09_dx": 59,
-    "musculus_obliquus_externus_abdominis_dx": 27,
+    "musculus_intercostalis_internus_09_dx": 58,
+    "musculus_obliquus_externus_abdominis_dx": 31,
     "musculus_serratus_posterior_inferior_dx": 9,
-    "musculus_iliocostalis_dx": 4,
-    "musculus_longissimus_thoracis_dx": 3
+    "musculus_iliocostalis_dx": 6,
+    "musculus_longissimus_thoracis_dx": 4,
+    "musculus_latissimus_dorsi_dx": 2
    }
   },
   "statut": "extrapole",
@@ -1445,11 +1449,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.3,
+   "volume_cm3": 6.7,
    "encombrement_mm": [
-    195,
-    64,
-    25
+    196,
+    62,
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1457,8 +1461,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_09_sn": 6.8,
-    "costa_10_sn": 7.6,
+    "costa_09_sn": 6.9,
+    "costa_10_sn": 7.4,
     "cartilago_costalis_10_sn": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1477,12 +1481,12 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_09_sn": 60,
+    "musculus_intercostalis_internus_09_sn": 58,
     "musculus_obliquus_externus_abdominis_sn": 31,
     "musculus_serratus_posterior_inferior_sn": 9,
-    "diaphragma": 8,
-    "musculus_iliocostalis_sn": 5,
-    "musculus_longissimus_thoracis_sn": 2
+    "musculus_iliocostalis_sn": 6,
+    "musculus_longissimus_thoracis_sn": 4,
+    "musculus_latissimus_dorsi_sn": 2
    }
   },
   "statut": "extrapole",
@@ -1504,11 +1508,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 7.7,
+   "volume_cm3": 7.2,
    "encombrement_mm": [
     191,
     58,
-    28
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1516,8 +1520,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_10_dx": 12.6,
-    "costa_11_dx": 4.0
+    "costa_10_dx": 12.3,
+    "costa_11_dx": 3.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1536,10 +1540,10 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_10_dx": 55,
-    "musculus_obliquus_externus_abdominis_dx": 19,
-    "musculus_iliocostalis_dx": 7,
-    "musculus_latissimus_dorsi_dx": 6,
-    "musculus_longissimus_thoracis_dx": 5,
+    "musculus_obliquus_externus_abdominis_dx": 24,
+    "musculus_latissimus_dorsi_dx": 12,
+    "musculus_iliocostalis_dx": 10,
+    "musculus_longissimus_thoracis_dx": 7,
     "musculus_serratus_posterior_inferior_dx": 3
    }
   },
@@ -1562,11 +1566,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.8,
+   "volume_cm3": 7.2,
    "encombrement_mm": [
     191,
-    61,
-    24
+    58,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1574,8 +1578,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_10_sn": 11.0,
-    "costa_11_sn": 4.3
+    "costa_10_sn": 12.3,
+    "costa_11_sn": 3.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1593,15 +1597,12 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_10_sn": 56,
-    "musculus_obliquus_externus_abdominis_sn": 26,
-    "musculus_iliocostalis_sn": 9,
-    "musculus_latissimus_dorsi_sn": 9,
-    "musculus_longissimus_thoracis_sn": 6,
-    "diaphragma": 4,
-    "musculus_serratus_posterior_inferior_sn": 3,
-    "musculus_obliquus_internus_abdominis_sn": 2,
-    "musculus_transversus_abdominis_sn": 2
+    "musculus_intercostalis_internus_10_sn": 55,
+    "musculus_obliquus_externus_abdominis_sn": 24,
+    "musculus_latissimus_dorsi_sn": 12,
+    "musculus_iliocostalis_sn": 10,
+    "musculus_longissimus_thoracis_sn": 7,
+    "musculus_serratus_posterior_inferior_sn": 3
    }
   },
   "statut": "extrapole",
@@ -1623,10 +1624,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.3,
+   "volume_cm3": 3.1,
    "encombrement_mm": [
-    121,
-    40,
+    118,
+    38,
     22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -1636,7 +1637,7 @@
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
     "costa_11_dx": 5.1,
-    "costa_12_dx": 3.6
+    "costa_12_dx": 3.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1654,11 +1655,13 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_11_dx": 54,
-    "diaphragma": 23,
-    "musculus_iliocostalis_dx": 16,
-    "musculus_transversus_abdominis_dx": 3,
-    "musculus_latissimus_dorsi_dx": 3
+    "musculus_intercostalis_internus_11_dx": 53,
+    "musculus_iliocostalis_dx": 24,
+    "diaphragma": 20,
+    "musculus_latissimus_dorsi_dx": 6,
+    "musculus_obliquus_internus_abdominis_dx": 5,
+    "musculus_longissimus_thoracis_dx": 3,
+    "musculus_transversus_abdominis_dx": 3
    }
   },
   "statut": "extrapole",
@@ -1680,11 +1683,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.8,
+   "volume_cm3": 3.1,
    "encombrement_mm": [
-    115,
+    118,
     38,
-    21
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1692,8 +1695,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte au bord supérieur de la suivante, du tubercule au cartilage costal",
    "surfaces_de_contact_cm2": {
-    "costa_11_sn": 4.9,
-    "costa_12_sn": 3.7
+    "costa_11_sn": 5.1,
+    "costa_12_sn": 3.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1711,13 +1714,13 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_internus_11_sn": 51,
-    "diaphragma": 23,
-    "musculus_iliocostalis_sn": 16,
-    "musculus_obliquus_internus_abdominis_sn": 7,
-    "musculus_obliquus_externus_abdominis_sn": 3,
-    "musculus_latissimus_dorsi_sn": 3,
-    "musculus_transversus_abdominis_sn": 2
+    "musculus_intercostalis_internus_11_sn": 53,
+    "musculus_iliocostalis_sn": 24,
+    "diaphragma": 19,
+    "musculus_latissimus_dorsi_sn": 6,
+    "musculus_obliquus_internus_abdominis_sn": 5,
+    "musculus_longissimus_thoracis_sn": 3,
+    "musculus_transversus_abdominis_sn": 3
    }
   },
   "statut": "extrapole",
@@ -1739,10 +1742,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.5,
+   "volume_cm3": 1.4,
    "encombrement_mm": [
-    95,
-    38,
+    94,
+    36,
     7
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -1751,11 +1754,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 6.4,
-    "costa_02_dx": 4.0,
+    "manubrium_sterni": 0.2,
+    "costa_01_dx": 6.0,
+    "costa_02_dx": 4.3,
     "cartilago_costalis_01_dx": 0.9,
-    "cartilago_costalis_02_dx": 0.5,
-    "manubrium_sterni": 0.2
+    "cartilago_costalis_02_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1773,7 +1776,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_01_dx": 79,
+    "musculus_intercostalis_externus_01_dx": 80,
     "musculus_pectoralis_minor_dx": 5,
     "musculus_pectoralis_major_dx": 3
    }
@@ -1797,11 +1800,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.7,
+   "volume_cm3": 1.4,
    "encombrement_mm": [
-    97,
-    37,
-    8
+    94,
+    36,
+    7
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1809,10 +1812,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 6.7,
-    "costa_02_sn": 6.6,
-    "cartilago_costalis_01_sn": 1.4,
-    "cartilago_costalis_02_sn": 0.5
+    "manubrium_sterni": 0.2,
+    "costa_01_sn": 6.0,
+    "costa_02_sn": 4.3,
+    "cartilago_costalis_01_sn": 0.9,
+    "cartilago_costalis_02_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1830,9 +1834,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_01_sn": 73,
-    "musculus_serratus_anterior_sn": 5,
-    "musculus_pectoralis_minor_sn": 4,
+    "musculus_intercostalis_externus_01_sn": 80,
+    "musculus_pectoralis_minor_sn": 5,
     "musculus_pectoralis_major_sn": 3
    }
   },
@@ -1855,11 +1858,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.0,
+   "volume_cm3": 3.9,
    "encombrement_mm": [
     146,
-    69,
-    15
+    67,
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1867,11 +1870,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_02_dx": 9.9,
-    "costa_03_dx": 3.6,
-    "cartilago_costalis_02_dx": 2.4,
-    "cartilago_costalis_03_dx": 0.9,
-    "corpus_sterni": 1.1
+    "corpus_sterni": 1.0,
+    "costa_02_dx": 8.7,
+    "costa_03_dx": 3.1,
+    "cartilago_costalis_02_dx": 2.5,
+    "cartilago_costalis_03_dx": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1889,10 +1892,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_02_dx": 62,
-    "musculus_pectoralis_major_dx": 8,
+    "musculus_intercostalis_externus_02_dx": 63,
+    "musculus_pectoralis_major_dx": 7,
     "musculus_pectoralis_minor_dx": 5,
-    "musculus_serratus_anterior_dx": 2
+    "musculus_serratus_anterior_dx": 3
    }
   },
   "statut": "extrapole",
@@ -1914,11 +1917,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.3,
+   "volume_cm3": 3.9,
    "encombrement_mm": [
-    150,
-    68,
-    18
+    146,
+    67,
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1926,11 +1929,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_02_sn": 13.1,
-    "costa_03_sn": 3.7,
-    "cartilago_costalis_02_sn": 2.7,
-    "cartilago_costalis_03_sn": 1.0,
-    "corpus_sterni": 0.8
+    "corpus_sterni": 1.0,
+    "costa_02_sn": 8.7,
+    "costa_03_sn": 3.1,
+    "cartilago_costalis_02_sn": 2.5,
+    "cartilago_costalis_03_sn": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1948,10 +1951,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_02_sn": 59,
-    "musculus_serratus_anterior_sn": 8,
+    "musculus_intercostalis_externus_02_sn": 63,
     "musculus_pectoralis_major_sn": 7,
-    "musculus_pectoralis_minor_sn": 3
+    "musculus_pectoralis_minor_sn": 5,
+    "musculus_serratus_anterior_sn": 3
    }
   },
   "statut": "extrapole",
@@ -1975,9 +1978,9 @@
    "forme": null,
    "volume_cm3": 3.5,
    "encombrement_mm": [
-    161,
-    80,
-    18
+    163,
+    77,
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1985,11 +1988,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_03_dx": 6.9,
-    "costa_04_dx": 5.3,
-    "cartilago_costalis_03_dx": 2.0,
-    "cartilago_costalis_04_dx": 2.5,
-    "corpus_sterni": 0.7
+    "corpus_sterni": 0.8,
+    "costa_03_dx": 5.4,
+    "costa_04_dx": 4.9,
+    "cartilago_costalis_03_dx": 1.8,
+    "cartilago_costalis_04_dx": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2009,7 +2012,7 @@
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_03_dx": 59,
     "musculus_pectoralis_major_dx": 9,
-    "musculus_serratus_anterior_dx": 7
+    "musculus_serratus_anterior_dx": 8
    }
   },
   "statut": "extrapole",
@@ -2031,11 +2034,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.5,
    "encombrement_mm": [
-    164,
+    163,
     77,
-    22
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2043,11 +2046,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_03_sn": 9.2,
-    "costa_04_sn": 6.1,
+    "corpus_sterni": 0.8,
+    "costa_03_sn": 5.4,
+    "costa_04_sn": 4.9,
     "cartilago_costalis_03_sn": 1.8,
-    "cartilago_costalis_04_sn": 1.7,
-    "corpus_sterni": 0.7
+    "cartilago_costalis_04_sn": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2065,10 +2068,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_03_sn": 57,
-    "musculus_pectoralis_major_sn": 14,
-    "musculus_serratus_anterior_sn": 7,
-    "musculus_subscapularis_sn": 6
+    "musculus_intercostalis_externus_03_sn": 59,
+    "musculus_pectoralis_major_sn": 9,
+    "musculus_serratus_anterior_sn": 8
    }
   },
   "statut": "extrapole",
@@ -2090,11 +2092,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.9,
+   "volume_cm3": 4.3,
    "encombrement_mm": [
-    171,
-    84,
-    25
+    172,
+    81,
+    24
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2102,11 +2104,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_04_dx": 8.2,
-    "costa_05_dx": 6.7,
-    "cartilago_costalis_04_dx": 2.3,
-    "cartilago_costalis_05_dx": 2.9,
-    "corpus_sterni": 0.6
+    "corpus_sterni": 0.7,
+    "costa_04_dx": 6.9,
+    "costa_05_dx": 5.3,
+    "cartilago_costalis_04_dx": 2.0,
+    "cartilago_costalis_05_dx": 2.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2124,9 +2126,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_04_dx": 60,
-    "musculus_serratus_anterior_dx": 16,
-    "musculus_pectoralis_major_dx": 3
+    "musculus_intercostalis_externus_04_dx": 61,
+    "musculus_serratus_anterior_dx": 17,
+    "musculus_pectoralis_major_dx": 4
    }
   },
   "statut": "extrapole",
@@ -2148,11 +2150,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.7,
+   "volume_cm3": 4.3,
    "encombrement_mm": [
-    175,
-    80,
-    26
+    172,
+    81,
+    24
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2160,11 +2162,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_04_sn": 8.5,
-    "costa_05_sn": 6.2,
-    "cartilago_costalis_04_sn": 2.7,
-    "cartilago_costalis_05_sn": 2.2,
-    "corpus_sterni": 0.5
+    "corpus_sterni": 0.7,
+    "costa_04_sn": 6.9,
+    "costa_05_sn": 5.3,
+    "cartilago_costalis_04_sn": 2.0,
+    "cartilago_costalis_05_sn": 2.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2182,9 +2184,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_04_sn": 62,
-    "musculus_serratus_anterior_sn": 8,
-    "musculus_pectoralis_major_sn": 5
+    "musculus_intercostalis_externus_04_sn": 61,
+    "musculus_serratus_anterior_sn": 17,
+    "musculus_pectoralis_major_sn": 4
    }
   },
   "statut": "extrapole",
@@ -2206,11 +2208,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.1,
+   "volume_cm3": 4.2,
    "encombrement_mm": [
-    172,
-    89,
-    34
+    173,
+    86,
+    32
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2218,11 +2220,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_05_dx": 10.4,
-    "costa_06_dx": 6.2,
-    "cartilago_costalis_05_dx": 3.6,
-    "cartilago_costalis_06_dx": 2.5,
-    "corpus_sterni": 0.3
+    "corpus_sterni": 0.4,
+    "costa_05_dx": 9.9,
+    "costa_06_dx": 5.1,
+    "cartilago_costalis_05_dx": 2.7,
+    "cartilago_costalis_06_dx": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2240,7 +2242,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_05_dx": 65,
+    "musculus_intercostalis_externus_05_dx": 66,
     "musculus_serratus_anterior_dx": 19
    }
   },
@@ -2263,11 +2265,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.9,
+   "volume_cm3": 4.2,
    "encombrement_mm": [
-    177,
-    84,
-    33
+    173,
+    86,
+    32
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2275,11 +2277,11 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_05_sn": 8.9,
-    "costa_06_sn": 3.8,
-    "cartilago_costalis_05_sn": 3.3,
-    "cartilago_costalis_06_sn": 2.3,
-    "corpus_sterni": 0.4
+    "corpus_sterni": 0.4,
+    "costa_05_sn": 9.9,
+    "costa_06_sn": 5.1,
+    "cartilago_costalis_05_sn": 2.7,
+    "cartilago_costalis_06_sn": 2.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2297,8 +2299,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_05_sn": 64,
-    "musculus_serratus_anterior_sn": 18
+    "musculus_intercostalis_externus_05_sn": 66,
+    "musculus_serratus_anterior_sn": 19
    }
   },
   "statut": "extrapole",
@@ -2320,11 +2322,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.5,
+   "volume_cm3": 4.8,
    "encombrement_mm": [
-    184,
-    66,
-    23
+    187,
+    63,
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2332,10 +2334,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_06_dx": 7.1,
-    "costa_07_dx": 6.6,
-    "cartilago_costalis_06_dx": 1.1,
-    "cartilago_costalis_07_dx": 1.4
+    "costa_06_dx": 6.4,
+    "costa_07_dx": 6.3,
+    "cartilago_costalis_06_dx": 0.8,
+    "cartilago_costalis_07_dx": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2353,9 +2355,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_06_dx": 56,
-    "musculus_serratus_anterior_dx": 18,
-    "diaphragma": 6,
+    "musculus_intercostalis_externus_06_dx": 55,
+    "musculus_serratus_anterior_dx": 19,
+    "diaphragma": 9,
     "musculus_rectus_abdominis_dx": 3
    }
   },
@@ -2378,11 +2380,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.1,
+   "volume_cm3": 4.8,
    "encombrement_mm": [
-    194,
+    187,
     63,
-    32
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2390,10 +2392,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_06_sn": 6.9,
-    "costa_07_sn": 4.0,
-    "cartilago_costalis_06_sn": 0.7,
-    "cartilago_costalis_07_sn": 1.1
+    "costa_06_sn": 6.4,
+    "costa_07_sn": 6.3,
+    "cartilago_costalis_06_sn": 0.8,
+    "cartilago_costalis_07_sn": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2411,10 +2413,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_06_sn": 62,
-    "musculus_serratus_anterior_sn": 18,
-    "musculus_rectus_abdominis_sn": 5,
-    "diaphragma": 3
+    "musculus_intercostalis_externus_06_sn": 55,
+    "musculus_serratus_anterior_sn": 19,
+    "diaphragma": 10,
+    "musculus_rectus_abdominis_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2438,9 +2440,9 @@
    "forme": null,
    "volume_cm3": 4.6,
    "encombrement_mm": [
-    196,
+    197,
     52,
-    20
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2448,10 +2450,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_07_dx": 6.0,
+    "costa_07_dx": 5.9,
     "costa_08_dx": 6.4,
-    "cartilago_costalis_07_dx": 1.1,
-    "cartilago_costalis_08_dx": 1.0
+    "cartilago_costalis_07_dx": 1.2,
+    "cartilago_costalis_08_dx": 1.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2469,8 +2471,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_07_dx": 66,
-    "musculus_serratus_anterior_dx": 18,
+    "musculus_intercostalis_externus_07_dx": 68,
+    "musculus_serratus_anterior_dx": 19,
     "musculus_obliquus_externus_abdominis_dx": 8
    }
   },
@@ -2495,9 +2497,9 @@
    "forme": null,
    "volume_cm3": 4.6,
    "encombrement_mm": [
-    201,
-    53,
-    24
+    197,
+    52,
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2505,10 +2507,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_07_sn": 5.5,
-    "costa_08_sn": 5.4,
-    "cartilago_costalis_07_sn": 1.0,
-    "cartilago_costalis_08_sn": 1.4
+    "costa_07_sn": 5.9,
+    "costa_08_sn": 6.4,
+    "cartilago_costalis_07_sn": 1.2,
+    "cartilago_costalis_08_sn": 1.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2527,7 +2529,8 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_07_sn": 68,
-    "musculus_serratus_anterior_sn": 14
+    "musculus_serratus_anterior_sn": 19,
+    "musculus_obliquus_externus_abdominis_sn": 8
    }
   },
   "statut": "extrapole",
@@ -2549,7 +2552,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 5.9,
+   "volume_cm3": 5.8,
    "encombrement_mm": [
     194,
     47,
@@ -2561,10 +2564,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_08_dx": 6.3,
-    "costa_09_dx": 4.2,
-    "cartilago_costalis_08_dx": 0.9,
-    "cartilago_costalis_09_dx": 0.7
+    "costa_08_dx": 6.2,
+    "costa_09_dx": 4.4,
+    "cartilago_costalis_08_dx": 1.0,
+    "cartilago_costalis_09_dx": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2582,9 +2585,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_08_dx": 72,
-    "musculus_obliquus_externus_abdominis_dx": 25,
-    "diaphragma": 20,
+    "musculus_intercostalis_externus_08_dx": 73,
+    "musculus_obliquus_externus_abdominis_dx": 42,
+    "diaphragma": 15,
     "musculus_serratus_anterior_dx": 8
    }
   },
@@ -2607,11 +2610,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 5.6,
+   "volume_cm3": 5.8,
    "encombrement_mm": [
-    197,
-    48,
-    22
+    194,
+    47,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2619,10 +2622,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_08_sn": 6.3,
-    "costa_09_sn": 4.5,
-    "cartilago_costalis_08_sn": 0.8,
-    "cartilago_costalis_09_sn": 0.6
+    "costa_08_sn": 6.2,
+    "costa_09_sn": 4.4,
+    "cartilago_costalis_08_sn": 1.0,
+    "cartilago_costalis_09_sn": 0.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2640,10 +2643,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_08_sn": 67,
-    "musculus_obliquus_externus_abdominis_sn": 36,
-    "diaphragma": 20,
-    "musculus_serratus_anterior_sn": 10
+    "musculus_intercostalis_externus_08_sn": 73,
+    "musculus_obliquus_externus_abdominis_sn": 42,
+    "diaphragma": 15,
+    "musculus_serratus_anterior_sn": 8
    }
   },
   "statut": "extrapole",
@@ -2665,11 +2668,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 7.1,
+   "volume_cm3": 6.6,
    "encombrement_mm": [
     186,
-    44,
-    30
+    42,
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2677,9 +2680,9 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_09_dx": 4.7,
+    "costa_09_dx": 4.6,
     "costa_10_dx": 4.8,
-    "cartilago_costalis_09_dx": 2.6,
+    "cartilago_costalis_09_dx": 2.7,
     "cartilago_costalis_10_dx": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2698,9 +2701,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_09_dx": 60,
-    "musculus_obliquus_externus_abdominis_dx": 30,
-    "diaphragma": 16
+    "musculus_intercostalis_externus_09_dx": 63,
+    "musculus_obliquus_externus_abdominis_dx": 39,
+    "diaphragma": 8
    }
   },
   "statut": "extrapole",
@@ -2722,11 +2725,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.4,
+   "volume_cm3": 6.6,
    "encombrement_mm": [
-    188,
-    45,
-    28
+    186,
+    42,
+    29
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2734,10 +2737,10 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_09_sn": 6.4,
+    "costa_09_sn": 4.6,
     "costa_10_sn": 4.8,
-    "cartilago_costalis_09_sn": 1.1,
-    "cartilago_costalis_10_sn": 0.6
+    "cartilago_costalis_09_sn": 2.7,
+    "cartilago_costalis_10_sn": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2755,10 +2758,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_09_sn": 59,
-    "musculus_obliquus_externus_abdominis_sn": 37,
-    "diaphragma": 20,
-    "musculus_transversus_abdominis_sn": 4
+    "musculus_intercostalis_externus_09_sn": 63,
+    "musculus_obliquus_externus_abdominis_sn": 39,
+    "diaphragma": 8
    }
   },
   "statut": "extrapole",
@@ -2780,11 +2782,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 7.1,
+   "volume_cm3": 6.4,
    "encombrement_mm": [
     166,
-    37,
-    30
+    35,
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2792,8 +2794,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_10_dx": 3.7,
-    "costa_11_dx": 3.3
+    "costa_10_dx": 3.5,
+    "costa_11_dx": 3.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2811,9 +2813,10 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_10_dx": 68,
-    "musculus_obliquus_externus_abdominis_dx": 26,
-    "diaphragma": 17,
+    "musculus_intercostalis_externus_10_dx": 69,
+    "musculus_obliquus_externus_abdominis_dx": 24,
+    "diaphragma": 6,
+    "musculus_iliocostalis_dx": 4,
     "musculus_transversus_abdominis_dx": 3
    }
   },
@@ -2836,11 +2839,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.0,
+   "volume_cm3": 6.4,
    "encombrement_mm": [
-    165,
-    37,
-    24
+    166,
+    35,
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2848,7 +2851,7 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_10_sn": 5.4,
+    "costa_10_sn": 3.5,
     "costa_11_sn": 3.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -2867,11 +2870,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_10_sn": 66,
-    "musculus_obliquus_externus_abdominis_sn": 17,
-    "diaphragma": 15,
-    "musculus_transversus_abdominis_sn": 5,
-    "musculus_obliquus_internus_abdominis_sn": 2
+    "musculus_intercostalis_externus_10_sn": 69,
+    "musculus_obliquus_externus_abdominis_sn": 24,
+    "diaphragma": 5,
+    "musculus_iliocostalis_sn": 4,
+    "musculus_transversus_abdominis_sn": 3
    }
   },
   "statut": "extrapole",
@@ -2893,10 +2896,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.3,
+   "volume_cm3": 2.2,
    "encombrement_mm": [
-    88,
-    29,
+    84,
+    27,
     6
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2905,8 +2908,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_11_dx": 2.2,
-    "costa_12_dx": 2.2
+    "costa_11_dx": 2.1,
+    "costa_12_dx": 1.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2925,8 +2928,11 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_11_dx": 90,
-    "diaphragma": 14,
-    "musculus_transversus_abdominis_dx": 5
+    "musculus_transversus_abdominis_dx": 13,
+    "diaphragma": 9,
+    "musculus_obliquus_internus_abdominis_dx": 6,
+    "musculus_iliocostalis_dx": 4,
+    "musculus_latissimus_dorsi_dx": 2
    }
   },
   "statut": "extrapole",
@@ -2948,11 +2954,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.0,
+   "volume_cm3": 2.2,
    "encombrement_mm": [
-    82,
-    28,
-    8
+    84,
+    27,
+    6
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2960,8 +2966,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur d’une côte et de son cartilage au bord supérieur de la suivante, de l’angle de la côte au sternum",
    "surfaces_de_contact_cm2": {
-    "costa_11_sn": 1.9,
-    "costa_12_sn": 2.2
+    "costa_11_sn": 2.1,
+    "costa_12_sn": 1.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2979,10 +2985,12 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_intercostalis_externus_11_sn": 84,
-    "musculus_transversus_abdominis_sn": 18,
-    "diaphragma": 12,
-    "musculus_obliquus_internus_abdominis_sn": 12
+    "musculus_intercostalis_externus_11_sn": 90,
+    "musculus_transversus_abdominis_sn": 13,
+    "diaphragma": 8,
+    "musculus_obliquus_internus_abdominis_sn": 6,
+    "musculus_iliocostalis_sn": 4,
+    "musculus_latissimus_dorsi_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3004,7 +3012,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 12.8,
+   "volume_cm3": 12.6,
    "encombrement_mm": [
     104,
     49,
@@ -3016,7 +3024,7 @@
   "origine_et_terminaison": {
    "texte": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien",
    "surfaces_de_contact_cm2": {
-    "os_coccygis": 0.6,
+    "os_coccygis": 0.5,
     "os_coxae_dx": 4.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3058,9 +3066,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 13.0,
+   "volume_cm3": 12.6,
    "encombrement_mm": [
-    106,
+    104,
     49,
     24
    ],
@@ -3070,8 +3078,8 @@
   "origine_et_terminaison": {
    "texte": "Du pubis, du fascia obturateur et de l’épine ischiatique au coccyx, au rectum et au raphé anococcygien",
    "surfaces_de_contact_cm2": {
-    "os_coccygis": 0.4,
-    "os_coxae_sn": 4.7
+    "os_coccygis": 0.5,
+    "os_coxae_sn": 4.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3089,8 +3097,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obturatorius_externus_sn": 3,
-    "musculus_obturatorius_internus_sn": 3
+    "musculus_obturatorius_internus_sn": 5,
+    "musculus_obturatorius_externus_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3112,11 +3120,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 434.8,
+   "volume_cm3": 409.7,
    "encombrement_mm": [
-    429,
-    61,
-    55
+    397,
+    57,
+    56
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3124,30 +3132,29 @@
   "origine_et_terminaison": {
    "texte": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_03": 2.8,
-    "vertebra_thoracica_04": 1.4,
-    "vertebra_thoracica_05": 1.6,
-    "vertebra_thoracica_06": 1.8,
-    "vertebra_thoracica_07": 2.0,
-    "vertebra_thoracica_08": 1.4,
+    "vertebra_thoracica_03": 2.7,
+    "vertebra_thoracica_04": 1.6,
+    "vertebra_thoracica_05": 1.7,
+    "vertebra_thoracica_06": 1.7,
+    "vertebra_thoracica_07": 2.1,
+    "vertebra_thoracica_08": 1.5,
     "vertebra_thoracica_09": 1.1,
-    "vertebra_thoracica_10": 1.4,
-    "vertebra_thoracica_11": 1.2,
-    "vertebra_thoracica_12": 2.4,
-    "costa_03_dx": 1.5,
-    "costa_04_dx": 1.8,
-    "costa_05_dx": 2.2,
-    "costa_06_dx": 3.4,
-    "costa_07_dx": 4.0,
-    "costa_08_dx": 4.1,
-    "costa_09_dx": 4.2,
-    "costa_10_dx": 3.2,
-    "costa_11_dx": 6.8,
-    "costa_12_dx": 5.6,
-    "vertebra_lumbalis_1": 5.5,
+    "vertebra_thoracica_10": 1.3,
+    "vertebra_thoracica_11": 1.4,
+    "vertebra_thoracica_12": 2.2,
+    "costa_03_dx": 1.8,
+    "costa_04_dx": 2.2,
+    "costa_05_dx": 2.5,
+    "costa_06_dx": 3.7,
+    "costa_07_dx": 4.1,
+    "costa_08_dx": 4.3,
+    "costa_09_dx": 4.5,
+    "costa_10_dx": 3.3,
+    "costa_11_dx": 7.1,
+    "costa_12_dx": 6.4,
+    "vertebra_lumbalis_1": 4.9,
     "vertebra_lumbalis_2": 4.9,
-    "vertebra_lumbalis_3": 4.6,
-    "vertebra_lumbalis_4": 1.4
+    "vertebra_lumbalis_3": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3160,18 +3167,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 20,
+   "part_de_la_surface_pct": 18,
    "compris": "aponévrose du muscle érecteur du rachis"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
+    "musculus_iliocostalis_dx": 17,
+    "musculus_latissimus_dorsi_dx": 17,
     "musculi_transversospinales_dx": 16,
-    "musculus_iliocostalis_dx": 16,
-    "musculus_latissimus_dorsi_dx": 16,
-    "musculus_serratus_posterior_inferior_dx": 9,
+    "musculus_serratus_posterior_inferior_dx": 10,
     "musculus_quadratus_lumborum_dx": 3,
-    "musculus_trapezius_dx": 3,
-    "musculus_rhomboideus_major_et_minor_dx": 2
+    "musculus_rhomboideus_major_et_minor_dx": 3,
+    "musculus_trapezius_dx": 3
    }
   },
   "statut": "incertain",
@@ -3193,11 +3200,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 441.5,
+   "volume_cm3": 409.7,
    "encombrement_mm": [
-    434,
-    61,
-    58
+    397,
+    57,
+    56
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3206,29 +3213,28 @@
    "texte": "Du sacrum et des vertèbres lombaires aux processus transverses thoraciques et aux côtes",
    "surfaces_de_contact_cm2": {
     "vertebra_thoracica_03": 2.7,
-    "vertebra_thoracica_04": 1.7,
-    "vertebra_thoracica_05": 1.5,
-    "vertebra_thoracica_06": 1.6,
+    "vertebra_thoracica_04": 1.6,
+    "vertebra_thoracica_05": 1.7,
+    "vertebra_thoracica_06": 1.7,
     "vertebra_thoracica_07": 2.1,
     "vertebra_thoracica_08": 1.5,
-    "vertebra_thoracica_09": 1.2,
-    "vertebra_thoracica_10": 1.4,
-    "vertebra_thoracica_11": 1.7,
-    "vertebra_thoracica_12": 1.8,
-    "costa_03_sn": 2.2,
-    "costa_04_sn": 2.4,
-    "costa_05_sn": 2.7,
-    "costa_06_sn": 3.5,
-    "costa_07_sn": 4.4,
+    "vertebra_thoracica_09": 1.1,
+    "vertebra_thoracica_10": 1.3,
+    "vertebra_thoracica_11": 1.4,
+    "vertebra_thoracica_12": 2.2,
+    "costa_03_sn": 1.8,
+    "costa_04_sn": 2.2,
+    "costa_05_sn": 2.5,
+    "costa_06_sn": 3.7,
+    "costa_07_sn": 4.1,
     "costa_08_sn": 4.3,
-    "costa_09_sn": 4.4,
-    "costa_10_sn": 3.2,
-    "costa_11_sn": 6.1,
-    "costa_12_sn": 5.2,
-    "vertebra_lumbalis_1": 3.8,
-    "vertebra_lumbalis_2": 4.8,
-    "vertebra_lumbalis_3": 3.7,
-    "vertebra_lumbalis_4": 0.9
+    "costa_09_sn": 4.5,
+    "costa_10_sn": 3.3,
+    "costa_11_sn": 7.1,
+    "costa_12_sn": 6.4,
+    "vertebra_lumbalis_1": 4.9,
+    "vertebra_lumbalis_2": 4.9,
+    "vertebra_lumbalis_3": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3249,10 +3255,10 @@
     "musculus_iliocostalis_sn": 17,
     "musculus_latissimus_dorsi_sn": 17,
     "musculi_transversospinales_sn": 16,
-    "musculus_serratus_posterior_inferior_sn": 9,
+    "musculus_serratus_posterior_inferior_sn": 10,
+    "musculus_quadratus_lumborum_sn": 3,
     "musculus_rhomboideus_major_et_minor_sn": 3,
-    "musculus_quadratus_lumborum_sn": 2,
-    "musculus_trapezius_sn": 2
+    "musculus_trapezius_sn": 3
    }
   },
   "statut": "extrapole",
@@ -3274,11 +3280,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 161.3,
+   "volume_cm3": 140.3,
    "encombrement_mm": [
-    431,
-    192,
-    108
+    400,
+    182,
+    107
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3286,18 +3292,19 @@
   "origine_et_terminaison": {
    "texte": "Des huit dernières côtes à la crête iliaque et à la ligne blanche",
    "surfaces_de_contact_cm2": {
-    "costa_05_dx": 0.2,
-    "costa_07_dx": 3.1,
-    "costa_08_dx": 10.0,
-    "costa_09_dx": 11.4,
-    "costa_10_dx": 12.0,
+    "costa_05_dx": 0.6,
+    "costa_06_dx": 0.3,
+    "costa_07_dx": 4.7,
+    "costa_08_dx": 11.0,
+    "costa_09_dx": 12.6,
+    "costa_10_dx": 9.1,
     "costa_11_dx": 4.2,
-    "cartilago_costalis_05_dx": 0.6,
-    "cartilago_costalis_07_dx": 0.8,
-    "cartilago_costalis_08_dx": 11.9,
-    "cartilago_costalis_09_dx": 10.4,
-    "cartilago_costalis_10_dx": 3.4,
-    "os_coxae_dx": 2.6
+    "cartilago_costalis_05_dx": 0.5,
+    "cartilago_costalis_07_dx": 0.6,
+    "cartilago_costalis_08_dx": 11.8,
+    "cartilago_costalis_09_dx": 11.1,
+    "cartilago_costalis_10_dx": 3.2,
+    "os_coxae_dx": 4.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3310,13 +3317,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 56,
+   "part_de_la_surface_pct": 59,
    "compris": "aponévrose du muscle oblique externe, lame antérieure de la gaine du muscle droit de l’abdomen"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_abdominis_dx": 39,
-    "musculus_obliquus_internus_abdominis_dx": 24
+    "musculus_rectus_abdominis_dx": 40,
+    "musculus_obliquus_internus_abdominis_dx": 21,
+    "musculus_intercostalis_internus_08_dx": 2,
+    "musculus_intercostalis_internus_09_dx": 2
    }
   },
   "statut": "incertain",
@@ -3338,11 +3347,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 168.6,
+   "volume_cm3": 140.3,
    "encombrement_mm": [
-    437,
-    195,
-    111
+    400,
+    182,
+    107
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3350,20 +3359,19 @@
   "origine_et_terminaison": {
    "texte": "Des huit dernières côtes à la crête iliaque et à la ligne blanche",
    "surfaces_de_contact_cm2": {
-    "costa_05_sn": 2.5,
-    "costa_06_sn": 1.6,
-    "costa_07_sn": 6.9,
-    "costa_08_sn": 12.1,
-    "costa_09_sn": 15.1,
-    "costa_10_sn": 9.9,
-    "costa_11_sn": 5.6,
-    "cartilago_costalis_05_sn": 3.0,
-    "cartilago_costalis_06_sn": 0.7,
-    "cartilago_costalis_07_sn": 0.8,
-    "cartilago_costalis_08_sn": 12.6,
-    "cartilago_costalis_09_sn": 12.8,
-    "cartilago_costalis_10_sn": 4.8,
-    "os_coxae_sn": 6.9
+    "costa_05_sn": 0.6,
+    "costa_06_sn": 0.3,
+    "costa_07_sn": 4.7,
+    "costa_08_sn": 11.0,
+    "costa_09_sn": 12.6,
+    "costa_10_sn": 9.1,
+    "costa_11_sn": 4.2,
+    "cartilago_costalis_05_sn": 0.5,
+    "cartilago_costalis_07_sn": 0.6,
+    "cartilago_costalis_08_sn": 11.8,
+    "cartilago_costalis_09_sn": 11.1,
+    "cartilago_costalis_10_sn": 3.2,
+    "os_coxae_sn": 4.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3376,14 +3384,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 51,
+   "part_de_la_surface_pct": 59,
    "compris": "aponévrose du muscle oblique externe, lame antérieure de la gaine du muscle droit de l’abdomen"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_abdominis_sn": 35,
-    "musculus_obliquus_internus_abdominis_sn": 26,
-    "diaphragma": 3
+    "musculus_rectus_abdominis_sn": 40,
+    "musculus_obliquus_internus_abdominis_sn": 21,
+    "musculus_intercostalis_internus_08_sn": 2,
+    "musculus_intercostalis_internus_09_sn": 2
    }
   },
   "statut": "incertain",
@@ -3405,11 +3414,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 130.1,
+   "volume_cm3": 116.3,
    "encombrement_mm": [
-    288,
-    172,
-    86
+    233,
+    158,
+    83
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3417,12 +3426,12 @@
   "origine_et_terminaison": {
    "texte": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche",
    "surfaces_de_contact_cm2": {
-    "costa_10_dx": 0.7,
-    "costa_11_dx": 3.3,
-    "costa_12_dx": 0.7,
-    "cartilago_costalis_09_dx": 2.8,
-    "cartilago_costalis_10_dx": 2.0,
-    "os_coxae_dx": 2.5
+    "costa_10_dx": 0.5,
+    "costa_11_dx": 3.2,
+    "costa_12_dx": 0.8,
+    "cartilago_costalis_09_dx": 2.6,
+    "cartilago_costalis_10_dx": 1.7,
+    "os_coxae_dx": 2.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3435,13 +3444,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 13,
+   "part_de_la_surface_pct": 15,
    "compris": "aponévrose du muscle oblique interne"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_transversus_abdominis_dx": 55,
-    "musculus_obliquus_externus_abdominis_dx": 54
+    "musculus_obliquus_externus_abdominis_dx": 53,
+    "musculus_transversus_abdominis_dx": 53,
+    "musculus_rectus_abdominis_dx": 2
    }
   },
   "statut": "incertain",
@@ -3463,11 +3473,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 140.8,
+   "volume_cm3": 116.3,
    "encombrement_mm": [
-    298,
-    184,
-    89
+    233,
+    158,
+    83
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3475,11 +3485,12 @@
   "origine_et_terminaison": {
    "texte": "De la crête iliaque et du fascia thoracolombaire aux trois dernières côtes et à la ligne blanche",
    "surfaces_de_contact_cm2": {
-    "costa_11_sn": 2.4,
-    "costa_12_sn": 1.1,
-    "cartilago_costalis_09_sn": 2.3,
-    "cartilago_costalis_10_sn": 4.1,
-    "os_coxae_sn": 3.7
+    "costa_10_sn": 0.5,
+    "costa_11_sn": 3.2,
+    "costa_12_sn": 0.8,
+    "cartilago_costalis_09_sn": 2.6,
+    "cartilago_costalis_10_sn": 1.7,
+    "os_coxae_sn": 2.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3492,13 +3503,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 10,
+   "part_de_la_surface_pct": 15,
    "compris": "aponévrose du muscle oblique interne"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_transversus_abdominis_sn": 54,
-    "musculus_obliquus_externus_abdominis_sn": 53
+    "musculus_obliquus_externus_abdominis_sn": 53,
+    "musculus_transversus_abdominis_sn": 53,
+    "musculus_rectus_abdominis_sn": 2
    }
   },
   "statut": "incertain",
@@ -3520,11 +3532,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 46.7,
+   "volume_cm3": 39.2,
    "encombrement_mm": [
-    160,
-    50,
-    22
+    131,
+    40,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3532,11 +3544,10 @@
   "origine_et_terminaison": {
    "texte": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires",
    "surfaces_de_contact_cm2": {
-    "vertebra_lumbalis_1": 1.0,
-    "vertebra_lumbalis_2": 1.4,
+    "vertebra_lumbalis_1": 0.7,
+    "vertebra_lumbalis_2": 1.5,
     "vertebra_lumbalis_3": 2.0,
-    "vertebra_lumbalis_4": 0.6,
-    "os_coxae_dx": 1.5
+    "os_coxae_dx": 1.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3549,17 +3560,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 4,
+   "part_de_la_surface_pct": 5,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_iliocostalis_dx": 22,
-    "musculus_longissimus_thoracis_dx": 10,
-    "diaphragma": 6,
-    "musculus_psoas_major_dx": 5,
-    "musculus_transversus_abdominis_dx": 4,
-    "musculus_obliquus_internus_abdominis_dx": 2
+    "musculus_longissimus_thoracis_dx": 14,
+    "musculus_transversus_abdominis_dx": 9,
+    "diaphragma": 8,
+    "musculus_obliquus_internus_abdominis_dx": 6,
+    "musculus_psoas_major_dx": 5
    }
   },
   "statut": "incertain",
@@ -3581,11 +3592,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 52.2,
+   "volume_cm3": 39.2,
    "encombrement_mm": [
-    163,
-    50,
-    21
+    131,
+    40,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3593,10 +3604,10 @@
   "origine_et_terminaison": {
    "texte": "De la crête iliaque et du ligament iliolombaire à la douzième côte et aux processus transverses lombaires",
    "surfaces_de_contact_cm2": {
-    "vertebra_lumbalis_2": 1.8,
+    "vertebra_lumbalis_1": 0.7,
+    "vertebra_lumbalis_2": 1.5,
     "vertebra_lumbalis_3": 2.0,
-    "vertebra_lumbalis_4": 0.6,
-    "os_coxae_sn": 1.0
+    "os_coxae_sn": 1.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3609,17 +3620,17 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 3,
+   "part_de_la_surface_pct": 5,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_iliocostalis_sn": 22,
-    "musculus_longissimus_thoracis_sn": 8,
-    "diaphragma": 6,
-    "musculus_psoas_major_sn": 5,
-    "musculus_transversus_abdominis_sn": 4,
-    "musculus_obliquus_internus_abdominis_sn": 2
+    "musculus_longissimus_thoracis_sn": 14,
+    "musculus_transversus_abdominis_sn": 9,
+    "diaphragma": 8,
+    "musculus_obliquus_internus_abdominis_sn": 6,
+    "musculus_psoas_major_sn": 5
    }
   },
   "statut": "extrapole",
@@ -3641,11 +3652,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 242.8,
+   "volume_cm3": 220.9,
    "encombrement_mm": [
-    431,
-    116,
-    41
+    399,
+    110,
+    42
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3653,13 +3664,14 @@
   "origine_et_terminaison": {
    "texte": "Du pubis aux cartilages des côtes 5 à 7",
    "surfaces_de_contact_cm2": {
-    "costa_05_dx": 0.5,
-    "cartilago_costalis_05_dx": 2.9,
-    "cartilago_costalis_06_dx": 4.0,
-    "cartilago_costalis_07_dx": 21.1,
-    "cartilago_costalis_08_dx": 15.9,
-    "corpus_sterni": 0.7,
-    "os_coxae_dx": 2.3
+    "corpus_sterni": 0.6,
+    "costa_05_dx": 0.4,
+    "costa_06_dx": 0.8,
+    "cartilago_costalis_05_dx": 3.0,
+    "cartilago_costalis_06_dx": 4.5,
+    "cartilago_costalis_07_dx": 21.3,
+    "cartilago_costalis_08_dx": 14.4,
+    "os_coxae_dx": 2.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3672,12 +3684,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 20,
+   "part_de_la_surface_pct": 22,
    "compris": "intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_externus_abdominis_dx": 47,
+    "musculus_obliquus_externus_abdominis_dx": 45,
     "musculus_transversus_abdominis_dx": 2
    }
   },
@@ -3700,11 +3712,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 210.8,
+   "volume_cm3": 220.9,
    "encombrement_mm": [
-    434,
-    103,
-    44
+    399,
+    110,
+    42
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3712,14 +3724,14 @@
   "origine_et_terminaison": {
    "texte": "Du pubis aux cartilages des côtes 5 à 7",
    "surfaces_de_contact_cm2": {
+    "corpus_sterni": 0.6,
     "costa_05_sn": 0.4,
-    "costa_06_sn": 0.7,
-    "costa_07_sn": 1.7,
-    "cartilago_costalis_05_sn": 1.2,
-    "cartilago_costalis_06_sn": 10.6,
-    "cartilago_costalis_07_sn": 21.2,
-    "cartilago_costalis_08_sn": 13.7,
-    "os_coxae_sn": 1.2
+    "costa_06_sn": 0.8,
+    "cartilago_costalis_05_sn": 3.0,
+    "cartilago_costalis_06_sn": 4.5,
+    "cartilago_costalis_07_sn": 21.3,
+    "cartilago_costalis_08_sn": 14.4,
+    "os_coxae_sn": 2.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3732,17 +3744,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 21,
+   "part_de_la_surface_pct": 22,
    "compris": "intersections tendineuses du muscle droit de l’abdomen, tendon du muscle droit de l’abdomen"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_externus_abdominis_sn": 49,
-    "musculus_transversus_abdominis_sn": 3,
-    "musculus_obliquus_internus_abdominis_sn": 2
+    "musculus_obliquus_externus_abdominis_sn": 45,
+    "musculus_transversus_abdominis_sn": 2
    }
   },
-  "statut": "extrapole",
+  "statut": "incertain",
   "validation": "V2"
  },
  {
@@ -3761,11 +3772,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 32.4,
+   "volume_cm3": 31.0,
    "encombrement_mm": [
-    160,
-    111,
-    32
+    158,
+    116,
+    33
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3773,8 +3784,8 @@
   "origine_et_terminaison": {
    "texte": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes",
    "surfaces_de_contact_cm2": {
-    "costa_09_dx": 1.2,
-    "costa_10_dx": 6.4,
+    "costa_09_dx": 1.1,
+    "costa_10_dx": 6.7,
     "costa_11_dx": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -3793,9 +3804,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_latissimus_dorsi_dx": 44,
-    "musculus_longissimus_thoracis_dx": 21,
-    "musculus_iliocostalis_dx": 17,
+    "musculus_latissimus_dorsi_dx": 49,
+    "musculus_longissimus_thoracis_dx": 22,
+    "musculus_iliocostalis_dx": 20,
     "musculus_intercostalis_externus_09_dx": 3
    }
   },
@@ -3820,9 +3831,9 @@
    "forme": null,
    "volume_cm3": 31.0,
    "encombrement_mm": [
-    166,
-    121,
-    34
+    158,
+    116,
+    33
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3830,9 +3841,9 @@
   "origine_et_terminaison": {
    "texte": "Des processus épineux de T11 à L2 ou L3 aux quatre dernières côtes",
    "surfaces_de_contact_cm2": {
-    "costa_09_sn": 1.2,
-    "costa_10_sn": 7.3,
-    "costa_11_sn": 1.6
+    "costa_09_sn": 1.1,
+    "costa_10_sn": 6.7,
+    "costa_11_sn": 1.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3850,9 +3861,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_latissimus_dorsi_sn": 44,
+    "musculus_latissimus_dorsi_sn": 49,
     "musculus_longissimus_thoracis_sn": 22,
-    "musculus_iliocostalis_sn": 17,
+    "musculus_iliocostalis_sn": 20,
     "musculus_intercostalis_externus_09_sn": 3
    }
   },
@@ -3875,11 +3886,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.4,
+   "volume_cm3": 2.5,
    "encombrement_mm": [
     91,
-    12,
-    10
+    10,
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3905,11 +3916,11 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
+    "musculi_transversospinales_dx": 44,
     "musculus_trapezius_dx": 44,
-    "musculi_transversospinales_dx": 41,
-    "musculus_longissimus_thoracis_dx": 31,
+    "musculus_longissimus_thoracis_dx": 35,
     "musculus_latissimus_dorsi_dx": 16,
-    "musculus_latissimus_dorsi_sn": 3
+    "musculus_spinalis_thoracis_sn": 3
    }
   },
   "statut": "incertain",
@@ -3931,11 +3942,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.6,
+   "volume_cm3": 2.5,
    "encombrement_mm": [
-    103,
+    91,
     10,
-    8
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3943,8 +3954,7 @@
   "origine_et_terminaison": {
    "texte": "Des épines de T11 à L2 aux épines thoraciques hautes",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_08": 0.2,
-    "vertebra_thoracica_09": 0.4
+    "vertebra_thoracica_09": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3957,15 +3967,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 0,
+   "part_de_la_surface_pct": 1,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_sn": 47,
     "musculi_transversospinales_sn": 44,
-    "musculus_latissimus_dorsi_sn": 19,
-    "musculus_longissimus_thoracis_sn": 17
+    "musculus_trapezius_sn": 44,
+    "musculus_longissimus_thoracis_sn": 35,
+    "musculus_latissimus_dorsi_sn": 16,
+    "musculus_spinalis_thoracis_dx": 3
    }
   },
   "statut": "extrapole",
@@ -3987,11 +3998,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 83.9,
+   "volume_cm3": 72.2,
    "encombrement_mm": [
-    291,
-    176,
-    88
+    240,
+    161,
+    84
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3999,12 +4010,12 @@
   "origine_et_terminaison": {
    "texte": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche",
    "surfaces_de_contact_cm2": {
-    "costa_10_dx": 0.6,
-    "costa_11_dx": 3.2,
-    "costa_12_dx": 3.7,
+    "costa_10_dx": 0.8,
+    "costa_11_dx": 3.3,
+    "costa_12_dx": 2.3,
     "cartilago_costalis_09_dx": 3.3,
-    "cartilago_costalis_10_dx": 2.0,
-    "os_coxae_dx": 2.9
+    "cartilago_costalis_10_dx": 2.1,
+    "os_coxae_dx": 2.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4017,15 +4028,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 16,
+   "part_de_la_surface_pct": 15,
    "compris": "aponévrose du muscle transverse de l’abdomen"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_internus_abdominis_dx": 55,
+    "musculus_obliquus_internus_abdominis_dx": 52,
     "musculus_obliquus_externus_abdominis_dx": 3,
-    "musculus_rectus_abdominis_dx": 3,
-    "musculus_iliacus_dx": 2
+    "musculus_quadratus_lumborum_dx": 3,
+    "musculus_rectus_abdominis_dx": 3
    }
   },
   "statut": "incertain",
@@ -4047,11 +4058,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 93.7,
+   "volume_cm3": 72.2,
    "encombrement_mm": [
-    303,
-    189,
-    94
+    240,
+    161,
+    84
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4059,12 +4070,12 @@
   "origine_et_terminaison": {
    "texte": "Des six derniers cartilages costaux, du fascia thoracolombaire et de la crête iliaque à la ligne blanche",
    "surfaces_de_contact_cm2": {
-    "costa_10_sn": 0.5,
-    "costa_11_sn": 3.4,
-    "costa_12_sn": 2.9,
-    "cartilago_costalis_09_sn": 2.2,
-    "cartilago_costalis_10_sn": 3.2,
-    "os_coxae_sn": 2.3
+    "costa_10_sn": 0.8,
+    "costa_11_sn": 3.3,
+    "costa_12_sn": 2.3,
+    "cartilago_costalis_09_sn": 3.3,
+    "cartilago_costalis_10_sn": 2.1,
+    "os_coxae_sn": 2.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4077,15 +4088,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 14,
+   "part_de_la_surface_pct": 15,
    "compris": "aponévrose du muscle transverse de l’abdomen"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_internus_abdominis_sn": 54,
-    "musculus_iliacus_sn": 2,
-    "musculus_obliquus_externus_abdominis_sn": 2,
-    "musculus_rectus_abdominis_sn": 2
+    "musculus_obliquus_internus_abdominis_sn": 52,
+    "musculus_obliquus_externus_abdominis_sn": 3,
+    "musculus_quadratus_lumborum_sn": 3,
+    "musculus_rectus_abdominis_sn": 3
    }
   },
   "statut": "incertain",

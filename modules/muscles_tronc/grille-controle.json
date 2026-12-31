@@ -4,446 +4,6 @@
  "statuts": "mesure, estime, non_valide",
  "muscles": [
   {
-   "id": "musculi_transversospinales_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 202.3,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculi_transversospinales_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 200.4,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_coccygeus_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 6.9,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_coccygeus_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 6.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -1
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_iliocostalis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 204.1,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_iliocostalis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 203.2,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 0
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_levator_ani_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 12.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_levator_ani_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 13.0,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_longissimus_thoracis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 434.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_longissimus_thoracis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 441.5,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
    "id": "musculus_obliquus_externus_abdominis_dx",
    "maillage": {
     "statut": "mesure",
@@ -458,12 +18,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 161.3,
+    "cm3": 140.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -473,38 +33,38 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_rectus_abdominis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
+      "piece": "musculus_intercostalis_internus_10_dx",
+      "profondeur_mm": 2.1,
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_externus_10_dx",
+      "profondeur_mm": 1.5,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_intercostalis_internus_08_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_intercostalis_internus_09_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_intercostalis_externus_08_dx",
       "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_iliacus_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_intercostalis_internus_10_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_intercostalis_externus_07_dx",
-      "profondeur_mm": 0.5,
       "points_pct": 0.0
      },
      {
       "piece": "musculus_intercostalis_externus_09_dx",
-      "profondeur_mm": 0.5,
+      "profondeur_mm": 0.7,
       "points_pct": 0.0
      },
      {
-      "piece": "musculus_intercostalis_internus_09_dx",
-      "profondeur_mm": 0.5,
+      "piece": "musculus_pectoralis_major_dx",
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
     ],
@@ -532,65 +92,59 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 5,
+    "auto_intersections": 0,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 168.6,
+    "cm3": 140.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "os_coxae_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.0
-     }
-    ]
+    "plus_de_0_5_mm": []
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_rectus_abdominis_sn",
-      "profondeur_mm": 1.6,
+      "piece": "musculus_intercostalis_internus_10_sn",
+      "profondeur_mm": 2.1,
       "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_externus_10_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
+      "profondeur_mm": 1.5,
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_internus_08_sn",
       "profondeur_mm": 0.8,
-      "points_pct": 0.0
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_internus_09_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_intercostalis_externus_08_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_intercostalis_externus_09_sn",
       "profondeur_mm": 0.7,
       "points_pct": 0.0
      },
      {
       "piece": "musculus_pectoralis_major_sn",
       "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_intercostalis_externus_09_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_intercostalis_internus_10_sn",
-      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -624,12 +178,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 130.1,
+    "cm3": 116.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 8
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -640,16 +194,16 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_quadratus_lumborum_dx",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.1
+      "profondeur_mm": 1.3,
+      "points_pct": 0.3
      },
      {
       "piece": "musculus_iliacus_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
      },
      {
-      "piece": "musculus_transversus_abdominis_dx",
+      "piece": "musculus_intercostalis_externus_11_dx",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
@@ -684,12 +238,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 140.8,
+    "cm3": 116.3,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 8
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -700,12 +254,17 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_quadratus_lumborum_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.1
+      "profondeur_mm": 1.3,
+      "points_pct": 0.3
      },
      {
-      "piece": "musculus_intercostalis_externus_10_sn",
+      "piece": "musculus_iliacus_sn",
       "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_intercostalis_externus_11_sn",
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
     ],
@@ -739,12 +298,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 46.7,
+    "cm3": 39.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -755,13 +314,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_transversus_abdominis_dx",
-      "profondeur_mm": 0.9,
+      "profondeur_mm": 0.8,
       "points_pct": 0.1
      },
      {
       "piece": "musculus_obliquus_internus_abdominis_dx",
       "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_obliquus_externus_abdominis_dx",
@@ -799,12 +358,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 52.2,
+    "cm3": 39.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -816,111 +375,16 @@
      {
       "piece": "musculus_transversus_abdominis_sn",
       "profondeur_mm": 0.8,
-      "points_pct": 0.2
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_obliquus_internus_abdominis_sn",
       "profondeur_mm": 0.6,
       "points_pct": 0.1
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_rectus_abdominis_dx",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 242.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -13
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_obliquus_externus_abdominis_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
-     }
-    ],
-    "tendon_commun": []
-   },
-   "origines_et_terminaisons": {
-    "statut": "estime",
-    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
-   },
-   "morphologie": {
-    "statut": "non_valide",
-    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
-   },
-   "architecture": {
-    "statut": "estime",
-    "note": "Direction des fibres calculée"
-   }
-  },
-  {
-   "id": "musculus_rectus_abdominis_sn",
-   "maillage": {
-    "statut": "mesure",
-    "aretes_ouvertes": 0,
-    "aretes_non_varietes": 0,
-    "aretes_mal_orientees": 0,
-    "faces_dupliquees": 0,
-    "faces_nulles": 0,
-    "auto_intersections": 0,
-    "normales_vers_exterieur": true,
-    "morceaux": 1
-   },
-   "volume": {
-    "statut": "estime",
-    "cm3": 210.8,
-    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
-   },
-   "symetrie": {
-    "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -13
-   },
-   "collisions_os": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": []
-   },
-   "collisions_muscles": {
-    "statut": "mesure",
-    "plus_de_0_5_mm": [
+     },
      {
       "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -954,12 +418,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 32.4,
+    "cm3": 31.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -970,8 +434,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_externus_09_dx",
-      "profondeur_mm": 0.9,
+      "profondeur_mm": 1.2,
       "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_iliocostalis_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1009,7 +478,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -4
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1020,8 +489,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_externus_09_sn",
-      "profondeur_mm": 1.0,
+      "profondeur_mm": 1.2,
       "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_iliocostalis_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1054,12 +528,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 2.4,
+    "cm3": 2.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 8
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1098,12 +572,188 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 2.6,
+    "cm3": 2.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 8
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_coccygeus_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 6.6,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_coccygeus_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 6.6,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_longissimus_thoracis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 409.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_longissimus_thoracis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 409.7,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1142,12 +792,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 83.9,
+    "cm3": 72.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1158,16 +808,16 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_quadratus_lumborum_dx",
-      "profondeur_mm": 1.4,
+      "profondeur_mm": 1.3,
       "points_pct": 0.2
      },
      {
       "piece": "musculus_iliacus_dx",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.2
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      },
      {
-      "piece": "musculus_obliquus_internus_abdominis_dx",
+      "piece": "musculus_intercostalis_internus_11_dx",
       "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
@@ -1202,12 +852,12 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 93.7,
+    "cm3": 72.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1217,18 +867,426 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_iliacus_sn",
-      "profondeur_mm": 1.5,
+      "piece": "musculus_quadratus_lumborum_sn",
+      "profondeur_mm": 1.3,
       "points_pct": 0.2
      },
      {
-      "piece": "musculus_quadratus_lumborum_sn",
+      "piece": "musculus_iliacus_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_intercostalis_internus_11_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculi_transversospinales_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 187.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_latissimus_dorsi_dx",
       "profondeur_mm": 1.5,
-      "points_pct": 0.1
+      "points_pct": 0.2
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculi_transversospinales_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 187.3,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_latissimus_dorsi_sn",
+      "profondeur_mm": 1.5,
+      "points_pct": 0.2
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_iliocostalis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 31,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 184.0,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_serratus_posterior_inferior_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_intercostalis_externus_10_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_intercostalis_externus_11_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_iliocostalis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 31,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 184.0,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_serratus_posterior_inferior_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      },
      {
       "piece": "musculus_intercostalis_externus_10_sn",
       "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_intercostalis_externus_11_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_levator_ani_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 12.6,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_levator_ani_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 12.6,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_rectus_abdominis_dx",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 220.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_obliquus_externus_abdominis_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ],
+    "tendon_commun": []
+   },
+   "origines_et_terminaisons": {
+    "statut": "estime",
+    "note": "Os touchés comparés aux descriptions ; étendue des surfaces non validée"
+   },
+   "morphologie": {
+    "statut": "non_valide",
+    "note": "Contours idéalisés, non comparés à des coupes d’homme musclé"
+   },
+   "architecture": {
+    "statut": "estime",
+    "note": "Direction des fibres calculée"
+   }
+  },
+  {
+   "id": "musculus_rectus_abdominis_sn",
+   "maillage": {
+    "statut": "mesure",
+    "aretes_ouvertes": 0,
+    "aretes_non_varietes": 0,
+    "aretes_mal_orientees": 0,
+    "faces_dupliquees": 0,
+    "faces_nulles": 0,
+    "auto_intersections": 0,
+    "normales_vers_exterieur": true,
+    "morceaux": 1
+   },
+   "volume": {
+    "statut": "estime",
+    "cm3": 220.9,
+    "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
+   },
+   "symetrie": {
+    "statut": "mesure",
+    "ecart_volume_gauche_droite_pct": 0
+   },
+   "collisions_os": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": []
+   },
+   "collisions_muscles": {
+    "statut": "mesure",
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_obliquus_externus_abdominis_sn",
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -1256,7 +1314,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 59,
+    "auto_intersections": 61,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1267,7 +1325,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -14
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1306,35 +1364,29 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 86,
+    "auto_intersections": 61,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 1.2,
+    "cm3": 1.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -14
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "costa_01_sn",
-      "profondeur_mm": 1.3,
-      "points_pct": 0.8
-     }
-    ]
+    "plus_de_0_5_mm": []
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_pectoralis_minor_sn",
-      "profondeur_mm": 0.7,
+      "piece": "musculus_serratus_anterior_sn",
+      "profondeur_mm": 0.6,
       "points_pct": 0.1
      }
     ],
@@ -1362,18 +1414,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 42,
+    "auto_intersections": 46,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.5,
+    "cm3": 2.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 16
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1412,18 +1464,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 48,
+    "auto_intersections": 46,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.9,
+    "cm3": 2.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 16
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1433,14 +1485,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_serratus_anterior_sn",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.3
-     },
-     {
       "piece": "musculus_intercostalis_internus_02_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1473,28 +1520,39 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.9,
+    "cm3": 3.0,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -21
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "costa_04_dx",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.2
+     },
+     {
+      "piece": "cartilago_costalis_04_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_serratus_anterior_dx",
-      "profondeur_mm": 0.7,
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      },
      {
       "piece": "musculus_intercostalis_internus_03_dx",
-      "profondeur_mm": 0.5,
+      "profondeur_mm": 0.6,
       "points_pct": 0.0
      }
     ],
@@ -1522,30 +1580,46 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 54,
+    "auto_intersections": 50,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.3,
+    "cm3": 3.0,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -21
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "costa_04_sn",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.2
+     },
+     {
+      "piece": "cartilago_costalis_04_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_serratus_anterior_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     },
+     {
       "piece": "musculus_intercostalis_internus_03_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.3
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1578,12 +1652,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.4,
+    "cm3": 3.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 26
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1594,8 +1668,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_internus_04_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.7
+      "profondeur_mm": 0.9,
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -1628,12 +1702,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.3,
+    "cm3": 3.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 26
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1644,8 +1718,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_internus_04_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.2
+      "profondeur_mm": 0.9,
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -1678,12 +1752,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.6,
+    "cm3": 3.7,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -14
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1696,6 +1770,11 @@
       "piece": "musculus_intercostalis_internus_05_dx",
       "profondeur_mm": 0.8,
       "points_pct": 1.0
+     },
+     {
+      "piece": "musculus_iliocostalis_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1728,12 +1807,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.1,
+    "cm3": 3.7,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -14
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1745,7 +1824,12 @@
      {
       "piece": "musculus_intercostalis_internus_05_sn",
       "profondeur_mm": 0.8,
-      "points_pct": 0.8
+      "points_pct": 1.0
+     },
+     {
+      "piece": "musculus_iliocostalis_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1778,12 +1862,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.2,
+    "cm3": 4.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -17
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1828,12 +1912,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.5,
+    "cm3": 4.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -17
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1844,8 +1928,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_internus_06_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.5
+      "profondeur_mm": 0.9,
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -1878,12 +1962,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.8,
+    "cm3": 5.0,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1894,18 +1978,18 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_dx",
-      "profondeur_mm": 1.2,
-      "points_pct": 0.0
-     },
-     {
-      "piece": "musculus_intercostalis_internus_07_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.4
+      "profondeur_mm": 1.8,
+      "points_pct": 0.6
      },
      {
       "piece": "musculus_iliocostalis_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 1.5,
+      "points_pct": 0.5
+     },
+     {
+      "piece": "musculus_intercostalis_internus_07_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.4
      }
     ],
     "tendon_commun": []
@@ -1938,12 +2022,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.9,
+    "cm3": 5.0,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -1953,8 +2037,18 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_obliquus_externus_abdominis_sn",
+      "profondeur_mm": 1.8,
+      "points_pct": 0.6
+     },
+     {
+      "piece": "musculus_iliocostalis_sn",
+      "profondeur_mm": 1.5,
+      "points_pct": 0.5
+     },
+     {
       "piece": "musculus_intercostalis_internus_07_sn",
-      "profondeur_mm": 0.8,
+      "profondeur_mm": 0.7,
       "points_pct": 0.4
      }
     ],
@@ -1982,7 +2076,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 13,
+    "auto_intersections": 15,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -1993,7 +2087,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2004,13 +2098,18 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.0
+      "profondeur_mm": 2.0,
+      "points_pct": 10.8
      },
      {
       "piece": "musculus_intercostalis_internus_08_dx",
       "profondeur_mm": 0.8,
       "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_iliocostalis_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -2037,18 +2136,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 15,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.8,
+    "cm3": 4.9,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -2
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2058,14 +2157,19 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_obliquus_externus_abdominis_sn",
+      "profondeur_mm": 2.0,
+      "points_pct": 10.8
+     },
+     {
       "piece": "musculus_intercostalis_internus_08_sn",
       "profondeur_mm": 0.8,
       "points_pct": 0.2
      },
      {
-      "piece": "musculus_obliquus_externus_abdominis_sn",
+      "piece": "musculus_iliocostalis_sn",
       "profondeur_mm": 0.7,
-      "points_pct": 0.3
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -2098,12 +2202,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 7.1,
+    "cm3": 6.7,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -11
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2113,19 +2217,24 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_obliquus_externus_abdominis_dx",
+      "profondeur_mm": 2.0,
+      "points_pct": 8.9
+     },
+     {
       "piece": "musculus_serratus_posterior_inferior_dx",
-      "profondeur_mm": 1.0,
+      "profondeur_mm": 1.2,
       "points_pct": 0.5
      },
      {
-      "piece": "musculus_intercostalis_internus_09_dx",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.2
+      "piece": "musculus_latissimus_dorsi_dx",
+      "profondeur_mm": 1.1,
+      "points_pct": 0.1
      },
      {
-      "piece": "musculus_obliquus_externus_abdominis_dx",
+      "piece": "musculus_intercostalis_internus_09_dx",
       "profondeur_mm": 0.9,
-      "points_pct": 0.8
+      "points_pct": 0.2
      }
     ],
     "tendon_commun": []
@@ -2158,12 +2267,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 6.3,
+    "cm3": 6.7,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -11
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2173,19 +2282,24 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_serratus_posterior_inferior_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.4
+      "piece": "musculus_obliquus_externus_abdominis_sn",
+      "profondeur_mm": 2.0,
+      "points_pct": 8.9
      },
      {
-      "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.9
+      "piece": "musculus_serratus_posterior_inferior_sn",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.5
+     },
+     {
+      "piece": "musculus_latissimus_dorsi_sn",
+      "profondeur_mm": 1.1,
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_internus_09_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "profondeur_mm": 0.9,
+      "points_pct": 0.2
      }
     ],
     "tendon_commun": []
@@ -2218,12 +2332,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 7.7,
+    "cm3": 7.2,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2234,8 +2348,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_dx",
+      "profondeur_mm": 2.3,
+      "points_pct": 8.8
+     },
+     {
+      "piece": "musculus_iliocostalis_dx",
       "profondeur_mm": 1.3,
-      "points_pct": 0.8
+      "points_pct": 1.0
      },
      {
       "piece": "musculus_intercostalis_internus_10_dx",
@@ -2273,12 +2392,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 6.8,
+    "cm3": 7.2,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -12
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2289,22 +2408,17 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 1.1,
+      "profondeur_mm": 2.3,
+      "points_pct": 8.8
+     },
+     {
+      "piece": "musculus_iliocostalis_sn",
+      "profondeur_mm": 1.3,
       "points_pct": 1.0
      },
      {
-      "piece": "musculus_obliquus_internus_abdominis_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
-     },
-     {
-      "piece": "musculus_transversus_abdominis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
-     },
-     {
       "piece": "musculus_intercostalis_internus_10_sn",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.9,
       "points_pct": 0.4
      }
     ],
@@ -2338,12 +2452,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.3,
+    "cm3": 3.1,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -15
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2353,9 +2467,24 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_obliquus_internus_abdominis_dx",
+      "profondeur_mm": 2.6,
+      "points_pct": 2.6
+     },
+     {
+      "piece": "musculus_iliocostalis_dx",
+      "profondeur_mm": 1.7,
+      "points_pct": 1.4
+     },
+     {
       "piece": "musculus_transversus_abdominis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.1
+      "profondeur_mm": 1.1,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "musculus_latissimus_dorsi_dx",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.4
      }
     ],
     "tendon_commun": []
@@ -2388,12 +2517,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.8,
+    "cm3": 3.1,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -15
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2404,13 +2533,23 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_internus_abdominis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.3
+      "profondeur_mm": 2.6,
+      "points_pct": 2.6
+     },
+     {
+      "piece": "musculus_iliocostalis_sn",
+      "profondeur_mm": 1.7,
+      "points_pct": 1.4
      },
      {
       "piece": "musculus_transversus_abdominis_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.2
+      "profondeur_mm": 1.1,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "musculus_latissimus_dorsi_sn",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.4
      }
     ],
     "tendon_commun": []
@@ -2443,16 +2582,22 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 1.5,
+    "cm3": 1.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 13
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "costa_02_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2487,16 +2632,22 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 1.7,
+    "cm3": 1.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 13
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "costa_02_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2531,16 +2682,22 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.0,
+    "cm3": 3.9,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 7
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "cartilago_costalis_02_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2581,24 +2738,30 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.3,
+    "cm3": 3.9,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 7
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "cartilago_costalis_02_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_externus_02_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -2636,7 +2799,7 @@
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 9
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2675,12 +2838,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.8,
+    "cm3": 3.5,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 9
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2688,13 +2851,7 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [
-     {
-      "piece": "musculus_intercostalis_externus_03_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.3
-     }
-    ],
+    "plus_de_0_5_mm": [],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2719,30 +2876,41 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.9,
+    "cm3": 4.3,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 21
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "corpus_sterni",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "costa_04_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_externus_04_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.6
+      "profondeur_mm": 0.8,
+      "points_pct": 0.7
      }
     ],
     "tendon_commun": []
@@ -2769,30 +2937,41 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.7,
+    "cm3": 4.3,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": 21
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "corpus_sterni",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "costa_04_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_externus_04_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.3
+      "profondeur_mm": 0.8,
+      "points_pct": 0.7
      }
     ],
     "tendon_commun": []
@@ -2819,22 +2998,33 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.1,
+    "cm3": 4.2,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "corpus_sterni",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.4
+     },
+     {
+      "piece": "costa_05_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2842,7 +3032,7 @@
      {
       "piece": "musculus_intercostalis_externus_05_dx",
       "profondeur_mm": 0.8,
-      "points_pct": 0.7
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -2869,30 +3059,41 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 3.9,
+    "cm3": 4.2,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "corpus_sterni",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.4
+     },
+     {
+      "piece": "costa_05_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_intercostalis_externus_05_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.5
+      "profondeur_mm": 0.8,
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -2919,18 +3120,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.5,
+    "cm3": 4.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -9
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2940,14 +3141,14 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_intercostalis_externus_06_dx",
+      "piece": "musculus_rectus_abdominis_dx",
       "profondeur_mm": 0.8,
-      "points_pct": 0.9
+      "points_pct": 0.1
      },
      {
-      "piece": "musculus_rectus_abdominis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "piece": "musculus_intercostalis_externus_06_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -2974,18 +3175,18 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 0,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 4.1,
+    "cm3": 4.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -9
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -2995,14 +3196,14 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_intercostalis_externus_06_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.3
+      "piece": "musculus_rectus_abdominis_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
      },
      {
-      "piece": "musculus_rectus_abdominis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "piece": "musculus_intercostalis_externus_06_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.8
      }
     ],
     "tendon_commun": []
@@ -3102,7 +3303,7 @@
      {
       "piece": "musculus_intercostalis_externus_07_sn",
       "profondeur_mm": 0.7,
-      "points_pct": 0.3
+      "points_pct": 0.4
      }
     ],
     "tendon_commun": []
@@ -3135,12 +3336,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 5.9,
+    "cm3": 5.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3149,6 +3350,11 @@
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_obliquus_externus_abdominis_dx",
+      "profondeur_mm": 2.0,
+      "points_pct": 10.9
+     },
      {
       "piece": "musculus_intercostalis_externus_08_dx",
       "profondeur_mm": 0.7,
@@ -3185,12 +3391,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 5.6,
+    "cm3": 5.8,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -5
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3201,12 +3407,12 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 1.0
+      "profondeur_mm": 2.0,
+      "points_pct": 10.9
      },
      {
       "piece": "musculus_intercostalis_externus_08_sn",
-      "profondeur_mm": 0.6,
+      "profondeur_mm": 0.7,
       "points_pct": 0.2
      }
     ],
@@ -3240,24 +3446,30 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 7.1,
+    "cm3": 6.6,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -10
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "cartilago_costalis_09_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.4
+      "profondeur_mm": 2.0,
+      "points_pct": 8.8
      },
      {
       "piece": "musculus_intercostalis_externus_09_dx",
@@ -3295,34 +3507,35 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 6.4,
+    "cm3": 6.6,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -10
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "cartilago_costalis_09_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.8
+      "profondeur_mm": 2.0,
+      "points_pct": 8.8
      },
      {
       "piece": "musculus_intercostalis_externus_09_sn",
       "profondeur_mm": 0.7,
-      "points_pct": 0.2
-     },
-     {
-      "piece": "musculus_transversus_abdominis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "points_pct": 0.3
      }
     ],
     "tendon_commun": []
@@ -3355,12 +3568,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 7.1,
+    "cm3": 6.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -15
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3371,8 +3584,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_dx",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.9
+      "profondeur_mm": 2.0,
+      "points_pct": 7.1
+     },
+     {
+      "piece": "musculus_obliquus_internus_abdominis_dx",
+      "profondeur_mm": 1.1,
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_externus_10_dx",
@@ -3380,14 +3598,9 @@
       "points_pct": 0.4
      },
      {
-      "piece": "musculus_obliquus_internus_abdominis_dx",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.0
-     },
-     {
       "piece": "musculus_transversus_abdominis_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -3420,12 +3633,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 6.0,
+    "cm3": 6.4,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -15
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3436,23 +3649,23 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_obliquus_externus_abdominis_sn",
-      "profondeur_mm": 1.1,
-      "points_pct": 0.3
+      "profondeur_mm": 2.0,
+      "points_pct": 7.1
      },
      {
       "piece": "musculus_obliquus_internus_abdominis_sn",
-      "profondeur_mm": 0.9,
-      "points_pct": 0.3
-     },
-     {
-      "piece": "musculus_transversus_abdominis_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.2
+      "profondeur_mm": 1.1,
+      "points_pct": 0.1
      },
      {
       "piece": "musculus_intercostalis_externus_10_sn",
       "profondeur_mm": 0.8,
       "points_pct": 0.4
+     },
+     {
+      "piece": "musculus_transversus_abdominis_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -3485,12 +3698,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.3,
+    "cm3": 2.2,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -13
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3498,7 +3711,18 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_transversus_abdominis_dx",
+      "profondeur_mm": 2.0,
+      "points_pct": 2.6
+     },
+     {
+      "piece": "musculus_obliquus_internus_abdominis_dx",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.7
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3529,12 +3753,12 @@
    },
    "volume": {
     "statut": "non_valide",
-    "cm3": 2.0,
+    "cm3": 2.2,
     "note": "Aucune comparaison"
    },
    "symetrie": {
     "statut": "mesure",
-    "ecart_volume_gauche_droite_pct": -13
+    "ecart_volume_gauche_droite_pct": 0
    },
    "collisions_os": {
     "statut": "mesure",
@@ -3545,13 +3769,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_transversus_abdominis_sn",
-      "profondeur_mm": 0.7,
-      "points_pct": 0.6
+      "profondeur_mm": 2.0,
+      "points_pct": 2.6
      },
      {
       "piece": "musculus_obliquus_internus_abdominis_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.1
+      "profondeur_mm": 1.2,
+      "points_pct": 0.7
      }
     ],
     "tendon_commun": []

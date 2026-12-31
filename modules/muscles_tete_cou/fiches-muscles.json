@@ -15,9 +15,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 26.1,
+   "volume_cm3": 25.1,
    "encombrement_mm": [
-    86,
+    84,
     57,
     22
    ],
@@ -27,12 +27,12 @@
   "origine_et_terminaison": {
    "texte": "Paroi arrière du pharynx, du crâne au cartilage cricoïde",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.6,
-    "vertebra_cervicalis_2": 2.5,
-    "vertebra_cervicalis_3": 1.5,
-    "vertebra_cervicalis_4": 2.1,
-    "vertebra_cervicalis_5": 2.3,
-    "os_hyoideum": 0.9
+    "vertebra_cervicalis_1": 0.5,
+    "vertebra_cervicalis_2": 2.0,
+    "vertebra_cervicalis_3": 1.7,
+    "vertebra_cervicalis_4": 2.2,
+    "vertebra_cervicalis_5": 2.5,
+    "os_hyoideum": 1.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -50,8 +50,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_longus_capitis_dx": 9,
-    "musculus_longus_capitis_sn": 5
+    "musculus_longus_capitis_dx": 8,
+    "musculus_longus_capitis_sn": 8
    }
   },
   "statut": "incertain",
@@ -73,11 +73,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 5.1,
+   "volume_cm3": 4.8,
    "encombrement_mm": [
-    31,
-    24,
-    21
+    26,
+    26,
+    22
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -101,8 +101,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculi_linguae": 12,
-    "venter_anterior_musculi_digastrici_sn": 9
+    "musculi_linguae": 12
    }
   },
   "statut": "incertain",
@@ -124,11 +123,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 78.7,
+   "volume_cm3": 77.6,
    "encombrement_mm": [
-    73,
-    70,
-    41
+    64,
+    62,
+    40
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -136,37 +135,34 @@
   "origine_et_terminaison": {
    "texte": "Corps de la langue et génio-glosse, de l’épine mentonnière supérieure à la muqueuse",
    "surfaces_de_contact_cm2": {
-    "maxilla_dx": 1.7,
-    "maxilla_sn": 3.1,
-    "mandibula": 2.0,
-    "dens_caninus_inferior_dx": 0.6,
-    "dens_incisivus_lateralis_inferior_dx": 0.3,
-    "dens_incisivus_medialis_inferior_dx": 0.2,
-    "dens_incisivus_medialis_inferior_sn": 0.5,
-    "dens_incisivus_lateralis_inferior_sn": 0.5,
-    "dens_caninus_inferior_sn": 0.6,
-    "dens_premolaris_primus_inferior_sn": 0.7,
-    "dens_caninus_superior_dx": 1.1,
-    "dens_premolaris_primus_superior_dx": 1.4,
+    "maxilla_dx": 2.7,
+    "maxilla_sn": 3.6,
+    "dens_incisivus_lateralis_superior_dx": 0.3,
+    "dens_incisivus_lateralis_superior_sn": 0.4,
+    "dens_caninus_superior_dx": 1.2,
+    "dens_caninus_superior_sn": 1.2,
+    "dens_premolaris_primus_superior_dx": 1.3,
+    "dens_premolaris_primus_superior_sn": 1.5,
     "dens_premolaris_secundus_superior_dx": 1.4,
-    "dens_molaris_primus_superior_dx": 2.0,
-    "dens_molaris_secundus_superior_dx": 2.5,
-    "dens_incisivus_medialis_superior_sn": 0.3,
-    "dens_incisivus_lateralis_superior_sn": 0.9,
-    "dens_caninus_superior_sn": 1.4,
-    "dens_premolaris_primus_superior_sn": 2.4,
-    "dens_premolaris_secundus_superior_sn": 1.6,
-    "dens_molaris_primus_superior_sn": 2.5,
-    "dens_molaris_secundus_superior_sn": 1.2,
-    "dens_premolaris_secundus_inferior_sn": 0.9,
-    "dens_molaris_primus_inferior_sn": 2.4,
-    "dens_molaris_secundus_inferior_sn": 2.1,
+    "dens_premolaris_secundus_superior_sn": 1.2,
+    "dens_molaris_primus_superior_dx": 1.6,
+    "dens_molaris_primus_superior_sn": 1.8,
+    "dens_molaris_secundus_superior_dx": 1.6,
+    "dens_molaris_secundus_superior_sn": 1.5,
+    "processus_alveolaris_maxillae_dx": 3.7,
+    "processus_alveolaris_maxillae_sn": 4.6,
+    "mandibula": 2.4,
+    "dens_caninus_inferior_dx": 0.7,
+    "dens_caninus_inferior_sn": 0.7,
+    "dens_incisivus_lateralis_inferior_dx": 0.2,
+    "dens_incisivus_lateralis_inferior_sn": 0.3,
+    "dens_incisivus_medialis_inferior_dx": 0.3,
+    "dens_incisivus_medialis_inferior_sn": 0.2,
     "dens_premolaris_primus_inferior_dx": 0.8,
-    "dens_premolaris_secundus_inferior_dx": 0.6,
-    "dens_molaris_primus_inferior_dx": 0.2,
-    "processus_alveolaris_maxillae_dx": 3.1,
-    "processus_alveolaris_maxillae_sn": 4.9,
-    "pars_alveolaris_mandibulae": 3.2
+    "dens_premolaris_primus_inferior_sn": 1.0,
+    "dens_premolaris_secundus_inferior_dx": 0.8,
+    "dens_premolaris_secundus_inferior_sn": 0.8,
+    "pars_alveolaris_mandibulae": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -183,7 +179,9 @@
    "compris": null
   },
   "rapports": {
-   "muscles_voisins_pct_de_la_surface": {}
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_geniohyoidei": 2
+   }
   },
   "statut": "incertain",
   "validation": "V2"
@@ -204,11 +202,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 12.5,
+   "volume_cm3": 12.6,
    "encombrement_mm": [
     110,
     31,
-    20
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -217,7 +215,7 @@
    "texte": "Du manubrium à l’os hyoïde et au cartilage thyroïde",
    "surfaces_de_contact_cm2": {
     "manubrium_sterni": 2.3,
-    "clavicula_dx": 1.6,
+    "clavicula_dx": 1.2,
     "os_hyoideum": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -231,13 +229,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 24,
+   "part_de_la_surface_pct": 25,
    "compris": "tendon des muscles sterno-hyoïdien et sterno-thyroïdien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_sternocleidomastoideus_dx": 11,
-    "musculi_sternohyoideus_et_sternothyroideus_sn": 4,
     "musculus_thyrohyoideus_dx": 3
    }
   },
@@ -260,11 +257,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 12.7,
+   "volume_cm3": 12.6,
    "encombrement_mm": [
-    111,
+    110,
     31,
-    17
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -272,9 +269,9 @@
   "origine_et_terminaison": {
    "texte": "Du manubrium à l’os hyoïde et au cartilage thyroïde",
    "surfaces_de_contact_cm2": {
-    "manubrium_sterni": 2.2,
-    "clavicula_sn": 0.8,
-    "os_hyoideum": 1.3
+    "manubrium_sterni": 2.3,
+    "clavicula_sn": 1.2,
+    "os_hyoideum": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -287,14 +284,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 26,
+   "part_de_la_surface_pct": 25,
    "compris": "tendon des muscles sterno-hyoïdien et sterno-thyroïdien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_sternocleidomastoideus_sn": 10,
-    "musculus_thyrohyoideus_sn": 4,
-    "musculi_sternohyoideus_et_sternothyroideus_dx": 3
+    "musculus_sternocleidomastoideus_sn": 11,
+    "musculus_thyrohyoideus_sn": 3
    }
   },
   "statut": "extrapole",
@@ -316,10 +312,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.6,
+   "volume_cm3": 2.8,
    "encombrement_mm": [
-    32,
-    29,
+    36,
+    28,
     8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -329,7 +325,7 @@
    "texte": "Des processus alvéolaires, en regard des molaires, et du raphé ptérygomandibulaire à l’angle de la bouche",
    "surfaces_de_contact_cm2": {
     "maxilla_dx": 1.1,
-    "processus_alveolaris_maxillae_dx": 1.7
+    "processus_alveolaris_maxillae_dx": 1.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -347,9 +343,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_masseter_dx": 7,
-    "musculus_orbicularis_oris": 5,
-    "musculus_pterygoideus_medialis_dx": 4
+    "musculus_masseter_dx": 8,
+    "musculus_pterygoideus_medialis_dx": 4,
+    "musculus_orbicularis_oris": 3
    }
   },
   "statut": "incertain",
@@ -371,10 +367,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.3,
+   "volume_cm3": 2.8,
    "encombrement_mm": [
-    32,
-    26,
+    36,
+    28,
     8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -383,8 +379,8 @@
   "origine_et_terminaison": {
    "texte": "Des processus alvéolaires, en regard des molaires, et du raphé ptérygomandibulaire à l’angle de la bouche",
    "surfaces_de_contact_cm2": {
-    "maxilla_sn": 1.7,
-    "processus_alveolaris_maxillae_sn": 1.7
+    "maxilla_sn": 1.1,
+    "processus_alveolaris_maxillae_sn": 1.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -402,9 +398,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_masseter_sn": 6,
-    "musculi_linguae": 5,
-    "musculus_pterygoideus_medialis_sn": 4
+    "musculus_masseter_sn": 8,
+    "musculus_pterygoideus_medialis_sn": 4,
+    "musculus_orbicularis_oris": 3
    }
   },
   "statut": "extrapole",
@@ -428,8 +424,8 @@
    "forme": null,
    "volume_cm3": 1.5,
    "encombrement_mm": [
-    29,
-    17,
+    28,
+    18,
     8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -453,9 +449,7 @@
    "compris": null
   },
   "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 3
-   }
+   "muscles_voisins_pct_de_la_surface": {}
   },
   "statut": "incertain",
   "validation": "V2"
@@ -476,11 +470,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.6,
+   "volume_cm3": 1.5,
    "encombrement_mm": [
-    29,
+    28,
     18,
-    7
+    8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -503,9 +497,7 @@
    "compris": null
   },
   "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 7
-   }
+   "muscles_voisins_pct_de_la_surface": {}
   },
   "statut": "extrapole",
   "validation": "V2"
@@ -528,7 +520,7 @@
    "forme": null,
    "volume_cm3": 2.0,
    "encombrement_mm": [
-    34,
+    31,
     18,
     9
    ],
@@ -551,15 +543,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 48,
+   "part_de_la_surface_pct": 49,
    "compris": "tendon du muscle hyo-glosse"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_mylohyoideus_dx": 15,
-    "musculi_linguae": 14,
+    "musculus_mylohyoideus_dx": 17,
+    "musculi_linguae": 9,
     "venter_posterior_musculi_digastrici_dx": 7,
-    "venter_anterior_musculi_digastrici_dx": 5,
+    "venter_anterior_musculi_digastrici_dx": 6,
     "musculus_thyrohyoideus_dx": 4
    }
   },
@@ -582,10 +574,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.9,
+   "volume_cm3": 2.0,
    "encombrement_mm": [
-    32,
-    17,
+    31,
+    18,
     9
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -594,7 +586,7 @@
   "origine_et_terminaison": {
    "texte": "De l’os hyoïde au bord de la langue",
    "surfaces_de_contact_cm2": {
-    "os_hyoideum": 2.8
+    "os_hyoideum": 2.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -607,16 +599,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 50,
+   "part_de_la_surface_pct": 49,
    "compris": "tendon du muscle hyo-glosse"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_mylohyoideus_sn": 14,
-    "musculi_linguae": 9,
+    "musculus_mylohyoideus_sn": 17,
+    "musculi_linguae": 8,
     "venter_posterior_musculi_digastrici_sn": 7,
-    "musculus_thyrohyoideus_sn": 4,
-    "venter_anterior_musculi_digastrici_sn": 4
+    "venter_anterior_musculi_digastrici_sn": 6,
+    "musculus_thyrohyoideus_sn": 4
    }
   },
   "statut": "extrapole",
@@ -640,8 +632,8 @@
    "forme": null,
    "volume_cm3": 1.5,
    "encombrement_mm": [
-    34,
-    21,
+    33,
+    22,
     8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -668,7 +660,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 3
+    "musculus_orbicularis_oris": 4
    }
   },
   "statut": "incertain",
@@ -690,9 +682,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 1.4,
+   "volume_cm3": 1.5,
    "encombrement_mm": [
-    34,
+    33,
     22,
     8
    ],
@@ -702,7 +694,7 @@
   "origine_et_terminaison": {
    "texte": "Du bord inférieur de l’orbite à la lèvre supérieure",
    "surfaces_de_contact_cm2": {
-    "maxilla_sn": 1.0
+    "maxilla_sn": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -720,7 +712,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 5
+    "musculus_orbicularis_oris": 4
    }
   },
   "statut": "extrapole",
@@ -742,11 +734,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 9.7,
+   "volume_cm3": 9.5,
    "encombrement_mm": [
-    143,
-    37,
-    18
+    139,
+    38,
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -754,13 +746,13 @@
   "origine_et_terminaison": {
    "texte": "Des processus transverses thoraciques hauts au processus mastoïde et aux processus transverses de C2 à C6",
    "surfaces_de_contact_cm2": {
+    "os_temporale_dx": 0.9,
     "vertebra_thoracica_01": 0.3,
-    "vertebra_cervicalis_2": 0.3,
-    "vertebra_cervicalis_3": 0.6,
-    "vertebra_cervicalis_4": 1.4,
+    "vertebra_cervicalis_2": 0.2,
+    "vertebra_cervicalis_3": 0.7,
+    "vertebra_cervicalis_4": 1.3,
     "vertebra_cervicalis_5": 1.1,
-    "vertebra_cervicalis_6": 0.9,
-    "os_temporale_dx": 1.1
+    "vertebra_cervicalis_6": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -773,15 +765,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 42,
+   "part_de_la_surface_pct": 40,
    "compris": "tendon des muscles longissimus de la tête et du cou"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_splenius_capitis_et_cervicis_dx": 23,
     "musculus_semispinalis_capitis_dx": 20,
-    "musculus_levator_scapulae_dx": 14,
-    "musculus_scalenus_medius_et_posterior_dx": 4
+    "musculus_levator_scapulae_dx": 13,
+    "musculus_scalenus_medius_et_posterior_dx": 4,
+    "musculi_transversospinales_dx": 2
    }
   },
   "statut": "incertain",
@@ -803,11 +796,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 9.8,
+   "volume_cm3": 9.5,
    "encombrement_mm": [
-    136,
-    42,
-    22
+    139,
+    38,
+    19
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -815,15 +808,13 @@
   "origine_et_terminaison": {
    "texte": "Des processus transverses thoraciques hauts au processus mastoïde et aux processus transverses de C2 à C6",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_01": 0.2,
-    "vertebra_thoracica_02": 0.2,
+    "os_temporale_sn": 0.9,
+    "vertebra_thoracica_01": 0.3,
     "vertebra_cervicalis_2": 0.2,
-    "vertebra_cervicalis_3": 0.9,
-    "vertebra_cervicalis_4": 1.1,
+    "vertebra_cervicalis_3": 0.7,
+    "vertebra_cervicalis_4": 1.3,
     "vertebra_cervicalis_5": 1.1,
-    "vertebra_cervicalis_6": 0.8,
-    "os_occipitale": 0.3,
-    "os_temporale_sn": 1.1
+    "vertebra_cervicalis_6": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -836,18 +827,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 43,
+   "part_de_la_surface_pct": 40,
    "compris": "tendon des muscles longissimus de la tête et du cou"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_splenius_capitis_et_cervicis_sn": 25,
+    "musculus_splenius_capitis_et_cervicis_sn": 23,
     "musculus_semispinalis_capitis_sn": 20,
-    "musculus_levator_scapulae_sn": 7,
-    "musculus_obliquus_capitis_superior_sn": 4,
+    "musculus_levator_scapulae_sn": 13,
     "musculus_scalenus_medius_et_posterior_sn": 4,
-    "musculus_sternocleidomastoideus_sn": 2,
-    "venter_posterior_musculi_digastrici_sn": 2
+    "musculi_transversospinales_sn": 2
    }
   },
   "statut": "extrapole",
@@ -869,11 +858,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 5.8,
+   "volume_cm3": 5.7,
    "encombrement_mm": [
-    99,
+    97,
     21,
-    15
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -881,12 +870,12 @@
   "origine_et_terminaison": {
    "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la partie basilaire de l’os occipital",
    "surfaces_de_contact_cm2": {
+    "os_occipitale": 1.7,
     "vertebra_cervicalis_1": 3.4,
-    "vertebra_cervicalis_2": 1.8,
-    "vertebra_cervicalis_3": 1.9,
+    "vertebra_cervicalis_2": 1.7,
+    "vertebra_cervicalis_3": 1.8,
     "vertebra_cervicalis_4": 2.2,
-    "vertebra_cervicalis_5": 0.9,
-    "os_occipitale": 1.7
+    "vertebra_cervicalis_5": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -904,8 +893,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculi_constrictores_pharyngis": 24,
-    "musculus_longus_capitis_sn": 2,
+    "musculi_constrictores_pharyngis": 19,
     "musculus_scalenus_medius_et_posterior_dx": 2
    }
   },
@@ -930,7 +918,7 @@
    "forme": null,
    "volume_cm3": 5.7,
    "encombrement_mm": [
-    95,
+    97,
     21,
     14
    ],
@@ -940,12 +928,12 @@
   "origine_et_terminaison": {
    "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la partie basilaire de l’os occipital",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 3.6,
-    "vertebra_cervicalis_2": 1.6,
-    "vertebra_cervicalis_3": 1.4,
+    "os_occipitale": 1.7,
+    "vertebra_cervicalis_1": 3.4,
+    "vertebra_cervicalis_2": 1.7,
+    "vertebra_cervicalis_3": 1.8,
     "vertebra_cervicalis_4": 2.2,
-    "vertebra_cervicalis_5": 0.9,
-    "os_occipitale": 1.8
+    "vertebra_cervicalis_5": 1.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -958,14 +946,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 46,
+   "part_de_la_surface_pct": 44,
    "compris": "tendon du muscle long de la tête"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculi_constrictores_pharyngis": 11,
-    "musculus_scalenus_medius_et_posterior_sn": 3,
-    "musculus_longus_capitis_dx": 2
+    "musculi_constrictores_pharyngis": 18,
+    "musculus_scalenus_medius_et_posterior_sn": 2
    }
   },
   "statut": "extrapole",
@@ -987,7 +974,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.7,
+   "volume_cm3": 4.8,
    "encombrement_mm": [
     46,
     19,
@@ -999,8 +986,8 @@
   "origine_et_terminaison": {
    "texte": "Devant les corps vertébraux, de l’atlas à T3",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_5": 2.7,
-    "vertebra_cervicalis_6": 3.3,
+    "vertebra_cervicalis_5": 2.6,
+    "vertebra_cervicalis_6": 3.4,
     "vertebra_cervicalis_7": 2.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1019,8 +1006,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_scalenus_anterior_dx": 10,
-    "musculi_constrictores_pharyngis": 5
+    "musculus_scalenus_anterior_dx": 11,
+    "musculi_constrictores_pharyngis": 4
    }
   },
   "statut": "incertain",
@@ -1042,11 +1029,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.4,
+   "volume_cm3": 4.8,
    "encombrement_mm": [
     46,
-    18,
-    12
+    19,
+    13
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1054,9 +1041,9 @@
   "origine_et_terminaison": {
    "texte": "Devant les corps vertébraux, de l’atlas à T3",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_5": 1.9,
-    "vertebra_cervicalis_6": 4.3,
-    "vertebra_cervicalis_7": 2.0
+    "vertebra_cervicalis_5": 2.6,
+    "vertebra_cervicalis_6": 3.4,
+    "vertebra_cervicalis_7": 2.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1069,12 +1056,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 29,
+   "part_de_la_surface_pct": 30,
    "compris": "tendon du muscle long du cou"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_scalenus_anterior_sn": 9
+    "musculus_scalenus_anterior_sn": 11,
+    "musculi_constrictores_pharyngis": 3
    }
   },
   "statut": "extrapole",
@@ -1096,11 +1084,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 28.7,
+   "volume_cm3": 30.4,
    "encombrement_mm": [
     72,
-    45,
-    24
+    47,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1110,8 +1098,8 @@
    "surfaces_de_contact_cm2": {
     "os_temporale_dx": 0.2,
     "os_zygomaticum_dx": 3.1,
-    "mandibula": 19.1,
-    "pars_alveolaris_mandibulae": 3.2
+    "mandibula": 18.2,
+    "pars_alveolaris_mandibulae": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1124,14 +1112,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 44,
+   "part_de_la_surface_pct": 42,
    "compris": "tendon du masséter"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_temporalis_dx": 4,
-    "musculus_pterygoideus_medialis_dx": 3,
-    "musculus_buccinator_dx": 2
+    "musculus_temporalis_dx": 3,
+    "musculus_buccinator_dx": 2,
+    "musculus_pterygoideus_medialis_dx": 2
    }
   },
   "statut": "incertain",
@@ -1153,11 +1141,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 28.5,
+   "volume_cm3": 30.4,
    "encombrement_mm": [
-    74,
-    46,
-    23
+    72,
+    47,
+    25
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1166,9 +1154,9 @@
    "texte": "De l’arcade zygomatique à la face latérale de la branche et à l’angle de la mandibule",
    "surfaces_de_contact_cm2": {
     "os_temporale_sn": 0.2,
-    "os_zygomaticum_sn": 3.0,
-    "mandibula": 18.8,
-    "pars_alveolaris_mandibulae": 2.2
+    "os_zygomaticum_sn": 3.1,
+    "mandibula": 18.2,
+    "pars_alveolaris_mandibulae": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1186,7 +1174,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_temporalis_sn": 4,
+    "musculus_temporalis_sn": 3,
+    "musculus_buccinator_sn": 2,
     "musculus_pterygoideus_medialis_sn": 2
    }
   },
@@ -1211,9 +1200,9 @@
    "forme": null,
    "volume_cm3": 1.2,
    "encombrement_mm": [
-    31,
+    32,
     15,
-    8
+    7
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1221,10 +1210,10 @@
   "origine_et_terminaison": {
    "texte": "De la fosse incisive de la mandibule à la peau du menton",
    "surfaces_de_contact_cm2": {
-    "mandibula": 2.4,
-    "dens_caninus_inferior_dx": 0.3,
+    "mandibula": 2.6,
+    "dens_caninus_inferior_dx": 0.4,
     "dens_premolaris_primus_inferior_dx": 0.5,
-    "pars_alveolaris_mandibulae": 3.0
+    "pars_alveolaris_mandibulae": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1242,8 +1231,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 10,
-    "musculus_mentalis_sn": 3
+    "musculus_orbicularis_oris": 8
    }
   },
   "statut": "incertain",
@@ -1265,11 +1253,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 0.9,
+   "volume_cm3": 1.2,
    "encombrement_mm": [
-    29,
-    14,
-    8
+    32,
+    15,
+    7
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1277,10 +1265,10 @@
   "origine_et_terminaison": {
    "texte": "De la fosse incisive de la mandibule à la peau du menton",
    "surfaces_de_contact_cm2": {
-    "mandibula": 3.0,
-    "dens_caninus_inferior_sn": 0.5,
-    "dens_premolaris_primus_inferior_sn": 0.3,
-    "pars_alveolaris_mandibulae": 3.0
+    "mandibula": 2.6,
+    "dens_caninus_inferior_sn": 0.4,
+    "dens_premolaris_primus_inferior_sn": 0.5,
+    "pars_alveolaris_mandibulae": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1298,8 +1286,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 11,
-    "musculus_mentalis_dx": 3
+    "musculus_orbicularis_oris": 8
    }
   },
   "statut": "extrapole",
@@ -1321,10 +1308,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.5,
    "encombrement_mm": [
-    35,
-    25,
+    36,
+    24,
     16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -1334,8 +1321,8 @@
    "texte": "De la ligne mylo-hyoïdienne de la mandibule à l’os hyoïde et au raphé médian",
    "surfaces_de_contact_cm2": {
     "mandibula": 4.3,
-    "os_hyoideum": 1.3,
-    "pars_alveolaris_mandibulae": 4.1
+    "pars_alveolaris_mandibulae": 4.0,
+    "os_hyoideum": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1378,11 +1365,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.7,
+   "volume_cm3": 3.5,
    "encombrement_mm": [
-    35,
-    25,
-    15
+    36,
+    24,
+    16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1390,10 +1377,9 @@
   "origine_et_terminaison": {
    "texte": "De la ligne mylo-hyoïdienne de la mandibule à l’os hyoïde et au raphé médian",
    "surfaces_de_contact_cm2": {
-    "mandibula": 4.0,
-    "os_hyoideum": 1.2,
-    "dens_molaris_secundus_inferior_sn": 0.5,
-    "pars_alveolaris_mandibulae": 3.8
+    "mandibula": 4.3,
+    "pars_alveolaris_mandibulae": 4.0,
+    "os_hyoideum": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1406,12 +1392,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 26,
+   "part_de_la_surface_pct": 27,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "venter_anterior_musculi_digastrici_sn": 21,
+    "venter_anterior_musculi_digastrici_sn": 22,
     "musculus_hyoglossus_sn": 10,
     "musculi_sternohyoideus_et_sternothyroideus_sn": 6,
     "musculus_thyrohyoideus_sn": 3
@@ -1436,9 +1422,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.3,
+   "volume_cm3": 6.4,
    "encombrement_mm": [
-    54,
+    55,
     17,
     16
    ],
@@ -1448,7 +1434,7 @@
   "origine_et_terminaison": {
    "texte": "De l’épine de l’axis au processus transverse de l’atlas",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 2.7,
+    "vertebra_cervicalis_1": 2.8,
     "vertebra_cervicalis_2": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1467,9 +1453,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_capitis_posterior_major_dx": 7,
-    "musculus_levator_scapulae_dx": 7,
-    "musculi_transversospinales_dx": 3,
+    "musculus_rectus_capitis_posterior_major_dx": 8,
+    "musculus_levator_scapulae_dx": 6,
+    "musculi_transversospinales_dx": 4,
     "musculus_obliquus_capitis_superior_dx": 2,
     "venter_posterior_musculi_digastrici_dx": 2
    }
@@ -1493,9 +1479,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 6.0,
+   "volume_cm3": 6.4,
    "encombrement_mm": [
-    53,
+    55,
     17,
     16
    ],
@@ -1505,8 +1491,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine de l’axis au processus transverse de l’atlas",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 2.9,
-    "vertebra_cervicalis_2": 1.3
+    "vertebra_cervicalis_1": 2.8,
+    "vertebra_cervicalis_2": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1519,14 +1505,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 28,
+   "part_de_la_surface_pct": 34,
    "compris": "tendon du muscle oblique inférieur de la tête"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_capitis_posterior_major_sn": 5,
-    "musculus_levator_scapulae_sn": 5,
-    "musculus_obliquus_capitis_superior_sn": 3
+    "musculus_rectus_capitis_posterior_major_sn": 8,
+    "musculus_levator_scapulae_sn": 6,
+    "musculi_transversospinales_sn": 4,
+    "musculus_obliquus_capitis_superior_sn": 2,
+    "venter_posterior_musculi_digastrici_sn": 2
    }
   },
   "statut": "extrapole",
@@ -1560,9 +1548,9 @@
   "origine_et_terminaison": {
    "texte": "Du processus transverse de l’atlas à l’os occipital, entre les lignes nuchales",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.8,
-    "os_occipitale": 6.1,
-    "os_temporale_dx": 0.3
+    "os_occipitale": 6.0,
+    "os_temporale_dx": 0.4,
+    "vertebra_cervicalis_1": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1582,7 +1570,7 @@
    "muscles_voisins_pct_de_la_surface": {
     "venter_posterior_musculi_digastrici_dx": 11,
     "musculus_rectus_capitis_posterior_major_dx": 8,
-    "musculus_longissimus_capitis_et_cervicis_dx": 7,
+    "musculus_longissimus_capitis_et_cervicis_dx": 6,
     "musculus_obliquus_capitis_inferior_dx": 3
    }
   },
@@ -1605,11 +1593,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.9,
+   "volume_cm3": 2.3,
    "encombrement_mm": [
     44,
-    15,
-    15
+    14,
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1617,8 +1605,9 @@
   "origine_et_terminaison": {
    "texte": "Du processus transverse de l’atlas à l’os occipital, entre les lignes nuchales",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 1.0,
-    "os_occipitale": 6.3
+    "os_occipitale": 6.0,
+    "os_temporale_sn": 0.4,
+    "vertebra_cervicalis_1": 0.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1631,15 +1620,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 55,
    "compris": "tendon du muscle oblique supérieur de la tête"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "venter_posterior_musculi_digastrici_sn": 14,
-    "musculus_longissimus_capitis_et_cervicis_sn": 10,
-    "musculus_rectus_capitis_posterior_major_sn": 7,
-    "musculus_splenius_capitis_et_cervicis_sn": 7,
+    "venter_posterior_musculi_digastrici_sn": 11,
+    "musculus_rectus_capitis_posterior_major_sn": 8,
+    "musculus_longissimus_capitis_et_cervicis_sn": 6,
     "musculus_obliquus_capitis_inferior_sn": 3
    }
   },
@@ -1666,7 +1654,7 @@
    "encombrement_mm": [
     52,
     39,
-    13
+    12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1712,11 +1700,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 4.1,
+   "volume_cm3": 4.0,
    "encombrement_mm": [
-    53,
-    40,
-    13
+    52,
+    39,
+    12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1724,7 +1712,7 @@
   "origine_et_terminaison": {
    "texte": "Anneau autour de la fente des paupières, attaché en dedans à l’os frontal et au maxillaire",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 2.6
+    "os_frontale": 2.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1762,11 +1750,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 16.2,
+   "volume_cm3": 15.8,
    "encombrement_mm": [
-    75,
-    44,
-    31
+    74,
+    42,
+    28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1774,24 +1762,22 @@
   "origine_et_terminaison": {
    "texte": "Anneau dans l’épaisseur des lèvres, sans attache à l’os",
    "surfaces_de_contact_cm2": {
-    "maxilla_dx": 0.2,
-    "maxilla_sn": 0.2,
-    "mandibula": 0.3,
-    "dens_caninus_inferior_dx": 0.8,
-    "dens_incisivus_lateralis_inferior_dx": 0.6,
-    "dens_incisivus_medialis_inferior_dx": 0.6,
-    "dens_incisivus_medialis_inferior_sn": 0.8,
+    "dens_incisivus_medialis_superior_dx": 1.2,
+    "dens_incisivus_medialis_superior_sn": 1.3,
+    "dens_incisivus_lateralis_superior_dx": 1.2,
+    "dens_incisivus_lateralis_superior_sn": 1.1,
+    "dens_caninus_superior_dx": 1.3,
+    "dens_caninus_superior_sn": 1.2,
+    "processus_alveolaris_maxillae_dx": 1.6,
+    "processus_alveolaris_maxillae_sn": 1.6,
+    "mandibula": 0.4,
+    "dens_caninus_inferior_dx": 0.9,
+    "dens_caninus_inferior_sn": 0.8,
+    "dens_incisivus_lateralis_inferior_dx": 0.8,
     "dens_incisivus_lateralis_inferior_sn": 0.9,
-    "dens_caninus_inferior_sn": 1.2,
-    "dens_premolaris_primus_inferior_sn": 0.7,
-    "dens_incisivus_medialis_superior_dx": 1.4,
-    "dens_incisivus_lateralis_superior_dx": 1.4,
-    "dens_caninus_superior_dx": 1.6,
-    "dens_incisivus_medialis_superior_sn": 0.9,
-    "dens_incisivus_lateralis_superior_sn": 0.5,
-    "dens_caninus_superior_sn": 0.3,
-    "processus_alveolaris_maxillae_dx": 2.1,
-    "pars_alveolaris_mandibulae": 1.5
+    "dens_incisivus_medialis_inferior_dx": 0.8,
+    "dens_incisivus_medialis_inferior_sn": 0.7,
+    "pars_alveolaris_mandibulae": 1.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1829,7 +1815,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 7.2,
+   "volume_cm3": 7.0,
    "encombrement_mm": [
     43,
     22,
@@ -1845,7 +1831,7 @@
     "os_temporale_dx": 0.9,
     "maxilla_dx": 0.8,
     "os_palatinum_dx": 0.2,
-    "mandibula": 3.1
+    "mandibula": 2.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1858,13 +1844,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 45,
+   "part_de_la_surface_pct": 44,
    "compris": "tendon du muscle ptérygoïdien latéral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pterygoideus_medialis_dx": 11,
-    "musculus_temporalis_dx": 10
+    "musculus_temporalis_dx": 12,
+    "musculus_pterygoideus_medialis_dx": 11
    }
   },
   "statut": "incertain",
@@ -1886,11 +1872,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 7.6,
+   "volume_cm3": 7.0,
    "encombrement_mm": [
-    40,
-    24,
-    19
+    43,
+    22,
+    16
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1898,10 +1884,11 @@
   "origine_et_terminaison": {
    "texte": "De la grande aile du sphénoïde et de la lame latérale du processus ptérygoïde au col de la mandibule",
    "surfaces_de_contact_cm2": {
-    "os_sphenoideum": 4.9,
-    "os_temporale_sn": 0.8,
-    "maxilla_sn": 0.2,
-    "mandibula": 2.4
+    "os_sphenoideum": 4.2,
+    "os_temporale_sn": 0.9,
+    "maxilla_sn": 0.8,
+    "os_palatinum_sn": 0.2,
+    "mandibula": 2.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1914,13 +1901,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 42,
+   "part_de_la_surface_pct": 44,
    "compris": "tendon du muscle ptérygoïdien latéral"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_temporalis_sn": 14,
-    "musculus_pterygoideus_medialis_sn": 12
+    "musculus_temporalis_sn": 12,
+    "musculus_pterygoideus_medialis_sn": 11
    }
   },
   "statut": "extrapole",
@@ -1942,11 +1929,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.5,
+   "volume_cm3": 11.1,
    "encombrement_mm": [
     54,
     33,
-    22
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -1957,8 +1944,8 @@
     "os_sphenoideum": 3.8,
     "maxilla_dx": 5.4,
     "os_palatinum_dx": 0.5,
-    "mandibula": 9.2,
-    "processus_alveolaris_maxillae_dx": 3.2
+    "processus_alveolaris_maxillae_dx": 3.1,
+    "mandibula": 8.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2000,9 +1987,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.0,
+   "volume_cm3": 11.1,
    "encombrement_mm": [
-    51,
+    54,
     33,
     21
    ],
@@ -2012,11 +1999,11 @@
   "origine_et_terminaison": {
    "texte": "De la fosse ptérygoïde à la face médiale de l’angle de la mandibule",
    "surfaces_de_contact_cm2": {
-    "os_sphenoideum": 4.4,
-    "maxilla_sn": 4.2,
-    "os_palatinum_sn": 0.9,
-    "mandibula": 9.4,
-    "processus_alveolaris_maxillae_sn": 3.2
+    "os_sphenoideum": 3.8,
+    "maxilla_sn": 5.4,
+    "os_palatinum_sn": 0.5,
+    "processus_alveolaris_maxillae_sn": 3.1,
+    "mandibula": 8.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2029,13 +2016,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 36,
+   "part_de_la_surface_pct": 38,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_pterygoideus_lateralis_sn": 8,
-    "musculi_linguae": 4,
+    "musculus_pterygoideus_lateralis_sn": 6,
+    "musculi_linguae": 5,
     "musculus_masseter_sn": 4
    }
   },
@@ -2058,9 +2045,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.9,
    "encombrement_mm": [
-    43,
+    45,
     22,
     13
    ],
@@ -2070,8 +2057,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine de l’axis à la partie latérale de la ligne nuchale inférieure",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_2": 0.3,
-    "os_occipitale": 2.4
+    "os_occipitale": 2.4,
+    "vertebra_cervicalis_2": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2092,7 +2079,6 @@
     "musculus_rectus_capitis_posterior_minor_dx": 13,
     "musculus_obliquus_capitis_inferior_dx": 9,
     "musculus_obliquus_capitis_superior_dx": 7,
-    "musculus_rectus_capitis_posterior_major_sn": 3,
     "musculus_semispinalis_capitis_dx": 3
    }
   },
@@ -2115,11 +2101,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.5,
+   "volume_cm3": 3.9,
    "encombrement_mm": [
-    48,
-    20,
-    12
+    45,
+    22,
+    13
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2127,8 +2113,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épine de l’axis à la partie latérale de la ligne nuchale inférieure",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_2": 0.3,
-    "os_occipitale": 2.3
+    "os_occipitale": 2.4,
+    "vertebra_cervicalis_2": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2141,13 +2127,13 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 48,
+   "part_de_la_surface_pct": 52,
    "compris": "tendon du muscle grand droit postérieur de la tête"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_capitis_posterior_minor_sn": 15,
-    "musculus_obliquus_capitis_inferior_sn": 7,
+    "musculus_rectus_capitis_posterior_minor_sn": 13,
+    "musculus_obliquus_capitis_inferior_sn": 9,
     "musculus_obliquus_capitis_superior_sn": 7,
     "musculus_semispinalis_capitis_sn": 3
    }
@@ -2174,7 +2160,7 @@
    "volume_cm3": 3.3,
    "encombrement_mm": [
     35,
-    26,
+    27,
     12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2183,8 +2169,8 @@
   "origine_et_terminaison": {
    "texte": "Du tubercule postérieur de l’atlas à la partie médiale de la ligne nuchale inférieure",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.7,
-    "os_occipitale": 6.0
+    "os_occipitale": 6.0,
+    "vertebra_cervicalis_1": 0.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2202,8 +2188,8 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_capitis_posterior_minor_sn": 15,
     "musculus_rectus_capitis_posterior_major_dx": 13,
+    "musculus_rectus_capitis_posterior_minor_sn": 13,
     "musculus_semispinalis_capitis_dx": 2
    }
   },
@@ -2228,9 +2214,9 @@
    "forme": null,
    "volume_cm3": 3.3,
    "encombrement_mm": [
-    37,
-    30,
-    11
+    35,
+    27,
+    12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2238,8 +2224,8 @@
   "origine_et_terminaison": {
    "texte": "Du tubercule postérieur de l’atlas à la partie médiale de la ligne nuchale inférieure",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.7,
-    "os_occipitale": 7.9
+    "os_occipitale": 6.0,
+    "vertebra_cervicalis_1": 0.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2252,13 +2238,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 55,
+   "part_de_la_surface_pct": 58,
    "compris": "tendon du muscle petit droit postérieur de la tête"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_capitis_posterior_major_sn": 14,
-    "musculus_rectus_capitis_posterior_minor_dx": 13
+    "musculus_rectus_capitis_posterior_major_sn": 13,
+    "musculus_rectus_capitis_posterior_minor_dx": 13,
+    "musculus_semispinalis_capitis_sn": 2
    }
   },
   "statut": "extrapole",
@@ -2284,7 +2271,7 @@
    "encombrement_mm": [
     16,
     8,
-    5
+    6
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2292,7 +2279,7 @@
   "origine_et_terminaison": {
    "texte": "De l’anneau tendineux commun au bas du globe",
    "surfaces_de_contact_cm2": {
-    "os_ethmoideum": 0.2
+    "os_ethmoideum": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2335,7 +2322,7 @@
    "volume_cm3": 0.3,
    "encombrement_mm": [
     16,
-    9,
+    8,
     6
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2344,7 +2331,7 @@
   "origine_et_terminaison": {
    "texte": "De l’anneau tendineux commun au bas du globe",
    "surfaces_de_contact_cm2": {
-    "os_ethmoideum": 0.6
+    "os_ethmoideum": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2362,7 +2349,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_medialis_sn": 6
+    "musculus_rectus_medialis_sn": 10
    }
   },
   "statut": "extrapole",
@@ -2396,7 +2383,7 @@
   "origine_et_terminaison": {
    "texte": "De l’anneau tendineux commun au bord temporal du globe",
    "surfaces_de_contact_cm2": {
-    "os_sphenoideum": 0.8
+    "os_sphenoideum": 0.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2437,8 +2424,8 @@
    "volume_cm3": 0.3,
    "encombrement_mm": [
     18,
-    8,
-    5
+    7,
+    4
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2497,7 +2484,7 @@
    "texte": "De l’anneau tendineux commun au bord nasal du globe",
    "surfaces_de_contact_cm2": {
     "os_frontale": 0.5,
-    "os_ethmoideum": 1.2
+    "os_ethmoideum": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2539,8 +2526,8 @@
    "forme": null,
    "volume_cm3": 0.4,
    "encombrement_mm": [
-    20,
-    13,
+    18,
+    12,
     5
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2549,8 +2536,8 @@
   "origine_et_terminaison": {
    "texte": "De l’anneau tendineux commun au bord nasal du globe",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 1.2,
-    "os_ethmoideum": 1.4
+    "os_frontale": 0.5,
+    "os_ethmoideum": 1.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2568,7 +2555,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_rectus_inferior_sn": 6
+    "musculus_rectus_inferior_sn": 7
    }
   },
   "statut": "extrapole",
@@ -2644,7 +2631,7 @@
    "encombrement_mm": [
     16,
     8,
-    7
+    5
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2652,7 +2639,7 @@
   "origine_et_terminaison": {
    "texte": "De l’anneau tendineux commun au haut du globe",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 1.9
+    "os_frontale": 1.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2690,10 +2677,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.9,
+   "volume_cm3": 12.8,
    "encombrement_mm": [
-    67,
-    25,
+    68,
+    27,
     21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2702,7 +2689,7 @@
   "origine_et_terminaison": {
    "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la première côte",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 3.1,
+    "costa_01_dx": 3.2,
     "vertebra_cervicalis_5": 0.2,
     "vertebra_cervicalis_6": 0.4
    },
@@ -2745,10 +2732,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.8,
+   "volume_cm3": 12.8,
    "encombrement_mm": [
-    66,
-    25,
+    68,
+    27,
     21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -2757,9 +2744,9 @@
   "origine_et_terminaison": {
    "texte": "Des tubercules antérieurs des processus transverses de C3 à C6 à la première côte",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 3.4,
+    "costa_01_sn": 3.2,
     "vertebra_cervicalis_5": 0.2,
-    "vertebra_cervicalis_6": 0.6
+    "vertebra_cervicalis_6": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2800,11 +2787,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.7,
+   "volume_cm3": 12.2,
    "encombrement_mm": [
-    83,
-    25,
-    20
+    82,
+    27,
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2812,10 +2799,10 @@
   "origine_et_terminaison": {
    "texte": "Des tubercules postérieurs des processus transverses aux deux premières côtes",
    "surfaces_de_contact_cm2": {
-    "costa_01_dx": 3.1,
-    "vertebra_cervicalis_3": 0.4,
-    "vertebra_cervicalis_4": 0.7,
-    "vertebra_cervicalis_5": 0.7,
+    "costa_01_dx": 3.3,
+    "vertebra_cervicalis_3": 0.5,
+    "vertebra_cervicalis_4": 0.6,
+    "vertebra_cervicalis_5": 0.8,
     "vertebra_cervicalis_6": 0.6,
     "vertebra_cervicalis_7": 0.4
    },
@@ -2836,7 +2823,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_scalenus_anterior_dx": 9,
-    "musculus_longissimus_capitis_et_cervicis_dx": 6,
+    "musculus_longissimus_capitis_et_cervicis_dx": 5,
     "musculus_levator_scapulae_dx": 4,
     "musculus_longus_capitis_dx": 2
    }
@@ -2860,11 +2847,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 11.3,
+   "volume_cm3": 12.2,
    "encombrement_mm": [
-    79,
-    25,
-    20
+    82,
+    27,
+    21
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2872,12 +2859,12 @@
   "origine_et_terminaison": {
    "texte": "Des tubercules postérieurs des processus transverses aux deux premières côtes",
    "surfaces_de_contact_cm2": {
-    "costa_01_sn": 3.0,
+    "costa_01_sn": 3.3,
     "vertebra_cervicalis_3": 0.5,
-    "vertebra_cervicalis_4": 1.0,
-    "vertebra_cervicalis_5": 1.1,
+    "vertebra_cervicalis_4": 0.6,
+    "vertebra_cervicalis_5": 0.8,
     "vertebra_cervicalis_6": 0.6,
-    "vertebra_cervicalis_7": 0.7
+    "vertebra_cervicalis_7": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2890,14 +2877,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 51,
+   "part_de_la_surface_pct": 49,
    "compris": "tendon des muscles scalènes moyen et postérieur"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_scalenus_anterior_sn": 9,
-    "musculus_longissimus_capitis_et_cervicis_sn": 6,
-    "musculus_levator_scapulae_sn": 3,
+    "musculus_longissimus_capitis_et_cervicis_sn": 5,
+    "musculus_levator_scapulae_sn": 4,
     "musculus_longus_capitis_sn": 2
    }
   },
@@ -2920,11 +2907,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 59.2,
+   "volume_cm3": 59.6,
    "encombrement_mm": [
-    158,
-    62,
-    28
+    157,
+    60,
+    30
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2932,12 +2919,12 @@
   "origine_et_terminaison": {
    "texte": "Des processus transverses thoraciques hauts et des processus articulaires du cou à l’os occipital, entre les lignes nuchales",
    "surfaces_de_contact_cm2": {
+    "os_occipitale": 3.0,
     "vertebra_thoracica_01": 1.2,
-    "vertebra_thoracica_02": 0.3,
-    "vertebra_cervicalis_4": 0.6,
-    "vertebra_cervicalis_5": 0.3,
-    "vertebra_cervicalis_7": 0.5,
-    "os_occipitale": 3.0
+    "vertebra_thoracica_02": 0.2,
+    "vertebra_cervicalis_4": 0.5,
+    "vertebra_cervicalis_5": 0.2,
+    "vertebra_cervicalis_7": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -2956,8 +2943,8 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_splenius_capitis_et_cervicis_dx": 23,
-    "musculi_transversospinales_dx": 17,
-    "musculus_trapezius_dx": 9,
+    "musculi_transversospinales_dx": 18,
+    "musculus_trapezius_dx": 10,
     "musculus_longissimus_capitis_et_cervicis_dx": 7
    }
   },
@@ -2980,11 +2967,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 59.0,
+   "volume_cm3": 59.6,
    "encombrement_mm": [
-    156,
-    58,
-    32
+    157,
+    60,
+    30
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -2992,12 +2979,12 @@
   "origine_et_terminaison": {
    "texte": "Des processus transverses thoraciques hauts et des processus articulaires du cou à l’os occipital, entre les lignes nuchales",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_01": 1.6,
-    "vertebra_thoracica_02": 0.4,
-    "vertebra_cervicalis_4": 0.6,
-    "vertebra_cervicalis_5": 0.6,
-    "vertebra_cervicalis_7": 0.7,
-    "os_occipitale": 3.1
+    "os_occipitale": 3.0,
+    "vertebra_thoracica_01": 1.2,
+    "vertebra_thoracica_02": 0.2,
+    "vertebra_cervicalis_4": 0.5,
+    "vertebra_cervicalis_5": 0.2,
+    "vertebra_cervicalis_7": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3010,7 +2997,7 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 9,
+   "part_de_la_surface_pct": 10,
    "compris": "tendon du muscle semi-épineux de la tête"
   },
   "rapports": {
@@ -3040,9 +3027,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 37.8,
+   "volume_cm3": 37.7,
    "encombrement_mm": [
-    151,
+    147,
     57,
     24
    ],
@@ -3052,10 +3039,10 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des épines thoraciques hautes au processus mastoïde, à l’os occipital et aux premières vertèbres du cou",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_01": 0.7,
+    "os_temporale_dx": 5.0,
+    "vertebra_thoracica_01": 0.6,
     "vertebra_thoracica_02": 1.5,
-    "costa_02_dx": 0.2,
-    "os_temporale_dx": 5.4
+    "costa_02_dx": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3074,7 +3061,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_semispinalis_capitis_dx": 27,
-    "musculus_trapezius_dx": 15,
+    "musculus_trapezius_dx": 16,
     "musculus_longissimus_capitis_et_cervicis_dx": 11,
     "musculus_levator_scapulae_dx": 6,
     "musculus_sternocleidomastoideus_dx": 3
@@ -3099,11 +3086,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 35.0,
+   "volume_cm3": 37.7,
    "encombrement_mm": [
-    142,
-    56,
-    25
+    147,
+    57,
+    24
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3111,11 +3098,10 @@
   "origine_et_terminaison": {
    "texte": "Du ligament nuchal et des épines thoraciques hautes au processus mastoïde, à l’os occipital et aux premières vertèbres du cou",
    "surfaces_de_contact_cm2": {
-    "vertebra_thoracica_01": 0.8,
-    "vertebra_thoracica_02": 1.3,
-    "costa_02_sn": 0.3,
-    "os_occipitale": 0.2,
-    "os_temporale_sn": 3.3
+    "os_temporale_sn": 5.0,
+    "vertebra_thoracica_01": 0.6,
+    "vertebra_thoracica_02": 1.5,
+    "costa_02_sn": 0.4
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3128,15 +3114,16 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 12,
+   "part_de_la_surface_pct": 14,
    "compris": "tendon des muscles splénius"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_semispinalis_capitis_sn": 29,
-    "musculus_trapezius_sn": 17,
-    "musculus_longissimus_capitis_et_cervicis_sn": 13,
-    "musculus_levator_scapulae_sn": 5
+    "musculus_semispinalis_capitis_sn": 27,
+    "musculus_trapezius_sn": 16,
+    "musculus_longissimus_capitis_et_cervicis_sn": 11,
+    "musculus_levator_scapulae_sn": 6,
+    "musculus_sternocleidomastoideus_sn": 3
    }
   },
   "statut": "extrapole",
@@ -3158,11 +3145,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 63.7,
+   "volume_cm3": 62.8,
    "encombrement_mm": [
-    183,
-    41,
-    35
+    181,
+    39,
+    37
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3183,9 +3170,9 @@
   "origine_et_terminaison": {
    "texte": "Du manubrium et du tiers médial de la clavicule au processus mastoïde",
    "surfaces_de_contact_cm2": {
-    "manubrium_sterni": 2.6,
-    "clavicula_dx": 2.3,
-    "os_temporale_dx": 3.8
+    "os_temporale_dx": 3.6,
+    "manubrium_sterni": 2.4,
+    "clavicula_dx": 2.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3198,14 +3185,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 27,
+   "part_de_la_surface_pct": 28,
    "compris": "tendon du muscle sterno-cléido-mastoïdien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculi_sternohyoideus_et_sternothyroideus_dx": 4,
     "musculus_splenius_capitis_et_cervicis_dx": 3,
-    "musculus_pectoralis_major_dx": 3
+    "musculus_pectoralis_major_dx": 3,
+    "venter_inferior_musculi_omohyoidei_dx": 2
    }
   },
   "statut": "incertain",
@@ -3227,11 +3215,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 57.2,
+   "volume_cm3": 62.8,
    "encombrement_mm": [
-    182,
-    35,
-    38
+    181,
+    39,
+    37
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3252,9 +3240,9 @@
   "origine_et_terminaison": {
    "texte": "Du manubrium et du tiers médial de la clavicule au processus mastoïde",
    "surfaces_de_contact_cm2": {
-    "manubrium_sterni": 2.0,
-    "clavicula_sn": 1.6,
-    "os_temporale_sn": 2.5
+    "os_temporale_sn": 3.6,
+    "manubrium_sterni": 2.4,
+    "clavicula_sn": 2.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3267,13 +3255,15 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 29,
+   "part_de_la_surface_pct": 28,
    "compris": "tendon du muscle sterno-cléido-mastoïdien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculi_sternohyoideus_et_sternothyroideus_sn": 4,
-    "musculus_pectoralis_major_sn": 3
+    "musculus_splenius_capitis_et_cervicis_sn": 3,
+    "musculus_pectoralis_major_sn": 3,
+    "venter_inferior_musculi_omohyoidei_sn": 2
    }
   },
   "statut": "extrapole",
@@ -3295,10 +3285,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 38.6,
+   "volume_cm3": 37.3,
    "encombrement_mm": [
-    100,
-    79,
+    98,
+    78,
     26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3307,10 +3297,10 @@
   "origine_et_terminaison": {
    "texte": "De la fosse temporale au processus coronoïde",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 20.9,
-    "os_parietale_dx": 15.0,
-    "os_sphenoideum": 25.9,
-    "os_temporale_dx": 34.6,
+    "os_frontale": 20.3,
+    "os_parietale_dx": 14.4,
+    "os_sphenoideum": 25.6,
+    "os_temporale_dx": 33.8,
     "maxilla_dx": 1.7,
     "os_zygomaticum_dx": 3.4,
     "mandibula": 1.7
@@ -3326,7 +3316,7 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 54,
+   "part_de_la_surface_pct": 55,
    "compris": "tendon du muscle temporal"
   },
   "rapports": {
@@ -3351,11 +3341,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 34.9,
+   "volume_cm3": 37.3,
    "encombrement_mm": [
-    100,
+    98,
     78,
-    28
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3363,13 +3353,13 @@
   "origine_et_terminaison": {
    "texte": "De la fosse temporale au processus coronoïde",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 17.5,
-    "os_parietale_sn": 14.0,
-    "os_sphenoideum": 21.7,
-    "os_temporale_sn": 27.0,
-    "maxilla_sn": 1.1,
-    "os_zygomaticum_sn": 3.1,
-    "mandibula": 1.9
+    "os_frontale": 20.3,
+    "os_parietale_sn": 14.4,
+    "os_sphenoideum": 25.6,
+    "os_temporale_sn": 33.8,
+    "maxilla_sn": 1.7,
+    "os_zygomaticum_sn": 3.4,
+    "mandibula": 1.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3382,13 +3372,11 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 50,
+   "part_de_la_surface_pct": 55,
    "compris": "tendon du muscle temporal"
   },
   "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculus_pterygoideus_lateralis_sn": 2
-   }
+   "muscles_voisins_pct_de_la_surface": {}
   },
   "statut": "extrapole",
   "validation": "V2"
@@ -3410,60 +3398,6 @@
   "morphologie": {
    "forme": null,
    "volume_cm3": 1.1,
-   "encombrement_mm": [
-    21,
-    15,
-    9
-   ],
-   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
-  },
-  "subdivisions": null,
-  "origine_et_terminaison": {
-   "texte": "De la ligne oblique du cartilage thyroïde à la grande corne de l’os hyoïde",
-   "surfaces_de_contact_cm2": {
-    "os_hyoideum": 1.4
-   },
-   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
-  },
-  "trajet": null,
-  "architecture": {
-   "mesures_publiees": null,
-   "sujets": null,
-   "source": null,
-   "qualitatif": null,
-   "sources_qualitatif": []
-  },
-  "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 52,
-   "compris": "tendon du muscle thyro-hyoïdien"
-  },
-  "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculi_sternohyoideus_et_sternothyroideus_dx": 23,
-    "musculus_mylohyoideus_dx": 6,
-    "musculus_hyoglossus_dx": 5
-   }
-  },
-  "statut": "incertain",
-  "validation": "V2"
- },
- {
-  "id": "musculus_thyrohyoideus_sn",
-  "identification": {
-   "terme_latin": "Musculus thyreohyoideus (sn)",
-   "terme_francais": "Muscle thyro-hyoïdien, côté gauche",
-   "ta2_id": 2174,
-   "synonymes": null,
-   "lateralite": "gauche"
-  },
-  "classification": {
-   "region": "Cou",
-   "loge_ou_groupe": "muscles infra-hyoïdiens",
-   "plan": null
-  },
-  "morphologie": {
-   "forme": null,
-   "volume_cm3": 1.0,
    "encombrement_mm": [
     22,
     15,
@@ -3488,15 +3422,70 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 45,
+   "part_de_la_surface_pct": 51,
    "compris": "tendon du muscle thyro-hyoïdien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculi_sternohyoideus_et_sternothyroideus_sn": 25,
-    "musculus_mylohyoideus_sn": 7,
-    "musculi_constrictores_pharyngis": 6,
-    "musculus_hyoglossus_sn": 6
+    "musculi_sternohyoideus_et_sternothyroideus_dx": 23,
+    "musculus_mylohyoideus_dx": 6,
+    "musculus_hyoglossus_dx": 5,
+    "musculi_constrictores_pharyngis": 2
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "musculus_thyrohyoideus_sn",
+  "identification": {
+   "terme_latin": "Musculus thyreohyoideus (sn)",
+   "terme_francais": "Muscle thyro-hyoïdien, côté gauche",
+   "ta2_id": 2174,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles infra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 1.1,
+   "encombrement_mm": [
+    22,
+    15,
+    9
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la ligne oblique du cartilage thyroïde à la grande corne de l’os hyoïde",
+   "surfaces_de_contact_cm2": {
+    "os_hyoideum": 1.3
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 51,
+   "compris": "tendon du muscle thyro-hyoïdien"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculi_sternohyoideus_et_sternothyroideus_sn": 23,
+    "musculus_mylohyoideus_sn": 6,
+    "musculus_hyoglossus_sn": 5,
+    "musculi_constrictores_pharyngis": 2
    }
   },
   "statut": "extrapole",
@@ -3521,7 +3510,7 @@
    "volume_cm3": 1.0,
    "encombrement_mm": [
     44,
-    12,
+    11,
     8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3570,11 +3559,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 0.9,
+   "volume_cm3": 1.0,
    "encombrement_mm": [
-    46,
-    12,
-    9
+    44,
+    11,
+    8
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3600,7 +3589,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_orbicularis_oris": 10
+    "musculus_orbicularis_oris": 7
    }
   },
   "statut": "extrapole",
@@ -3622,65 +3611,10 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.6,
+   "volume_cm3": 2.5,
    "encombrement_mm": [
-    45,
+    44,
     16,
-    13
-   ],
-   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
-  },
-  "subdivisions": null,
-  "origine_et_terminaison": {
-   "texte": "De la fosse digastrique de la mandibule au tendon intermédiaire",
-   "surfaces_de_contact_cm2": {
-    "mandibula": 1.5,
-    "pars_alveolaris_mandibulae": 1.3
-   },
-   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
-  },
-  "trajet": null,
-  "architecture": {
-   "mesures_publiees": null,
-   "sujets": null,
-   "source": null,
-   "qualitatif": null,
-   "sources_qualitatif": []
-  },
-  "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 81,
-   "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre antérieur du muscle digastrique"
-  },
-  "rapports": {
-   "muscles_voisins_pct_de_la_surface": {
-    "musculus_mylohyoideus_dx": 26,
-    "musculi_geniohyoidei": 3,
-    "musculus_hyoglossus_dx": 3
-   }
-  },
-  "statut": "incertain",
-  "validation": "V2"
- },
- {
-  "id": "venter_anterior_musculi_digastrici_sn",
-  "identification": {
-   "terme_latin": "Venter anterior musculi digastrici (sn)",
-   "terme_francais": "Ventre antérieur du muscle digastrique, côté gauche",
-   "ta2_id": 2161,
-   "synonymes": null,
-   "lateralite": "gauche"
-  },
-  "classification": {
-   "region": "Cou",
-   "loge_ou_groupe": "muscles supra-hyoïdiens",
-   "plan": null
-  },
-  "morphologie": {
-   "forme": null,
-   "volume_cm3": 1.6,
-   "encombrement_mm": [
-    45,
-    15,
     12
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3703,13 +3637,66 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 80,
+   "part_de_la_surface_pct": 81,
    "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre antérieur du muscle digastrique"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_mylohyoideus_sn": 28,
-    "musculi_geniohyoidei": 18,
+    "musculus_mylohyoideus_dx": 26,
+    "musculus_hyoglossus_dx": 3
+   }
+  },
+  "statut": "incertain",
+  "validation": "V2"
+ },
+ {
+  "id": "venter_anterior_musculi_digastrici_sn",
+  "identification": {
+   "terme_latin": "Venter anterior musculi digastrici (sn)",
+   "terme_francais": "Ventre antérieur du muscle digastrique, côté gauche",
+   "ta2_id": 2161,
+   "synonymes": null,
+   "lateralite": "gauche"
+  },
+  "classification": {
+   "region": "Cou",
+   "loge_ou_groupe": "muscles supra-hyoïdiens",
+   "plan": null
+  },
+  "morphologie": {
+   "forme": null,
+   "volume_cm3": 2.5,
+   "encombrement_mm": [
+    44,
+    16,
+    12
+   ],
+   "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
+  },
+  "subdivisions": null,
+  "origine_et_terminaison": {
+   "texte": "De la fosse digastrique de la mandibule au tendon intermédiaire",
+   "surfaces_de_contact_cm2": {
+    "mandibula": 1.4,
+    "pars_alveolaris_mandibulae": 1.2
+   },
+   "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
+  },
+  "trajet": null,
+  "architecture": {
+   "mesures_publiees": null,
+   "sujets": null,
+   "source": null,
+   "qualitatif": null,
+   "sources_qualitatif": []
+  },
+  "tendons_et_aponevroses": {
+   "part_de_la_surface_pct": 81,
+   "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre antérieur du muscle digastrique"
+  },
+  "rapports": {
+   "muscles_voisins_pct_de_la_surface": {
+    "musculus_mylohyoideus_sn": 26,
     "musculus_hyoglossus_sn": 3
    }
   },
@@ -3734,7 +3721,7 @@
    "forme": null,
    "volume_cm3": 1.3,
    "encombrement_mm": [
-    47,
+    46,
     21,
     6
    ],
@@ -3744,7 +3731,7 @@
   "origine_et_terminaison": {
    "texte": "Des sourcils à la galéa aponévrotique, sans attache à l’os",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 12.3
+    "os_frontale": 11.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3784,9 +3771,9 @@
    "forme": null,
    "volume_cm3": 1.3,
    "encombrement_mm": [
-    47,
+    46,
     21,
-    7
+    6
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3794,7 +3781,7 @@
   "origine_et_terminaison": {
    "texte": "Des sourcils à la galéa aponévrotique, sans attache à l’os",
    "surfaces_de_contact_cm2": {
-    "os_frontale": 12.1
+    "os_frontale": 11.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3835,8 +3822,8 @@
    "volume_cm3": 3.1,
    "encombrement_mm": [
     102,
-    14,
-    12
+    16,
+    10
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3845,7 +3832,7 @@
    "texte": "Du bord supérieur de la scapula au tendon intermédiaire",
    "surfaces_de_contact_cm2": {
     "scapula_dx": 0.8,
-    "clavicula_dx": 0.4
+    "clavicula_dx": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3887,9 +3874,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 2.9,
+   "volume_cm3": 3.1,
    "encombrement_mm": [
-    103,
+    102,
     16,
     10
    ],
@@ -3899,8 +3886,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord supérieur de la scapula au tendon intermédiaire",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 0.7,
-    "clavicula_sn": 0.2
+    "scapula_sn": 0.8,
+    "clavicula_sn": 0.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3913,14 +3900,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 49,
+   "part_de_la_surface_pct": 47,
    "compris": "tendon intermédiaire du muscle omo-hyoïdien, tendon du ventre inférieur du muscle omo-hyoïdien"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_supraspinatus_sn": 23,
-    "musculus_subscapularis_sn": 15,
-    "musculus_sternocleidomastoideus_sn": 10
+    "musculus_subscapularis_sn": 14,
+    "musculus_sternocleidomastoideus_sn": 11
    }
   },
   "statut": "extrapole",
@@ -3942,11 +3929,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.7,
+   "volume_cm3": 3.5,
    "encombrement_mm": [
-    81,
+    80,
     14,
-    10
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -3954,9 +3941,9 @@
   "origine_et_terminaison": {
    "texte": "De l’incisure mastoïdienne au tendon intermédiaire",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.6,
     "os_occipitale": 0.2,
-    "os_temporale_dx": 2.2
+    "os_temporale_dx": 2.0,
+    "vertebra_cervicalis_1": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3977,11 +3964,10 @@
     "musculus_levator_scapulae_dx": 10,
     "musculus_obliquus_capitis_superior_dx": 9,
     "musculus_splenius_capitis_et_cervicis_dx": 8,
-    "musculus_sternocleidomastoideus_dx": 5,
-    "musculi_constrictores_pharyngis": 4,
+    "musculus_sternocleidomastoideus_dx": 4,
     "musculus_hyoglossus_dx": 3,
-    "musculus_longissimus_capitis_et_cervicis_dx": 3,
-    "musculus_obliquus_capitis_inferior_dx": 3
+    "musculus_obliquus_capitis_inferior_dx": 3,
+    "musculus_longissimus_capitis_et_cervicis_dx": 2
    }
   },
   "statut": "incertain",
@@ -4003,11 +3989,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 3.8,
+   "volume_cm3": 3.5,
    "encombrement_mm": [
-    78,
-    15,
-    10
+    80,
+    14,
+    11
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -4015,9 +4001,9 @@
   "origine_et_terminaison": {
    "texte": "De l’incisure mastoïdienne au tendon intermédiaire",
    "surfaces_de_contact_cm2": {
-    "vertebra_cervicalis_1": 0.5,
-    "os_occipitale": 0.4,
-    "os_temporale_sn": 2.3
+    "os_occipitale": 0.2,
+    "os_temporale_sn": 2.0,
+    "vertebra_cervicalis_1": 0.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -4030,18 +4016,18 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 46,
+   "part_de_la_surface_pct": 49,
    "compris": "tendon intermédiaire du muscle digastrique, tendon du ventre postérieur du muscle digastrique"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_obliquus_capitis_superior_sn": 11,
-    "musculus_levator_scapulae_sn": 11,
-    "musculus_longissimus_capitis_et_cervicis_sn": 5,
+    "musculus_levator_scapulae_sn": 10,
+    "musculus_obliquus_capitis_superior_sn": 9,
+    "musculus_splenius_capitis_et_cervicis_sn": 8,
     "musculus_sternocleidomastoideus_sn": 4,
     "musculus_hyoglossus_sn": 3,
-    "musculus_obliquus_capitis_inferior_sn": 2,
-    "musculus_splenius_capitis_et_cervicis_sn": 2
+    "musculus_obliquus_capitis_inferior_sn": 3,
+    "musculus_longissimus_capitis_et_cervicis_sn": 2
    }
   },
   "statut": "extrapole",

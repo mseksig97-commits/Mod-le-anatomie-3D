@@ -2,7 +2,7 @@
  "methode": "modules/muscles_membre_superieur/reconstruction/unites/README.md",
  "muscles": [
   {
-   "id": "musculi_sternohyoideus_et_sternothyroideus_dx",
+   "id": "musculus_obliquus_capitis_inferior_dx",
    "famille": "masse",
    "lissage": {
     "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
@@ -10,12 +10,12 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 12.5,
+   "volume_final_cm3": 6.4,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
-   "id": "musculi_sternohyoideus_et_sternothyroideus_sn",
+   "id": "musculus_obliquus_capitis_inferior_sn",
    "famille": "masse",
    "lissage": {
     "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
@@ -23,7 +23,189 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 12.7,
+   "volume_final_cm3": 6.4,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_rectus_capitis_posterior_major_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 3.9,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_rectus_capitis_posterior_major_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 3.9,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_scalenus_anterior_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 12.8,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_scalenus_anterior_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 12.8,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_scalenus_medius_et_posterior_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 12.2,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_scalenus_medius_et_posterior_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 12.2,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_splenius_capitis_et_cervicis_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.15,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 37.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_splenius_capitis_et_cervicis_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.15,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 37.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_sternocleidomastoideus_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.15,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 62.8,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_sternocleidomastoideus_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.15,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 62.8,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_thyrohyoideus_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 1.1,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_thyrohyoideus_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 1.1,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "venter_posterior_musculi_digastrici_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 3.5,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "venter_posterior_musculi_digastrici_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 3.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -49,7 +231,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 1.9,
+   "volume_final_cm3": 2.0,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -62,7 +244,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 9.7,
+   "volume_final_cm3": 9.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -75,33 +257,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 9.8,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_longus_capitis_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 5.8,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_longus_capitis_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 5.7,
+   "volume_final_cm3": 9.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -114,7 +270,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 4.7,
+   "volume_final_cm3": 4.8,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -127,85 +283,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 4.4,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_masseter_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.15,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 28.7,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_masseter_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.15,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 28.5,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_mylohyoideus_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.8,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_mylohyoideus_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.7,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_obliquus_capitis_inferior_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 6.3,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_obliquus_capitis_inferior_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 6.0,
+   "volume_final_cm3": 4.8,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -231,85 +309,7 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 2.9,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_pterygoideus_lateralis_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 7.2,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_pterygoideus_lateralis_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 7.6,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_pterygoideus_medialis_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 11.5,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_pterygoideus_medialis_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 11.0,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_rectus_capitis_posterior_major_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.8,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_rectus_capitis_posterior_major_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.5,
+   "volume_final_cm3": 2.3,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -340,58 +340,6 @@
    "statut_de_validation": "non_valide"
   },
   {
-   "id": "musculus_scalenus_anterior_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 11.9,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_scalenus_anterior_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 11.8,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_scalenus_medius_et_posterior_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 11.7,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_scalenus_medius_et_posterior_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 11.3,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
    "id": "musculus_semispinalis_capitis_dx",
    "famille": "masse",
    "lissage": {
@@ -400,7 +348,7 @@
    },
    "facteur_de_volume_vise": 1.35,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 59.2,
+   "volume_final_cm3": 59.6,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -413,59 +361,7 @@
    },
    "facteur_de_volume_vise": 1.35,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 59.0,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_splenius_capitis_et_cervicis_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.15,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 37.8,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_splenius_capitis_et_cervicis_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.15,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 35.0,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_sternocleidomastoideus_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.15,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 63.7,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_sternocleidomastoideus_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.15,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 57.2,
+   "volume_final_cm3": 59.6,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -478,7 +374,7 @@
    },
    "facteur_de_volume_vise": 1.15,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 38.6,
+   "volume_final_cm3": 37.3,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -491,59 +387,7 @@
    },
    "facteur_de_volume_vise": 1.15,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 34.9,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_thyrohyoideus_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 1.1,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "musculus_thyrohyoideus_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 1.0,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "venter_anterior_musculi_digastrici_dx",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 2.6,
-   "ecart_aux_voisins_mm": 0.5,
-   "statut_de_validation": "non_valide"
-  },
-  {
-   "id": "venter_anterior_musculi_digastrici_sn",
-   "famille": "masse",
-   "lissage": {
-    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
-    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
-   },
-   "facteur_de_volume_vise": 1.0,
-   "croissance": "en travers des fibres",
-   "volume_final_cm3": 1.6,
+   "volume_final_cm3": 37.3,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
@@ -569,12 +413,12 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 2.9,
+   "volume_final_cm3": 3.1,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
-   "id": "venter_posterior_musculi_digastrici_dx",
+   "id": "musculi_sternohyoideus_et_sternothyroideus_dx",
    "famille": "masse",
    "lissage": {
     "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
@@ -582,12 +426,12 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.7,
+   "volume_final_cm3": 12.6,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   },
   {
-   "id": "venter_posterior_musculi_digastrici_sn",
+   "id": "musculi_sternohyoideus_et_sternothyroideus_sn",
    "famille": "masse",
    "lissage": {
     "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
@@ -595,7 +439,163 @@
    },
    "facteur_de_volume_vise": 1.0,
    "croissance": "en travers des fibres",
-   "volume_final_cm3": 3.8,
+   "volume_final_cm3": 12.6,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_longus_capitis_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 5.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_longus_capitis_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 5.7,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_masseter_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.15,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 30.4,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_masseter_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.15,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 30.4,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_mylohyoideus_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 3.5,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_mylohyoideus_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 3.5,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_pterygoideus_lateralis_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 7.0,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_pterygoideus_lateralis_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 7.0,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_pterygoideus_medialis_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 11.1,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "musculus_pterygoideus_medialis_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 11.1,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "venter_anterior_musculi_digastrici_dx",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 2.5,
+   "ecart_aux_voisins_mm": 0.5,
+   "statut_de_validation": "non_valide"
+  },
+  {
+   "id": "venter_anterior_musculi_digastrici_sn",
+   "famille": "masse",
+   "lissage": {
+    "le_long_des_fibres_mm": "le plus petit de 120 et 0,6 fois la diagonale",
+    "en_travers_mm": "1,3 fois l’épaisseur, 4 à 60"
+   },
+   "facteur_de_volume_vise": 1.0,
+   "croissance": "en travers des fibres",
+   "volume_final_cm3": 2.5,
    "ecart_aux_voisins_mm": 0.5,
    "statut_de_validation": "non_valide"
   }

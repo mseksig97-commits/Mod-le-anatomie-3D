@@ -93,7 +93,8 @@
   ],
   "simplifications": [
    "Nappe d’épaisseur constante",
-   "Lien avec le fascia de la parotide non représenté"
+   "Lien avec le fascia de la parotide non représenté",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -119,7 +120,8 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Lien avec le fascia de la parotide non représenté",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -144,7 +146,8 @@
   ],
   "simplifications": [
    "Nappe d’épaisseur constante",
-   "Dédoublement en deux lames près de l’arcade non représenté"
+   "Dédoublement en deux lames près de l’arcade non représenté",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -170,7 +173,8 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Dédoublement en deux lames près de l’arcade non représenté",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -197,7 +201,8 @@
    "Nappe d’épaisseur constante",
    "Ventre occipital non relevé : la nappe le remplace en partie",
    "Prolongement sur le fascia temporal non représenté",
-   "Distance au crâne de 1,6 mm choisie"
+   "Distance au crâne de 1,6 mm choisie",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -224,7 +229,8 @@
    "Nappe d’épaisseur constante",
    "Prolongée tout autour des muscles de la nuque",
    "Attache au crâne non représentée",
-   "Touche le cartilage cricoïde sur moins de 2 mm"
+   "Touche le cartilage cricoïde sur moins de 2 mm",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -250,7 +256,8 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Une seule feuille en dehors des muscles, sans dédoublement",
-   "Attaches à la mandibule et à la clavicule non représentées"
+   "Attaches à la mandibule et à la clavicule non représentées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -279,7 +286,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Trois constricteurs réunis",
    "Muqueuse arrière comprise dans l’épaisseur",
-   "Attaches latérales non représentées"
+   "Attaches latérales non représentées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -322,7 +330,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Deux côtés réunis",
    "Partie médiane du mylo-hyoïdien comprise en bas",
-   "Le terme de la TA2 est au singulier"
+   "Le terme de la TA2 est au singulier",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -366,7 +375,8 @@
    "Muscles intrinsèques et génio-glosse réunis",
    "Styloglosse non représenté",
    "Muqueuse comprise dans le volume",
-   "Bord écarté des dents, qui viennent d’un autre individu"
+   "Bord écarté des dents, qui viennent d’un autre individu",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -411,6 +421,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -430,7 +441,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 12.5,
+    "valeur": 12.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -439,7 +450,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 12.5
+    "valeur_modele": 12.6
    }
   ],
   "geometrie": {
@@ -470,6 +481,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -489,7 +501,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 12.7,
+    "valeur": 12.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -498,7 +510,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 12.7
+    "valeur_modele": 12.6
    }
   ],
   "geometrie": {
@@ -525,7 +537,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Partie arrière incomplète"
+   "Partie arrière incomplète",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -567,7 +580,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Partie arrière incomplète",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -607,7 +621,8 @@
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse comprise dans le volume"
+   "Surface lissée ; graisse comprise dans le volume",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -648,7 +663,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -693,6 +709,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -752,6 +769,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -771,7 +789,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.9,
+    "valeur": 2.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -780,7 +798,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 1.9
+    "valeur_modele": 2.0
    }
   ],
   "geometrie": {
@@ -808,7 +826,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Élévateur nasolabial et petit zygomatique non séparés",
-   "Raccord avec l’orbiculaire non représenté"
+   "Raccord avec l’orbiculaire non représenté",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -851,7 +870,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Élévateur nasolabial et petit zygomatique non séparés",
    "Raccord avec l’orbiculaire non représenté",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -898,6 +918,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -917,7 +938,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 9.7,
+    "valeur": 9.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -926,7 +947,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 9.7
+    "valeur_modele": 9.5
    }
   ],
   "geometrie": {
@@ -959,6 +980,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -978,7 +1000,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 9.8,
+    "valeur": 9.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -987,7 +1009,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 9.8
+    "valeur_modele": 9.5
    }
   ],
   "geometrie": {
@@ -1017,6 +1039,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1036,7 +1059,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 5.8,
+    "valeur": 5.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1045,7 +1068,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 5.8
+    "valeur_modele": 5.7
    }
   ],
   "geometrie": {
@@ -1075,6 +1098,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1134,6 +1158,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1153,7 +1178,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 4.7,
+    "valeur": 4.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1162,7 +1187,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 4.7
+    "valeur_modele": 4.8
    }
   ],
   "geometrie": {
@@ -1193,6 +1218,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1212,7 +1238,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 4.4,
+    "valeur": 4.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1221,7 +1247,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 4.4
+    "valeur_modele": 4.8
    }
   ],
   "geometrie": {
@@ -1252,6 +1278,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -1271,7 +1298,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 28.7,
+    "valeur": 30.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1280,7 +1307,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 28.7
+    "valeur_modele": 30.4
    }
   ],
   "geometrie": {
@@ -1311,6 +1338,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -1330,7 +1358,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 28.5,
+    "valeur": 30.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1339,7 +1367,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 28.5
+    "valeur_modele": 30.4
    }
   ],
   "geometrie": {
@@ -1366,7 +1394,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Abaisseur de la lèvre inférieure non séparé"
+   "Abaisseur de la lèvre inférieure non séparé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -1408,7 +1437,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Abaisseur de la lèvre inférieure non séparé",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -1454,6 +1484,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1473,7 +1504,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.8,
+    "valeur": 3.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1482,7 +1513,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 3.8
+    "valeur_modele": 3.5
    }
   ],
   "geometrie": {
@@ -1514,6 +1545,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1533,7 +1565,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.7,
+    "valeur": 3.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1542,7 +1574,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 3.7
+    "valeur_modele": 3.5
    }
   ],
   "geometrie": {
@@ -1572,6 +1604,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1591,7 +1624,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.3,
+    "valeur": 6.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1600,7 +1633,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 6.3
+    "valeur_modele": 6.4
    }
   ],
   "geometrie": {
@@ -1630,6 +1663,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1649,7 +1683,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.0,
+    "valeur": 6.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1658,7 +1692,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 6.0
+    "valeur_modele": 6.4
    }
   ],
   "geometrie": {
@@ -1688,6 +1722,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1746,6 +1781,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1765,7 +1801,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.9,
+    "valeur": 2.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1774,7 +1810,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 2.9
+    "valeur_modele": 2.3
    }
   ],
   "geometrie": {
@@ -1802,7 +1838,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Contour extérieur et fente en ellipse, choisis",
-   "Parties orbitaire et palpébrale non séparées"
+   "Parties orbitaire et palpébrale non séparées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -1845,7 +1882,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Contour extérieur et fente en ellipse, choisis",
    "Parties orbitaire et palpébrale non séparées",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -1887,7 +1925,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Contour extérieur et fente en ellipse, choisis",
-   "Glandes et tissu des lèvres compris en partie dans le volume"
+   "Glandes et tissu des lèvres compris en partie dans le volume",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -1932,6 +1971,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1951,7 +1991,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 7.2,
+    "valeur": 7.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1960,7 +2000,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 7.2
+    "valeur_modele": 7.0
    }
   ],
   "geometrie": {
@@ -1991,6 +2031,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2010,7 +2051,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 7.6,
+    "valeur": 7.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2019,7 +2060,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 7.6
+    "valeur_modele": 7.0
    }
   ],
   "geometrie": {
@@ -2050,6 +2091,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2069,7 +2111,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 11.5,
+    "valeur": 11.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2078,7 +2120,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 11.5
+    "valeur_modele": 11.1
    }
   ],
   "geometrie": {
@@ -2109,6 +2151,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2128,7 +2171,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 11.0,
+    "valeur": 11.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2137,7 +2180,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 11.0
+    "valeur_modele": 11.1
    }
   ],
   "geometrie": {
@@ -2167,6 +2210,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2186,7 +2230,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.8,
+    "valeur": 3.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2195,7 +2239,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 3.8
+    "valeur_modele": 3.9
    }
   ],
   "geometrie": {
@@ -2225,6 +2269,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2244,7 +2289,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.5,
+    "valeur": 3.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2253,7 +2298,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 3.5
+    "valeur_modele": 3.9
    }
   ],
   "geometrie": {
@@ -2283,6 +2328,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2341,6 +2387,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2396,7 +2443,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Seule la partie charnue nette sur les coupes est représentée"
+   "Seule la partie charnue nette sur les coupes est représentée",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2438,7 +2486,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Seule la partie charnue nette sur les coupes est représentée",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2479,7 +2528,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Seule la partie charnue nette sur les coupes est représentée"
+   "Seule la partie charnue nette sur les coupes est représentée",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2521,7 +2571,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Seule la partie charnue nette sur les coupes est représentée",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2562,7 +2613,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Seule la partie charnue nette sur les coupes est représentée"
+   "Seule la partie charnue nette sur les coupes est représentée",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2604,7 +2656,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Seule la partie charnue nette sur les coupes est représentée",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2646,7 +2699,8 @@
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
    "Seule la partie charnue nette sur les coupes est représentée",
-   "Élévateur de la paupière supérieure non séparé"
+   "Élévateur de la paupière supérieure non séparé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2689,7 +2743,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Seule la partie charnue nette sur les coupes est représentée",
    "Élévateur de la paupière supérieure non séparé",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -2734,6 +2789,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2753,7 +2809,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 11.9,
+    "valeur": 12.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2762,7 +2818,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 11.9
+    "valeur_modele": 12.8
    }
   ],
   "geometrie": {
@@ -2793,6 +2849,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2812,7 +2869,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 11.8,
+    "valeur": 12.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2821,7 +2878,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 11.8
+    "valeur_modele": 12.8
    }
   ],
   "geometrie": {
@@ -2852,6 +2909,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2871,7 +2929,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 11.7,
+    "valeur": 12.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2880,7 +2938,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 11.7
+    "valeur_modele": 12.2
    }
   ],
   "geometrie": {
@@ -2911,6 +2969,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2930,7 +2989,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 11.3,
+    "valeur": 12.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2939,7 +2998,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 11.3
+    "valeur_modele": 12.2
    }
   ],
   "geometrie": {
@@ -2970,6 +3029,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2989,7 +3049,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 59.2,
+    "valeur": 59.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2998,7 +3058,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 59.2
+    "valeur_modele": 59.6
    }
   ],
   "geometrie": {
@@ -3029,6 +3089,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3048,7 +3109,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 59.0,
+    "valeur": 59.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3057,7 +3118,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 59.0
+    "valeur_modele": 59.6
    }
   ],
   "geometrie": {
@@ -3089,6 +3150,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3108,7 +3170,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 37.8,
+    "valeur": 37.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3117,7 +3179,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 37.8
+    "valeur_modele": 37.7
    }
   ],
   "geometrie": {
@@ -3149,6 +3211,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3168,7 +3231,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 35.0,
+    "valeur": 37.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3177,7 +3240,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 35.0
+    "valeur_modele": 37.7
    }
   ],
   "geometrie": {
@@ -3209,6 +3272,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3228,7 +3292,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 63.7,
+    "valeur": 62.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3237,7 +3301,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 63.7
+    "valeur_modele": 62.8
    }
   ],
   "geometrie": {
@@ -3269,6 +3333,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3288,7 +3353,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 57.2,
+    "valeur": 62.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3297,7 +3362,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 57.2
+    "valeur_modele": 62.8
    }
   ],
   "geometrie": {
@@ -3328,6 +3393,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3347,7 +3413,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 38.6,
+    "valeur": 37.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3356,7 +3422,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 38.6
+    "valeur_modele": 37.3
    }
   ],
   "geometrie": {
@@ -3387,6 +3453,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,15 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -3406,7 +3473,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 34.9,
+    "valeur": 37.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3415,7 +3482,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 34.9
+    "valeur_modele": 37.3
    }
   ],
   "geometrie": {
@@ -3445,6 +3512,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -3503,6 +3571,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -3522,7 +3591,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.0,
+    "valeur": 1.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3531,7 +3600,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 1.0
+    "valeur_modele": 1.1
    }
   ],
   "geometrie": {
@@ -3557,7 +3626,8 @@
   ],
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse comprise dans le volume"
+   "Surface lissée ; graisse comprise dans le volume",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -3598,7 +3668,8 @@
   "simplifications": [
    "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
    "Surface lissée ; graisse comprise dans le volume",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -3641,7 +3712,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Lame de 1,3 mm d’épaisseur choisie autour d’un trait lu sur les coupes",
    "Coupé en bas au niveau de la clavicule",
-   "Écarté par calcul pour passer en dehors du fascia cervical"
+   "Écarté par calcul pour passer en dehors du fascia cervical",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -3685,7 +3757,8 @@
    "Lame de 1,3 mm d’épaisseur choisie autour d’un trait lu sur les coupes",
    "Coupé en bas au niveau de la clavicule",
    "Écarté par calcul pour passer en dehors du fascia cervical",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -3725,7 +3798,36 @@
   "simplifications": [
    "Trajet et épaisseur choisis",
    "Fait seulement là où un écart séparait le ventre de l’os",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "tendo_musculi_pterygoidei_medialis_dx",
+  "terme_latin": "Tendo musculi pterygoidei medialis (dx)",
+  "terme_francais": "Tendon du muscle ptérygoïdien médial, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne pas de terme propre à ce tendon ; terme général « tendo » (2010)",
+  "parent": "tendines_et_fasciae_capitis_et_colli",
+  "statut": "extrapole",
+  "justification": "Attache courte tendue par calcul entre l’extrémité du ventre relevé et la zone d’insertion décrite.",
+  "sources": [
+   "gray_1918_mas"
+  ],
+  "simplifications": [
+   "Trajet et épaisseur choisis",
+   "Fait seulement là où un écart séparait le ventre de l’os",
+   "Forme du côté droit reprise du côté droit",
+   "Pièce absente ou différente de ce côté chez le sujet : reprise du côté opposé, en miroir",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -3755,6 +3857,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -3774,7 +3877,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.6,
+    "valeur": 2.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3783,7 +3886,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 2.6
+    "valeur_modele": 2.5
    }
   ],
   "geometrie": {
@@ -3813,6 +3916,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -3832,7 +3936,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 1.6,
+    "valeur": 2.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -3841,7 +3945,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 1.6
+    "valeur_modele": 2.5
    }
   ],
   "geometrie": {
@@ -3869,7 +3973,8 @@
    "Trait lu à l’œil sur des coupes espacées, ramené par calcul sur la ligne sombre voisine",
    "Surface lissée ; graisse comprise dans le volume",
    "Lame de 1,4 mm d’épaisseur choisie autour d’un trait lu sur les coupes",
-   "Étendue en largeur réduite à la partie nette sur les coupes"
+   "Étendue en largeur réduite à la partie nette sur les coupes",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -3912,7 +4017,8 @@
    "Surface lissée ; graisse comprise dans le volume",
    "Lame de 1,4 mm d’épaisseur choisie autour d’un trait lu sur les coupes",
    "Étendue en largeur réduite à la partie nette sur les coupes",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -3956,6 +4062,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -4014,6 +4121,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -4033,7 +4141,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.9,
+    "valeur": 3.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4042,7 +4150,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 2.9
+    "valeur_modele": 3.1
    }
   ],
   "geometrie": {
@@ -4073,6 +4181,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -4092,7 +4201,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.7,
+    "valeur": 3.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4101,7 +4210,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 3.7
+    "valeur_modele": 3.5
    }
   ],
   "geometrie": {
@@ -4132,6 +4241,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -4151,7 +4261,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 3.8,
+    "valeur": 3.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -4160,7 +4270,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 3.8
+    "valeur_modele": 3.5
    }
   ],
   "geometrie": {

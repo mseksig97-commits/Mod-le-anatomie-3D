@@ -356,6 +356,36 @@
   "resolution": null
  },
  {
+  "id": "squelette_symetrise",
+  "structures": [
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Modèle symétrisé à la demande du commanditaire (31 décembre 2026). Os : moyenne de forme et de position entre le côté droit et le miroir du gauche, gauche égal au miroir du droit ; humérus, avant-bras et main repris du seul côté droit. Une des six vertèbres de type lombal du sujet, la troisième, est retirée et le bassin remonte de 36 mm. Membres supérieurs tournés en position anatomique (coudes étendus, avant-bras en supination, doigts allongés), pieds à plat, jambes écartées de 2,5 degrés. Les parties molles suivent par calcul ; les pièces fibreuses médianes gardent une asymétrie de 2 mm au plus.",
+  "impact": "Ce module ne décrit plus l’anatomie du sujet et ne doit pas servir à la mesurer. Les mesures et contrôles antérieurs à cette date portent sur le modèle d’avant.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
   "id": "masse_idealisee",
   "structures": [
    "musculus_latissimus_dorsi_dx",

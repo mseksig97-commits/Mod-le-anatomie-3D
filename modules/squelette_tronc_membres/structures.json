@@ -177,7 +177,9 @@
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)"
+   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -220,7 +222,9 @@
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)"
+   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -260,7 +264,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 2,9 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 2,9 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -286,7 +291,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 7,6 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 7,6 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -312,7 +318,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 6,9 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 6,9 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -338,7 +345,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 3,8 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 3,8 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -364,33 +372,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 4,1 mm au plus). La forme d’origine du sujet est conservée à part"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp",
-   "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; territoire repéré par TotalSegmentator ; bord ramené à mi-hauteur du signal là où la corticale est dense"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "vertebra_lumbalis_6",
-  "terme_latin": "Vertebra lumbalis 6 (L6)",
-  "terme_francais": "Vertèbre lombale L6",
-  "ta2_id": 1068,
-  "hors_ta2": null,
-  "parent": "vertebrae_lumbales",
-  "statut": "incertain",
-  "justification": null,
-  "sources": [
-   "nlm_vhp"
-  ],
-  "simplifications": [
-   "Cavités médullaires comblées",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 6,0 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 4,1 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -416,7 +399,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -442,7 +426,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -471,7 +456,8 @@
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [
    {
@@ -514,7 +500,8 @@
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [
    {
@@ -559,7 +546,9 @@
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -589,7 +578,9 @@
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)"
+   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -615,7 +606,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -641,7 +633,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -667,7 +660,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 0,9 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 0,9 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -693,7 +687,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 0,8 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 0,8 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -719,7 +714,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 0,7 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 0,7 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -745,7 +741,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 1,5 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 1,5 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -771,7 +768,8 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 1,1 mm au plus). La forme d’origine du sujet est conservée à part"
+   "Aspect jeune voulu par le commanditaire : bords ostéophytiques ramenés à un débord régulier choisi, sans mesure publiée (déplacement local de 1,1 mm au plus). La forme d’origine du sujet est conservée à part",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -799,7 +797,8 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -827,7 +826,8 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -853,7 +853,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -879,7 +880,8 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
   ],
   "mesures": [],
   "geometrie": {
@@ -908,7 +910,9 @@
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -938,7 +942,9 @@
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1007,7 +1013,9 @@
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1037,7 +1045,9 @@
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Zones interpolées ou ajoutées marquées « zone_comblee » dans le fichier Blender",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1104,7 +1114,9 @@
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1133,7 +1145,9 @@
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1175,7 +1189,9 @@
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1202,7 +1218,9 @@
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1231,7 +1249,9 @@
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1273,7 +1293,9 @@
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1299,7 +1321,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1325,7 +1349,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1352,7 +1378,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1378,7 +1406,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1405,7 +1435,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1432,7 +1464,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1458,7 +1492,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1485,7 +1521,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1513,7 +1551,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1555,7 +1595,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1597,7 +1639,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1639,7 +1683,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1681,7 +1727,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -1720,7 +1768,9 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1746,7 +1796,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1773,7 +1825,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1800,7 +1854,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1827,7 +1883,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1854,7 +1912,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1881,7 +1941,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1908,7 +1970,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1935,7 +1999,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1962,7 +2028,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -1989,7 +2057,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,2 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,2 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2016,7 +2086,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2043,7 +2115,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2070,7 +2144,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2097,7 +2173,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2124,7 +2202,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2150,7 +2230,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2176,7 +2258,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2203,7 +2287,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2229,7 +2315,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2256,7 +2344,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2283,7 +2373,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2309,7 +2401,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2336,7 +2430,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2364,7 +2460,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -2406,7 +2504,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -2448,7 +2548,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -2491,7 +2593,9 @@
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -2533,7 +2637,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [
    {
@@ -2572,7 +2678,9 @@
   ],
   "simplifications": [
    "Cavités médullaires comblées",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué"
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2598,7 +2706,38 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; bord ramené à mi-hauteur du signal là où la corticale est dense"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sesamoideum_pollicis_radiale_sn",
+  "terme_latin": "Os sesamoideum radiale pollicis (sn)",
+  "terme_francais": "Os sésamoïde radial du pouce, côté gauche",
+  "ta2_id": 1281,
+  "hors_ta2": null,
+  "parent": "ossa_sesamoidea_manus",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce absente ou différente de ce côté chez le sujet : reprise du côté opposé, en miroir",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2624,7 +2763,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,4 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2651,7 +2792,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2678,7 +2821,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2705,7 +2850,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2732,7 +2879,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2759,7 +2908,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2786,7 +2937,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2813,7 +2966,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2840,7 +2995,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2867,7 +3024,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2894,7 +3053,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2921,7 +3082,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2948,7 +3111,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -2975,7 +3140,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3002,7 +3169,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3028,7 +3197,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)"
+   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3055,7 +3226,9 @@
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3083,7 +3256,9 @@
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3109,7 +3284,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3135,7 +3312,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,2 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,2 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3161,7 +3340,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3188,7 +3369,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3216,7 +3399,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3244,7 +3429,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3272,7 +3459,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3301,7 +3490,9 @@
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3329,7 +3520,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3355,7 +3548,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3381,7 +3576,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3407,7 +3604,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3433,7 +3632,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3460,7 +3661,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3487,7 +3690,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3514,7 +3719,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3541,7 +3748,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3568,7 +3777,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3595,7 +3806,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3622,7 +3835,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3649,7 +3864,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3676,7 +3893,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3703,7 +3922,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3730,7 +3951,39 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_media_pedis_5_dx",
+  "terme_latin": "Phalanx media pedis, digitus 5 (dx)",
+  "terme_francais": "Phalange moyenne du cinquième orteil, côté droit",
+  "ta2_id": 1511,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,5 mm au plus)",
+   "Pièce absente ou différente de ce côté chez le sujet : reprise du côté opposé, en miroir",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3757,7 +4010,39 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "phalanx_distalis_pedis_5_dx",
+  "terme_latin": "Phalanx distalis pedis, digitus 5 (dx)",
+  "terme_francais": "Phalange distale du cinquième orteil, côté droit",
+  "ta2_id": 1512,
+  "hors_ta2": null,
+  "parent": "phalanges_pedis",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Cavités médullaires comblées",
+   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce absente ou différente de ce côté chez le sujet : reprise du côté opposé, en miroir",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3783,7 +4068,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)"
+   "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3810,7 +4097,9 @@
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3838,7 +4127,9 @@
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
    "Surépaisseurs près des articulations ramenées au bord osseux du scanner (140 UH)",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3864,7 +4155,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,3 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,3 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3890,7 +4183,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3916,7 +4211,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3943,7 +4240,9 @@
    "Cavités médullaires comblées",
    "Corticales trop minces pour le scanner complétées et lissées localement (sommets marqués « zone_comblee » dans le fichier Blender)",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3971,7 +4270,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,0 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -3999,7 +4300,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4027,7 +4330,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4056,7 +4361,9 @@
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,6 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4084,7 +4391,9 @@
    "Cavités médullaires comblées",
    "Brèches des corticales minces des épiphyses fermées à un seuil plus bas",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4110,7 +4419,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4136,7 +4447,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4162,7 +4475,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 1,1 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4188,7 +4503,9 @@
   "simplifications": [
    "Cavités médullaires comblées",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4215,7 +4532,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4242,7 +4561,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4269,7 +4590,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4296,7 +4619,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4323,7 +4648,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4350,7 +4677,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4377,7 +4706,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,9 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4404,7 +4735,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4431,7 +4764,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {
@@ -4458,34 +4793,9 @@
    "Cavités médullaires comblées",
    "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
    "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)"
-  ],
-  "mesures": [],
-  "geometrie": {
-   "source": "nlm_vhp",
-   "individu": "vh_femme",
-   "methode": "Isosurface du scanner à 200 UH ; os séparé des voisins par germes posés à la main ; interligne placé à la main dans le plan du rayon ; bord ramené à mi-hauteur du signal là où la corticale est dense"
-  },
-  "validation": "V2",
-  "relectures": []
- },
- {
-  "id": "phalanx_media_distalis_pedis_5_dx",
-  "terme_latin": "Phalanx media et distalis digiti minimi pedis, coalitae (dx)",
-  "terme_francais": "Phalanges moyenne et distale du cinquième orteil, soudées, côté droit",
-  "ta2_id": null,
-  "hors_ta2": "Fusion anatomique sans terme propre dans la TA2",
-  "parent": "phalanges_pedis",
-  "statut": "incertain",
-  "justification": null,
-  "sources": [
-   "nlm_vhp"
-  ],
-  "simplifications": [
-   "Cavités médullaires comblées",
-   "Surface articulaire interphalangienne ou métacarpo/métatarsophalangienne plane",
-   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
-   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,8 mm au plus)"
+   "Aspect jeune voulu par le commanditaire : petites excroissances et irrégularités lissées (déplacement local de 0,7 mm au plus)",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Posture calculée : os tourné autour des articulations pour la position anatomique"
   ],
   "mesures": [],
   "geometrie": {

@@ -82,7 +82,8 @@
    "gray_1918_thorax"
   ],
   "simplifications": [
-   "Contour en trois folioles dessiné, non lu sur les coupes"
+   "Contour en trois folioles dessiné, non lu sur les coupes",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -111,7 +112,8 @@
    "Ligne d’attache aux côtes choisie",
    "Ouvertures de la veine cave et de l’œsophage taillées en ellipse à la hauteur lue sur les coupes",
    "Paroi glissée en dedans des côtes, de 3 mm en moyenne et 7 mm au plus",
-   "Ligaments arqués non représentés"
+   "Ligaments arqués non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -139,7 +141,8 @@
    "Nappe d’épaisseur constante",
    "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
    "Anneau inguinal profond non représenté",
-   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -168,7 +171,8 @@
    "Coupé en haut sous les côtes, en bas au-dessus du ligament inguinal",
    "Anneau inguinal profond non représenté",
    "Forme du côté gauche reprise du côté droit",
-   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -195,7 +199,8 @@
   "simplifications": [
    "Nappe d’épaisseur constante",
    "Ligne arquée placée à une hauteur choisie, bord droit",
-   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -237,7 +242,8 @@
    "Nappe d’épaisseur constante",
    "Ligne arquée placée à une hauteur choisie, bord droit",
    "Forme du côté gauche reprise du côté droit",
-   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé"
+   "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
@@ -279,6 +285,7 @@
    "Bande plane et rectiligne : la courbure de la paroi du sujet n’est pas gardée",
    "Épaisseur constante",
    "Ombilic non représenté",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Largeur choisie, plus fine que celle du sujet et proche des plus petites valeurs publiées"
   ],
   "mesures": [
@@ -327,6 +334,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -346,7 +354,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 202.3,
+    "valeur": 187.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -355,7 +363,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 202.3
+    "valeur_modele": 187.3
    }
   ],
   "geometrie": {
@@ -389,6 +397,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -408,7 +417,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 200.4,
+    "valeur": 187.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -417,7 +426,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 200.4
+    "valeur_modele": 187.3
    }
   ],
   "geometrie": {
@@ -450,6 +459,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -469,7 +479,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.9,
+    "valeur": 6.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -478,7 +488,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 6.9
+    "valeur_modele": 6.6
    }
   ],
   "geometrie": {
@@ -511,6 +521,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -530,7 +541,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 6.8,
+    "valeur": 6.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -539,7 +550,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 6.8
+    "valeur_modele": 6.6
    }
   ],
   "geometrie": {
@@ -572,6 +583,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -591,7 +603,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 204.1,
+    "valeur": 184.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -600,7 +612,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 204.1
+    "valeur_modele": 184.0
    }
   ],
   "geometrie": {
@@ -633,6 +645,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -652,7 +665,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 203.2,
+    "valeur": 184.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -661,7 +674,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 203.2
+    "valeur_modele": 184.0
    }
   ],
   "geometrie": {
@@ -687,7 +700,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -714,7 +728,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -740,7 +755,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -767,7 +783,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -793,7 +810,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -820,7 +838,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -846,7 +865,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -873,7 +893,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -899,7 +920,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -926,7 +948,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -952,7 +975,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -979,7 +1003,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1005,7 +1030,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1032,7 +1058,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1058,7 +1085,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1085,7 +1113,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1111,7 +1140,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1138,7 +1168,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1164,7 +1195,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1191,7 +1223,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1217,7 +1250,8 @@
   ],
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
-   "Le terme TA2 est au pluriel ; chaque espace est une pièce"
+   "Le terme TA2 est au pluriel ; chaque espace est une pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1244,7 +1278,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1271,7 +1306,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1299,7 +1335,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1326,7 +1363,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1354,7 +1392,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1381,7 +1420,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1409,7 +1449,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1436,7 +1477,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1464,7 +1506,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1491,7 +1534,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1519,7 +1563,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1546,7 +1591,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1574,7 +1620,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1601,7 +1648,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1629,7 +1677,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1656,7 +1705,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1684,7 +1734,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1711,7 +1762,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1739,7 +1791,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1766,7 +1819,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1794,7 +1848,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1821,7 +1876,8 @@
   "simplifications": [
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
-   "Muscle intercostal intime compris dans la pièce"
+   "Muscle intercostal intime compris dans la pièce",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1849,7 +1905,8 @@
    "Nappe tendue entre deux côtes, non segmentée",
    "Le terme TA2 est au pluriel ; chaque espace est une pièce",
    "Muscle intercostal intime compris dans la pièce",
-   "Forme du côté gauche reprise du côté droit"
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
   ],
   "mesures": [],
   "geometrie": {
@@ -1883,6 +1940,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1902,7 +1960,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 12.8,
+    "valeur": 12.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1911,7 +1969,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 12.8
+    "valeur_modele": 12.6
    }
   ],
   "geometrie": {
@@ -1945,6 +2003,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -1964,7 +2023,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 13.0,
+    "valeur": 12.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1973,7 +2032,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 13.0
+    "valeur_modele": 12.6
    }
   ],
   "geometrie": {
@@ -2005,6 +2064,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2024,7 +2084,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 434.8,
+    "valeur": 409.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2033,7 +2093,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 434.8
+    "valeur_modele": 409.7
    }
   ],
   "geometrie": {
@@ -2065,6 +2125,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2084,7 +2145,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 441.5,
+    "valeur": 409.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2093,7 +2154,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 441.5
+    "valeur_modele": 409.7
    }
   ],
   "geometrie": {
@@ -2130,6 +2191,7 @@
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2149,7 +2211,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 161.3,
+    "valeur": 140.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2158,7 +2220,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 161.3
+    "valeur_modele": 140.3
    }
   ],
   "geometrie": {
@@ -2195,6 +2257,7 @@
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2214,7 +2277,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 168.6,
+    "valeur": 140.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2223,7 +2286,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 168.6
+    "valeur_modele": 140.3
    }
   ],
   "geometrie": {
@@ -2259,6 +2322,7 @@
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2278,7 +2342,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 130.1,
+    "valeur": 116.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2287,7 +2351,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 130.1
+    "valeur_modele": 116.3
    }
   ],
   "geometrie": {
@@ -2323,6 +2387,7 @@
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2342,7 +2407,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 140.8,
+    "valeur": 116.3,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2351,7 +2416,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 140.8
+    "valeur_modele": 116.3
    }
   ],
   "geometrie": {
@@ -2383,6 +2448,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2402,7 +2468,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 46.7,
+    "valeur": 39.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2411,7 +2477,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 46.7
+    "valeur_modele": 39.2
    }
   ],
   "geometrie": {
@@ -2443,6 +2509,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2462,7 +2529,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 52.2,
+    "valeur": 39.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2471,7 +2538,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 52.2
+    "valeur_modele": 39.2
    }
   ],
   "geometrie": {
@@ -2504,6 +2571,7 @@
    "Écart de 0,5 mm entre muscles voisins, choisi",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
    "Pièce relevée déplacée par calcul (jusqu’à 41 mm) : largeur, épaisseur et relief gardés ; inchangée sur les côtes et au pubis ; bord médial ramené à côté de la ligne blanche",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2523,7 +2591,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 242.8,
+    "valeur": 220.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2532,7 +2600,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 242.8
+    "valeur_modele": 220.9
    }
   ],
   "geometrie": {
@@ -2565,6 +2633,7 @@
    "Écart de 0,5 mm entre muscles voisins, choisi",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
    "Pièce relevée déplacée par calcul (jusqu’à 41 mm) : largeur, épaisseur et relief gardés ; inchangée sur les côtes et au pubis ; bord médial ramené à côté de la ligne blanche",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
   ],
@@ -2584,7 +2653,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 210.8,
+    "valeur": 220.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2593,7 +2662,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 210.8
+    "valeur_modele": 220.9
    }
   ],
   "geometrie": {
@@ -2627,6 +2696,7 @@
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
    "Trous du relevé comblés à l’intérieur de son contour",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2646,7 +2716,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 32.4,
+    "valeur": 31.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2655,7 +2725,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 32.4
+    "valeur_modele": 31.0
    }
   ],
   "geometrie": {
@@ -2689,6 +2759,7 @@
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
    "Trous du relevé comblés à l’intérieur de son contour",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2749,6 +2820,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2768,7 +2840,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.4,
+    "valeur": 2.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2777,7 +2849,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 2.4
+    "valeur_modele": 2.5
    }
   ],
   "geometrie": {
@@ -2809,6 +2881,7 @@
    "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
    "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
    "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2828,7 +2901,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 2.6,
+    "valeur": 2.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2837,7 +2910,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 2.6
+    "valeur_modele": 2.5
    }
   ],
   "geometrie": {
@@ -2874,6 +2947,7 @@
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2893,7 +2967,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 83.9,
+    "valeur": 72.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2902,7 +2976,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 83.9
+    "valeur_modele": 72.2
    }
   ],
   "geometrie": {
@@ -2939,6 +3013,7 @@
    "Limite entre chair et aponévrose choisie d’après des descriptions",
    "Direction des fibres dessinée par règle, non observée",
    "Paroi tendue : posé sur une nappe calculée, tendue entre la droite xiphoïde-symphyse (ligne blanche), le rebord costal, la crête iliaque et la ligne inguinale ; le ventre bombé du sujet n’est pas gardé",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
    "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
    "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
   ],
@@ -2958,7 +3033,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 93.7,
+    "valeur": 72.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -2967,7 +3042,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 93.7
+    "valeur_modele": 72.2
    }
   ],
   "geometrie": {
