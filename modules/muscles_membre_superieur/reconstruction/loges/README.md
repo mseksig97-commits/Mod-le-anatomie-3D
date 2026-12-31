@@ -20,8 +20,18 @@ Ordre : `muscles.py infraspinatus teres_minor`, `muscles.py supraspinatus`, `mus
 - Largeur des terminaisons : placées à l'œil sur les tubercules, avec les dimensions de curtis_2006 et mochizuki_2008 pour repère.
 - Épaisseurs, étendue des tendons, profil du ventre : choisis. Le 31 décembre 2026, le commanditaire a jugé le rendu et les insertions corrects dans l’ensemble et demandé des muscles un peu plus plats, au plus près de l’os : l’épaisseur visée des ventres a été réduite (paramètre `h`), les insertions sont inchangées.
 
+## Étape 2 : grand rond, coracobrachial, biceps brachial, brachial, chef long du triceps
+
+`groupe2.py` : chaque chef est un fuseau. Des stations donnent le centre, la largeur, l'épaisseur et la part de tendon ; une courbe lisse les relie, de l'origine à la terminaison. Les deux chefs du biceps sont réunis sans arête. Le volume est soustrait des os, de la coiffe et des muscles déjà construits. Le supra-épineux est ensuite refait autour du nouveau tendon du chef long du biceps.
+
+Ordre : `groupe2.py`, `muscles.py supraspinatus`, `reunir.py`, `controle.py coiffe.npz groupe2.npz`, `integrer.py`, puis la chaîne habituelle.
+
+Le brachial, prévu plus tard, a été refait dans la même étape : l'ancien traversait le nouveau biceps de 12 mm.
+
+Trajets, largeurs et épaisseurs sont choisis. Aucune mesure publiée n'a servi à les fixer. Volumes obtenus : grand rond 58 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118).
+
 ## Restes
 
-- Le chef long du triceps traverse encore le petit rond, de 8,9 mm au plus, et le dentelé antérieur le subscapulaire, de 5,4 mm au plus. Ces deux voisins ne sont pas encore refaits.
-- Le tendon du chef long du biceps, ancien, touche le supra-épineux.
-- Tendons intramusculaires et faisceaux profonds non modélisés.
+- Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, chef latéral du triceps, deltoïde, grand pectoral. Leur forme est provisoire.
+- Le dentelé antérieur entre encore dans le subscapulaire (5,4 mm au plus).
+- Aponévrose bicipitale non raccordée au nouveau biceps. Tendons intramusculaires et faisceaux profonds non modélisés.

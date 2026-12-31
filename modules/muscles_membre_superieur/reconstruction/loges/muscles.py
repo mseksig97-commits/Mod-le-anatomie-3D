@@ -63,7 +63,7 @@ if __name__=='__main__':
     def f(L):
         a=[];r={}
         if L[0] in('supraspinatus','subscapularis'):     # le tendon du chef long du biceps, au contact de la tête humérale, est contourné comme un os
-            i=np.where((BRUT<7)&(G[...,2]>-345)&(G[...,0]<-125));w=fm('biceps_brachii')[0];d=np.minimum(BRUT[i],dehors(w[0],w[1],G[i]));Z=BRUT.copy();Z[i]=d
+            i=np.where((BRUT<(12 if L[0]=='supraspinatus' else 7))&(G[...,2]>-345)&(G[...,0]<-125));g2=np.load('groupe2.npz');w=(g2['musculus_biceps_brachii_dx/v'],g2['musculus_biceps_brachii_dx/t']);d=np.minimum(BRUT[i],dehors(w[0],w[1],G[i]));Z=BRUT.copy();Z[i]=d
             OSF[:]=gaussian_filter(Z,.6)
         for n in L:
             if n in qui:
