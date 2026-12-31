@@ -16,13 +16,17 @@ Ordre : `muscles.py infraspinatus teres_minor`, `muscles.py supraspinatus`, `mus
 
 ## Ce qui est choisi et ce qui est comparé
 
-- Volumes obtenus (cm³) : supra-épineux 26, infra-épineux et petit rond 94, subscapulaire 88. Témoins masculins sains, 34 épaules (akgun_2024) : 62 ± 9, 182 ± 28 et 194 ± 30. Le modèle reste au-dessous : le squelette est celui d’une femme, la place manque entre la scapula et les côtes, et les ventres sont voulus plats.
+- Volumes obtenus (cm³) : supra-épineux 26, infra-épineux et petit rond 94, subscapulaire 87. Témoins masculins sains, 34 épaules (akgun_2024) : 62 ± 9, 182 ± 28 et 194 ± 30. Le modèle reste au-dessous : le squelette est celui d’une femme, la place manque entre la scapula et les côtes, et les ventres sont voulus plats.
 - Largeur des terminaisons : placées à l'œil sur les tubercules, avec les dimensions de curtis_2006 et mochizuki_2008 pour repère.
 - Épaisseurs, étendue des tendons, profil du ventre : choisis. Le 31 décembre 2026, le commanditaire a jugé le rendu et les insertions corrects dans l’ensemble et demandé des muscles un peu plus plats, au plus près de l’os : l’épaisseur visée des ventres a été réduite (paramètre `h`), les insertions sont inchangées.
 
 ## Remplissage des fosses
 
 `fosses.py`, à la demande du commanditaire : le supra-épineux comble l'espace entre le fond de la fosse et l'épine, avec un dessus presque plat qui ne dépasse plus l'épine. L'infra-épineux remonte jusque sous l'épine et l'acromion. Le petit rond est aplati de la même façon : sa face superficielle prolonge celle de l'infra-épineux, qu'il dépassait de 5 à 13 mm. Des sections sagittales choisies d'après l'os sont interpolées, puis l'os est soustrait. Contact du supra-épineux avec la scapula : 28 cm², contre 22 avant.
+
+## Tendon du subscapulaire
+
+À la demande du commanditaire, le renflement de l'insertion est supprimé (`fil` dans `muscles.py`). La face antérieure du tendon suit un fil tendu, coupe par coupe, du bord du tubercule mineur au ventre, à 3 mm de l'os. Le creux voisin est comblé et le bourrelet qui entrait dans le sillon intertuberculaire est retiré. L'épaisseur de 3 mm est choisie. `fil` lit `coiffe_v4.npz`, l'état d'avant, gardé hors du dépôt sous le nom `coiffe-avant-tendon-subscapulaire.npz`.
 
 ## Étape 2 : grand rond, coracobrachial, biceps brachial, brachial, triceps brachial
 

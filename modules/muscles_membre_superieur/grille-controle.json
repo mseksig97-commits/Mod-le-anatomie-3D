@@ -281,8 +281,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_sn",
-      "profondeur_mm": 4.7,
-      "points_pct": 4.7
+      "profondeur_mm": 4.9,
+      "points_pct": 4.9
+     },
+     {
+      "piece": "musculus_deltoideus_sn",
+      "profondeur_mm": 2.2,
+      "points_pct": 0.2
      }
     ],
     "tendon_commun": []
@@ -1679,7 +1684,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 484.1,
+    "cm3": 483.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1695,8 +1700,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_dx",
-      "profondeur_mm": 3.5,
-      "points_pct": 0.6
+      "profondeur_mm": 3.6,
+      "points_pct": 0.7
+     },
+     {
+      "piece": "musculus_biceps_brachii_dx",
+      "profondeur_mm": 1.0,
+      "points_pct": 0.0
      },
      {
       "piece": "musculus_pectoralis_minor_dx",
@@ -1734,7 +1744,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 484.1,
+    "cm3": 483.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1750,8 +1760,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_sn",
-      "profondeur_mm": 3.5,
-      "points_pct": 0.6
+      "profondeur_mm": 3.6,
+      "points_pct": 0.7
+     },
+     {
+      "piece": "musculus_biceps_brachii_sn",
+      "profondeur_mm": 1.0,
+      "points_pct": 0.0
      },
      {
       "piece": "musculus_pectoralis_minor_sn",
@@ -4106,7 +4121,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 87.8,
+    "cm3": 87.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4122,7 +4137,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_serratus_anterior_dx",
-      "profondeur_mm": 4.9,
+      "profondeur_mm": 5.3,
       "points_pct": 4.9
      }
     ],
@@ -4156,7 +4171,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 87.8,
+    "cm3": 87.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4172,7 +4187,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_serratus_anterior_sn",
-      "profondeur_mm": 4.9,
+      "profondeur_mm": 5.3,
       "points_pct": 4.9
      }
     ],
@@ -4266,8 +4281,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_dx",
-      "profondeur_mm": 4.7,
-      "points_pct": 4.7
+      "profondeur_mm": 4.9,
+      "points_pct": 4.9
+     },
+     {
+      "piece": "musculus_deltoideus_dx",
+      "profondeur_mm": 2.2,
+      "points_pct": 0.2
      }
     ],
     "tendon_commun": []

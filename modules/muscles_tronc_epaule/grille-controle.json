@@ -34,7 +34,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_dx",
-      "profondeur_mm": 1.1,
+      "profondeur_mm": 1.2,
       "points_pct": 0.1
      },
      {
@@ -94,7 +94,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_sn",
-      "profondeur_mm": 1.1,
+      "profondeur_mm": 1.2,
       "points_pct": 0.1
      },
      {
@@ -320,7 +320,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 15,
+    "auto_intersections": 16,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -386,7 +386,7 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 15,
+    "auto_intersections": 16,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
@@ -546,7 +546,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 578.7,
+    "cm3": 578.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -563,7 +563,7 @@
      {
       "piece": "musculus_deltoideus_dx",
       "profondeur_mm": 4.0,
-      "points_pct": 0.8
+      "points_pct": 0.9
      },
      {
       "piece": "musculus_latissimus_dorsi_dx",
@@ -606,7 +606,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 578.7,
+    "cm3": 578.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -623,7 +623,7 @@
      {
       "piece": "musculus_deltoideus_sn",
       "profondeur_mm": 4.0,
-      "points_pct": 0.8
+      "points_pct": 0.9
      },
      {
       "piece": "musculus_latissimus_dorsi_sn",

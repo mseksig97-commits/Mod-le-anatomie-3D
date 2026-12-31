@@ -21,6 +21,38 @@ M={
 'subscapularis':dict(h=17.,vers=VEN,bloc=cotes,
   C=[sv((-63,47,-314),(-69,83,-346),(-91,90,-417)),[p+7*VEN for p in sv((-98,44,-315),(-104,55,-350),(-112,70,-392))],[np.array(p)+5*VEN for p in((-132,10,-312),(-134,18,-332),(-138,38,-354))],[tete(235,-300,3),tete(235,-318,3),tete(228,-338,5)],[tete(285,-297),tete(284,-317),tete(280,-338)]],
   prof=(.45,.55,.99),tend=5.,lis=110,marge=6.)}
+def fil():
+    """face antérieure du tendon : fil tendu, coupe par coupe, du bord du tubercule mineur au ventre ; aucune bosse possible"""
+    from scipy.ndimage import gaussian_filter as g
+    v=np.load('coiffe_v4.npz');s=sc([(v['musculus_subscapularis_dx/v'],v['musculus_subscapularis_dx/t'])]);h=sc([B['humerus_dx']]);x=np.arange(-175,-99.);z=np.arange(-345,-289.);X,Z=np.meshgrid(x,z,indexing='ij')
+    r=T(np.stack([X,0*X-80,Z,0*X,0*X+1,0*X],-1).astype('f4'));ym=s.cast_rays(r)['t_hit'].numpy()-80;yh=h.cast_rays(r)['t_hit'].numpy()-80
+    yy=np.arange(-39.,60,.25);q=np.stack([np.repeat(X[...,None],len(yy),2),np.broadcast_to(yy,X.shape+yy.shape),np.repeat(Z[...,None],len(yy),2)],-1)
+    e=lire(OSB,q)-np.interp(X,[-169,-164,-150],[1.8,2.8,3.])[...,None];yh=np.where((e<0).any(-1),yy[(e<0).argmax(-1)],200.);F=np.zeros_like(X)      # os épaissi de 3 mm
+    for k in range(len(z)):
+        y=np.where(x<-140,yh[:,k],np.where(np.isfinite(ym[:,k]),ym[:,k],200));y[x<-170]=200;P=[]
+        for p in zip(x,y):
+            if p[1]>150:continue
+            while len(P)>1 and (P[-1][0]-P[-2][0])*(p[1]-P[-2][1])-(P[-1][1]-P[-2][1])*(p[0]-P[-2][0])<=0:P.pop()
+            P.append(p)
+        F[:,k]=np.interp(x,*np.array(P).T)
+    F=np.minimum(g(F,(1.2,2.)),np.where(yh<150,yh+.6,200))
+    # creux entre le tubercule et le ventre : comblé jusqu'au fil tendu dans les deux sens, 3 mm au plus, sans toucher les bords
+    from scipy.ndimage import distance_transform_edt as edt
+    A=np.where(np.isfinite(ym),np.maximum(ym,F),200.);C=A.copy()
+    def corde(x,y):
+        P=[]
+        for p in zip(x,y):
+            if p[1]>150:continue
+            while len(P)>1 and (P[-1][0]-P[-2][0])*(p[1]-P[-2][1])-(P[-1][1]-P[-2][1])*(p[0]-P[-2][0])<=0:P.pop()
+            P.append(p)
+        return np.interp(x,*np.array(P).T) if len(P)>1 else y
+    for _ in range(2):
+        for k in range(len(z)):C[:,k]=np.where(A[:,k]<150,corde(x,C[:,k]),200)
+        for i in range(len(x)):C[i]=np.where(A[i]<150,corde(z,C[i]),200)
+    b=edt(A<150);R=np.where(A<150,np.clip(A-C,0,3),0)*sg(b,1,7)*sg(-X,122,136);R=g(R,1.5)
+    return F,np.where(A<150,A,0),R
+OSB=gaussian_filter(BRUT,1.6)
+FIL=fil() if 'subscapularis' in sys.argv else None
 def base(n):
     m=M[n];X=nappe(m['C'],garde=GARDE,ext=m.get('ext',(0,0)));N=normales(X,m['vers']);nu,nv=X.shape[:2]
     P,Q=(X+.5*N).reshape(-1,3),N.reshape(-1,3);H=np.full(nu*nv,40.)
@@ -51,6 +83,9 @@ def construire(n,avant,h=None,fin=True):
             d=remplir(n,q,dehors(V,f,q))
             if n=='infraspinatus':x=q[...,0];w=sg(-x,88,104)*sg(x,-164,-150)*sg(q[...,2],-362,-342);d=(1-w)*d+w*map_coordinates(A,((q-lo)/2.).reshape(-1,3).T,order=1,mode='nearest').reshape(d.shape)
             if n=='subscapularis':d=np.minimum(d,np.maximum(lire(OSF,q)-2.2,np.linalg.norm(q-np.array([-167,-13,-310.]),axis=-1)-9))      # lame mince sur le tubercule mineur : bouche une fente
+            if n=='subscapularis':               # insertion : lame plate, qui s'amincit jusqu'au bord du tubercule mineur sans déborder dans le sillon
+                x=q[...,0];lit=lambda F:map_coordinates(F,[(x+175).ravel(),(q[...,2]+345).ravel()],order=1,mode='nearest').reshape(x.shape)
+                d=np.maximum(d,np.where(x<-136,lit(FIL[0])-q[...,1],-99.));ch=lit(FIL[2]);an=lit(FIL[1]);d=np.where(ch>.05,np.minimum(d,np.maximum(an-ch-q[...,1],q[...,1]-an-1.5)),d);d=np.maximum(d,(-x-168)*.8)
             d=np.maximum(d,.25-lire(OSF,q))
             for a in avant:d=np.maximum(d,.35-dehors(a[0],a[1],q))
             return d
