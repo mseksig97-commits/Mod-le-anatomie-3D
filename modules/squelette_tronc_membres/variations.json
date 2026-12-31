@@ -6,7 +6,7 @@
    "vertebra_lumbalis_5",
    "os_sacrum"
   ],
-  "description": "Six vertèbres de type lombal, sans côte, sous douze vertèbres portant des côtes. Présente chez ce sujet.",
+  "description": "Six vertèbres de type lombal, sans côte, sous douze vertèbres portant des côtes. Présente chez ce sujet. Non représentée depuis le 31 décembre 2026 : le modèle standardisé a cinq vertèbres lombales.",
   "frequence": "6,2 % (14 sur 226) ; femmes 3,8 % (3 sur 78)",
   "population": "226 scanners médicolégaux du rachis entier",
   "sources": [
@@ -28,8 +28,11 @@
  },
  {
   "id": "cinquieme_orteil_deux_phalanges",
-  "structures": [],
-  "description": "Cinquième orteil à deux phalanges, moyenne et distale soudées. Présente à droite chez ce sujet, absente à gauche.",
+  "structures": [
+   "phalanx_media_pedis_5_dx",
+   "phalanx_distalis_pedis_5_dx"
+  ],
+  "description": "Cinquième orteil à deux phalanges, moyenne et distale soudées. Présente à droite chez ce sujet, absente à gauche. Non représentée depuis le 31 décembre 2026 : le modèle symétrisé a trois phalanges des deux côtés.",
   "frequence": "41,39 %, n = 913",
   "population": "913 adultes",
   "sources": [
