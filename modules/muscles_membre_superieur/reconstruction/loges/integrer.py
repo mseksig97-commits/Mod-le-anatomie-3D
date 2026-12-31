@@ -14,7 +14,14 @@ for n,m in M.items():
     tt=sg(q+.05*(1-vv**2),deb,deb+.12)                                      # le tendon remonte un peu plus haut au milieu du ventre
     F[k+'/v'],F[k+'/t'],F[k+'/T'],F[k+'/p']=v.astype('f4'),t,tt.astype('f4'),p.astype('f4')
 G2=np.load('groupe2.npz');n2={x.split('/')[0] for x in G2.files}
-for x in G2.files:F[x]=G2[x].astype('i4' if x.endswith('/t') else 'f4')
+for x in G2.files:
+    if not x.startswith('aponeurosis'):F[x]=G2[x].astype('i4' if x.endswith('/t') else 'f4')
+for f in('autres_m','autres_page_m'):                                    # l'aponévrose commune du triceps est une pièce à part, comme la ligne blanche
+    z=dict(np.load(f'/tmp/mu/{f}.npz'))
+    for x in G2.files:
+        if x.startswith('aponeurosis'):
+            y=x.replace('_dx/','_sn/');v=G2[x];z[x]=v.astype('i4' if x.endswith('/t') else 'f4');z[y]=v[:,::-1].astype('i4').copy() if x.endswith('/t') else (v*[-1,1,1]).astype('f4')
+    np.savez(f'/tmp/mu/{f}.npz',**z)
 C+=[(G2[k+'/v'],G2[k+'/t'].astype('i4')) for k in sorted(n2)]
 neufs={f'musculus_{n}_dx' for n in M}|n2
 lo,hi=np.min([v.min(0) for v,_ in C],0)-20,np.max([v.max(0) for v,_ in C],0)+20;pas=2.

@@ -281,13 +281,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_sn",
-      "profondeur_mm": 4.9,
-      "points_pct": 4.9
+      "profondeur_mm": 4.7,
+      "points_pct": 4.8
      },
      {
       "piece": "musculus_deltoideus_sn",
-      "profondeur_mm": 2.2,
-      "points_pct": 0.2
+      "profondeur_mm": 2.0,
+      "points_pct": 0.3
      }
     ],
     "tendon_commun": []
@@ -320,7 +320,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 101.1,
+    "cm3": 101.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -336,8 +336,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_supinator_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -370,7 +370,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 101.1,
+    "cm3": 101.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -386,8 +386,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_supinator_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.1
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1192,13 +1192,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 10,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 21.9,
+    "cm3": 21.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1242,13 +1242,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 10,
+    "auto_intersections": 2,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 21.9,
+    "cm3": 21.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1298,7 +1298,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 38.7,
+    "cm3": 38.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1342,7 +1342,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 38.7,
+    "cm3": 38.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1468,13 +1468,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 4,
+    "auto_intersections": 1,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 15.8,
+    "cm3": 15.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1486,7 +1486,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "ulna_dx",
-      "profondeur_mm": 1.0,
+      "profondeur_mm": 1.1,
       "points_pct": 0.0
      },
      {
@@ -1529,13 +1529,13 @@
     "aretes_mal_orientees": 0,
     "faces_dupliquees": 0,
     "faces_nulles": 0,
-    "auto_intersections": 4,
+    "auto_intersections": 1,
     "normales_vers_exterieur": true,
     "morceaux": 1
    },
    "volume": {
     "statut": "estime",
-    "cm3": 15.8,
+    "cm3": 15.4,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1547,7 +1547,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "ulna_sn",
-      "profondeur_mm": 1.0,
+      "profondeur_mm": 1.1,
       "points_pct": 0.0
      },
      {
@@ -1684,7 +1684,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 483.5,
+    "cm3": 481.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1700,18 +1700,18 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_dx",
-      "profondeur_mm": 3.6,
+      "profondeur_mm": 3.7,
       "points_pct": 0.7
-     },
-     {
-      "piece": "musculus_biceps_brachii_dx",
-      "profondeur_mm": 1.0,
-      "points_pct": 0.0
      },
      {
       "piece": "musculus_pectoralis_minor_dx",
       "profondeur_mm": 0.9,
       "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_biceps_brachii_dx",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.0
      }
     ],
     "tendon_commun": []
@@ -1744,7 +1744,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 483.5,
+    "cm3": 481.6,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1760,12 +1760,12 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_sn",
-      "profondeur_mm": 3.6,
+      "profondeur_mm": 3.7,
       "points_pct": 0.7
      },
      {
       "piece": "musculus_biceps_brachii_sn",
-      "profondeur_mm": 1.0,
+      "profondeur_mm": 0.9,
       "points_pct": 0.0
      },
      {
@@ -2710,7 +2710,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "scapula_dx",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2754,7 +2760,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "scapula_sn",
+      "profondeur_mm": 0.5,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -2789,7 +2801,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 79.6,
+    "cm3": 93.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2833,7 +2845,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 91.0,
+    "cm3": 95.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2877,7 +2889,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 34.2,
+    "cm3": 40.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3449,7 +3461,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "scapula_dx",
-      "profondeur_mm": 0.7,
+      "profondeur_mm": 0.6,
       "points_pct": 0.2
      }
     ]
@@ -3459,8 +3471,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_serratus_anterior_dx",
-      "profondeur_mm": 2.2,
-      "points_pct": 0.6
+      "profondeur_mm": 2.3,
+      "points_pct": 0.7
      }
     ],
     "tendon_commun": []
@@ -3505,7 +3517,7 @@
     "plus_de_0_5_mm": [
      {
       "piece": "scapula_sn",
-      "profondeur_mm": 0.7,
+      "profondeur_mm": 0.6,
       "points_pct": 0.2
      }
     ]
@@ -3515,8 +3527,8 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_serratus_anterior_sn",
-      "profondeur_mm": 2.2,
-      "points_pct": 0.6
+      "profondeur_mm": 2.3,
+      "points_pct": 0.7
      }
     ],
     "tendon_commun": []
@@ -3998,7 +4010,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "radius_dx",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -4048,7 +4066,13 @@
    },
    "collisions_os": {
     "statut": "mesure",
-    "plus_de_0_5_mm": []
+    "plus_de_0_5_mm": [
+     {
+      "piece": "radius_sn",
+      "profondeur_mm": 0.7,
+      "points_pct": 0.0
+     }
+    ]
    },
    "collisions_muscles": {
     "statut": "mesure",
@@ -4089,7 +4113,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 86.9,
+    "cm3": 86.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4106,7 +4130,7 @@
      {
       "piece": "musculus_serratus_anterior_dx",
       "profondeur_mm": 5.3,
-      "points_pct": 4.9
+      "points_pct": 5.3
      }
     ],
     "tendon_commun": []
@@ -4139,7 +4163,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 86.9,
+    "cm3": 86.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4156,7 +4180,7 @@
      {
       "piece": "musculus_serratus_anterior_sn",
       "profondeur_mm": 5.3,
-      "points_pct": 4.9
+      "points_pct": 5.3
      }
     ],
     "tendon_commun": []
@@ -4189,7 +4213,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 91.0,
+    "cm3": 95.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4249,13 +4273,13 @@
     "plus_de_0_5_mm": [
      {
       "piece": "musculus_pectoralis_major_dx",
-      "profondeur_mm": 4.9,
-      "points_pct": 4.9
+      "profondeur_mm": 4.7,
+      "points_pct": 4.8
      },
      {
       "piece": "musculus_deltoideus_dx",
-      "profondeur_mm": 2.2,
-      "points_pct": 0.2
+      "profondeur_mm": 2.0,
+      "points_pct": 0.3
      }
     ],
     "tendon_commun": []
@@ -4288,7 +4312,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 34.2,
+    "cm3": 40.9,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4332,7 +4356,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 79.6,
+    "cm3": 93.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {

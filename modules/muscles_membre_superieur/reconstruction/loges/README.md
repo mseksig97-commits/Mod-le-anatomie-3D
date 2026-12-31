@@ -36,10 +36,18 @@ Ordre : `groupe2.py`, `muscles.py supraspinatus`, `reunir.py`, `controle.py coif
 
 Le brachial, prévu plus tard, a été refait dans la même étape : l'ancien traversait le nouveau biceps de 12 mm.
 
-Trajets, largeurs et épaisseurs sont choisis. Seul le volume du grand rond est réglé sur une mesure publiée : 40,6 ± 8,9 cm³ chez 10 hommes de 72 à 81 ans (vidt_2012). La même source donne, hommes et femmes : biceps 179 et 98, brachial 111 et 79, triceps 369 et 222, coracobrachial 15 et 11, petit rond 31 et 18. Le triceps et le petit rond du modèle sont en dessous. Volumes obtenus : grand rond 39 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118), chef latéral 80, chef médial 34. Les trois tendons du triceps restent trois pièces jointives jusqu'à l'olécrâne, sans tendon commun fusionné.
+Trajets, largeurs et épaisseurs sont choisis. Seul le volume du grand rond est réglé sur une mesure publiée : 40,6 ± 8,9 cm³ chez 10 hommes de 72 à 81 ans (vidt_2012). La même source donne, hommes et femmes : biceps 179 et 98, brachial 111 et 79, triceps 369 et 222, coracobrachial 15 et 11, petit rond 31 et 18. Le triceps et le petit rond du modèle sont en dessous. Volumes obtenus : grand rond 39 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118), chef latéral 80, chef médial 34. Ces volumes du triceps sont ceux de la première version, voir l'étape 3.
+
+## Étape 3 : triceps et son aponévrose commune
+
+Demande du commanditaire (31 décembre 2026) : les chefs long et latéral cheminent l'un contre l'autre et se rejoignent sur une aponévrose commune, à la face postérieure de l'humérus. Les dissections lues en résumé vont dans ce sens (madsen_2006, negrao_2020).
+
+`triceps.py`, appelé par `groupe2.py` : les deux chefs se partagent l'espace à mi-distance de leurs axes, au contact à partir du tiers supérieur du bras. L'aponévrose est la couche superficielle commune, épaisse de 1,7 mm : une pointe au milieu du bras, puis une lame plus large, puis un tendon plat jusqu'à l'olécrâne. Le chef médial reste en dessous, contre l'humérus. L'aponévrose est une pièce à part, comme la ligne blanche, parce qu'elle appartient aux deux chefs.
+
+Volumes : chef long 95 cm³, latéral 93, médial 41, aponévrose 4. Total 233, contre 222 chez la femme âgée et 369 chez l'homme âgé (vidt_2012). Étendue, largeur et épaisseur de l'aponévrose choisies.
 
 ## Restes
 
 - Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, deltoïde, grand pectoral, brachioradial, anconé. Leur forme est provisoire.
-- Le dentelé antérieur entre encore dans le subscapulaire (4,9 mm au plus).
+- Le dentelé antérieur entre encore dans le subscapulaire (3,3 mm au plus).
 - Aponévrose bicipitale non raccordée au nouveau biceps. Tendons intramusculaires et faisceaux profonds non modélisés.

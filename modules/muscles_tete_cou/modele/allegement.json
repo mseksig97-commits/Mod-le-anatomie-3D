@@ -52,12 +52,12 @@
  "musculi_sternohyoideus_et_sternothyroideus_dx": {
   "triangles": 6012,
   "p95_mm": 0.019,
-  "max_mm": 0.146
+  "max_mm": 0.034
  },
  "musculi_sternohyoideus_et_sternothyroideus_sn": {
-  "triangles": 6012,
-  "p95_mm": 0.019,
-  "max_mm": 0.146
+  "triangles": 1500,
+  "p95_mm": 0.086,
+  "max_mm": 0.143
  },
  "musculus_buccinator_dx": {
   "triangles": 1800,
@@ -161,13 +161,13 @@
  },
  "musculus_obliquus_capitis_inferior_dx": {
   "triangles": 1500,
-  "p95_mm": 0.046,
-  "max_mm": 0.07
+  "p95_mm": 0.042,
+  "max_mm": 0.076
  },
  "musculus_obliquus_capitis_inferior_sn": {
   "triangles": 1500,
-  "p95_mm": 0.046,
-  "max_mm": 0.07
+  "p95_mm": 0.042,
+  "max_mm": 0.076
  },
  "musculus_obliquus_capitis_superior_dx": {
   "triangles": 1500,
@@ -396,13 +396,13 @@
  },
  "venter_inferior_musculi_omohyoidei_dx": {
   "triangles": 1500,
-  "p95_mm": 0.05,
-  "max_mm": 0.1
+  "p95_mm": 0.048,
+  "max_mm": 0.082
  },
  "venter_inferior_musculi_omohyoidei_sn": {
   "triangles": 1500,
-  "p95_mm": 0.048,
-  "max_mm": 0.086
+  "p95_mm": 0.052,
+  "max_mm": 0.082
  },
  "venter_posterior_musculi_digastrici_dx": {
   "triangles": 1500,

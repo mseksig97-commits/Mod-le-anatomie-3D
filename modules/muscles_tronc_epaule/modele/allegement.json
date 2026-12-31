@@ -20,34 +20,34 @@
   "max_mm": 0.082
  },
  "musculus_latissimus_dorsi_dx": {
-  "triangles": 30762,
-  "p95_mm": 0.04,
-  "max_mm": 0.103
- },
- "musculus_latissimus_dorsi_sn": {
-  "triangles": 30762,
-  "p95_mm": 0.04,
-  "max_mm": 0.089
- },
- "musculus_levator_scapulae_dx": {
-  "triangles": 2540,
-  "p95_mm": 0.061,
+  "triangles": 30760,
+  "p95_mm": 0.041,
   "max_mm": 0.117
  },
+ "musculus_latissimus_dorsi_sn": {
+  "triangles": 30760,
+  "p95_mm": 0.04,
+  "max_mm": 0.095
+ },
+ "musculus_levator_scapulae_dx": {
+  "triangles": 2538,
+  "p95_mm": 0.062,
+  "max_mm": 0.109
+ },
  "musculus_levator_scapulae_sn": {
-  "triangles": 2540,
-  "p95_mm": 0.059,
-  "max_mm": 0.098
+  "triangles": 2538,
+  "p95_mm": 0.061,
+  "max_mm": 0.092
  },
  "musculus_pectoralis_major_dx": {
-  "triangles": 16632,
-  "p95_mm": 0.064,
-  "max_mm": 0.129
+  "triangles": 16628,
+  "p95_mm": 0.063,
+  "max_mm": 0.12
  },
  "musculus_pectoralis_major_sn": {
-  "triangles": 16632,
-  "p95_mm": 0.063,
-  "max_mm": 0.134
+  "triangles": 16628,
+  "p95_mm": 0.062,
+  "max_mm": 0.135
  },
  "musculus_pectoralis_minor_dx": {
   "triangles": 11068,
@@ -60,24 +60,24 @@
   "max_mm": 0.056
  },
  "musculus_rhomboideus_major_et_minor_dx": {
-  "triangles": 4096,
-  "p95_mm": 0.063,
-  "max_mm": 0.108
+  "triangles": 4094,
+  "p95_mm": 0.06,
+  "max_mm": 0.128
  },
  "musculus_rhomboideus_major_et_minor_sn": {
-  "triangles": 4096,
-  "p95_mm": 0.06,
-  "max_mm": 0.108
+  "triangles": 4094,
+  "p95_mm": 0.061,
+  "max_mm": 0.128
  },
  "musculus_serratus_anterior_dx": {
   "triangles": 46768,
-  "p95_mm": 0.013,
-  "max_mm": 0.03
+  "p95_mm": 0.014,
+  "max_mm": 0.033
  },
  "musculus_serratus_anterior_sn": {
   "triangles": 46768,
   "p95_mm": 0.013,
-  "max_mm": 0.035
+  "max_mm": 0.033
  },
  "musculus_subclavius_dx": {
   "triangles": 1500,
@@ -92,11 +92,11 @@
  "musculus_trapezius_dx": {
   "triangles": 44666,
   "p95_mm": 0.01,
-  "max_mm": 0.023
+  "max_mm": 0.024
  },
  "musculus_trapezius_sn": {
   "triangles": 44666,
   "p95_mm": 0.01,
-  "max_mm": 0.034
+  "max_mm": 0.024
  }
 }

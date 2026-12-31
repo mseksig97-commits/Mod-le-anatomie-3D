@@ -499,11 +499,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 15.8,
+   "volume_cm3": 15.4,
    "encombrement_mm": [
-    68,
-    48,
-    33
+    67,
+    51,
+    32
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -511,9 +511,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à l’olécrâne et au quart supérieur de la face postérieure de l’ulna",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 19.8,
-    "radius_dx": 3.4,
-    "humerus_dx": 3.4
+    "ulna_dx": 16.7,
+    "radius_dx": 3.5,
+    "humerus_dx": 3.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -532,14 +532,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 47,
+   "part_de_la_surface_pct": 48,
    "compris": "tendon de l’anconé"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_carpi_ulnaris_dx": 17,
-    "musculus_extensor_digiti_minimi_dx": 3,
-    "musculus_supinator_dx": 3
+    "musculus_extensor_carpi_ulnaris_dx": 16,
+    "musculus_supinator_dx": 3,
+    "musculus_extensor_digiti_minimi_dx": 2
    }
   },
   "statut": "incertain",
@@ -561,11 +561,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 15.8,
+   "volume_cm3": 15.4,
    "encombrement_mm": [
-    68,
-    48,
-    33
+    67,
+    51,
+    32
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -573,9 +573,9 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral à l’olécrâne et au quart supérieur de la face postérieure de l’ulna",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 19.8,
-    "radius_sn": 3.4,
-    "humerus_sn": 3.4
+    "ulna_sn": 16.7,
+    "radius_sn": 3.5,
+    "humerus_sn": 3.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -594,14 +594,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 47,
+   "part_de_la_surface_pct": 48,
    "compris": "tendon de l’anconé"
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_extensor_carpi_ulnaris_sn": 17,
-    "musculus_extensor_digiti_minimi_sn": 3,
-    "musculus_supinator_sn": 3
+    "musculus_extensor_carpi_ulnaris_sn": 16,
+    "musculus_supinator_sn": 3,
+    "musculus_extensor_digiti_minimi_sn": 2
    }
   },
   "statut": "extrapole",
@@ -637,7 +637,7 @@
    "surfaces_de_contact_cm2": {
     "radius_dx": 0.4,
     "scapula_dx": 0.2,
-    "humerus_dx": 2.9
+    "humerus_dx": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -705,7 +705,7 @@
    "surfaces_de_contact_cm2": {
     "radius_sn": 0.4,
     "scapula_sn": 0.2,
-    "humerus_sn": 2.9
+    "humerus_sn": 3.0
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -759,7 +759,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 101.1,
+   "volume_cm3": 101.2,
    "encombrement_mm": [
     204,
     44,
@@ -771,9 +771,9 @@
   "origine_et_terminaison": {
    "texte": "De la moitié distale de la face antérieure de l’humérus à la tubérosité de l’ulna",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 1.7,
-    "radius_dx": 0.7,
-    "humerus_dx": 24.3
+    "ulna_dx": 1.6,
+    "radius_dx": 0.8,
+    "humerus_dx": 24.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -820,7 +820,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 101.1,
+   "volume_cm3": 101.2,
    "encombrement_mm": [
     204,
     44,
@@ -832,9 +832,9 @@
   "origine_et_terminaison": {
    "texte": "De la moitié distale de la face antérieure de l’humérus à la tubérosité de l’ulna",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 1.7,
-    "radius_sn": 0.7,
-    "humerus_sn": 24.3
+    "ulna_sn": 1.6,
+    "radius_sn": 0.8,
+    "humerus_sn": 24.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -894,7 +894,7 @@
    "texte": "De la crête supraépicondylaire latérale de l’humérus à la base du processus styloïde du radius",
    "surfaces_de_contact_cm2": {
     "radius_dx": 0.9,
-    "humerus_dx": 5.4
+    "humerus_dx": 5.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -956,7 +956,7 @@
    "texte": "De la crête supraépicondylaire latérale de l’humérus à la base du processus styloïde du radius",
    "surfaces_de_contact_cm2": {
     "radius_sn": 0.9,
-    "humerus_sn": 5.4
+    "humerus_sn": 5.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1017,8 +1017,8 @@
   "origine_et_terminaison": {
    "texte": "De la pointe du processus coracoïde au bord médial de l’humérus, à mi-diaphyse",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 0.8,
-    "humerus_dx": 3.1
+    "scapula_dx": 0.9,
+    "humerus_dx": 3.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1076,8 +1076,8 @@
   "origine_et_terminaison": {
    "texte": "De la pointe du processus coracoïde au bord médial de l’humérus, à mi-diaphyse",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 0.8,
-    "humerus_sn": 3.1
+    "scapula_sn": 0.9,
+    "humerus_sn": 3.3
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1123,9 +1123,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 483.5,
+   "volume_cm3": 481.6,
    "encombrement_mm": [
-    164,
+    163,
     144,
     83
    ],
@@ -1154,9 +1154,9 @@
   "origine_et_terminaison": {
    "texte": "Du tiers latéral de la clavicule, de l’acromion et de l’épine de la scapula à la tubérosité deltoïdienne",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 21.0,
-    "clavicula_dx": 9.7,
-    "humerus_dx": 18.8
+    "scapula_dx": 20.8,
+    "clavicula_dx": 9.6,
+    "humerus_dx": 19.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -1217,9 +1217,9 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 483.5,
+   "volume_cm3": 481.6,
    "encombrement_mm": [
-    164,
+    163,
     144,
     83
    ],
@@ -1248,9 +1248,9 @@
   "origine_et_terminaison": {
    "texte": "Du tiers latéral de la clavicule, de l’acromion et de l’épine de la scapula à la tubérosité deltoïdienne",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 21.0,
-    "clavicula_sn": 9.7,
-    "humerus_sn": 18.8
+    "scapula_sn": 20.8,
+    "clavicula_sn": 9.6,
+    "humerus_sn": 19.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3276,7 +3276,7 @@
    "volume_cm3": 79.0,
    "encombrement_mm": [
     153,
-    73,
+    74,
     26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3285,8 +3285,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse infra-épineuse à la facette moyenne du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 64.5,
-    "humerus_dx": 9.1
+    "scapula_dx": 64.9,
+    "humerus_dx": 8.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3311,7 +3311,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_deltoideus_dx": 13,
-    "musculus_subscapularis_dx": 10,
+    "musculus_subscapularis_dx": 9,
     "musculus_teres_minor_dx": 9
    }
   },
@@ -3337,7 +3337,7 @@
    "volume_cm3": 79.0,
    "encombrement_mm": [
     153,
-    73,
+    74,
     26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -3346,8 +3346,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse infra-épineuse à la facette moyenne du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 64.5,
-    "humerus_sn": 9.1
+    "scapula_sn": 64.9,
+    "humerus_sn": 8.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -3372,7 +3372,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_deltoideus_sn": 13,
-    "musculus_subscapularis_sn": 10,
+    "musculus_subscapularis_sn": 9,
     "musculus_teres_minor_sn": 9
    }
   },
@@ -5022,7 +5022,7 @@
     "musculus_extensor_indicis_dx": 10,
     "musculus_flexor_pollicis_longus_dx": 10,
     "musculus_extensor_pollicis_longus_dx": 5,
-    "musculus_brachioradialis_dx": 3
+    "musculus_brachioradialis_dx": 4
    }
   },
   "statut": "incertain",
@@ -5085,7 +5085,7 @@
     "musculus_extensor_indicis_sn": 10,
     "musculus_flexor_pollicis_longus_sn": 10,
     "musculus_extensor_pollicis_longus_sn": 5,
-    "musculus_brachioradialis_sn": 3
+    "musculus_brachioradialis_sn": 4
    }
   },
   "statut": "extrapole",
@@ -5231,11 +5231,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 86.9,
+   "volume_cm3": 86.7,
    "encombrement_mm": [
     163,
     92,
-    29
+    28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5243,8 +5243,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse subscapulaire au tubercule mineur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 71.1,
-    "humerus_dx": 13.4
+    "scapula_dx": 70.5,
+    "humerus_dx": 13.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5292,11 +5292,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 86.9,
+   "volume_cm3": 86.7,
    "encombrement_mm": [
     163,
     92,
-    29
+    28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -5304,8 +5304,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse subscapulaire au tubercule mineur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 71.1,
-    "humerus_sn": 13.4
+    "scapula_sn": 70.5,
+    "humerus_sn": 13.6
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5353,7 +5353,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 21.9,
+   "volume_cm3": 21.8,
    "encombrement_mm": [
     62,
     41,
@@ -5365,8 +5365,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral, des ligaments voisins et de la crête du supinateur à la partie proximale du radius",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 6.4,
-    "radius_dx": 23.3
+    "ulna_dx": 6.2,
+    "radius_dx": 22.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5385,14 +5385,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 31,
+   "part_de_la_surface_pct": 30,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_carpi_radialis_brevis_dx": 16,
     "musculus_extensor_digitorum_dx": 13,
-    "musculus_extensor_carpi_ulnaris_dx": 10,
+    "musculus_extensor_carpi_ulnaris_dx": 9,
     "musculus_extensor_digiti_minimi_dx": 9,
     "musculus_anconeus_dx": 2,
     "musculus_biceps_brachii_dx": 2
@@ -5417,7 +5417,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 21.9,
+   "volume_cm3": 21.8,
    "encombrement_mm": [
     62,
     41,
@@ -5429,8 +5429,8 @@
   "origine_et_terminaison": {
    "texte": "De l’épicondyle latéral, des ligaments voisins et de la crête du supinateur à la partie proximale du radius",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 6.4,
-    "radius_sn": 23.3
+    "ulna_sn": 6.2,
+    "radius_sn": 22.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5449,14 +5449,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 31,
+   "part_de_la_surface_pct": 30,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_extensor_carpi_radialis_brevis_sn": 16,
     "musculus_extensor_digitorum_sn": 13,
-    "musculus_extensor_carpi_ulnaris_sn": 10,
+    "musculus_extensor_carpi_ulnaris_sn": 9,
     "musculus_extensor_digiti_minimi_sn": 9,
     "musculus_anconeus_sn": 2,
     "musculus_biceps_brachii_sn": 2
@@ -5484,7 +5484,7 @@
    "volume_cm3": 26.2,
    "encombrement_mm": [
     142,
-    34,
+    33,
     28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -5493,8 +5493,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse supra-épineuse à la facette supérieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 30.2,
-    "humerus_dx": 6.3
+    "scapula_dx": 30.8,
+    "humerus_dx": 6.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5513,12 +5513,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 20,
+   "part_de_la_surface_pct": 19,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_deltoideus_dx": 6,
+    "musculus_deltoideus_dx": 5,
     "musculus_trapezius_dx": 5,
     "musculus_biceps_brachii_dx": 4
    }
@@ -5545,7 +5545,7 @@
    "volume_cm3": 26.2,
    "encombrement_mm": [
     142,
-    34,
+    33,
     28
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
@@ -5554,8 +5554,8 @@
   "origine_et_terminaison": {
    "texte": "De la fosse supra-épineuse à la facette supérieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 30.2,
-    "humerus_sn": 6.3
+    "scapula_sn": 30.8,
+    "humerus_sn": 6.8
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5574,12 +5574,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 20,
+   "part_de_la_surface_pct": 19,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_deltoideus_sn": 6,
+    "musculus_deltoideus_sn": 5,
     "musculus_trapezius_sn": 5,
     "musculus_biceps_brachii_sn": 4
    }
@@ -5603,7 +5603,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 38.7,
+   "volume_cm3": 38.4,
    "encombrement_mm": [
     148,
     37,
@@ -5616,7 +5616,7 @@
    "texte": "De la face dorsale de l’angle inférieur de la scapula à la crête du tubercule mineur",
    "surfaces_de_contact_cm2": {
     "scapula_dx": 8.1,
-    "humerus_dx": 2.8
+    "humerus_dx": 2.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5640,10 +5640,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_longum_dx": 6,
+    "musculus_triceps_brachii_caput_longum_dx": 7,
     "musculus_teres_minor_dx": 5,
-    "musculus_subscapularis_dx": 2,
-    "musculus_latissimus_dorsi_dx": 2
+    "musculus_subscapularis_dx": 2
    }
   },
   "statut": "incertain",
@@ -5665,7 +5664,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 38.7,
+   "volume_cm3": 38.4,
    "encombrement_mm": [
     148,
     37,
@@ -5678,7 +5677,7 @@
    "texte": "De la face dorsale de l’angle inférieur de la scapula à la crête du tubercule mineur",
    "surfaces_de_contact_cm2": {
     "scapula_sn": 8.1,
-    "humerus_sn": 2.8
+    "humerus_sn": 2.7
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5702,10 +5701,9 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_longum_sn": 6,
+    "musculus_triceps_brachii_caput_longum_sn": 7,
     "musculus_teres_minor_sn": 5,
-    "musculus_subscapularis_sn": 2,
-    "musculus_latissimus_dorsi_sn": 2
+    "musculus_subscapularis_sn": 2
    }
   },
   "statut": "incertain",
@@ -5739,8 +5737,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord latéral de la scapula, face dorsale, à la facette inférieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_dx": 6.7,
-    "humerus_dx": 3.0
+    "scapula_dx": 6.6,
+    "humerus_dx": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5764,7 +5762,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_infraspinatus_dx": 28,
+    "musculus_infraspinatus_dx": 29,
     "musculus_deltoideus_dx": 11,
     "musculus_teres_major_dx": 10,
     "musculus_triceps_brachii_caput_longum_dx": 5
@@ -5801,8 +5799,8 @@
   "origine_et_terminaison": {
    "texte": "Du bord latéral de la scapula, face dorsale, à la facette inférieure du tubercule majeur",
    "surfaces_de_contact_cm2": {
-    "scapula_sn": 6.7,
-    "humerus_sn": 3.0
+    "scapula_sn": 6.6,
+    "humerus_sn": 3.1
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5826,7 +5824,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_infraspinatus_sn": 28,
+    "musculus_infraspinatus_sn": 29,
     "musculus_deltoideus_sn": 11,
     "musculus_teres_major_sn": 10,
     "musculus_triceps_brachii_caput_longum_sn": 5
@@ -5851,20 +5849,19 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 79.6,
+   "volume_cm3": 93.0,
    "encombrement_mm": [
-    208,
-    33,
-    28
+    201,
+    35,
+    31
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
   "subdivisions": null,
   "origine_et_terminaison": {
-   "texte": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne",
+   "texte": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne, par l’aponévrose commune avec le chef long",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 0.3,
-    "humerus_dx": 6.5
+    "humerus_dx": 3.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5883,14 +5880,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 7,
+   "part_de_la_surface_pct": 1,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_mediale_dx": 22,
-    "musculus_triceps_brachii_caput_longum_dx": 10,
-    "musculus_deltoideus_dx": 3
+    "musculus_triceps_brachii_caput_mediale_dx": 21,
+    "musculus_triceps_brachii_caput_longum_dx": 19,
+    "musculus_deltoideus_dx": 2
    }
   },
   "statut": "incertain",
@@ -5912,20 +5909,19 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 79.6,
+   "volume_cm3": 93.0,
    "encombrement_mm": [
-    208,
-    33,
-    28
+    201,
+    35,
+    31
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
   "subdivisions": null,
   "origine_et_terminaison": {
-   "texte": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne",
+   "texte": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne, par l’aponévrose commune avec le chef long",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 0.3,
-    "humerus_sn": 6.5
+    "humerus_sn": 3.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -5944,14 +5940,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 7,
+   "part_de_la_surface_pct": 1,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_mediale_sn": 22,
-    "musculus_triceps_brachii_caput_longum_sn": 10,
-    "musculus_deltoideus_sn": 3
+    "musculus_triceps_brachii_caput_mediale_sn": 21,
+    "musculus_triceps_brachii_caput_longum_sn": 19,
+    "musculus_deltoideus_sn": 2
    }
   },
   "statut": "incertain",
@@ -5973,19 +5969,18 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 91.0,
+   "volume_cm3": 95.0,
    "encombrement_mm": [
-    238,
-    36,
-    41
+    216,
+    41,
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
   "subdivisions": null,
   "origine_et_terminaison": {
-   "texte": "Du tubercule infraglénoïdal à l’olécrâne",
+   "texte": "Du tubercule infraglénoïdal à l’olécrâne, par l’aponévrose commune avec le chef latéral",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 1.1,
     "scapula_dx": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -6005,14 +6000,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 19,
+   "part_de_la_surface_pct": 6,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_mediale_dx": 14,
-    "musculus_triceps_brachii_caput_laterale_dx": 8,
-    "musculus_latissimus_dorsi_dx": 7,
+    "musculus_triceps_brachii_caput_laterale_dx": 19,
+    "musculus_triceps_brachii_caput_mediale_dx": 17,
+    "musculus_latissimus_dorsi_dx": 5,
     "musculus_teres_major_dx": 4
    }
   },
@@ -6035,19 +6030,18 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 91.0,
+   "volume_cm3": 95.0,
    "encombrement_mm": [
-    238,
-    36,
-    41
+    216,
+    41,
+    27
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
   "subdivisions": null,
   "origine_et_terminaison": {
-   "texte": "Du tubercule infraglénoïdal à l’olécrâne",
+   "texte": "Du tubercule infraglénoïdal à l’olécrâne, par l’aponévrose commune avec le chef latéral",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 1.1,
     "scapula_sn": 0.5
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -6067,14 +6061,14 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 19,
+   "part_de_la_surface_pct": 6,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_mediale_sn": 14,
-    "musculus_triceps_brachii_caput_laterale_sn": 8,
-    "musculus_latissimus_dorsi_sn": 7,
+    "musculus_triceps_brachii_caput_laterale_sn": 19,
+    "musculus_triceps_brachii_caput_mediale_sn": 17,
+    "musculus_latissimus_dorsi_sn": 5,
     "musculus_teres_major_sn": 4
    }
   },
@@ -6097,11 +6091,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 34.2,
+   "volume_cm3": 40.9,
    "encombrement_mm": [
-    160,
-    38,
-    19
+    162,
+    47,
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -6109,8 +6103,8 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’humérus, au-dessous du sillon du nerf radial, à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "ulna_dx": 1.0,
-    "humerus_dx": 22.9
+    "ulna_dx": 1.2,
+    "humerus_dx": 26.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -6129,12 +6123,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 7,
+   "part_de_la_surface_pct": 2,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_laterale_dx": 30,
+    "musculus_triceps_brachii_caput_laterale_dx": 27,
     "musculus_triceps_brachii_caput_longum_dx": 22
    }
   },
@@ -6157,11 +6151,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 34.2,
+   "volume_cm3": 40.9,
    "encombrement_mm": [
-    160,
-    38,
-    19
+    162,
+    47,
+    14
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -6169,8 +6163,8 @@
   "origine_et_terminaison": {
    "texte": "De la face postérieure de l’humérus, au-dessous du sillon du nerf radial, à l’olécrâne",
    "surfaces_de_contact_cm2": {
-    "ulna_sn": 1.0,
-    "humerus_sn": 22.9
+    "ulna_sn": 1.2,
+    "humerus_sn": 26.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -6189,12 +6183,12 @@
    "sources_qualitatif": []
   },
   "tendons_et_aponevroses": {
-   "part_de_la_surface_pct": 7,
+   "part_de_la_surface_pct": 2,
    "compris": null
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_triceps_brachii_caput_laterale_sn": 30,
+    "musculus_triceps_brachii_caput_laterale_sn": 27,
     "musculus_triceps_brachii_caput_longum_sn": 22
    }
   },

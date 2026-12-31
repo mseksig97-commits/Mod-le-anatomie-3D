@@ -921,6 +921,48 @@
  },
  {
   "structures_concernees": [
+   "musculus_triceps_brachii_caput_longum_dx",
+   "musculus_triceps_brachii_caput_longum_sn",
+   "musculus_triceps_brachii_caput_laterale_dx",
+   "musculus_triceps_brachii_caput_laterale_sn",
+   "musculus_triceps_brachii_caput_mediale_dx",
+   "musculus_triceps_brachii_caput_mediale_sn",
+   "aponeurosis_tricipitis_brachii_dx",
+   "aponeurosis_tricipitis_brachii_sn"
+  ],
+  "id": "madsen_2006",
+  "reference": "Madsen M, Marx RG, Millett PJ, Rodeo SA, Sperling JW, Warren RF. Surgical anatomy of the triceps brachii tendon: anatomical study and clinical correlation. Am J Sports Med. 2006;34(11):1839-43.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/16735585/",
+  "doi": "10.1177/0363546506288752",
+  "pmid": "16735585",
+  "lecture": "resume",
+  "donnees_exploitables": "8 coudes disséqués : tendon commun aux chefs long et latéral ; chef médial inséré en dessous, charnu plus bas que les deux autres ; tendons confluents à l’olécrâne en histologie",
+  "limites": "Résumé seulement ; aucune dimension du tendon",
+  "cohorte": null,
+  "fiabilite": "moyenne",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
+  "structures_concernees": [
+   "aponeurosis_tricipitis_brachii_dx",
+   "aponeurosis_tricipitis_brachii_sn"
+  ],
+  "id": "negrao_2020",
+  "reference": "Negrão JR, Mogami R, Ramirez Ruiz FA, Wagner FV, Haghighi P, Ward SR, Resnick DL. Distal insertional anatomy of the triceps brachii muscle: MRI assessment in cadaveric specimens employing histologic correlation and Play-doh models of the anatomic findings. Skeletal Radiol. 2020;49(7):1057-1067.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/31993688/",
+  "doi": "10.1007/s00256-020-03382-3",
+  "pmid": "31993688",
+  "lecture": "resume",
+  "donnees_exploitables": "12 bras : en IRM, chef médial en profondeur, tendon conjoint des chefs long et latéral en surface ; tissu continu en histologie",
+  "limites": "Résumé seulement ; un erratum a été publié (10.1007/s00256-020-03414-y), non lu",
+  "cohorte": null,
+  "fiabilite": "moyenne",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
+  "structures_concernees": [
    "musculus_supraspinatus_dx",
    "musculus_supraspinatus_sn",
    "musculus_infraspinatus_dx",

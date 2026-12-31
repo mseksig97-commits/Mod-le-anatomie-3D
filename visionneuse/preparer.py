@@ -19,7 +19,7 @@ def reg(n):
     return 0 if 'temporo' in n else {'capsulae_columnae':1,'capsulae_costarum':2,'capsulae_membri_superioris':3}.get(PET[n],4)
 LAR={s['id'] for s in json.load(open(R+'larynx/structures.json'))};LAL={n for n in LAR if n.startswith(('lig','mem','con'))}
 # fascias : une seule nappe suffit à l'écran ; muscles : pôle vers lequel convergent les fibres dessinées, distance au tendon
-PLATS=('linea','aponeurosis_musculi_obl','aponeurosis_musculi_trans')     # tendons plats du ventre : rangés avec les tendons, donc affichés d'emblée
+PLATS=('linea','aponeurosis_musculi_obl','aponeurosis_musculi_trans','aponeurosis_tricipitis')     # tendons plats du ventre et du triceps : rangés avec les tendons, donc affichés d'emblée
 for f in('12','13','14','15'):
     for k,x in np.load(f'/tmp/mus/nappes{f}.npz').items():
         if not k.startswith(('tendo','platysma','venter','aponeurosis','tractus','galea','linea','centrum')) and not(f=='14' and k.startswith(PLATS)):Z[k]=x

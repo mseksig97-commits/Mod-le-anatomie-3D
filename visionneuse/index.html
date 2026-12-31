@@ -74,7 +74,7 @@ const IVOIRE=0xe6d5b4,CARTILAGE=0x9fbfca,DENT=0xfffaf0,AJOUT=0xb4cfee,OSREC=0xf1
 const erreur=m=>{$('attente').hidden=false;$('barre').hidden=true;$('etat').textContent=m};
 let rendu,scene,cam,ctl,os=[],textes=[],choix=null,isole=false,fantome=false,demande=0,RE={},FM={},relief=null,mr=null,repos=0,vol=0;
 const caches=new Set(),regions=new Set([0,1,2,3,4,5,6,7,8,9,10,11]);// fascias retirés de l'affichage pour l'instant
-let couche=null;const E1=['scapula','humerus','clavicula','musculus_supraspinatus','musculus_infraspinatus','musculus_teres_minor','musculus_subscapularis'],E2=[...E1,'radius','ulna','musculus_teres_major','musculus_coracobrachialis','musculus_biceps_brachii','musculus_brachialis','musculus_triceps_brachii_caput_longum','musculus_triceps_brachii_caput_laterale','musculus_triceps_brachii_caput_mediale'],COUCHES=[E1,E2].map(l=>new Set(l.map(x=>x+'_dx')));
+let couche=null;const E1=['scapula','humerus','clavicula','musculus_supraspinatus','musculus_infraspinatus','musculus_teres_minor','musculus_subscapularis'],E2=[...E1,'radius','ulna','musculus_teres_major','musculus_coracobrachialis','musculus_biceps_brachii','musculus_brachialis','musculus_triceps_brachii_caput_longum','musculus_triceps_brachii_caput_laterale','musculus_triceps_brachii_caput_mediale','aponeurosis_tricipitis_brachii'],COUCHES=[E1,E2].map(l=>new Set(l.map(x=>x+'_dx')));
 
 function dessiner(){if(!demande)demande=requestAnimationFrame(()=>{demande=0;if(ctl.update())dessiner();rendu.render(scene,cam);poser()})}
 function taille(){const w=toile.clientWidth,h=toile.clientHeight;if(!w||!h)return;rendu.setPixelRatio(Math.min(devicePixelRatio,2));rendu.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();dessiner()}

@@ -1323,6 +1323,11 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_pectoralis_major_dx",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
+     {
       "piece": "musculus_serratus_anterior_dx",
       "profondeur_mm": 0.6,
       "points_pct": 0.1
@@ -1383,6 +1388,11 @@
    "collisions_muscles": {
     "statut": "mesure",
     "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_pectoralis_major_sn",
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
+     },
      {
       "piece": "musculus_serratus_anterior_sn",
       "profondeur_mm": 0.6,
@@ -1899,8 +1909,8 @@
      },
      {
       "piece": "musculus_serratus_anterior_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1954,8 +1964,8 @@
      },
      {
       "piece": "musculus_serratus_anterior_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 0.6,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -2519,8 +2529,8 @@
      },
      {
       "piece": "musculus_latissimus_dorsi_dx",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.3
+      "profondeur_mm": 0.9,
+      "points_pct": 0.4
      }
     ],
     "tendon_commun": []
@@ -2584,8 +2594,8 @@
      },
      {
       "piece": "musculus_latissimus_dorsi_sn",
-      "profondeur_mm": 0.8,
-      "points_pct": 0.3
+      "profondeur_mm": 0.9,
+      "points_pct": 0.4
      }
     ],
     "tendon_commun": []

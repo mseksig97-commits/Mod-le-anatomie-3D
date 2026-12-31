@@ -30,6 +30,60 @@
   "mesures": []
  },
  {
+  "id": "aponeurosis_tricipitis_brachii_dx",
+  "terme_latin": "Aponeurosis tricipitis brachii (dx)",
+  "terme_francais": "Aponévrose commune des chefs long et latéral du triceps brachial, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Partie du tendon du triceps, isolée pour ce projet",
+  "parent": "fasciae_membri_superioris",
+  "statut": "incertain",
+  "justification": "Tendon commun aux chefs long et latéral, à la face postérieure du bras, jusqu’à l’olécrâne ; le chef médial passe en dessous.",
+  "sources": [
+   "madsen_2006",
+   "negrao_2020"
+  ],
+  "simplifications": [
+   "Étendue vers le haut, largeur et épaisseur (1,7 mm) choisies, sans mesure publiée",
+   "Expansions vers le fascia de l’avant-bras et confluence avec le chef médial non modélisées",
+   "Côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Dessinée par calcul : couche superficielle commune aux deux chefs, prolongée en tendon plat"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "aponeurosis_tricipitis_brachii_sn",
+  "terme_latin": "Aponeurosis tricipitis brachii (sn)",
+  "terme_francais": "Aponévrose commune des chefs long et latéral du triceps brachial, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "Partie du tendon du triceps, isolée pour ce projet",
+  "parent": "fasciae_membri_superioris",
+  "statut": "incertain",
+  "justification": "Tendon commun aux chefs long et latéral, à la face postérieure du bras, jusqu’à l’olécrâne ; le chef médial passe en dessous.",
+  "sources": [
+   "madsen_2006",
+   "negrao_2020"
+  ],
+  "simplifications": [
+   "Étendue vers le haut, largeur et épaisseur (1,7 mm) choisies, sans mesure publiée",
+   "Expansions vers le fascia de l’avant-bras et confluence avec le chef médial non modélisées",
+   "Côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Dessinée par calcul : couche superficielle commune aux deux chefs, prolongée en tendon plat"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
   "id": "aponeurosis_bicipitalis_dx",
   "terme_latin": "Aponeurosis bicipitalis (dx)",
   "terme_francais": "Aponévrose bicipitale, côté droit",
@@ -989,7 +1043,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 15.8,
+    "valeur": 15.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -998,7 +1052,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 15.8
+    "valeur_modele": 15.4
    }
   ],
   "geometrie": {
@@ -1048,7 +1102,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 15.8,
+    "valeur": 15.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1057,7 +1111,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 15.8
+    "valeur_modele": 15.4
    }
   ],
   "geometrie": {
@@ -1179,7 +1233,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 101.1,
+    "valeur": 101.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1188,7 +1242,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 101.1
+    "valeur_modele": 101.2
    }
   ],
   "geometrie": {
@@ -1222,7 +1276,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 101.1,
+    "valeur": 101.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1231,7 +1285,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 101.1
+    "valeur_modele": 101.2
    }
   ],
   "geometrie": {
@@ -1488,7 +1542,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 483.5,
+    "valeur": 481.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1497,7 +1551,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 483.5
+    "valeur_modele": 481.6
    }
   ],
   "geometrie": {
@@ -1548,7 +1602,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 483.5,
+    "valeur": 481.6,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1557,7 +1611,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 483.5
+    "valeur_modele": 481.6
    }
   ],
   "geometrie": {
@@ -5265,7 +5319,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 86.9,
+    "valeur": 86.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5274,7 +5328,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 86.9
+    "valeur_modele": 86.7
    }
   ],
   "geometrie": {
@@ -5309,7 +5363,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 86.9,
+    "valeur": 86.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5318,7 +5372,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 86.9
+    "valeur_modele": 86.7
    }
   ],
   "geometrie": {
@@ -5370,7 +5424,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 21.9,
+    "valeur": 21.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5379,7 +5433,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 21.9
+    "valeur_modele": 21.8
    }
   ],
   "geometrie": {
@@ -5431,7 +5485,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 21.9,
+    "valeur": 21.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5440,7 +5494,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 21.9
+    "valeur_modele": 21.8
    }
   ],
   "geometrie": {
@@ -5564,7 +5618,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 38.7,
+    "valeur": 38.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5573,7 +5627,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 38.7
+    "valeur_modele": 38.4
    }
   ],
   "geometrie": {
@@ -5607,7 +5661,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 38.7,
+    "valeur": 38.4,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5616,7 +5670,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 38.7
+    "valeur_modele": 38.4
    }
   ],
   "geometrie": {
@@ -5723,22 +5777,23 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
+  "justification": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne, par l’aponévrose commune avec le chef long. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
    "cours_2017",
-   "vidt_2012"
+   "vidt_2012",
+   "madsen_2006"
   ],
   "simplifications": [
    "Trajet, forme, épaisseur et étendue du tendon choisis ; aucune surface relevée n’est reprise",
-   "Muscle et tendon en une seule pièce ; tendons intramusculaires non modélisés",
+   "Tendon commun modélisé à part (aponeurosis_tricipitis_brachii) ; tendons intramusculaires non modélisés",
    "Attaches placées à l’œil sur les reliefs de l’os",
    "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 79.6,
+    "valeur": 93.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5747,7 +5802,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 79.6
+    "valeur_modele": 93.0
    }
   ],
   "geometrie": {
@@ -5766,22 +5821,23 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
+  "justification": "De la face postérieure de l’humérus, au-dessus du sillon du nerf radial, à l’olécrâne, par l’aponévrose commune avec le chef long. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
    "cours_2017",
-   "vidt_2012"
+   "vidt_2012",
+   "madsen_2006"
   ],
   "simplifications": [
    "Trajet, forme, épaisseur et étendue du tendon choisis ; aucune surface relevée n’est reprise",
-   "Muscle et tendon en une seule pièce ; tendons intramusculaires non modélisés",
+   "Tendon commun modélisé à part (aponeurosis_tricipitis_brachii) ; tendons intramusculaires non modélisés",
    "Attaches placées à l’œil sur les reliefs de l’os",
    "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 79.6,
+    "valeur": 93.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5790,7 +5846,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 79.6
+    "valeur_modele": 93.0
    }
   ],
   "geometrie": {
@@ -5809,22 +5865,23 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "Du tubercule infraglénoïdal à l’olécrâne. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
+  "justification": "Du tubercule infraglénoïdal à l’olécrâne, par l’aponévrose commune avec le chef latéral. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
    "cours_2017",
-   "vidt_2012"
+   "vidt_2012",
+   "madsen_2006"
   ],
   "simplifications": [
    "Trajet, forme, épaisseur et étendue du tendon choisis ; aucune surface relevée n’est reprise",
-   "Muscle et tendon en une seule pièce ; tendons intramusculaires non modélisés",
+   "Tendon commun modélisé à part (aponeurosis_tricipitis_brachii) ; tendons intramusculaires non modélisés",
    "Attaches placées à l’œil sur les reliefs de l’os",
    "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 91.0,
+    "valeur": 95.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5833,7 +5890,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 91.0
+    "valeur_modele": 95.0
    }
   ],
   "geometrie": {
@@ -5852,22 +5909,23 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "Du tubercule infraglénoïdal à l’olécrâne. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
+  "justification": "Du tubercule infraglénoïdal à l’olécrâne, par l’aponévrose commune avec le chef latéral. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
    "cours_2017",
-   "vidt_2012"
+   "vidt_2012",
+   "madsen_2006"
   ],
   "simplifications": [
    "Trajet, forme, épaisseur et étendue du tendon choisis ; aucune surface relevée n’est reprise",
-   "Muscle et tendon en une seule pièce ; tendons intramusculaires non modélisés",
+   "Tendon commun modélisé à part (aponeurosis_tricipitis_brachii) ; tendons intramusculaires non modélisés",
    "Attaches placées à l’œil sur les reliefs de l’os",
    "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 91.0,
+    "valeur": 95.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5876,7 +5934,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 91.0
+    "valeur_modele": 95.0
    }
   ],
   "geometrie": {
@@ -5899,7 +5957,8 @@
   "sources": [
    "gray_1918",
    "cours_2017",
-   "vidt_2012"
+   "vidt_2012",
+   "madsen_2006"
   ],
   "simplifications": [
    "Trajet, forme, épaisseur et étendue du tendon choisis ; aucune surface relevée n’est reprise",
@@ -5910,7 +5969,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 34.2,
+    "valeur": 40.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5919,7 +5978,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 34.2
+    "valeur_modele": 40.9
    }
   ],
   "geometrie": {
@@ -5942,7 +6001,8 @@
   "sources": [
    "gray_1918",
    "cours_2017",
-   "vidt_2012"
+   "vidt_2012",
+   "madsen_2006"
   ],
   "simplifications": [
    "Trajet, forme, épaisseur et étendue du tendon choisis ; aucune surface relevée n’est reprise",
@@ -5953,7 +6013,7 @@
   "mesures": [
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 34.2,
+    "valeur": 40.9,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5962,7 +6022,7 @@
      "nlm_vhp"
     ],
     "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 34.2
+    "valeur_modele": 40.9
    }
   ],
   "geometrie": {
