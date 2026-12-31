@@ -32,7 +32,7 @@ Ordre : `groupe2.py`, `muscles.py supraspinatus`, `reunir.py`, `controle.py coif
 
 Le brachial, prévu plus tard, a été refait dans la même étape : l'ancien traversait le nouveau biceps de 12 mm.
 
-Trajets, largeurs et épaisseurs sont choisis. Aucune mesure publiée n'a servi à les fixer. Volumes obtenus : grand rond 58 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118), chef latéral 80, chef médial 34. Les trois tendons du triceps restent trois pièces jointives jusqu'à l'olécrâne, sans tendon commun fusionné.
+Trajets, largeurs et épaisseurs sont choisis. Seul le volume du grand rond est réglé sur une mesure publiée : 40,6 ± 8,9 cm³ chez 10 hommes de 72 à 81 ans (vidt_2012). La même source donne, hommes et femmes : biceps 179 et 98, brachial 111 et 79, triceps 369 et 222, coracobrachial 15 et 11, petit rond 31 et 18. Le triceps et le petit rond du modèle sont en dessous. Volumes obtenus : grand rond 39 cm³, coracobrachial 18, biceps 140, brachial 101, chef long du triceps 91 (relevé du sujet : 84, 22, 122, 128 et 118), chef latéral 80, chef médial 34. Les trois tendons du triceps restent trois pièces jointives jusqu'à l'olécrâne, sans tendon commun fusionné.
 
 ## Restes
 

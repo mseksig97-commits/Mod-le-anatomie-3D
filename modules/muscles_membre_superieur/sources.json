@@ -866,6 +866,16 @@
   "cohorte": null
  },
  {
+  "structures_concernees": [
+   "musculus_supraspinatus_dx",
+   "musculus_supraspinatus_sn",
+   "musculus_infraspinatus_dx",
+   "musculus_infraspinatus_sn",
+   "musculus_teres_minor_dx",
+   "musculus_teres_minor_sn",
+   "musculus_subscapularis_dx",
+   "musculus_subscapularis_sn"
+  ],
   "id": "akgun_2024",
   "reference": "Akgün D, Gebauer H, Paksoy A, Schafer F, Herbst E, Karczewski D, Pastor MF, Moroder P. Differences in Osseous Shoulder Morphology, Scapulothoracic Orientation, and Muscle Volume in Patients With Constitutional Static Posterior Shoulder Instability (Type C1) Compared With Healthy Controls. Am J Sports Med. 2024;52(5):1299-1307.",
   "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10986147/",
@@ -876,6 +886,40 @@
   "limites": "Témoins tirés d’examens TEP-IRM ; infra-épineux et petit rond non séparés",
   "cohorte": null,
   "fiabilite": "moyenne",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
+  "structures_concernees": [
+   "musculus_teres_major_dx",
+   "musculus_teres_major_sn",
+   "musculus_coracobrachialis_dx",
+   "musculus_coracobrachialis_sn",
+   "musculus_biceps_brachii_dx",
+   "musculus_biceps_brachii_sn",
+   "musculus_brachialis_dx",
+   "musculus_brachialis_sn",
+   "musculus_triceps_brachii_caput_longum_dx",
+   "musculus_triceps_brachii_caput_longum_sn",
+   "musculus_triceps_brachii_caput_laterale_dx",
+   "musculus_triceps_brachii_caput_laterale_sn",
+   "musculus_triceps_brachii_caput_mediale_dx",
+   "musculus_triceps_brachii_caput_mediale_sn"
+  ],
+  "id": "vidt_2012",
+  "reference": "Vidt ME, Daly M, Miller ME, Davis CC, Marsh AP, Saul KR. Characterizing upper limb muscle volume and strength in older adults: a comparison with young adults. J Biomech. 2012;45(2):334-41.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3246044/",
+  "doi": "10.1016/j.jbiomech.2011.10.007",
+  "pmid": "22047782",
+  "lecture": "texte-integral",
+  "donnees_exploitables": "Volumes par IRM, hommes puis femmes (cm³) : grand rond 40,6 ± 8,9 et 26,8 ± 7,4 ; petit rond 31,1 et 18,1 ; coracobrachial 14,7 et 11,2 ; biceps 178,7 et 97,9 ; brachial 111,0 et 78,9 ; triceps 369,1 et 222,4",
+  "limites": "18 adultes de 66 à 83 ans, volumes plus faibles que chez le jeune adulte",
+  "cohorte": null,
+  "fiabilite": "moyenne",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
   "structures_concernees": [
    "musculus_supraspinatus_dx",
    "musculus_supraspinatus_sn",
@@ -886,10 +930,6 @@
    "musculus_subscapularis_dx",
    "musculus_subscapularis_sn"
   ],
-  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
-  "reutilisation": "interdite"
- },
- {
   "id": "curtis_2006",
   "reference": "Curtis AS, Burbank KM, Tierney JJ, Scheller AD, Curran AR. The insertional footprint of the rotator cuff: an anatomic study. Arthroscopy. 2006;22(6):609.e1.",
   "acces": "https://pubmed.ncbi.nlm.nih.gov/16762697/",
@@ -900,6 +940,10 @@
   "limites": "Résumé seulement",
   "cohorte": null,
   "fiabilite": "moyenne",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
   "structures_concernees": [
    "musculus_supraspinatus_dx",
    "musculus_supraspinatus_sn",
@@ -910,10 +954,6 @@
    "musculus_subscapularis_dx",
    "musculus_subscapularis_sn"
   ],
-  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
-  "reutilisation": "interdite"
- },
- {
   "id": "mochizuki_2008",
   "reference": "Mochizuki T, Sugaya H, Uomizu M, et al. Humeral insertion of the supraspinatus and infraspinatus. New anatomical findings regarding the footprint of the rotator cuff. J Bone Joint Surg Am. 2008;90(5):962-9.",
   "acces": "https://pubmed.ncbi.nlm.nih.gov/18451386/",
@@ -924,16 +964,6 @@
   "limites": "Résumé seulement",
   "cohorte": null,
   "fiabilite": "moyenne",
-  "structures_concernees": [
-   "musculus_supraspinatus_dx",
-   "musculus_supraspinatus_sn",
-   "musculus_infraspinatus_dx",
-   "musculus_infraspinatus_sn",
-   "musculus_teres_minor_dx",
-   "musculus_teres_minor_sn",
-   "musculus_subscapularis_dx",
-   "musculus_subscapularis_sn"
-  ],
   "licence": "Droits réservés ; seules des valeurs numériques sont citées",
   "reutilisation": "interdite"
  }
