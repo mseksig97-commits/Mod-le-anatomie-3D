@@ -8,16 +8,16 @@ F=np.load('/tmp/mu/finis.npz');fm=lambda *n:[(F[f'musculus_{x}_dx/v'],F[f'muscul
 cotes=[(O[f'costa_0{i}_dx/v'],O[f'costa_0{i}_dx/t']) for i in range(1,8)]
 # cible (cm3) ; courbes transversales M (origine) ... L (terminaison) ; profil : début, plein, passage au tendon ; épaisseurs du tendon
 M={
-'supraspinatus':dict(cible=44,vers=(0,-.1,1),bloc=[B['scapula_dx'],B['clavicula_dx']],
+'supraspinatus':dict(h=18.,vers=(0,-.1,1),bloc=[B['scapula_dx'],B['clavicula_dx']],
   C=[[(-62,46,-311),(-61,60,-314),(-65,76,-316)],[(-96,44,-312),(-96,57,-311),(-97,73,-306)],[(-127,16,-298),(-126,27,-299),(-126,43,-299)],[(-160,-5,-287),(-160,5,-286),(-160,16,-287)],[tete(338,-301),tete(357,-300),tete(15,-300)]],
   prof=(.34,.40,.90),tend=6.),
-'infraspinatus':dict(cible=125,vers=DOS,bloc=[],
+'infraspinatus':dict(h=20.,vers=DOS,bloc=[],
   C=[sd((-67,79,-324),(-74,88,-362),(-88,95,-412)),sd((-97,70,-315),(-101,72,-345),(-109,71,-377)),[surf((-127,41,-309),DOS,l=8),surf((-134,40,-328),DOS,l=10),surf((-141,47,-347),DOS,l=10)],[tete(95,-300,3),tete(100,-313,3),tete(98,-330,4)],[tete(12,-299),tete(35,-313),tete(52,-328)]],
   prof=(.36,.42,.95),tend=5.,ext=(.02,.03)),
-'teres_minor':dict(cible=25,vers=DOS,bloc=[],
+'teres_minor':dict(h=18.,vers=DOS,bloc=[],
   C=[sd((-119,66,-350),(-115,70,-372),(-112,73,-397)),[(-137,50,-338),(-139,53,-350),(-137,58,-364)],[tete(98,-325,4),tete(98,-336,5),tete(95,-348,6)],[tete(50,-324),tete(50,-337),tete(50,-350)]],
   prof=(.45,.5,.95),tend=4.,emp=.84,ext=(.12,.02)),
-'subscapularis':dict(cible=150,vers=VEN,bloc=cotes,
+'subscapularis':dict(h=17.,vers=VEN,bloc=cotes,
   C=[sv((-63,47,-314),(-69,83,-346),(-91,90,-417)),[p+7*VEN for p in sv((-98,44,-315),(-104,55,-350),(-112,70,-392))],[np.array(p)+5*VEN for p in((-132,10,-312),(-134,18,-332),(-138,38,-354))],[tete(235,-300,3),tete(235,-318,3),tete(228,-338,5)],[tete(285,-297),tete(284,-317),tete(280,-338)]],
   prof=(.45,.55,.99),tend=5.,lis=110,marge=6.)}
 def base(n):
@@ -32,7 +32,7 @@ def forme(n,X,N,cap,D,h):
     m=M[n];nu,nv=cap.shape;u=np.linspace(0,1,nu)[:,None];v=np.linspace(0,1,nv)[None];a,b,c=m['prof']
     bord=np.sqrt(np.clip(1-np.abs(2*v-1)**4,0,1));mont=np.sqrt(sg(u,-.03,a))
     tend=m['tend']*np.interp(u,[0,.9,1],[1,1,.25]);w=sg(u,b,c)
-    ventre=h*mont*(.72+.28*(1-(2*v-1)**2));H=(1-w)*ventre+w*tend
+    ventre=h*mont*(.86+.14*(1-(2*v-1)**2));H=(1-w)*ventre+w*tend
     k=2.5;H=-k*np.logaddexp(-H/k,-np.maximum(cap,.5)/k);H=np.maximum(H,.3)*bord       # plafond progressif sous l'acromion ou contre les côtes
     Y=X+H[...,None]*N
     Y0=Y.copy();Y=lisser(np.pad(Y,((1,1),(1,1),(0,0)),mode='reflect',reflect_type='odd'),m.get('lis',60),1,1)[1:-1,1:-1]      # la face superficielle est lissée d'un seul tenant : ni pli ni bosse
@@ -54,7 +54,8 @@ def construire(n,avant,h=None,fin=True):
         return gaussian_filter(z,.8/pas),lo
     vol=lambda h:np.clip(.5-champm(h,3.)[0]/3.,0,1).sum()*27/1000
     
-    hs=[8,20,30 if n=='supraspinatus' else 37];vs=[vol(x) for x in hs];h=float(np.interp(M[n]['cible'],vs,hs));d,lo=champm(h,.8);v,t=mailler(d,.8,lo)
+    h=M[n]['h'];vs=[]                                               # épaisseur choisie : ventre plat, au plus près de l'os
+    d,lo=champm(h,.8);v,t=mailler(d,.8,lo)
     print(n,'h',round(h,1),'essais',np.round(vs),'volume',round(volume(v,t),1),flush=True);return v,t,X,N
 OSF=gaussian_filter(BRUT,.6)
 if __name__=='__main__':

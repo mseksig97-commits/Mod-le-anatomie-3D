@@ -16,12 +16,12 @@ Ordre : `muscles.py infraspinatus teres_minor`, `muscles.py supraspinatus`, `mus
 
 ## Ce qui est choisi et ce qui est comparé
 
-- Volumes obtenus (cm³) : supra-épineux 38, infra-épineux et petit rond 136, subscapulaire 104. Témoins masculins sains, 34 épaules (akgun_2024) : 62 ± 9, 182 ± 28 et 194 ± 30. Le modèle reste au-dessous : le squelette est celui d'une femme, et la place manque sous le trapèze et entre la scapula et les côtes.
+- Volumes obtenus (cm³) : supra-épineux 30, infra-épineux et petit rond 90, subscapulaire 88. Témoins masculins sains, 34 épaules (akgun_2024) : 62 ± 9, 182 ± 28 et 194 ± 30. Le modèle reste au-dessous : le squelette est celui d’une femme, la place manque entre la scapula et les côtes, et les ventres sont voulus plats.
 - Largeur des terminaisons : placées à l'œil sur les tubercules, avec les dimensions de curtis_2006 et mochizuki_2008 pour repère.
-- Épaisseurs, étendue des tendons, profil du ventre : choisis.
+- Épaisseurs, étendue des tendons, profil du ventre : choisis. Le 31 décembre 2026, le commanditaire a jugé le rendu et les insertions corrects dans l’ensemble et demandé des muscles un peu plus plats, au plus près de l’os : l’épaisseur visée des ventres a été réduite (paramètre `h`), les insertions sont inchangées.
 
 ## Restes
 
-- Le chef long du triceps traverse encore le petit rond, de 5,7 mm au plus, et le dentelé antérieur le subscapulaire, de 4,1 mm au plus. Ces deux voisins ne sont pas encore refaits.
+- Le chef long du triceps traverse encore le petit rond, de 8,9 mm au plus, et le dentelé antérieur le subscapulaire, de 5,4 mm au plus. Ces deux voisins ne sont pas encore refaits.
 - Le tendon du chef long du biceps, ancien, touche le supra-épineux.
 - Tendons intramusculaires et faisceaux profonds non modélisés.
