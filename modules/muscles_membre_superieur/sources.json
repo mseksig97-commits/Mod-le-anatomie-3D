@@ -864,5 +864,77 @@
   "licence": "Droits réservés ; seules des valeurs numériques sont citées",
   "reutilisation": "interdite",
   "cohorte": null
+ },
+ {
+  "id": "akgun_2024",
+  "reference": "Akgün D, Gebauer H, Paksoy A, Schafer F, Herbst E, Karczewski D, Pastor MF, Moroder P. Differences in Osseous Shoulder Morphology, Scapulothoracic Orientation, and Muscle Volume in Patients With Constitutional Static Posterior Shoulder Instability (Type C1) Compared With Healthy Controls. Am J Sports Med. 2024;52(5):1299-1307.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10986147/",
+  "doi": "10.1177/03635465241233706",
+  "pmid": "38488401",
+  "lecture": "texte-integral",
+  "donnees_exploitables": "Volumes par IRM de 34 épaules saines de 20 hommes : supra-épineux 62 ± 8,6 ; subscapulaire 194,3 ± 30,1 ; infra-épineux et petit rond 181,7 ± 28 cm³",
+  "limites": "Témoins tirés d’examens TEP-IRM ; infra-épineux et petit rond non séparés",
+  "cohorte": null,
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "musculus_supraspinatus_dx",
+   "musculus_supraspinatus_sn",
+   "musculus_infraspinatus_dx",
+   "musculus_infraspinatus_sn",
+   "musculus_teres_minor_dx",
+   "musculus_teres_minor_sn",
+   "musculus_subscapularis_dx",
+   "musculus_subscapularis_sn"
+  ],
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
+  "id": "curtis_2006",
+  "reference": "Curtis AS, Burbank KM, Tierney JJ, Scheller AD, Curran AR. The insertional footprint of the rotator cuff: an anatomic study. Arthroscopy. 2006;22(6):609.e1.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/16762697/",
+  "doi": "10.1016/j.arthro.2006.04.001",
+  "pmid": "16762697",
+  "lecture": "resume",
+  "donnees_exploitables": "20 pièces anatomiques, longueur × largeur : subscapulaire 40 × 20 mm, infra-épineux 29 × 19, supra-épineux 23 × 16, petit rond 29 × 21",
+  "limites": "Résumé seulement",
+  "cohorte": null,
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "musculus_supraspinatus_dx",
+   "musculus_supraspinatus_sn",
+   "musculus_infraspinatus_dx",
+   "musculus_infraspinatus_sn",
+   "musculus_teres_minor_dx",
+   "musculus_teres_minor_sn",
+   "musculus_subscapularis_dx",
+   "musculus_subscapularis_sn"
+  ],
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
+ },
+ {
+  "id": "mochizuki_2008",
+  "reference": "Mochizuki T, Sugaya H, Uomizu M, et al. Humeral insertion of the supraspinatus and infraspinatus. New anatomical findings regarding the footprint of the rotator cuff. J Bone Joint Surg Am. 2008;90(5):962-9.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/18451386/",
+  "doi": "10.2106/JBJS.G.00427",
+  "pmid": "18451386",
+  "lecture": "resume",
+  "donnees_exploitables": "Insertion du supra-épineux 6,9 × 12,6 mm ; de l’infra-épineux 10,2 × 32,7 mm",
+  "limites": "Résumé seulement",
+  "cohorte": null,
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "musculus_supraspinatus_dx",
+   "musculus_supraspinatus_sn",
+   "musculus_infraspinatus_dx",
+   "musculus_infraspinatus_sn",
+   "musculus_teres_minor_dx",
+   "musculus_teres_minor_sn",
+   "musculus_subscapularis_dx",
+   "musculus_subscapularis_sn"
+  ],
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite"
  }
 ]

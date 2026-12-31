@@ -265,7 +265,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 212.3,
+    "cm3": 212.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -280,8 +280,23 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_coracobrachialis_sn",
+      "profondeur_mm": 3.9,
+      "points_pct": 1.4
+     },
+     {
+      "piece": "musculus_teres_major_sn",
+      "profondeur_mm": 1.3,
+      "points_pct": 0.1
+     },
+     {
       "piece": "musculus_pectoralis_major_sn",
       "profondeur_mm": 0.9,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_deltoideus_sn",
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -1269,7 +1284,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 120.7,
+    "cm3": 115.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1284,9 +1299,29 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_triceps_brachii_caput_longum_dx",
+      "profondeur_mm": 3.6,
+      "points_pct": 2.5
+     },
+     {
+      "piece": "musculus_biceps_brachii_dx",
+      "profondeur_mm": 3.5,
+      "points_pct": 1.2
+     },
+     {
+      "piece": "musculus_pectoralis_major_dx",
+      "profondeur_mm": 1.5,
+      "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_coracobrachialis_dx",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.3
+     },
+     {
       "piece": "musculus_latissimus_dorsi_dx",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1319,7 +1354,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 120.7,
+    "cm3": 115.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1334,9 +1369,29 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_triceps_brachii_caput_longum_sn",
+      "profondeur_mm": 3.6,
+      "points_pct": 2.5
+     },
+     {
+      "piece": "musculus_biceps_brachii_sn",
+      "profondeur_mm": 3.5,
+      "points_pct": 1.2
+     },
+     {
+      "piece": "musculus_pectoralis_major_sn",
+      "profondeur_mm": 1.5,
+      "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_coracobrachialis_sn",
+      "profondeur_mm": 1.2,
+      "points_pct": 0.3
+     },
+     {
       "piece": "musculus_latissimus_dorsi_sn",
-      "profondeur_mm": 0.5,
-      "points_pct": 0.0
+      "profondeur_mm": 0.8,
+      "points_pct": 0.1
      }
     ],
     "tendon_commun": []
@@ -1369,7 +1424,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 16.5,
+    "cm3": 23.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1382,7 +1437,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_triceps_brachii_caput_longum_dx",
+      "profondeur_mm": 7.3,
+      "points_pct": 7.6
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1413,7 +1474,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 16.5,
+    "cm3": 23.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1426,7 +1487,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_triceps_brachii_caput_longum_sn",
+      "profondeur_mm": 7.3,
+      "points_pct": 7.6
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1569,7 +1636,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 18.4,
+    "cm3": 17.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1582,7 +1649,33 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_biceps_brachii_dx",
+      "profondeur_mm": 5.3,
+      "points_pct": 6.4
+     },
+     {
+      "piece": "musculus_pectoralis_major_dx",
+      "profondeur_mm": 4.6,
+      "points_pct": 2.2
+     },
+     {
+      "piece": "musculus_deltoideus_dx",
+      "profondeur_mm": 1.7,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "musculus_teres_major_dx",
+      "profondeur_mm": 1.5,
+      "points_pct": 1.1
+     },
+     {
+      "piece": "musculus_pectoralis_minor_dx",
+      "profondeur_mm": 1.1,
+      "points_pct": 0.4
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1613,7 +1706,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 18.4,
+    "cm3": 17.5,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1626,7 +1719,33 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_biceps_brachii_sn",
+      "profondeur_mm": 5.3,
+      "points_pct": 6.4
+     },
+     {
+      "piece": "musculus_pectoralis_major_sn",
+      "profondeur_mm": 4.6,
+      "points_pct": 2.2
+     },
+     {
+      "piece": "musculus_deltoideus_sn",
+      "profondeur_mm": 1.7,
+      "points_pct": 0.3
+     },
+     {
+      "piece": "musculus_teres_major_sn",
+      "profondeur_mm": 1.5,
+      "points_pct": 1.1
+     },
+     {
+      "piece": "musculus_pectoralis_minor_sn",
+      "profondeur_mm": 1.1,
+      "points_pct": 0.4
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1657,7 +1776,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 500.6,
+    "cm3": 481.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1670,7 +1789,28 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_coracobrachialis_dx",
+      "profondeur_mm": 2.3,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_triceps_brachii_caput_longum_dx",
+      "profondeur_mm": 2.0,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_triceps_brachii_caput_laterale_dx",
+      "profondeur_mm": 1.4,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_pectoralis_major_dx",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -1701,7 +1841,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 500.6,
+    "cm3": 481.8,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -1714,7 +1854,28 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_coracobrachialis_sn",
+      "profondeur_mm": 2.3,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_triceps_brachii_caput_longum_sn",
+      "profondeur_mm": 2.0,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_triceps_brachii_caput_laterale_sn",
+      "profondeur_mm": 1.4,
+      "points_pct": 0.1
+     },
+     {
+      "piece": "musculus_pectoralis_major_sn",
+      "profondeur_mm": 0.6,
+      "points_pct": 0.0
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -2642,7 +2803,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 66.1,
+    "cm3": 38.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2686,7 +2847,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 66.1,
+    "cm3": 38.1,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2730,7 +2891,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 184.3,
+    "cm3": 184.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2743,7 +2904,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_deltoideus_sn",
+      "profondeur_mm": 4.5,
+      "points_pct": 1.8
+     }
+    ],
     "tendon_commun": [
      "musculus_triceps_brachii_caput_mediale_sn",
      "musculus_triceps_brachii_caput_longum_sn"
@@ -2777,7 +2944,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 219.4,
+    "cm3": 220.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -2790,7 +2957,28 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_teres_minor_sn",
+      "profondeur_mm": 5.4,
+      "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_teres_major_sn",
+      "profondeur_mm": 3.1,
+      "points_pct": 1.3
+     },
+     {
+      "piece": "musculus_deltoideus_sn",
+      "profondeur_mm": 2.3,
+      "points_pct": 0.7
+     },
+     {
+      "piece": "musculus_infraspinatus_sn",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.1
+     }
+    ],
     "tendon_commun": [
      "musculus_triceps_brachii_caput_laterale_sn",
      "musculus_triceps_brachii_caput_mediale_sn"
@@ -3392,7 +3580,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 136.9,
+    "cm3": 113.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3405,7 +3593,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_triceps_brachii_caput_longum_dx",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.1
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -3436,7 +3630,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 136.9,
+    "cm3": 113.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -3449,7 +3643,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_triceps_brachii_caput_longum_sn",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.1
+     }
+    ],
     "tendon_commun": []
    },
    "origines_et_terminaisons": {
@@ -4020,7 +4220,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 167.9,
+    "cm3": 103.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4035,9 +4235,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_biceps_brachii_dx",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "piece": "musculus_serratus_anterior_dx",
+      "profondeur_mm": 6.3,
+      "points_pct": 6.2
      }
     ],
     "tendon_commun": []
@@ -4070,7 +4270,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 167.9,
+    "cm3": 103.7,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4085,9 +4285,9 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
-      "piece": "musculus_biceps_brachii_sn",
-      "profondeur_mm": 0.6,
-      "points_pct": 0.0
+      "piece": "musculus_serratus_anterior_sn",
+      "profondeur_mm": 6.3,
+      "points_pct": 6.2
      }
     ],
     "tendon_commun": []
@@ -4120,7 +4320,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 219.4,
+    "cm3": 220.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4133,7 +4333,28 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_teres_minor_dx",
+      "profondeur_mm": 5.4,
+      "points_pct": 0.2
+     },
+     {
+      "piece": "musculus_teres_major_dx",
+      "profondeur_mm": 3.1,
+      "points_pct": 1.3
+     },
+     {
+      "piece": "musculus_deltoideus_dx",
+      "profondeur_mm": 2.3,
+      "points_pct": 0.7
+     },
+     {
+      "piece": "musculus_infraspinatus_dx",
+      "profondeur_mm": 0.9,
+      "points_pct": 0.1
+     }
+    ],
     "tendon_commun": [
      "musculus_triceps_brachii_caput_laterale_dx",
      "musculus_triceps_brachii_caput_mediale_dx"
@@ -4167,7 +4388,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 212.3,
+    "cm3": 212.2,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4182,8 +4403,23 @@
     "statut": "mesure",
     "plus_de_0_5_mm": [
      {
+      "piece": "musculus_coracobrachialis_dx",
+      "profondeur_mm": 3.9,
+      "points_pct": 1.4
+     },
+     {
+      "piece": "musculus_teres_major_dx",
+      "profondeur_mm": 1.3,
+      "points_pct": 0.1
+     },
+     {
       "piece": "musculus_pectoralis_major_dx",
       "profondeur_mm": 0.9,
+      "points_pct": 0.0
+     },
+     {
+      "piece": "musculus_deltoideus_dx",
+      "profondeur_mm": 0.5,
       "points_pct": 0.0
      }
     ],
@@ -4264,7 +4500,7 @@
    },
    "volume": {
     "statut": "estime",
-    "cm3": 184.3,
+    "cm3": 184.0,
     "note": "Volume idéalisé, non comparé à une segmentation d’homme musclé"
    },
    "symetrie": {
@@ -4277,7 +4513,13 @@
    },
    "collisions_muscles": {
     "statut": "mesure",
-    "plus_de_0_5_mm": [],
+    "plus_de_0_5_mm": [
+     {
+      "piece": "musculus_deltoideus_dx",
+      "profondeur_mm": 4.5,
+      "points_pct": 1.8
+     }
+    ],
     "tendon_commun": [
      "musculus_triceps_brachii_caput_mediale_dx",
      "musculus_triceps_brachii_caput_longum_dx"

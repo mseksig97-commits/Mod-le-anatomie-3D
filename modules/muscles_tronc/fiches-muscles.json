@@ -364,9 +364,9 @@
   "origine_et_terminaison": {
    "texte": "Du sacrum et de la crête iliaque aux angles des côtes",
    "surfaces_de_contact_cm2": {
-    "costa_04_dx": 0.3,
+    "costa_04_dx": 0.2,
     "costa_05_dx": 2.1,
-    "costa_06_dx": 3.7,
+    "costa_06_dx": 3.8,
     "costa_07_dx": 4.1,
     "costa_08_dx": 5.3,
     "costa_09_dx": 4.7,
@@ -396,8 +396,8 @@
     "musculus_latissimus_dorsi_dx": 14,
     "musculus_serratus_posterior_inferior_dx": 13,
     "musculus_quadratus_lumborum_dx": 7,
+    "musculus_rhomboideus_major_et_minor_dx": 4,
     "musculus_intercostalis_externus_11_dx": 3,
-    "musculus_rhomboideus_major_et_minor_dx": 3,
     "musculus_intercostalis_externus_10_dx": 2
    }
   },
@@ -432,9 +432,9 @@
   "origine_et_terminaison": {
    "texte": "Du sacrum et de la crête iliaque aux angles des côtes",
    "surfaces_de_contact_cm2": {
-    "costa_04_sn": 0.3,
+    "costa_04_sn": 0.2,
     "costa_05_sn": 2.1,
-    "costa_06_sn": 3.7,
+    "costa_06_sn": 3.8,
     "costa_07_sn": 4.1,
     "costa_08_sn": 5.3,
     "costa_09_sn": 4.7,
@@ -464,8 +464,8 @@
     "musculus_latissimus_dorsi_sn": 14,
     "musculus_serratus_posterior_inferior_sn": 13,
     "musculus_quadratus_lumborum_sn": 7,
+    "musculus_rhomboideus_major_et_minor_sn": 4,
     "musculus_intercostalis_externus_11_sn": 3,
-    "musculus_rhomboideus_major_et_minor_sn": 3,
     "musculus_intercostalis_externus_10_sn": 2
    }
   },
@@ -742,8 +742,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_03_dx": 53,
-    "musculus_serratus_anterior_dx": 21,
-    "musculus_subscapularis_dx": 6,
+    "musculus_serratus_anterior_dx": 24,
     "musculus_pectoralis_major_dx": 4,
     "musculus_pectoralis_minor_dx": 2
    }
@@ -799,8 +798,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_03_sn": 53,
-    "musculus_serratus_anterior_sn": 21,
-    "musculus_subscapularis_sn": 6,
+    "musculus_serratus_anterior_sn": 24,
     "musculus_pectoralis_major_sn": 4,
     "musculus_pectoralis_minor_sn": 2
    }
@@ -856,8 +854,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_04_dx": 63,
-    "musculus_serratus_anterior_dx": 25,
-    "musculus_subscapularis_dx": 3
+    "musculus_serratus_anterior_dx": 25
    }
   },
   "statut": "extrapole",
@@ -911,8 +908,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_04_sn": 63,
-    "musculus_serratus_anterior_sn": 25,
-    "musculus_subscapularis_sn": 3
+    "musculus_serratus_anterior_sn": 25
    }
   },
   "statut": "extrapole",
@@ -966,7 +962,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_05_dx": 71,
-    "musculus_serratus_anterior_dx": 35,
+    "musculus_serratus_anterior_dx": 36,
     "musculus_iliocostalis_dx": 5,
     "musculus_longissimus_thoracis_dx": 4
    }
@@ -1022,7 +1018,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_internus_05_sn": 71,
-    "musculus_serratus_anterior_sn": 35,
+    "musculus_serratus_anterior_sn": 36,
     "musculus_iliocostalis_sn": 5,
     "musculus_longissimus_thoracis_sn": 4
    }
@@ -1895,7 +1891,7 @@
     "musculus_intercostalis_externus_02_dx": 63,
     "musculus_pectoralis_major_dx": 7,
     "musculus_pectoralis_minor_dx": 5,
-    "musculus_serratus_anterior_dx": 3
+    "musculus_serratus_anterior_dx": 2
    }
   },
   "statut": "extrapole",
@@ -1954,7 +1950,7 @@
     "musculus_intercostalis_externus_02_sn": 63,
     "musculus_pectoralis_major_sn": 7,
     "musculus_pectoralis_minor_sn": 5,
-    "musculus_serratus_anterior_sn": 3
+    "musculus_serratus_anterior_sn": 2
    }
   },
   "statut": "extrapole",
@@ -2127,7 +2123,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_04_dx": 61,
-    "musculus_serratus_anterior_dx": 17,
+    "musculus_serratus_anterior_dx": 16,
     "musculus_pectoralis_major_dx": 4
    }
   },
@@ -2185,7 +2181,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_04_sn": 61,
-    "musculus_serratus_anterior_sn": 17,
+    "musculus_serratus_anterior_sn": 16,
     "musculus_pectoralis_major_sn": 4
    }
   },
@@ -2243,7 +2239,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_05_dx": 66,
-    "musculus_serratus_anterior_dx": 19
+    "musculus_serratus_anterior_dx": 18
    }
   },
   "statut": "extrapole",
@@ -2300,7 +2296,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_05_sn": 66,
-    "musculus_serratus_anterior_sn": 19
+    "musculus_serratus_anterior_sn": 18
    }
   },
   "statut": "extrapole",
@@ -2356,7 +2352,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_06_dx": 55,
-    "musculus_serratus_anterior_dx": 19,
+    "musculus_serratus_anterior_dx": 18,
     "diaphragma": 9,
     "musculus_rectus_abdominis_dx": 3
    }
@@ -2414,7 +2410,7 @@
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
     "musculus_intercostalis_externus_06_sn": 55,
-    "musculus_serratus_anterior_sn": 19,
+    "musculus_serratus_anterior_sn": 18,
     "diaphragma": 10,
     "musculus_rectus_abdominis_sn": 3
    }
@@ -3120,7 +3116,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 409.7,
+   "volume_cm3": 409.6,
    "encombrement_mm": [
     397,
     57,
@@ -3146,7 +3142,7 @@
     "costa_04_dx": 2.2,
     "costa_05_dx": 2.5,
     "costa_06_dx": 3.7,
-    "costa_07_dx": 4.1,
+    "costa_07_dx": 4.0,
     "costa_08_dx": 4.3,
     "costa_09_dx": 4.5,
     "costa_10_dx": 3.3,
@@ -3200,7 +3196,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 409.7,
+   "volume_cm3": 409.6,
    "encombrement_mm": [
     397,
     57,
@@ -3226,7 +3222,7 @@
     "costa_04_sn": 2.2,
     "costa_05_sn": 2.5,
     "costa_06_sn": 3.7,
-    "costa_07_sn": 4.1,
+    "costa_07_sn": 4.0,
     "costa_08_sn": 4.3,
     "costa_09_sn": 4.5,
     "costa_10_sn": 3.3,

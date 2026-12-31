@@ -1110,7 +1110,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 212.3,
+    "valeur": 212.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1119,7 +1119,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 212.3
+    "valeur_modele": 212.2
    }
   ],
   "geometrie": {
@@ -1172,7 +1172,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 212.3,
+    "valeur": 212.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1181,7 +1181,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 212.3
+    "valeur_modele": 212.2
    }
   ],
   "geometrie": {
@@ -1474,7 +1474,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 18.4,
+    "valeur": 17.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1483,7 +1483,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 18.4
+    "valeur_modele": 17.5
    }
   ],
   "geometrie": {
@@ -1534,7 +1534,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 18.4,
+    "valeur": 17.5,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1543,7 +1543,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 18.4
+    "valeur_modele": 17.5
    }
   ],
   "geometrie": {
@@ -1594,7 +1594,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 500.6,
+    "valeur": 481.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1603,7 +1603,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 500.6
+    "valeur_modele": 481.8
    }
   ],
   "geometrie": {
@@ -1654,7 +1654,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 500.6,
+    "valeur": 481.8,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -1663,7 +1663,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 500.6
+    "valeur_modele": 481.8
    }
   ],
   "geometrie": {
@@ -3376,53 +3376,39 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "De la fosse infra-épineuse au tubercule majeur, facette moyenne. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon de l’infra-épineux.",
+  "justification": "De la fosse infra-épineuse à la facette moyenne du tubercule majeur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006",
+   "mochizuki_2008"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes",
-    "valeur": 99.0,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 136.9,
+    "valeur": 113.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 136.9
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 113.2
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -3434,54 +3420,40 @@
   "ta2_id": 2458,
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
-  "statut": "extrapole",
-  "justification": "De la fosse infra-épineuse au tubercule majeur, facette moyenne. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon de l’infra-épineux.",
+  "statut": "incertain",
+  "justification": "De la fosse infra-épineuse à la facette moyenne du tubercule majeur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006",
+   "mochizuki_2008"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
-    "valeur": 99.4,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 136.9,
+    "valeur": 113.2,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 136.9
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 113.2
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -5383,53 +5355,38 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "De la fosse subscapulaire au tubercule mineur. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du subscapulaire.",
+  "justification": "De la fosse subscapulaire au tubercule mineur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes",
-    "valeur": 139.9,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 167.9,
+    "valeur": 103.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 167.9
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 103.7
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -5441,54 +5398,39 @@
   "ta2_id": 2460,
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
-  "statut": "extrapole",
-  "justification": "De la fosse subscapulaire au tubercule mineur. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du subscapulaire.",
+  "statut": "incertain",
+  "justification": "De la fosse subscapulaire au tubercule mineur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
-    "valeur": 118.0,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 167.9,
+    "valeur": 103.7,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 167.9
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 103.7
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -5623,53 +5565,39 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "De la fosse supra-épineuse au tubercule majeur, facette la plus haute. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du supra-épineux.",
+  "justification": "De la fosse supra-épineuse à la facette supérieure du tubercule majeur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006",
+   "mochizuki_2008"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes",
-    "valeur": 40.5,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 66.1,
+    "valeur": 38.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 66.1
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 38.1
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -5681,54 +5609,40 @@
   "ta2_id": 2457,
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
-  "statut": "extrapole",
-  "justification": "De la fosse supra-épineuse au tubercule majeur, facette la plus haute. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du supra-épineux.",
+  "statut": "incertain",
+  "justification": "De la fosse supra-épineuse à la facette supérieure du tubercule majeur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006",
+   "mochizuki_2008"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
-    "valeur": 38.9,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 66.1,
+    "valeur": 38.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 66.1
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 38.1
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -5772,7 +5686,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 120.7,
+    "valeur": 115.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5781,7 +5695,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 120.7
+    "valeur_modele": 115.0
    }
   ],
   "geometrie": {
@@ -5831,7 +5745,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 120.7,
+    "valeur": 115.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -5840,7 +5754,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 120.7
+    "valeur_modele": 115.0
    }
   ],
   "geometrie": {
@@ -5859,53 +5773,38 @@
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
   "statut": "incertain",
-  "justification": "Du bord latéral de la scapula au tubercule majeur, facette la plus basse. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du petit rond.",
+  "justification": "Du bord latéral de la scapula, face dorsale, à la facette inférieure du tubercule majeur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes",
-    "valeur": 16.0,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 16.5,
+    "valeur": 23.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 16.5
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 23.1
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -5917,54 +5816,39 @@
   "ta2_id": 2459,
   "hors_ta2": null,
   "parent": "musculi_membri_superioris_pars",
-  "statut": "extrapole",
-  "justification": "Du bord latéral de la scapula au tubercule majeur, facette la plus basse. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du petit rond.",
+  "statut": "incertain",
+  "justification": "Du bord latéral de la scapula, face dorsale, à la facette inférieure du tubercule majeur. Muscle dessiné sur les os standardisés, sans reprendre le relevé des coupes.",
   "sources": [
    "gray_1918",
-   "nlm_vhp_cryosections"
+   "cours_2017",
+   "akgun_2024",
+   "curtis_2006"
   ],
   "simplifications": [
-   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
-   "Surface lissée ; graisse et tendon intramusculaire compris dans le volume",
-   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
-   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
-   "Écart de 0,5 mm entre muscles voisins, choisi",
-   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
-   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
-   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+   "Forme, épaisseur et étendue du tendon choisies ; aucune surface relevée n’est reprise",
+   "Muscle et tendon en une seule pièce, rempli jusqu’à l’os ; tendons intramusculaires non modélisés",
+   "Terminaison placée à l’œil sur le tubercule, dimensions publiées pour repère",
+   "Côté gauche égal au miroir du droit"
   ],
   "mesures": [
    {
-    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
-    "valeur": 24.6,
-    "unite": "cm³",
-    "dispersion": null,
-    "effectif": 1,
-    "statut": "extrapole",
-    "sources": [
-     "nlm_vhp_cryosections"
-    ],
-    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
-    "valeur_modele": null
-   },
-   {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 16.5,
+    "valeur": 23.1,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
     "statut": "extrapole",
     "sources": [
-     "nlm_vhp_cryosections"
+     "nlm_vhp"
     ],
-    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 16.5
+    "justification": "Mesuré sur ce muscle dessiné ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 23.1
    }
   ],
   "geometrie": {
-   "source": "nlm_vhp_cryosections",
+   "source": "nlm_vhp",
    "individu": "vh_femme",
-   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+   "methode": "Dessiné par calcul sur les os : nappe de fibres tendue de l’origine à la terminaison, épaissie par un profil régulier"
   },
   "validation": "V2",
   "relectures": []
@@ -6009,7 +5893,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 184.3,
+    "valeur": 184.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -6018,7 +5902,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 184.3
+    "valeur_modele": 184.0
    }
   ],
   "geometrie": {
@@ -6069,7 +5953,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 184.3,
+    "valeur": 184.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -6078,7 +5962,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 184.3
+    "valeur_modele": 184.0
    }
   ],
   "geometrie": {
@@ -6129,7 +6013,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 219.4,
+    "valeur": 220.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -6138,7 +6022,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 219.4
+    "valeur_modele": 220.0
    }
   ],
   "geometrie": {
@@ -6189,7 +6073,7 @@
    },
    {
     "nom": "Volume de la pièce, tendon compris",
-    "valeur": 219.4,
+    "valeur": 220.0,
     "unite": "cm³",
     "dispersion": null,
     "effectif": 1,
@@ -6198,7 +6082,7 @@
      "nlm_vhp_cryosections"
     ],
     "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
-    "valeur_modele": 219.4
+    "valeur_modele": 220.0
    }
   ],
   "geometrie": {
