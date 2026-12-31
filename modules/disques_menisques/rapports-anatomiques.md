@@ -11,4 +11,4 @@
 | Disque radio-ulnaire distal | Sous la tête de l'ulna, du bord de l'incisure ulnaire du radius au pied du processus styloïde ; au-dessus du lunatum et du triquétrum. |
 | Disque interpubien | Entre les deux surfaces symphysaires, entre les ligaments pubiens supérieur et inférieur. |
 
-Les ligaments longitudinaux ont été déplacés pour passer devant et derrière les disques (5,4 mm au plus, en L6-S1). Attaches des cornes postérieures, racines nerveuses, vaisseaux et plans de dissection : à rédiger.
+Les ligaments longitudinaux ont été déplacés pour passer devant et derrière les disques (5,2 mm au plus, en L6-S1). Attaches des cornes postérieures, racines nerveuses, vaisseaux et plans de dissection : à rédiger.

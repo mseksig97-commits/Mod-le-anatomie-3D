@@ -1,6 +1,7 @@
 from coiffe import *
 import sys;sys.path[:0]=['/tmp/sy','/tmp/mu']
 from scipy.ndimage import minimum_filter
+from fosses import remplir
 DOS=np.array([-.45,.84,.31]);VEN=-DOS
 sd=lambda *P:[surf(p,DOS,l=14) for p in P]
 sv=lambda *P:np.array([surf(p,VEN,l=25) for p in P])
@@ -43,15 +44,19 @@ def forme(n,X,N,cap,D,h):
 def construire(n,avant,h=None,fin=True):
     X,N,cap,D=base(n);avant=[a for a in avant]
     def champm(h,pas):
-        V,f=forme(n,X,N,cap,D,h);lo,hi=V.min(0)-4,V.max(0)+4;ech=lambda p:[np.arange(a,b,p) for a,b in zip(lo,hi)];gr=lambda p:np.stack(np.meshgrid(*ech(p),indexing='ij'),-1)
+        V,f=forme(n,X,N,cap,D,h);lo,hi=V.min(0)-8,V.max(0)+8;ech=lambda p:[np.arange(a,b,p) for a,b in zip(lo,hi)];gr=lambda p:np.stack(np.meshgrid(*ech(p),indexing='ij'),-1)
+        if n=='infraspinatus':               # raccord entre le remplissage et la face superficielle : adouci, sans arête
+            g=gr(2.);A=gaussian_filter(remplir(n,g,dehors(V,f,g)),2.)
         def tout(q):
-            d=np.maximum(dehors(V,f,q),.25-lire(OSF,q))
+            d=remplir(n,q,dehors(V,f,q))
+            if n=='infraspinatus':x=q[...,0];w=sg(-x,88,104)*sg(x,-164,-150)*sg(q[...,2],-362,-342);d=(1-w)*d+w*map_coordinates(A,((q-lo)/2.).reshape(-1,3).T,order=1,mode='nearest').reshape(d.shape)
+            d=np.maximum(d,.25-lire(OSF,q))
             for a in avant:d=np.maximum(d,.35-dehors(a[0],a[1],q))
             return d
         g=gr(3.);d=tout(g)
         if pas>=3:return d,lo
         q=gr(pas);z=map_coordinates(d,((q-lo)/3.).reshape(-1,3).T,order=1,mode='nearest').reshape(q.shape[:-1]);m=np.abs(z)<4;z[m]=tout(q[m])
-        return gaussian_filter(z,.8/pas),lo
+        return gaussian_filter(z,(1.1 if n=='infraspinatus' else .8)/pas),lo
     vol=lambda h:np.clip(.5-champm(h,3.)[0]/3.,0,1).sum()*27/1000
     
     h=M[n]['h'];vs=[]                                               # épaisseur choisie : ventre plat, au plus près de l'os

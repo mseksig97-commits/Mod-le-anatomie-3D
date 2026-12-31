@@ -163,11 +163,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 42.5,
+   "volume_cm3": 42.6,
    "encombrement_mm": [
     139,
     32,
-    27
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -178,7 +178,7 @@
     "vertebra_cervicalis_1": 0.4,
     "vertebra_cervicalis_2": 0.9,
     "vertebra_cervicalis_3": 0.3,
-    "scapula_dx": 4.6
+    "scapula_dx": 4.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -221,11 +221,11 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 42.5,
+   "volume_cm3": 42.6,
    "encombrement_mm": [
     139,
     32,
-    27
+    26
    ],
    "note": "Volume avec les tendons. Encombrement : longueur, largeur et épaisseur de la pièce entière, courbure comprise."
   },
@@ -236,7 +236,7 @@
     "vertebra_cervicalis_1": 0.4,
     "vertebra_cervicalis_2": 0.9,
     "vertebra_cervicalis_3": 0.3,
-    "scapula_sn": 4.6
+    "scapula_sn": 4.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -611,7 +611,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_dx": 40,
+    "musculus_trapezius_dx": 41,
     "musculus_longissimus_thoracis_dx": 11,
     "musculi_transversospinales_dx": 7,
     "musculus_iliocostalis_dx": 7,
@@ -668,7 +668,7 @@
   },
   "rapports": {
    "muscles_voisins_pct_de_la_surface": {
-    "musculus_trapezius_sn": 40,
+    "musculus_trapezius_sn": 41,
     "musculus_longissimus_thoracis_sn": 11,
     "musculi_transversospinales_sn": 7,
     "musculus_iliocostalis_sn": 7,
@@ -695,7 +695,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 271.3,
+   "volume_cm3": 271.4,
    "encombrement_mm": [
     233,
     131,
@@ -716,7 +716,7 @@
     "costa_07_dx": 24.7,
     "costa_08_dx": 17.8,
     "costa_09_dx": 5.8,
-    "scapula_dx": 14.1
+    "scapula_dx": 14.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -771,7 +771,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 271.3,
+   "volume_cm3": 271.4,
    "encombrement_mm": [
     233,
     131,
@@ -792,7 +792,7 @@
     "costa_07_sn": 24.7,
     "costa_08_sn": 17.8,
     "costa_09_sn": 5.8,
-    "scapula_sn": 14.1
+    "scapula_sn": 14.2
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
   },
@@ -955,7 +955,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 305.9,
+   "volume_cm3": 306.8,
    "encombrement_mm": [
     318,
     148,
@@ -996,7 +996,7 @@
     "vertebra_thoracica_07": 0.8,
     "vertebra_thoracica_08": 0.3,
     "vertebra_cervicalis_7": 0.5,
-    "scapula_dx": 2.9,
+    "scapula_dx": 2.2,
     "clavicula_dx": 1.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1027,6 +1027,7 @@
     "musculi_transversospinales_dx": 3,
     "musculus_longissimus_thoracis_dx": 3,
     "musculus_trapezius_sn": 3,
+    "musculus_spinalis_thoracis_dx": 2,
     "musculus_levator_scapulae_dx": 2
    }
   },
@@ -1049,7 +1050,7 @@
   },
   "morphologie": {
    "forme": null,
-   "volume_cm3": 305.9,
+   "volume_cm3": 306.8,
    "encombrement_mm": [
     318,
     148,
@@ -1090,7 +1091,7 @@
     "vertebra_thoracica_07": 0.8,
     "vertebra_thoracica_08": 0.3,
     "vertebra_cervicalis_7": 0.5,
-    "scapula_sn": 2.9,
+    "scapula_sn": 2.2,
     "clavicula_sn": 1.9
    },
    "note": "Surface de la pièce à moins de 1,6 mm de l’os : attaches et simples contacts réunis."
@@ -1121,6 +1122,7 @@
     "musculi_transversospinales_sn": 3,
     "musculus_longissimus_thoracis_sn": 3,
     "musculus_trapezius_dx": 3,
+    "musculus_spinalis_thoracis_sn": 2,
     "musculus_levator_scapulae_sn": 2
    }
   },
