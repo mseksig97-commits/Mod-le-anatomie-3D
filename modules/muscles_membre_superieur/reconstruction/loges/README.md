@@ -42,12 +42,12 @@ Trajets, largeurs et épaisseurs sont choisis. Seul le volume du grand rond est 
 
 Demande du commanditaire (31 décembre 2026) : les chefs long et latéral cheminent l'un contre l'autre et se rejoignent sur une aponévrose commune, à la face postérieure de l'humérus. Les dissections lues en résumé vont dans ce sens (madsen_2006, negrao_2020).
 
-`triceps.py`, appelé par `groupe2.py` : les deux chefs se partagent l'espace à mi-distance de leurs axes, au contact à partir du tiers supérieur du bras. L'aponévrose est la couche superficielle commune, épaisse de 1,7 mm : une pointe au milieu du bras, puis une lame plus large, puis un tendon plat jusqu'à l'olécrâne. Le chef médial reste en dessous, contre l'humérus. L'aponévrose est une pièce à part, comme la ligne blanche, parce qu'elle appartient aux deux chefs.
+`triceps.py`, appelé par `groupe2.py` : les deux chefs se partagent l'espace à mi-distance de leurs axes, au contact à partir du sommet de l'aponévrose. L'aponévrose est la couche superficielle commune, épaisse de 1,7 mm : un sommet arrondi au milieu du bras (demi-largeur 7,5 mm, choisie), puis une lame plus large, puis un tendon plat jusqu'à l'olécrâne. Le chef médial reste en dessous, contre l'humérus. Le chef latéral en dehors et le chef médial en dedans enveloppent les deux côtés de l'os, jusqu'au brachial (table `FLANC`, étendue choisie, demande du 2 janvier 2027). L'aponévrose est une pièce à part, comme la ligne blanche, parce qu'elle appartient aux deux chefs. Les deux chefs se séparent juste au-dessus du sommet arrondi, à la demande du commanditaire (2 janvier 2027).
 
-Volumes : chef long 95 cm³, latéral 93, médial 41, aponévrose 4. Total 233, contre 222 chez la femme âgée et 369 chez l'homme âgé (vidt_2012). Étendue, largeur et épaisseur de l'aponévrose choisies.
+Volumes : chef long 95 cm³, latéral 111, médial 48, aponévrose 5. Total 259, contre 222 chez la femme âgée et 369 chez l'homme âgé (vidt_2012). Étendue, largeur et épaisseur de l'aponévrose choisies.
 
 ## Restes
 
 - Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, deltoïde, grand pectoral, brachioradial, anconé. Leur forme est provisoire.
-- Le dentelé antérieur entre encore dans le subscapulaire (3,3 mm au plus).
+- Le dentelé antérieur entre encore dans le subscapulaire (3,4 mm au plus), et le brachioradial dans le chef latéral du triceps (3,0 mm au plus).
 - Aponévrose bicipitale non raccordée au nouveau biceps. Tendons intramusculaires et faisceaux profonds non modélisés.
