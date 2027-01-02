@@ -49,5 +49,5 @@ Volumes : chef long 95 cm³, latéral 111, médial 48, aponévrose 5. Total 259,
 ## Restes
 
 - Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, deltoïde, grand pectoral, brachioradial, anconé. Leur forme est provisoire.
-- Le dentelé antérieur entre encore dans le subscapulaire (3,4 mm au plus), et le brachioradial dans le chef latéral du triceps (3,0 mm au plus).
+- Le dentelé antérieur entre encore dans le subscapulaire (3,3 mm au plus), et le brachioradial dans le chef latéral du triceps (3,0 mm au plus).
 - Aponévrose bicipitale non raccordée au nouveau biceps. Tendons intramusculaires et faisceaux profonds non modélisés.
