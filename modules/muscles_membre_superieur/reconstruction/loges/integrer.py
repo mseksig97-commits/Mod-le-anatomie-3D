@@ -43,4 +43,6 @@ for k in[k[:-2] for k in F if k.endswith('_dx/v') and k[:-2] not in neufs]:
     e=np.linalg.norm(v-v0,axis=1)
     if e.max()>.2:
         s[b]=L(S,v[b]);F[k+'/v']=v.astype('f4');print(k,'déplacé au plus',round(e.max(),1),'mm ;',fait,'passes ; reste',round(max(0,-L(S1,v[b]).min()),1),'; dans un os',round(max(0,-L(OSS,v[b]).min()),1))
+AV=np.load('avantbras.npz')                                           # avant-bras : avantbras.py, après les muscles du bras
+for x in AV.files:F[x]=AV[x].astype('i4' if x.endswith('/t') else 'f4')
 np.savez('/tmp/mu/finis.npz',**F)

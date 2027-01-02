@@ -46,8 +46,18 @@ Demande du commanditaire (31 décembre 2026) : les chefs long et latéral chemin
 
 Volumes : chef long 95 cm³, latéral 111, médial 48, aponévrose 5. Total 259, contre 222 chez la femme âgée et 369 chez l'homme âgé (vidt_2012). Étendue, largeur et épaisseur de l'aponévrose choisies.
 
+## Étape 4 : muscles de l'avant-bras
+
+Demande du commanditaire (2 janvier 2027) : avant-bras aux muscles moins volumineux, plus longilignes, imbriqués pour donner une surface externe régulière.
+
+`avantbras.py` : chaque muscle est une suite de sections elliptiques le long de son trajet. Les muscles se partagent l'espace entre eux (aucun ne traverse son voisin), les muscles profonds servis d'abord, puis les os et les muscles du bras sont retirés. Les tendons minces sont doublés d'un cordon continu. Sous le poignet, les tendons de la main existants sont gardés et raccordés par un fondu, sauf celui de l'extenseur de l'index, redessiné. Il est appliqué après les muscles du bras (`integrer.py`), à partir de l'état gardé hors du dépôt (`finis_avant_avantbras.npz`).
+
+Trajets, largeurs et épaisseurs sont choisis. Les largeurs ont été réglées pour approcher, sans les atteindre partout, les moyennes publiées chez l'adulte âgé (vidt_2012). Le long palmaire n'est toujours pas modélisé.
+
+Contrôles : aucune arête ouverte ni auto-intersection sur les pièces de l'avant-bras. Restent des chevauchements de tendons près du poignet (2,3 mm au plus) et le fléchisseur radial du carpe, 2,7 mm dans le deuxième métacarpien à son attache.
+
 ## Restes
 
-- Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, deltoïde, grand pectoral, brachioradial, anconé. Leur forme est provisoire.
-- Le dentelé antérieur entre encore dans le subscapulaire (3,3 mm au plus), et le brachioradial dans le chef latéral du triceps (3,0 mm au plus).
+- Les anciens voisins, pas encore refaits, ont été écartés : dentelé antérieur, trapèze, deltoïde, grand pectoral. Leur forme est provisoire.
+- Le dentelé antérieur entre encore dans le subscapulaire (3,3 mm au plus).
 - Aponévrose bicipitale non raccordée au nouveau biceps. Tendons intramusculaires et faisceaux profonds non modélisés.
