@@ -1,0 +1,131 @@
+[os_frontale]
+521|Écaille du frontal|F A 20,35 14,55 28,75 50,82 72,75 88,55 82,35|11
+523|Tubérosité frontale (bosse frontale)|A 28,56; A 72,56|11
+524|Arcade sourcilière|A 28,30 40,28; A 60,28 72,30|4
+525|Glabelle|A 50,27|5
+526|Bord supra-orbitaire|A 17,24 28,26 40,23; A 62,22 74,25 86,23|3
+533|Ligne temporale|A 13,25 10,35 7,45; A 90,25 92,35 94,45|3
+534|Processus zygomatique|A 14,20; A 88,19|5
+531|Face temporale|D 40,36; G 60,36|7
+538|Partie nasale|A 50,19|5
+543|Face orbitaire|I 22,45 34,42; I 68,42 80,46|7
+535|Face interne de l'écaille|F P 25,40 20,60 40,76 60,76 80,60 75,40|10
+536|Crête frontale|P 50,28 49,38 49,50|3
+532|Bord pariétal|J os_parietale_dx; J os_parietale_sn|4
+[os_parietale]
+510|Tubérosité pariétale (bosse pariétale)|D 42,58|13
+511|Bord occipital|J os_occipitale|4
+512|Bord squameux|J os_temporale|4
+513|Bord sagittal|J os_parietale*|4
+514|Bord frontal|J os_frontale|4
+515|Angle frontal|D 88,82|5
+517|Angle sphénoïdal|D 87,26|5
+518|Angle mastoïdien|D 33,14|5
+505|Face interne|F G 20,45 35,70 60,72 80,50 70,25 50,20|11
+506|Sillons de l'artère méningée moyenne|G 24,28 34,38 39,54 46,68|3
+[os_occipitale]
+553|Foramen magnum|O I 49,36|14
+554|Partie basilaire|I 48,12|8
+556|Partie latérale|I 24,40; I 77,40|6
+557|Condyle occipital|I 33,31; I 66,30|5.5
+563|Processus jugulaire|I 22,31; I 79,29|4
+565|Écaille occipitale|F P 20,48 48,80 80,52 70,42 50,36 30,42|10
+568|Protubérance occipitale externe|P 50,33|5
+569|Crête occipitale externe|I 48,66 48,54|3
+571|Ligne nuchale supérieure|P 22,42 32,37 50,32 68,36 78,40|3
+575|Protubérance occipitale interne|A 50,42|5
+577|Sillon du sinus transverse|A 12,42 30,40; A 74,42 90,44|3
+581|Fosse cérébrale|A 26,56; A 68,62|9
+582|Fosse cérébelleuse|S 28,40; S 72,40|11
+567|Bord lambdoïde|J os_parietale_dx; J os_parietale_sn|4
+566|Bord mastoïdien|J os_temporale_dx; J os_temporale_sn|4
+[os_temporale]
+702|Partie squameuse|F D 40,58 60,75 80,82 80,52 50,48|9
+642|Partie pétreuse|N S 45,58 60,60 72,62|13
+644|Processus mastoïde|D 40,17; I 32,62|7
+647|Incisure mastoïdienne|I 40,70 42,62|3
+695|Pore acoustique externe|D 53,36|4.5
+693|Partie tympanique|D 54,27|3.5
+708|Processus zygomatique|D 78,36 86,36 95,38|4
+709|Crête supramastoïdienne|D 42,40 58,41|3
+712|Fosse mandibulaire|J mandibula|4
+714|Tubercule articulaire|D 74,33|4
+683|Processus styloïde|D 56,20|4
+650|Apex de la partie pétreuse|S 81,72 81,64|4
+667|Crête pétreuse|P 22,50 40,51 58,54|2.5
+669|Face postérieure de la partie pétreuse|P 25,43 45,44|6
+670|Pore acoustique interne|P 33,45|3
+659|Face antérieure de la partie pétreuse|S 55,64|7
+716|Face cérébrale de la partie squameuse|G 25,70 42,68|8
+703|Bord pariétal|J os_parietale|4
+643|Bord occipital|J os_occipitale|4
+705|Bord sphénoïdal|J os_sphenoideum|4
+[os_sphenoideum]
+585|Corps du sphénoïde|N A 50,50|10
+589|Selle turcique|S 51,51|6
+594|Dos de la selle|S 51,43|4
+604|Petite aile|S 30,60 42,59; S 62,59 74,60|4
+610|Grande aile|N A 10,60 24,55; N A 90,60 76,55|11
+611|Face cérébrale de la grande aile|P 20,54; P 80,54|8
+612|Face temporale de la grande aile|A 9,58; A 91,58|8
+616|Face orbitaire de la grande aile|A 28,60; A 77,59|7
+628|Processus ptérygoïde|N P 30,30 32,22; N P 65,30 66,22|7
+637|Hamulus ptérygoïdien|A 36,17; A 66,18|3
+[os_ethmoideum]
+724|Crista galli (massive et imprécise sur ce modèle)|A 46,86|5
+726|Lame perpendiculaire|D 50,22; G 50,22|6
+727|Labyrinthe ethmoïdal|N A 20,45 22,60; N A 77,45 76,60|7
+[maxilla]
+757|Corps du maxillaire|F A 32,40 40,55 58,58 55,35 40,30|6
+762|Face antérieure|A 45,42|7
+763|Foramen infra-orbitaire|A 43,50|3
+764|Fosse canine|A 47,38|4
+765|Incisure nasale|A 69,58 64,46 63,36|3
+766|Épine nasale antérieure|A 78,27|3.5
+767|Face infratemporale|D 28,45|6
+773|Tubérosité du maxillaire|D 14,34|5
+778|Hiatus maxillaire|O G 60,55|7
+781|Processus frontal|A 69,92 70,78; D 74,90 78,74|5
+785|Processus zygomatique|J os_zygomaticum|4
+786|Processus palatin|I 66,55 68,38; G 45,24|7
+791|Processus alvéolaire|I 40,78 42,60 50,44 62,28 70,16|6
+[os_zygomaticum]
+820|Face latérale|D 48,28 65,28|8
+821|Face temporale|P 52,30|6
+822|Face orbitaire|A 55,72 55,85|4
+823|Processus temporal|D 16,37|6
+824|Processus frontal|D 64,72 66,90|6
+[os_palatinum]
+811|Lame horizontale|I 58,46 68,46; P 38,15|6
+799|Lame perpendiculaire|G 52,50 57,70|6
+804|Processus pyramidal|P 68,8|4
+809|Processus orbitaire|P 55,92|4
+815|Épine nasale postérieure|P 25,20|3
+[vomer]
+752|Aile du vomer|D 24,68; G 76,68|4
+754|Crête choanale du vomer|D 8,45|4
+[os_nasale]
+-|Suture avec l'os frontal|J os_frontale|2.5
+-|Suture avec le maxillaire|J maxilla|2.5
+[mandibula]
+836|Corps de la mandibule|N A 32,28 42,26 58,26 70,28; N D 60,31 52,36; N G 40,31 48,36|10
+837|Base de la mandibule|I 20,48 26,37 36,25 50,19 64,25 74,37 80,48|3.5
+840|Protubérance mentonnière|A 50,24|5
+841|Tubercule mentonnier|A 40,22; A 60,22|3.5
+845|Foramen mentonnier|G 30,27.5; D 70,27.5|3
+846|Ligne oblique|D 51,54 56,44 64,37; G 49,54 44,44 36,37|3
+852|Partie alvéolaire|N A 40,35 50,35 62,35|4
+860|Branche de la mandibule|D 32,50 40,60; G 68,50 60,60|9
+861|Angle de la mandibule|D 29,40; G 71,40|6
+869|Processus coronoïde|D 47,75; G 53,75|5
+871|Incisure mandibulaire|D 38,69; G 62,69|4
+872|Processus condylaire|N P 10,77 11,68; N P 90,77 89,67|7
+873|Condyle de la mandibule|S 6,28 13,22; S 86,20 94,24|5
+874|Col de la mandibule|P 11,68; P 89,67|4
+865|Foramen mandibulaire|P 18,52; P 86,53|3
+[os_hyoideum]
+877|Corps de l'os hyoïde|A 44,40 62,40|7
+878|Petite corne|A 28,48; A 79,50|2.5
+879|Grande corne|N A 7,62 16,45 26,40; N A 93,66 86,50 78,42|5
+[os_lacrimale]
+-|Suture avec le maxillaire|J maxilla|2.5

@@ -1,0 +1,1803 @@
+[
+ {
+  "id": "cranium_mandibula_hyoideum",
+  "terme_latin": "Cranium, mandibula et os hyoideum",
+  "terme_francais": "Crâne, mandibule et os hyoïde",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "neurocranium",
+  "terme_latin": "Neurocranium",
+  "terme_francais": "Neurocrâne",
+  "ta2_id": null,
+  "hors_ta2": "Terme de la TA2 ; identifiant non relevé",
+  "parent": "cranium_mandibula_hyoideum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "viscerocranium",
+  "terme_latin": "Viscerocranium",
+  "terme_francais": "Viscérocrâne",
+  "ta2_id": null,
+  "hors_ta2": "Terme de la TA2 ; identifiant non relevé",
+  "parent": "cranium_mandibula_hyoideum",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "dentes",
+  "terme_latin": "Dentes",
+  "terme_francais": "Dents",
+  "ta2_id": 901,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "os_frontale",
+  "terme_latin": "Os frontale",
+  "terme_francais": "Os frontal",
+  "ta2_id": 520,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur maximale du crâne, femmes",
+    "valeur": 170.4,
+    "unite": "mm",
+    "dispersion": "ET 6.5",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure portée par le frontal et l’occipital.",
+    "valeur_modele": 181.8
+   },
+   {
+    "nom": "hauteur basion-bregma, femmes",
+    "valeur": 136.8,
+    "unite": "mm",
+    "dispersion": "ET 5.2",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure portée par plusieurs os.",
+    "valeur_modele": 142.5
+   },
+   {
+    "nom": "longueur basion-nasion, femmes",
+    "valeur": 96.8,
+    "unite": "mm",
+    "dispersion": "ET 4.3",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure portée par plusieurs os.",
+    "valeur_modele": 100.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_parietale_dx",
+  "terme_latin": "Os parietale (dx)",
+  "terme_francais": "Os pariétal, côté droit",
+  "ta2_id": 504,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_parietale_sn",
+  "terme_latin": "Os parietale (sn)",
+  "terme_francais": "Os pariétal, côté gauche",
+  "ta2_id": 504,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_occipitale",
+  "terme_latin": "Os occipitale",
+  "terme_francais": "Os occipital",
+  "ta2_id": 552,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "longueur du foramen magnum, femmes",
+    "valeur": 36.7,
+    "unite": "mm",
+    "dispersion": "ET 2.4",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet.",
+    "valeur_modele": 31.2
+   },
+   {
+    "nom": "diamètre transversal du foramen magnum, femmes",
+    "valeur": 28.87,
+    "unite": "mm",
+    "dispersion": "ET 2.70",
+    "effectif": 70,
+    "statut": "incertain",
+    "sources": [
+     "uthman_2024"
+    ],
+    "justification": "Patientes d’un hôpital dentaire, scanner à faisceau conique.",
+    "valeur_modele": 27.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_sphenoideum",
+  "terme_latin": "Os sphenoideum",
+  "terme_francais": "Os sphénoïde",
+  "ta2_id": 584,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_temporale_dx",
+  "terme_latin": "Os temporale (dx)",
+  "terme_francais": "Os temporal, côté droit",
+  "ta2_id": 641,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Osselets de l’ouïe et labyrinthe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_temporale_sn",
+  "terme_latin": "Os temporale (sn)",
+  "terme_francais": "Os temporal, côté gauche",
+  "ta2_id": 641,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Osselets de l’ouïe et labyrinthe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_ethmoideum",
+  "terme_latin": "Os ethmoideum",
+  "terme_francais": "Os ethmoïde",
+  "ta2_id": 721,
+  "hors_ta2": null,
+  "parent": "neurocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Labyrinthe et cornets très incomplets : os plus mince que la résolution du scanner",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "maxilla_dx",
+  "terme_latin": "Maxilla (dx)",
+  "terme_francais": "Maxillaire, côté droit",
+  "ta2_id": 756,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Paroi du sinus maxillaire complétée là où elle est trop mince pour le scanner (sommets « zone_comblee »)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "maxilla_sn",
+  "terme_latin": "Maxilla (sn)",
+  "terme_francais": "Maxillaire, côté gauche",
+  "ta2_id": 756,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Paroi du sinus maxillaire complétée là où elle est trop mince pour le scanner (sommets « zone_comblee »)",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_zygomaticum_dx",
+  "terme_latin": "Os zygomaticum (dx)",
+  "terme_francais": "Os zygomatique, côté droit",
+  "ta2_id": 818,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur bizygomatique, femmes",
+    "valeur": 130.3,
+    "unite": "mm",
+    "dispersion": "ET 4.2",
+    "effectif": 121,
+    "statut": "incertain",
+    "sources": [
+     "hoshioka_2025"
+    ],
+    "justification": "Femmes japonaises, scanner post mortem ; population différente du sujet. Mesure entre les deux arcades.",
+    "valeur_modele": 124.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_zygomaticum_sn",
+  "terme_latin": "Os zygomaticum (sn)",
+  "terme_francais": "Os zygomatique, côté gauche",
+  "ta2_id": 818,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_palatinum_dx",
+  "terme_latin": "Os palatinum (dx)",
+  "terme_francais": "Os palatin, côté droit",
+  "ta2_id": 798,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_palatinum_sn",
+  "terme_latin": "Os palatinum (sn)",
+  "terme_francais": "Os palatin, côté gauche",
+  "ta2_id": 798,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_nasale_dx",
+  "terme_latin": "Os nasale (dx)",
+  "terme_francais": "Os nasal, côté droit",
+  "ta2_id": 748,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_nasale_sn",
+  "terme_latin": "Os nasale (sn)",
+  "terme_francais": "Os nasal, côté gauche",
+  "ta2_id": 748,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_lacrimale_dx",
+  "terme_latin": "Os lacrimale (dx)",
+  "terme_francais": "Os lacrymal, côté droit",
+  "ta2_id": 744,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_lacrimale_sn",
+  "terme_latin": "Os lacrimale (sn)",
+  "terme_francais": "Os lacrymal, côté gauche",
+  "ta2_id": 744,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "vomer",
+  "terme_latin": "Vomer",
+  "terme_francais": "Vomer",
+  "ta2_id": 751,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; limites avec les os voisins placées à la main, visibles, partielles ou extrapolées selon le tableau du cahier des charges"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "mandibula",
+  "terme_latin": "Mandibula",
+  "terme_francais": "Mandibule",
+  "ta2_id": 835,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Diploé et moelle comblés là où ils sont clos",
+   "Canal mandibulaire non modélisé",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à mi-hauteur locale (230 à 800 UH) ; os isolé par son interligne"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "os_hyoideum",
+  "terme_latin": "Os hyoideum",
+  "terme_francais": "Os hyoïde",
+  "ta2_id": 876,
+  "hors_ta2": null,
+  "parent": "cranium_mandibula_hyoideum",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Moelle comblée là où elle est close",
+   "Petites et grandes cornes non séparées du corps",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet",
+   "Os régularisé à la demande du commanditaire : petites excroissances retirées, petites cavités comblées ; écart à la forme précédente : 0,2 mm en médiane, 2,9 mm au plus pour 99 % des points"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Isosurface du scanner à 130 UH, refaite le 29 décembre 2026 avec les grandes cornes entières, séparée des cartilages triticés et du cartilage thyroïde"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_inferior_dx",
+  "terme_latin": "Dens caninus inferior (dx)",
+  "terme_francais": "Canine inférieure droite (dent 43)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_inferior_dx",
+  "terme_latin": "Dens incisivus lateralis inferior (dx)",
+  "terme_francais": "Incisive latérale inférieure droite (dent 42)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_inferior_dx",
+  "terme_latin": "Dens incisivus medialis inferior (dx)",
+  "terme_francais": "Incisive médiale inférieure droite (dent 41)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_inferior_sn",
+  "terme_latin": "Dens incisivus medialis inferior (sn)",
+  "terme_francais": "Incisive médiale inférieure gauche (dent 31)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_inferior_sn",
+  "terme_latin": "Dens incisivus lateralis inferior (sn)",
+  "terme_francais": "Incisive latérale inférieure gauche (dent 32)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_inferior_sn",
+  "terme_latin": "Dens caninus inferior (sn)",
+  "terme_francais": "Canine inférieure gauche (dent 33)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_inferior_sn",
+  "terme_latin": "Dens premolaris primus inferior (sn)",
+  "terme_francais": "Première prémolaire inférieure gauche (dent 34)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "incertain",
+  "justification": null,
+  "sources": [
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Racine délimitée par des ellipses placées à la main tous les 3 à 8 millimètres environ, puis interpolées",
+   "Émail, dentine et pulpe non séparés",
+   "Grain du scanner lissé : relief de moins de 0,5 mm atténué",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Couronne : seuil du scanner ; racine : contours placés à la main sur le scanner"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_superior_dx",
+  "terme_latin": "Dens incisivus medialis superior (dx)",
+  "terme_francais": "Incisive centrale supérieure droite (dent 11, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 7.19,
+    "unite": "mm",
+    "dispersion": "ET 1.32",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 8.4
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_superior_dx",
+  "terme_latin": "Dens incisivus lateralis superior (dx)",
+  "terme_francais": "Incisive latérale supérieure droite (dent 12, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 6.8
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_superior_dx",
+  "terme_latin": "Dens caninus superior (dx)",
+  "terme_francais": "Canine supérieure droite (dent 13, ajoutée)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 6.91,
+    "unite": "mm",
+    "dispersion": "ET 0.79",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 8.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_superior_dx",
+  "terme_latin": "Dens premolaris primus superior (dx)",
+  "terme_francais": "Première prémolaire supérieure droite (dent 14, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.4
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_superior_dx",
+  "terme_latin": "Dens premolaris secundus superior (dx)",
+  "terme_francais": "Deuxième prémolaire supérieure droite (dent 15, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 6.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_superior_dx",
+  "terme_latin": "Dens molaris primus superior (dx)",
+  "terme_francais": "Première molaire supérieure droite (dent 16, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 8.75,
+    "unite": "mm",
+    "dispersion": "ET 1.4",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 10.7
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_superior_dx",
+  "terme_latin": "Dens molaris secundus superior (dx)",
+  "terme_francais": "Deuxième molaire supérieure droite (dent 17, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 9.8
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_medialis_superior_sn",
+  "terme_latin": "Dens incisivus medialis superior (sn)",
+  "terme_francais": "Incisive centrale supérieure gauche (dent 21, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 7.19,
+    "unite": "mm",
+    "dispersion": "ET 1.32",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 8.5
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_incisivus_lateralis_superior_sn",
+  "terme_latin": "Dens incisivus lateralis superior (sn)",
+  "terme_francais": "Incisive latérale supérieure gauche (dent 22, ajoutée)",
+  "ta2_id": 906,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_caninus_superior_sn",
+  "terme_latin": "Dens caninus superior (sn)",
+  "terme_francais": "Canine supérieure gauche (dent 23, ajoutée)",
+  "ta2_id": 907,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 6.91,
+    "unite": "mm",
+    "dispersion": "ET 0.79",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 7.5
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_superior_sn",
+  "terme_latin": "Dens premolaris primus superior (sn)",
+  "terme_francais": "Première prémolaire supérieure gauche (dent 24, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_superior_sn",
+  "terme_latin": "Dens premolaris secundus superior (sn)",
+  "terme_francais": "Deuxième prémolaire supérieure gauche (dent 25, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 6.9
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_superior_sn",
+  "terme_latin": "Dens molaris primus superior (sn)",
+  "terme_francais": "Première molaire supérieure gauche (dent 26, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 8.75,
+    "unite": "mm",
+    "dispersion": "ET 1.4",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 10.6
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_superior_sn",
+  "terme_latin": "Dens molaris secundus superior (sn)",
+  "terme_francais": "Deuxième molaire supérieure gauche (dent 27, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 9.3
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_inferior_sn",
+  "terme_latin": "Dens premolaris secundus inferior (sn)",
+  "terme_francais": "Deuxième prémolaire inférieure gauche (dent 35, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.3
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_inferior_sn",
+  "terme_latin": "Dens molaris primus inferior (sn)",
+  "terme_francais": "Première molaire inférieure gauche (dent 36, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 9.02,
+    "unite": "mm",
+    "dispersion": "ET 1.57",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 11.6
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_inferior_sn",
+  "terme_latin": "Dens molaris secundus inferior (sn)",
+  "terme_francais": "Deuxième molaire inférieure gauche (dent 37, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 11.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_primus_inferior_dx",
+  "terme_latin": "Dens premolaris primus inferior (dx)",
+  "terme_francais": "Première prémolaire inférieure droite (dent 44, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_premolaris_secundus_inferior_dx",
+  "terme_latin": "Dens premolaris secundus inferior (dx)",
+  "terme_francais": "Deuxième prémolaire inférieure droite (dent 45, ajoutée)",
+  "ta2_id": 909,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 7.1
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_primus_inferior_dx",
+  "terme_latin": "Dens molaris primus inferior (dx)",
+  "terme_francais": "Première molaire inférieure droite (dent 46, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": 9.02,
+    "unite": "mm",
+    "dispersion": "ET 1.57",
+    "effectif": 39,
+    "statut": "incertain",
+    "sources": [
+     "soundarya_2021"
+    ],
+    "justification": "Moyenne publiée des femmes ; population différente du donneur.",
+    "valeur_modele": 11.5
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "dens_molaris_secundus_inferior_dx",
+  "terme_latin": "Dens molaris secundus inferior (dx)",
+  "terme_francais": "Deuxième molaire inférieure droite (dent 47, ajoutée)",
+  "ta2_id": 910,
+  "hors_ta2": null,
+  "parent": "dentes",
+  "statut": "extrapole",
+  "justification": "Dent absente chez la femme du Visible Human. Dent d'un donneur vivant anonyme, posée sur l'arcade à la demande du responsable du projet ; elle ne documente pas ce sujet.",
+  "sources": [
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Émail, dentine et pulpe non séparés",
+   "Face occlusale simplifiée là où la dent touchait son antagoniste sur le scanner du donneur",
+   "Pointes de racine lissées",
+   "Racine posée dans l'os sans alvéole ni espace desmodontal : les maillages se recouvrent",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "mesures": [
+   {
+    "nom": "largeur mésiodistale entre points de contact",
+    "valeur": null,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "incertain",
+    "sources": [],
+    "justification": "Aucune valeur publiée relevée.",
+    "valeur_modele": 11.2
+   }
+  ],
+  "geometrie": {
+   "source": "sts_tooth",
+   "individu": "donneur_dentaire",
+   "methode": "Masque dentaire publié, dents séparées par ligne de partage des eaux, couronne affinée sur l'image, pose rigide dent par dent"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "processus_alveolaris_maxillae_dx",
+  "terme_latin": "Processus alveolaris maxillae (dx)",
+  "terme_francais": "Processus alvéolaire du maxillaire droit (reconstitué)",
+  "ta2_id": 791,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "extrapole",
+  "justification": "Os alvéolaire disparu chez ce sujet après la perte des dents. Reconstitué autour des racines à la demande du responsable du projet ; il ne documente pas ce sujet.",
+  "sources": [
+   "nlm_vhp",
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Crête placée à 1,5 mm sous le collet, valeur choisie",
+   "Épaisseur minimale visée devant les racines : 0,9 mm, valeur choisie",
+   "Septums, corticales et os spongieux non séparés",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Enveloppe calculée autour des racines et raccordée à la crête du sujet ; l'os d'origine n'est pas modifié"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "processus_alveolaris_maxillae_sn",
+  "terme_latin": "Processus alveolaris maxillae (sn)",
+  "terme_francais": "Processus alvéolaire du maxillaire gauche (reconstitué)",
+  "ta2_id": 791,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "extrapole",
+  "justification": "Os alvéolaire disparu chez ce sujet après la perte des dents. Reconstitué autour des racines à la demande du responsable du projet ; il ne documente pas ce sujet.",
+  "sources": [
+   "nlm_vhp",
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Crête placée à 1,5 mm sous le collet, valeur choisie",
+   "Épaisseur minimale visée devant les racines : 0,9 mm, valeur choisie",
+   "Septums, corticales et os spongieux non séparés",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Enveloppe calculée autour des racines et raccordée à la crête du sujet ; l'os d'origine n'est pas modifié"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "pars_alveolaris_mandibulae",
+  "terme_latin": "Pars alveolaris mandibulae",
+  "terme_francais": "Partie alvéolaire de la mandibule (reconstituée)",
+  "ta2_id": 852,
+  "hors_ta2": null,
+  "parent": "viscerocranium",
+  "statut": "extrapole",
+  "justification": "Os alvéolaire disparu chez ce sujet après la perte des dents. Reconstitué autour des racines à la demande du responsable du projet ; il ne documente pas ce sujet.",
+  "sources": [
+   "nlm_vhp",
+   "sts_tooth"
+  ],
+  "simplifications": [
+   "Crête placée à 1,5 mm sous le collet, valeur choisie",
+   "Épaisseur minimale visée devant les racines : 0,9 mm, valeur choisie",
+   "Septums, corticales et os spongieux non séparés",
+   "Pièce symétrisée : position et forme moyennes entre le côté droit et le miroir du gauche, puis côté gauche égal au miroir du droit. Ce n’est plus l’anatomie exacte du sujet"
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Enveloppe calculée autour des racines et raccordée à la crête du sujet ; l'os d'origine n'est pas modifié"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

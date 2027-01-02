@@ -1,0 +1,28 @@
+[
+ {
+  "id": "edentement_maxillaire",
+  "structures": [
+   "maxilla_dx",
+   "maxilla_sn"
+  ],
+  "description": "Arcade supérieure entièrement édentée, avec résorption du processus alvéolaire. État acquis de ce sujet.",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "nlm_vhp"
+  ]
+ },
+ {
+  "id": "sept_dents_inferieures",
+  "structures": [
+   "mandibula",
+   "dentes"
+  ],
+  "description": "Sept dents présentes à la mandibule, de la canine droite à la première prémolaire gauche ; les autres sont absentes. Le processus alvéolaire est résorbé en arrière.",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "nlm_vhp"
+  ]
+ }
+]

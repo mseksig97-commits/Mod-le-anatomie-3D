@@ -1,0 +1,51 @@
+[os_scaphoideum]
+1251|Tubercule de l'os scaphoïde|A 33,18|3.5
+-|Surface articulaire pour le radius|J radius|2.5
+-|Surface articulaire pour l'os lunatum|J os_lunatum|2.5
+-|Surface articulaire pour l'os capitatum|J os_capitatum|2.5
+-|Surface articulaire pour l'os trapèze|J os_trapezium|2.5
+-|Surface articulaire pour l'os trapézoïde|J os_trapezoideum|2.5
+[os_lunatum]
+-|Surface articulaire pour le radius|J radius|2.5
+-|Surface articulaire pour l'os scaphoïde|J os_scaphoideum|2.5
+-|Surface articulaire pour l'os triquetrum|J os_triquetrum|2.5
+-|Surface articulaire pour l'os capitatum|J os_capitatum|2.5
+[os_triquetrum]
+-|Surface articulaire pour l'os lunatum|J os_lunatum|2.5
+-|Surface articulaire pour l'os pisiforme|J os_pisiforme|2.5
+-|Surface articulaire pour l'os hamatum|J os_hamatum|2.5
+[os_pisiforme]
+-|Surface articulaire pour l'os triquetrum|J os_triquetrum|2.5
+[os_trapezium]
+-|Surface articulaire pour l'os scaphoïde|J os_scaphoideum|2.5
+-|Surface articulaire pour l'os trapézoïde|J os_trapezoideum|2.5
+-|Surface articulaire pour le premier métacarpien|J os_metacarpi_1|2.5
+[os_trapezoideum]
+-|Surface articulaire pour l'os scaphoïde|J os_scaphoideum|2.5
+-|Surface articulaire pour l'os trapèze|J os_trapezium|2.5
+-|Surface articulaire pour l'os capitatum|J os_capitatum|2.5
+-|Surface articulaire pour le deuxième métacarpien|J os_metacarpi_2|2.5
+[os_capitatum]
+-|Surface articulaire pour l'os scaphoïde|J os_scaphoideum|2.5
+-|Surface articulaire pour l'os lunatum|J os_lunatum|2.5
+-|Surface articulaire pour l'os trapézoïde|J os_trapezoideum|2.5
+-|Surface articulaire pour l'os hamatum|J os_hamatum|2.5
+-|Surface articulaire pour le troisième métacarpien|J os_metacarpi_3|2.5
+[os_hamatum]
+1260|Hamulus de l'os hamatum|A 55,28 53,14|4
+-|Surface articulaire pour l'os triquetrum|J os_triquetrum|2.5
+-|Surface articulaire pour l'os capitatum|J os_capitatum|2.5
+-|Surface articulaire pour le quatrième métacarpien|J os_metacarpi_4|2.5
+-|Surface articulaire pour le cinquième métacarpien|J os_metacarpi_5|2.5
+[os_metacarpi_1 os_metacarpi_2 os_metacarpi_3 os_metacarpi_4 os_metacarpi_5]
+1266|Base du métacarpien|C 76 100|4
+1267|Corps du métacarpien|C 22 76|4
+1268|Tête du métacarpien|C 0 22|4
+[phalanx_proximalis_manus_1 phalanx_proximalis_manus_2 phalanx_proximalis_manus_3 phalanx_proximalis_manus_4 phalanx_proximalis_manus_5 phalanx_media_manus_2 phalanx_media_manus_3 phalanx_media_manus_4 phalanx_media_manus_5]
+1273|Base de la phalange|C 76 100|3
+1274|Corps de la phalange|C 22 76|3
+1275|Tête de la phalange|C 0 22|3
+[phalanx_distalis_manus_1 phalanx_distalis_manus_2 phalanx_distalis_manus_3 phalanx_distalis_manus_4 phalanx_distalis_manus_5]
+1273|Base de la phalange|C 76 100|3
+1274|Corps de la phalange|C 26 76|3
+1280|Tubérosité de la phalange distale|C 0 26|3

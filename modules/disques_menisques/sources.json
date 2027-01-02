@@ -1,0 +1,198 @@
+[
+ {
+  "id": "nlm_vhp",
+  "reference": "U.S. National Library of Medicine. The Visible Human Project.",
+  "acces": "https://www.nlm.nih.gov/research/visible/getting_data.html",
+  "doi": "10.5281/zenodo.12690049",
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "corps entier"
+  ],
+  "donnees_exploitables": "Femme : scanner post mortem en coupes jointives de 1 mm, deux séries de la tête aux pieds ; cryosections tous les 0,33 mm",
+  "limites": "Un seul sujet ; coudes coupés par le bord du champ du scanner ; deux séries séparées au milieu des fémurs ; taille du pixel variable selon la hauteur ; lésions du sujet non recherchées",
+  "licence": "Conditions de la NLM (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) : mention « Courtesy of the U.S. National Library of Medicine », aucune approbation de la NLM suggérée, et signaler si les données ne sont pas la version la plus récente",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "nlm_vhp_cryosections",
+  "reference": "U.S. National Library of Medicine. The Visible Human Project.",
+  "acces": "https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Female-Images/PNG_format/",
+  "doi": "10.5281/zenodo.12690049",
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "donnees_exploitables": "Coupes anatomiques en couleur, 0,33 mm dans les trois directions ; avf2200a à avf2289c pour les genoux",
+  "limites": "Un seul sujet, état des ménisques non évalué par un spécialiste ; genoux un peu plus fléchis ou étendus que sur le scanner, 4° environ",
+  "licence": "Conditions de la NLM (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) : mention « Courtesy of the U.S. National Library of Medicine », aucune approbation de la NLM suggérée, et signaler si les données ne sont pas la version la plus récente",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "kohn_1994",
+  "reference": "Kohn D, Moreno B. [Meniscus insertion]. Orthopade 1994;23(2):98-101. Article en allemand.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/8190514/",
+  "doi": null,
+  "pmid": "8190514",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "donnees_exploitables": "Longueur périphérique : 111 ± 11 mm (médial) et 110 ± 13 mm (latéral)",
+  "limites": "92 genoux de 46 donneurs ; résumé seul ; méthode de mesure non précisée dans le résumé",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "aggad_2022",
+  "reference": "Aggad WS, El-Aziz GSA, Hamdy RM, Saleh HA, Alyazidi AS. Comparative Morphological and Morphometric Study between Medial and Lateral Menisci in Aged Male and Female Human Cadavers. J Microsc Ultrastruct 2022;10(4):159-167.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9846920/",
+  "doi": "10.4103/jmau.jmau_91_21",
+  "pmid": "36687326",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "donnees_exploitables": "Longueur du bord externe chez les femmes : 65,9 ± 8,8 et 74,2 ± 8,1 mm (médial droit, gauche), 71,8 ± 9,5 et 65,8 ± 9,2 mm (latéral droit, gauche)",
+  "limites": "12 femmes de 62 à 72 ans, corps embaumés, attaches des cornes coupées ; unités du tableau incohérentes pour le volume et la surface",
+  "licence": "Non relevée ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": "12 hommes et 12 femmes, Arabie saoudite"
+ },
+ {
+  "id": "bach_2019",
+  "reference": "Bach K, Ford J, Foley R, Januszewski J, Murtagh R, Decker S, Uribe JS. Morphometric Analysis of Lumbar Intervertebral Disc Height: An Imaging Study. World Neurosurg 2019;124:e106-e118.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/30579030/",
+  "doi": "10.1016/j.wneu.2018.12.014",
+  "pmid": "30579030",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "discus_intervertebralis_t12_l1",
+   "discus_intervertebralis_l1_l2",
+   "discus_intervertebralis_l2_l3",
+   "discus_intervertebralis_l3_l4",
+   "discus_intervertebralis_l4_l5",
+   "discus_intervertebralis_l6_s1"
+  ],
+  "donnees_exploitables": "Hauteur moyenne des disques de T12-L1 à L5-S1 chez 131 femmes, moyenne de trois mesures sur le plan médian",
+  "limites": "Lue en résumé ; une seule étude ; cinq vertèbres lombales, alors que ce sujet en a six",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "gray_1918",
+  "reference": "Gray H. Anatomy of the Human Body, 20e édition (Lewis WH, éd.). Philadelphia: Lea & Febiger, 1918. Chapitre Syndesmology.",
+  "acces": "https://theodora.com/anatomy/articulation_of_the_mandible.html",
+  "doi": null,
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_temporomandibularis_sn",
+   "discus_articulationis_sternoclavicularis_sn",
+   "discus_articulationis_acromioclavicularis_sn",
+   "discus_articulationis_radioulnaris_distalis_sn",
+   "discus_interpubicus"
+  ],
+  "donnees_exploitables": "Forme, attaches et variations des disques de la mâchoire, des clavicules et du poignet ; disque interpubien",
+  "limites": "Traité ancien, lu en extraits sur une copie en ligne ; aucune épaisseur chiffrée pour ces disques",
+  "licence": "Édition de 1918, domaine public aux États-Unis",
+  "reutilisation": "libre",
+  "cohorte": null
+ },
+ {
+  "id": "savignat_2025",
+  "reference": "Savignat M, Demondion X, Colard T. J Anat 2025;247(2):304-313.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/40045168/",
+  "doi": "10.1111/joa.14237",
+  "pmid": "40045168",
+  "lecture": "texte-integral",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_temporomandibularis_sn"
+  ],
+  "donnees_exploitables": "Épaisseurs : bande postérieure 1,67 ± 0,96 mm, zone intermédiaire 0,94 ± 0,51, bande antérieure 1,04 ± 0,56 ; 8 disques perforés",
+  "limites": "44 disques de 22 sujets, dont 12 femmes",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "van_tongel_2012",
+  "reference": "van Tongel A, et al. A cadaveric study of the structural anatomy of the sternoclavicular joint. Clin Anat 2012;25(7):903-10.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/22991168/",
+  "doi": "10.1002/ca.22021",
+  "pmid": "22991168",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_sternoclavicularis_sn"
+  ],
+  "donnees_exploitables": "56 % des disques incomplets, avec un trou central",
+  "limites": "25 articulations ; résumé seul ; épaisseur non lue",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "salter_1987",
+  "reference": "Salter EG, Nasca RJ, Shelley BS. Am J Sports Med 1987;15(3):199-206.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/3618870/",
+  "doi": "10.1177/036354658701500301",
+  "pmid": "3618870",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_sn"
+  ],
+  "donnees_exploitables": "Disque complet 1, méniscoïde 25, restes 16, absent 11",
+  "limites": "53 articulations ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ },
+ {
+  "id": "fortems_1994",
+  "reference": "Fortems Y, De Smet L, Dauwe D, Stoffelen D, Deneffe G, Fabry G. Incidence of cartilaginous and ligamentous lesions of the radio-carpal and distal radio-ulnar joint in an elderly population. J Hand Surg Br 1994;19(5):572-5.",
+  "acces": "https://pubmed.ncbi.nlm.nih.gov/7822912/",
+  "doi": "10.1016/0266-7681(94)90118-x",
+  "pmid": "7822912",
+  "lecture": "resume",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_radioulnaris_distalis_sn"
+  ],
+  "donnees_exploitables": "Complexe fibrocartilagineux triangulaire perforé dans 23 poignets sur 51 (46 % selon le résumé), le plus souvent au centre",
+  "limites": "51 poignets de 30 cadavres, 76,6 ans en moyenne ; résumé seul",
+  "licence": "Droits réservés ; seules des valeurs numériques sont citées",
+  "reutilisation": "interdite",
+  "cohorte": null
+ }
+]

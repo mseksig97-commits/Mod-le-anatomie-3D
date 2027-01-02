@@ -1,0 +1,608 @@
+[
+ {
+  "id": "capsulae_et_labra",
+  "terme_latin": "Capsulae articulares et labra",
+  "terme_francais": "Capsules articulaires et labrums",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "labra_articularia",
+  "terme_latin": "Labra articularia",
+  "terme_francais": "Labrums",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "capsulae_et_labra",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsulae_articulares",
+  "terme_latin": "Capsulae articulares",
+  "terme_francais": "Capsules articulaires",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "capsulae_et_labra",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "capsula_coxae_dx",
+  "terme_latin": "Capsula articularis coxae (dx)",
+  "terme_francais": "Capsule de la hanche, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions d’après la description citée : au-delà du labrum en haut et en arrière, près de son bord en avant ; ligne intertrochantérique en avant, col du fémur en arrière. Épaisseur de 2,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_coxae_sn",
+  "terme_latin": "Capsula articularis coxae (sn)",
+  "terme_francais": "Capsule de la hanche, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions d’après la description citée : au-delà du labrum en haut et en arrière, près de son bord en avant ; ligne intertrochantérique en avant, col du fémur en arrière. Épaisseur de 2,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_cubiti_dx",
+  "terme_latin": "Capsula articularis cubiti (dx)",
+  "terme_francais": "Capsule du coude, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions : au-dessus des fosses coronoïdienne, radiale et olécrânienne, sous les épicondyles ; ulna et ligament annulaire. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "ablove_2006",
+   "weber_2009",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [
+   {
+    "nom": "Distance de la pointe du processus coronoïde à l’insertion",
+    "valeur": 2.36,
+    "unite": "mm",
+    "dispersion": "± 0,39",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "ablove_2006"
+    ],
+    "justification": "Valeur d’autres sujets ; étude lue en résumé",
+    "valeur_modele": 4.4
+   },
+   {
+    "nom": "Même distance, autre étude",
+    "valeur": 5.9,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "weber_2009"
+    ],
+    "justification": "Valeur d’autres sujets ; les deux études se contredisent ; étude lue en résumé",
+    "valeur_modele": 4.4
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_cubiti_sn",
+  "terme_latin": "Capsula articularis cubiti (sn)",
+  "terme_francais": "Capsule du coude, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions : au-dessus des fosses coronoïdienne, radiale et olécrânienne, sous les épicondyles ; ulna et ligament annulaire. Épaisseur de 1,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "ablove_2006",
+   "weber_2009",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [
+   {
+    "nom": "Distance de la pointe du processus coronoïde à l’insertion",
+    "valeur": 2.36,
+    "unite": "mm",
+    "dispersion": "± 0,39",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "ablove_2006"
+    ],
+    "justification": "Valeur d’autres sujets ; étude lue en résumé",
+    "valeur_modele": 4.8
+   },
+   {
+    "nom": "Même distance, autre étude",
+    "valeur": 5.9,
+    "unite": "mm",
+    "dispersion": null,
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "weber_2009"
+    ],
+    "justification": "Valeur d’autres sujets ; les deux études se contredisent ; étude lue en résumé",
+    "valeur_modele": 4.8
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_genus_dx",
+  "terme_latin": "Capsula articularis genus (dx)",
+  "terme_francais": "Capsule du genou, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Nappe ouverte en avant, d’un bord de la patella à l’autre en passant par l’arrière. En avant et au-dessus de la patella, la description citée ne décrit pas de capsule fibreuse. Épaisseur de 2,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "zibis_2021",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_genus_sn",
+  "terme_latin": "Capsula articularis genus (sn)",
+  "terme_francais": "Capsule du genou, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Nappe ouverte en avant, d’un bord de la patella à l’autre en passant par l’arrière. En avant et au-dessus de la patella, la description citée ne décrit pas de capsule fibreuse. Épaisseur de 2,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "zibis_2021",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_glenohumeralis_dx",
+  "terme_latin": "Capsula articularis glenohumeralis (dx)",
+  "terme_francais": "Capsule de l’épaule, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions : pourtour de la glène, col anatomique de l’humérus, plus bas en dedans. Épaisseur de 2,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "momma_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_glenohumeralis_sn",
+  "terme_latin": "Capsula articularis glenohumeralis (sn)",
+  "terme_francais": "Capsule de l’épaule, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions : pourtour de la glène, col anatomique de l’humérus, plus bas en dedans. Épaisseur de 2,0 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "momma_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_talocruralis_dx",
+  "terme_latin": "Capsula articularis talocruralis (dx)",
+  "terme_francais": "Capsule de la cheville, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions : marge articulaire du tibia et des malléoles, talus au-delà de la trochlée. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "tantigate_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "capsula_talocruralis_sn",
+  "terme_latin": "Capsula articularis talocruralis (sn)",
+  "terme_francais": "Capsule de la cheville, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "La TA2 ne donne que le terme général « capsula articularis » (1536), sans terme propre à cette articulation",
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Insertions : marge articulaire du tibia et des malléoles, talus au-delà de la trochlée. Épaisseur de 1,2 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "tantigate_2018",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante, tendue entre ses insertions",
+   "Récessus synoviaux, replis et orifices des tendons non représentés",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "labrum_acetabuli_dx",
+  "terme_latin": "Labrum acetabuli (dx)",
+  "terme_francais": "Labrum acétabulaire, côté droit",
+  "ta2_id": 1880,
+  "hors_ta2": null,
+  "parent": "labra_articularia",
+  "statut": "extrapole",
+  "justification": "Bord libre triangulaire sur le rebord acétabulaire du sujet, interrompu à l’incisure. Hauteur tirée d’une série de femmes ; base de 4,5 mm et hauteur inférieure de 5,5 mm choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "capurro_soler_2026",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Section triangulaire régulière",
+   "Attaches des tendons et ligaments sur le labrum non représentées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur supérieure, femmes",
+    "valeur": 6.29,
+    "unite": "mm",
+    "dispersion": "± 0,91",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "capurro_soler_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; hauteur reprise pour construire la pièce, ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 6.3
+   },
+   {
+    "nom": "Hauteur postérieure, femmes",
+    "valeur": 6.93,
+    "unite": "mm",
+    "dispersion": "± 0,70",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "capurro_soler_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; même remarque ; étude lue en résumé",
+    "valeur_modele": 6.9
+   },
+   {
+    "nom": "Hauteur antérieure, femmes",
+    "valeur": 5.03,
+    "unite": "mm",
+    "dispersion": "± 0,71",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "capurro_soler_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; même remarque ; étude lue en résumé",
+    "valeur_modele": 5.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "labrum_acetabuli_sn",
+  "terme_latin": "Labrum acetabuli (sn)",
+  "terme_francais": "Labrum acétabulaire, côté gauche",
+  "ta2_id": 1880,
+  "hors_ta2": null,
+  "parent": "labra_articularia",
+  "statut": "extrapole",
+  "justification": "Bord libre triangulaire sur le rebord acétabulaire du sujet, interrompu à l’incisure. Hauteur tirée d’une série de femmes ; base de 4,5 mm et hauteur inférieure de 5,5 mm choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "capurro_soler_2026",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Section triangulaire régulière",
+   "Attaches des tendons et ligaments sur le labrum non représentées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [
+   {
+    "nom": "Hauteur supérieure, femmes",
+    "valeur": 6.29,
+    "unite": "mm",
+    "dispersion": "± 0,91",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "capurro_soler_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; hauteur reprise pour construire la pièce, ce n’est pas un contrôle ; étude lue en résumé",
+    "valeur_modele": 6.3
+   },
+   {
+    "nom": "Hauteur postérieure, femmes",
+    "valeur": 6.93,
+    "unite": "mm",
+    "dispersion": "± 0,70",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "capurro_soler_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; même remarque ; étude lue en résumé",
+    "valeur_modele": 6.9
+   },
+   {
+    "nom": "Hauteur antérieure, femmes",
+    "valeur": 5.03,
+    "unite": "mm",
+    "dispersion": "± 0,71",
+    "effectif": null,
+    "statut": "extrapole",
+    "sources": [
+     "capurro_soler_2026"
+    ],
+    "justification": "Valeur d’autres sujets ; même remarque ; étude lue en résumé",
+    "valeur_modele": 5.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "labrum_glenoideum_dx",
+  "terme_latin": "Labrum glenoideum (dx)",
+  "terme_francais": "Labrum glénoïdal, côté droit",
+  "ta2_id": 1765,
+  "hors_ta2": null,
+  "parent": "labra_articularia",
+  "statut": "extrapole",
+  "justification": "Anneau triangulaire sur le rebord glénoïdal du sujet. Section de 3,5 × 3,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Section triangulaire régulière",
+   "Attaches des tendons et ligaments sur le labrum non représentées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "labrum_glenoideum_sn",
+  "terme_latin": "Labrum glenoideum (sn)",
+  "terme_francais": "Labrum glénoïdal, côté gauche",
+  "ta2_id": 1765,
+  "hors_ta2": null,
+  "parent": "labra_articularia",
+  "statut": "extrapole",
+  "justification": "Anneau triangulaire sur le rebord glénoïdal du sujet. Section de 3,5 × 3,5 mm choisie par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Section triangulaire régulière",
+   "Attaches des tendons et ligaments sur le labrum non représentées",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "zona_orbicularis_dx",
+  "terme_latin": "Zona orbicularis (dx)",
+  "terme_francais": "Zone orbiculaire, côté droit",
+  "ta2_id": 1874,
+  "hors_ta2": null,
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Bande circulaire de 2 mm d’épaisseur au plus étroit de la capsule, à sa face profonde. Largeur et épaisseur choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau séparé, alors que ses fibres se fondent dans la capsule",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "zona_orbicularis_sn",
+  "terme_latin": "Zona orbicularis (sn)",
+  "terme_francais": "Zone orbiculaire, côté gauche",
+  "ta2_id": 1874,
+  "hors_ta2": null,
+  "parent": "capsulae_articulares",
+  "statut": "extrapole",
+  "justification": "Bande circulaire de 2 mm d’épaisseur au plus étroit de la capsule, à sa face profonde. Largeur et épaisseur choisies par le projet.",
+  "sources": [
+   "gray_1918",
+   "nlm_vhp"
+  ],
+  "simplifications": [
+   "Anneau séparé, alors que ses fibres se fondent dans la capsule",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp",
+   "individu": "vh_femme",
+   "methode": "Construit par calcul sur les os du sujet, sans segmentation sur ses images"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

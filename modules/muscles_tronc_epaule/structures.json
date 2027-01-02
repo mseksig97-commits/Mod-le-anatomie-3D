@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "musculi_trunci_ad_membrum_superius",
+  "terme_latin": "Musculi trunci ad membrum superius",
+  "terme_francais": "Muscles du tronc qui rejoignent l’épaule",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": null,
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "musculi_trunci_ad_membrum_superius_pars",
+  "terme_latin": "Musculi",
+  "terme_francais": "Muscles",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_trunci_ad_membrum_superius",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "fasciae_trunci_ad_membrum_superius",
+  "terme_latin": "Fasciae",
+  "terme_francais": "Fascias et lames",
+  "ta2_id": null,
+  "hors_ta2": "Regroupement propre au projet",
+  "parent": "musculi_trunci_ad_membrum_superius",
+  "groupe": true,
+  "mesures": []
+ },
+ {
+  "id": "fascia_clavipectoralis_dx",
+  "terme_latin": "Fascia clavipectoralis (dx)",
+  "terme_francais": "Fascia clavipectoral, côté droit",
+  "ta2_id": 2318,
+  "hors_ta2": null,
+  "parent": "fasciae_trunci_ad_membrum_superius",
+  "statut": "extrapole",
+  "justification": "Tendu entre la face inférieure de la clavicule et le bord supérieur du petit pectoral. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_thorax"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Dédoublement autour du subclavier et du petit pectoral non représenté",
+   "Passage des vaisseaux et des nerfs non représenté",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe tendue par calcul entre deux bords"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_clavipectoralis_sn",
+  "terme_latin": "Fascia clavipectoralis (sn)",
+  "terme_francais": "Fascia clavipectoral, côté gauche",
+  "ta2_id": 2318,
+  "hors_ta2": null,
+  "parent": "fasciae_trunci_ad_membrum_superius",
+  "statut": "extrapole",
+  "justification": "Tendu entre la face inférieure de la clavicule et le bord supérieur du petit pectoral. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_thorax"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Dédoublement autour du subclavier et du petit pectoral non représenté",
+   "Passage des vaisseaux et des nerfs non représenté",
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_pectoralis_dx",
+  "terme_latin": "Fascia pectoralis (dx)",
+  "terme_francais": "Fascia pectoral, côté droit",
+  "ta2_id": 2317,
+  "hors_ta2": null,
+  "parent": "fasciae_trunci_ad_membrum_superius",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face antérieure du grand pectoral. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Continuité avec le fascia axillaire non représentée",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Nappe calculée sur la surface des muscles vue sur les coupes"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "fascia_pectoralis_sn",
+  "terme_latin": "Fascia pectoralis (sn)",
+  "terme_francais": "Fascia pectoral, côté gauche",
+  "ta2_id": 2317,
+  "hors_ta2": null,
+  "parent": "fasciae_trunci_ad_membrum_superius",
+  "statut": "extrapole",
+  "justification": "Nappe sur la face antérieure du grand pectoral. Épaisseur de 0,6 mm choisie par le projet.",
+  "sources": [
+   "gray_1918_thorax",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Nappe d’épaisseur constante",
+   "Continuité avec le fascia axillaire non représentée",
+   "Forme du côté gauche reprise du côté droit",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit"
+  ],
+  "mesures": [],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_latissimus_dorsi_dx",
+  "terme_latin": "Musculus latissimus dorsi (dx)",
+  "terme_francais": "Muscle grand dorsal, côté droit",
+  "ta2_id": 2231,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "Des processus épineux de T7 à T12, du fascia thoracolombaire, de la crête iliaque et des dernières côtes au fond du sillon intertuberculaire. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : fascia thoracolombaire, lame postérieure, tendon du grand dorsal.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Faisceaux inférieurs séparés par de la graisse : trous comblés ou laissés par le calcul",
+   "Attaches aux côtes et à la crête iliaque non représentées à part",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 261.84,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 725.3,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 725.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_latissimus_dorsi_sn",
+  "terme_latin": "Musculus latissimus dorsi (sn)",
+  "terme_francais": "Muscle grand dorsal, côté gauche",
+  "ta2_id": 2231,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "Des processus épineux de T7 à T12, du fascia thoracolombaire, de la crête iliaque et des dernières côtes au fond du sillon intertuberculaire. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : fascia thoracolombaire, lame postérieure, tendon du grand dorsal.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Faisceaux inférieurs séparés par de la graisse : trous comblés ou laissés par le calcul",
+   "Attaches aux côtes et à la crête iliaque non représentées à part",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 337.24,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 725.3,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 725.3
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_levator_scapulae_dx",
+  "terme_latin": "Musculus levator scapulae (dx)",
+  "terme_francais": "Muscle élévateur de la scapula, côté droit",
+  "ta2_id": 2234,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "Des processus transverses de C1 à C4 au bord médial de la scapula, au-dessus de l’épine. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon de l’élévateur de la scapula.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 32.26,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 42.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 42.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_levator_scapulae_sn",
+  "terme_latin": "Musculus levator scapulae (sn)",
+  "terme_francais": "Muscle élévateur de la scapula, côté gauche",
+  "ta2_id": 2234,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "Des processus transverses de C1 à C4 au bord médial de la scapula, au-dessus de l’épine. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon de l’élévateur de la scapula.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 32.71,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 42.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 42.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_pectoralis_major_dx",
+  "terme_latin": "Musculus pectoralis major (dx)",
+  "terme_francais": "Muscle grand pectoral, côté droit",
+  "ta2_id": 2301,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "De la clavicule, du sternum, des cartilages costaux et de l’aponévrose de l’oblique externe à la crête du tubercule majeur. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du grand pectoral.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Parties claviculaire, sternocostale et abdominale non séparées",
+   "Partie abdominale incertaine",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 245.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 582.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 582.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_pectoralis_major_sn",
+  "terme_latin": "Musculus pectoralis major (sn)",
+  "terme_francais": "Muscle grand pectoral, côté gauche",
+  "ta2_id": 2301,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "De la clavicule, du sternum, des cartilages costaux et de l’aponévrose de l’oblique externe à la crête du tubercule majeur. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du grand pectoral.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Parties claviculaire, sternocostale et abdominale non séparées",
+   "Partie abdominale incertaine",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 243.56,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 582.0,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 582.0
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_pectoralis_minor_dx",
+  "terme_latin": "Musculus pectoralis minor (dx)",
+  "terme_francais": "Muscle petit pectoral, côté droit",
+  "ta2_id": 2305,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du petit pectoral.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Digitations costales non séparées",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 37.37,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 34.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 34.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_pectoralis_minor_sn",
+  "terme_latin": "Musculus pectoralis minor (sn)",
+  "terme_francais": "Muscle petit pectoral, côté gauche",
+  "ta2_id": 2305,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "Des côtes supérieures, en dehors des cartilages, au processus coracoïde. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du petit pectoral.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Digitations costales non séparées",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 40.95,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 34.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 34.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_rhomboideus_major_et_minor_dx",
+  "terme_latin": "Musculus rhomboideus major et musculus rhomboideus minor (dx)",
+  "terme_francais": "Muscles grand et petit rhomboïdes, côté droit",
+  "ta2_id": null,
+  "hors_ta2": "Deux muscles de la TA2 (2232 et 2233) réunis en une pièce",
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Deux muscles réunis en une pièce, leur limite n’étant pas suivie sur toutes les coupes",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 57.69,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 64.2,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 64.2
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_rhomboideus_major_et_minor_sn",
+  "terme_latin": "Musculus rhomboideus major et musculus rhomboideus minor (sn)",
+  "terme_francais": "Muscles grand et petit rhomboïdes, côté gauche",
+  "ta2_id": null,
+  "hors_ta2": "Deux muscles de la TA2 (2232 et 2233) réunis en une pièce",
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "Du ligament nuchal et des processus épineux de C7 à T5 au bord médial de la scapula. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Deux muscles réunis en une pièce, leur limite n’étant pas suivie sur toutes les coupes",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,35 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 67.71,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 64.2,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 64.2
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_serratus_anterior_dx",
+  "terme_latin": "Musculus serratus anterior (dx)",
+  "terme_francais": "Muscle dentelé antérieur, côté droit",
+  "ta2_id": 2307,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "De la face externe des huit ou neuf premières côtes à la face costale du bord médial de la scapula. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Trois parties non séparées",
+   "Digitations les plus basses, mêlées à l’oblique externe, en partie absentes",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Digitations basses ajoutées par calcul, des côtes 5 à 9 vers l’angle inférieur de la scapula, posées sur les côtes et réunies à la pièce relevée ; leur place et leur forme sont schématiques",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 149.42,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 271.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 271.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_serratus_anterior_sn",
+  "terme_latin": "Musculus serratus anterior (sn)",
+  "terme_francais": "Muscle dentelé antérieur, côté gauche",
+  "ta2_id": 2307,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "De la face externe des huit ou neuf premières côtes à la face costale du bord médial de la scapula. Limites du ventre relevées sur les coupes anatomiques du sujet.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Trois parties non séparées",
+   "Digitations les plus basses, mêlées à l’oblique externe, en partie absentes",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Digitations basses ajoutées par calcul, des côtes 5 à 9 vers l’angle inférieur de la scapula, posées sur les côtes et réunies à la pièce relevée ; leur place et leur forme sont schématiques",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,6 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 172.69,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 271.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 271.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_subclavius_dx",
+  "terme_latin": "Musculus subclavius (dx)",
+  "terme_francais": "Muscle subclavier, côté droit",
+  "ta2_id": 2306,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "De la première côte et de son cartilage au sillon de la face inférieure de la clavicule. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du subclavier.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Muscle petit, vu sur une trentaine de coupes seulement",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 1.75,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 3.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 3.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_subclavius_sn",
+  "terme_latin": "Musculus subclavius (sn)",
+  "terme_francais": "Muscle subclavier, côté gauche",
+  "ta2_id": 2306,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "De la première côte et de son cartilage au sillon de la face inférieure de la clavicule. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : tendon du subclavier.",
+  "sources": [
+   "gray_1918_thorax",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Muscle petit, vu sur une trentaine de coupes seulement",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Déplacé par le grossissement des muscles voisins, sans grossissement propre"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 3.99,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 3.7,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 3.7
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_trapezius_dx",
+  "terme_latin": "Musculus trapezius (dx)",
+  "terme_francais": "Muscle trapèze, côté droit",
+  "ta2_id": 2226,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "incertain",
+  "justification": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose médiane du trapèze, lame d’insertion de la partie descendante du trapèze.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Trois parties non séparées",
+   "Partie haute du cou très mince, relevée jusqu’à 45 mm sous la ligne nuchale supérieure, puis remplacée par une lame construite",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes",
+    "valeur": 157.5,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 306.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 306.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Ventre relevé sur les coupes anatomiques, prolongé par calcul jusqu’à ses insertions ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ },
+ {
+  "id": "musculus_trapezius_sn",
+  "terme_latin": "Musculus trapezius (sn)",
+  "terme_francais": "Muscle trapèze, côté gauche",
+  "ta2_id": 2226,
+  "hors_ta2": null,
+  "parent": "musculi_trunci_ad_membrum_superius_pars",
+  "statut": "extrapole",
+  "justification": "De la protubérance occipitale externe, de la ligne nuchale supérieure, du ligament nuchal et des processus épineux de C7 à T12 à la clavicule, à l’acromion et à l’épine de la scapula. Limites du ventre relevées sur les coupes anatomiques du sujet. La pièce comprend : aponévrose médiane du trapèze, lame d’insertion de la partie descendante du trapèze.",
+  "sources": [
+   "gray_1918_dos",
+   "cours_2017",
+   "cours_complementaires",
+   "nlm_vhp_cryosections"
+  ],
+  "simplifications": [
+   "Repères posés à la main sur des coupes espacées, limites cherchées par calcul entre eux",
+   "Surface lissée ; graisse comprise dans le volume",
+   "Trois parties non séparées",
+   "Partie haute du cou très mince, relevée jusqu’à 45 mm sous la ligne nuchale supérieure, puis remplacée par une lame construite",
+   "Muscle et tendon en une seule pièce ; extrémités du ventre prolongées par calcul jusqu’à l’os",
+   "Étendue de la partie tendineuse à la surface du muscle choisie, non mesurée",
+   "Écart de 0,5 mm entre muscles voisins, choisi",
+   "Pièce entraînée par calcul avec les os (symétrie, cinq vertèbres lombaires, posture) ; côté gauche égal au miroir du droit",
+   "Forme idéalisée : surface fortement lissée le long des fibres, creux et bosses du relevé effacés",
+   "Volume visé : 1,9 fois celui du sujet, facteur choisi, sans mesure publiée"
+  ],
+  "mesures": [
+   {
+    "nom": "Volume du ventre relevé sur les coupes du côté gauche, avant le report du côté droit",
+    "valeur": 174.12,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle, dont les limites ont été tracées à l’œil",
+    "valeur_modele": null
+   },
+   {
+    "nom": "Volume de la pièce, tendon compris",
+    "valeur": 306.9,
+    "unite": "cm³",
+    "dispersion": null,
+    "effectif": 1,
+    "statut": "extrapole",
+    "sources": [
+     "nlm_vhp_cryosections"
+    ],
+    "justification": "Mesuré sur ce modèle idéalisé ; ce n’est pas le volume du muscle du sujet",
+    "valeur_modele": 306.9
+   }
+  ],
+  "geometrie": {
+   "source": "nlm_vhp_cryosections",
+   "individu": "vh_femme",
+   "methode": "Pièce du côté droit reportée sur les os gauches, os par os, puis raccordée aux os gauches par le même calcul ; forme et volume idéalisés ensuite (homme musclé)"
+  },
+  "validation": "V2",
+  "relectures": []
+ }
+]

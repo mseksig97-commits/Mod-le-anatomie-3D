@@ -1,0 +1,92 @@
+[
+ {
+  "id": "ligne_arquee_type",
+  "structures": [
+   "lamina_posterior_vaginae_musculi_recti_abdominis_dx",
+   "lamina_posterior_vaginae_musculi_recti_abdominis_sn"
+  ],
+  "description": "Ligne arquée à bord progressif (65 %), net (25 %) ou double (10 %)",
+  "frequence": "65 % / 25 % / 10 %",
+  "population": "Nombre de sujets non donné dans le résumé",
+  "sources": [
+   "loukas_2008"
+  ]
+ },
+ {
+  "id": "ligne_arquee_absente",
+  "structures": [
+   "lamina_posterior_vaginae_musculi_recti_abdominis_dx",
+   "lamina_posterior_vaginae_musculi_recti_abdominis_sn"
+  ],
+  "description": "Ligne arquée remplacée par un amincissement progressif, ou lame postérieure complète jusqu’au pubis",
+  "frequence": null,
+  "population": "40 parois étudiées",
+  "sources": [
+   "rizk_1991"
+  ]
+ },
+ {
+  "id": "intersections_supplementaires",
+  "structures": [
+   "musculus_rectus_abdominis_dx",
+   "musculus_rectus_abdominis_sn"
+  ],
+  "description": "Une ou deux intersections incomplètes sous l’ombilic, parfois. Chez ce sujet, des bandes claires incomplètes ont été relevées des deux côtés à cette hauteur.",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_abdomen"
+  ]
+ },
+ {
+  "id": "droit_attache_haute",
+  "structures": [
+   "musculus_rectus_abdominis_dx",
+   "musculus_rectus_abdominis_sn"
+  ],
+  "description": "Attache du muscle droit jusqu’à la quatrième ou à la troisième côte",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_abdomen"
+  ]
+ },
+ {
+  "id": "transverse_absent",
+  "structures": [
+   "musculus_transversus_abdominis_dx",
+   "musculus_transversus_abdominis_sn"
+  ],
+  "description": "Muscle transverse fusionné en partie avec l’oblique interne, ou absent",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_abdomen"
+  ]
+ },
+ {
+  "id": "dentele_posterieur_absent",
+  "structures": [
+   "musculus_serratus_posterior_inferior_dx",
+   "musculus_serratus_posterior_inferior_sn"
+  ],
+  "description": "Muscle dentelé postéro-inférieur absent, ou nombre de languettes différent",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_thorax"
+  ]
+ },
+ {
+  "id": "diaphragme_sternal_absent",
+  "structures": [
+   "diaphragma"
+  ],
+  "description": "Partie sternale du diaphragme absente, parfois",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_thorax"
+  ]
+ }
+]

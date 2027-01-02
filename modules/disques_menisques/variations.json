@@ -1,0 +1,55 @@
+[
+ {
+  "id": "disque_acromioclaviculaire",
+  "structures": [
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_sn"
+  ],
+  "description": "Disque souvent partiel, réduit à des restes ou absent. Un disque partiel est modélisé, sans preuve qu’il existe chez cette femme.",
+  "frequence": "Complet 1, méniscoïde 25, restes 16, absent 11, n = 53",
+  "population": "Articulations de cadavres",
+  "sources": [
+   "salter_1987",
+   "gray_1918"
+  ]
+ },
+ {
+  "id": "disque_sternoclaviculaire",
+  "structures": [
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_sternoclavicularis_sn"
+  ],
+  "description": "Disque parfois incomplet, avec un trou central. Un disque complet est modélisé.",
+  "frequence": "Incomplet 56 %, n = 25",
+  "population": "Articulations de cadavres",
+  "sources": [
+   "van_tongel_2012"
+  ]
+ },
+ {
+  "id": "disque_temporomandibulaire",
+  "structures": [
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_temporomandibularis_sn"
+  ],
+  "description": "Disque parfois perforé",
+  "frequence": "8 sur 44",
+  "population": "22 cadavres",
+  "sources": [
+   "savignat_2025"
+  ]
+ },
+ {
+  "id": "disque_radioulnaire",
+  "structures": [
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_radioulnaris_distalis_sn"
+  ],
+  "description": "Complexe fibrocartilagineux triangulaire souvent perforé au centre chez les sujets âgés",
+  "frequence": "46 %, n = 51 selon le résumé",
+  "population": "Cadavres, 76,6 ans en moyenne",
+  "sources": [
+   "fortems_1994"
+  ]
+ }
+]

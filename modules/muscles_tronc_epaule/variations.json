@@ -1,0 +1,41 @@
+[
+ {
+  "id": "arc_axillaire",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Languette musculaire du bord supérieur du grand dorsal, traversant le creux axillaire (arc axillaire)",
+  "frequence": "Environ 7 %",
+  "population": "Non précisée par le traité",
+  "sources": [
+   "gray_1918_dos"
+  ]
+ },
+ {
+  "id": "union_grand_dorsal_grand_rond",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Tendons du grand dorsal et du grand rond unis entièrement (40,6 %), en partie (34,4 %) ou séparés (25,0 %)",
+  "frequence": "40,6 / 34,4 / 25,0 %",
+  "population": "32 tendons de 16 corps coréens",
+  "sources": [
+   "kwon_2026"
+  ]
+ },
+ {
+  "id": "absence_partie_sternocostale",
+  "structures": [
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn"
+  ],
+  "description": "Absence partielle ou totale de la partie sternocostale du grand pectoral",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_thorax"
+  ]
+ }
+]

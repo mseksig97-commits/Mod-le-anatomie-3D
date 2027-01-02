@@ -1,0 +1,428 @@
+[
+ {
+  "id": "aucune_relecture",
+  "structures": [
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Aucun anatomiste n’a relu cette pièce.",
+  "impact": "Forme, limite ou insertion possiblement erronée.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "limites_tracees_a_l_oeil",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Limites du muscle posées à l’œil sur ses coupes anatomiques, puis complétées par calcul. Aucune mesure de reproductibilité.",
+  "impact": "Erreur de quelques millimètres possible entre muscles voisins.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "fascia_calcule",
+  "structures": [
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn"
+  ],
+  "description": "Nappe calculée. Son épaisseur, ses bords et ses continuités sont choisis.",
+  "impact": "Adhérences et épaisseur réelles inconnues ; ne pas y lire un plan de dissection.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "rhomboides_reunis",
+  "structures": [
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn"
+  ],
+  "description": "Limite entre petit et grand rhomboïdes visible seulement sur quelques coupes.",
+  "impact": "Un seul ventre pour deux muscles.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "haut_du_trapeze",
+  "structures": [
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Au cou, le trapèze n’est plus qu’une couche mince. Il a été relu sur les coupes 1166 à 1257 avec le module muscles_tete_cou ; au-dessus, il se perd dans le tissu voisin. La tête du sujet n’a pas la même position sur les coupes et sur le scanner.",
+  "impact": "Lame construite, sans muscle, sur les derniers centimètres jusqu’à l’occiput.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "bas_du_dentele",
+  "structures": [
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn"
+  ],
+  "description": "Vers les côtes 8 et 9, limite peu nette entre dentelé antérieur, oblique externe et intercostaux. Du côté gauche, coupes 1302 à 1352, la lame très mince a été représentée par un ruban de 3,6 mm autour du tracé.",
+  "impact": "Digitations basses incomplètes ; épaisseur approximative par endroits.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "graisse_du_grand_dorsal",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Dans sa moitié inférieure, le muscle est mêlé de graisse. Le calcul comble une partie des vides et en laisse d’autres.",
+  "impact": "Contour irrégulier et volume probablement surestimé.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "partie_abdominale",
+  "structures": [
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn"
+  ],
+  "description": "Partie abdominale du grand pectoral peu distincte de l’oblique externe et du droit de l’abdomen.",
+  "impact": "Bord inférieur approximatif.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "asymetrie_subclavier",
+  "structures": [
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn"
+  ],
+  "description": "Volume de 1,75 cm³ à droite et 3,99 cm³ à gauche.",
+  "impact": "L’écart peut venir du tracé, le muscle étant proche de la résolution des images.",
+  "bloquante": false,
+  "etat": "levee",
+  "resolution": "Depuis le 30 décembre 2026, chaque muscle gauche est le report du muscle droit : le modèle ne montre plus cet écart, qui reste sans explication."
+ },
+ {
+  "id": "grand_rond_et_grand_dorsal",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Limite avec le grand rond suivie sur une cloison visible près de l’angle inférieur de la scapula, moins nette vers l’humérus. Les deux tendons sont souvent unis en partie ; ici ils sont séparés.",
+  "impact": "Partage approximatif près de l’humérus.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "pieces_absentes",
+  "structures": [
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Fascia axillaire, bourses et arcs tendineux non représentés.",
+  "impact": "Rapports incomplets au creux axillaire et à la nuque.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "cote_gauche_symetrique",
+  "structures": [
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_sn",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Le côté gauche est le report du côté droit, os par os. Il ne montre plus ce qui se voit à gauche sur les coupes du sujet.",
+  "impact": "Différences réelles entre les deux côtés effacées.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "extremites_prolongees",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Les extrémités du ventre, coupées avant l’os au relevé, sont prolongées par calcul jusqu’à l’insertion décrite dans les sources.",
+  "impact": "Contour exact de l’insertion et forme du passage au tendon non observés.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "partie_tendineuse_choisie",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Longueur du tendon et de l’aponévrose à la surface du muscle choisie d’après les descriptions, sans mesure publiée. Fibres calculées de l’origine à la terminaison, non observées.",
+  "impact": "Limite entre chair et tendon indicative ; ne pas mesurer une longueur de fibre ou un angle de pennation sur ce modèle.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "architecture_non_documentee",
+  "structures": [
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn"
+  ],
+  "description": "Angle de pennation et longueur des fascicules non trouvés : null dans fiches-muscles.json.",
+  "impact": "Architecture interne inconnue pour ces muscles.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "architecture_une_personne",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Angle de pennation et longueur des fascicules cités d’après une seule personne de 104 ans.",
+  "impact": "Ne valent pas pour ce sujet ni pour un adulte jeune ; les stries dessinées ne suivent pas ces angles.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "rubriques_vides",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Synonymes, plan, forme et trajet non renseignés dans fiches-muscles.json. La région et la loge sont un classement du projet, sans source relevée.",
+  "impact": "Fiches incomplètes.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "portions_calculees",
+  "structures": [
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Portions délimitées par calcul, d’après l’attache de chaque fibre calculée ; non lues sur les coupes. Pour le trapèze, limite entre parties transverse et ascendante fixée entre T3 et T4, par choix.",
+  "impact": "Limites indicatives.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "trous_combles",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn"
+  ],
+  "description": "Trous du relevé de l’aponévrose du grand dorsal comblés par calcul.",
+  "impact": "Étendue réelle de l’aponévrose non observée à ces endroits.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "dentele_anterieur_prolonge",
+  "structures": [
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn"
+  ],
+  "description": "Le dentelé antérieur relevé s’arrêtait vers la 6e côte. Des digitations basses, jusqu’à la 9e côte, sont ajoutées par calcul en face de celles de l’oblique externe.",
+  "impact": "Place, forme et épaisseur de ces digitations non observées.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "squelette_symetrise",
+  "structures": [
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn",
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Modèle symétrisé à la demande du commanditaire (31 décembre 2026). Os : moyenne de forme et de position entre le côté droit et le miroir du gauche, gauche égal au miroir du droit ; humérus, avant-bras et main repris du seul côté droit. Une des six vertèbres de type lombal du sujet, la troisième, est retirée et le bassin remonte de 36 mm. Membres supérieurs tournés en position anatomique (coudes étendus, avant-bras en supination, doigts allongés), pieds à plat, jambes écartées de 2,5 degrés. Les parties molles suivent par calcul ; les pièces fibreuses médianes gardent une asymétrie de 2 mm au plus.",
+  "impact": "Ce module ne décrit plus l’anatomie du sujet et ne doit pas servir à la mesurer. Les mesures et contrôles antérieurs à cette date portent sur le modèle d’avant.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "masse_idealisee",
+  "structures": [
+   "musculus_latissimus_dorsi_dx",
+   "musculus_latissimus_dorsi_sn",
+   "musculus_levator_scapulae_dx",
+   "musculus_levator_scapulae_sn",
+   "musculus_pectoralis_major_dx",
+   "musculus_pectoralis_major_sn",
+   "musculus_pectoralis_minor_dx",
+   "musculus_pectoralis_minor_sn",
+   "musculus_rhomboideus_major_et_minor_dx",
+   "musculus_rhomboideus_major_et_minor_sn",
+   "musculus_serratus_anterior_dx",
+   "musculus_serratus_anterior_sn",
+   "musculus_subclavius_dx",
+   "musculus_subclavius_sn",
+   "musculus_trapezius_dx",
+   "musculus_trapezius_sn"
+  ],
+  "description": "Relief lissé et volumes agrandis pour figurer un homme musclé, sur le squelette d’une femme. Les facteurs de grossissement sont choisis, sans mesure publiée.",
+  "impact": "Ne plus lire ici la musculature du sujet. Volumes, épaisseurs, contours et rapports fins ne sont pas ceux d’une personne réelle.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "fascias_reposes",
+  "structures": [
+   "fascia_clavipectoralis_dx",
+   "fascia_clavipectoralis_sn",
+   "fascia_pectoralis_dx",
+   "fascia_pectoralis_sn"
+  ],
+  "description": "Pièces déplacées avec les muscles agrandis, puis repoussées hors d’eux par calcul. Les cloisons profondes et les fascias de la scapula restent en partie traversés par les muscles.",
+  "impact": "Contact entre fascia et muscle non fiable.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ }
+]

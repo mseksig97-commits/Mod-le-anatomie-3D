@@ -1,0 +1,69 @@
+[talus]
+1449|Tête du talus|B A 50,48|11
+1450|Surface articulaire naviculaire|J os_naviculare|4
+1454|Col du talus|S 45,70 55,72 65,70|5
+1457|Corps du talus|C 3 60 y|9
+1458|Trochlée du talus|F S 36,58 60,60 74,55 74,30 45,22 34,40|6
+1460|Surface malléolaire latérale|J fibula|4
+1461|Processus latéral du talus|S 22,42; D 45,34|5
+1462|Surface malléolaire médiale|J tibia 0 66|3
+1463|Processus postérieur du talus|S 52,7|6
+1456|Sillon du talus|I 38,46 50,48 62,54|3
+1467|Surface articulaire calcanéenne postérieure|F I 25,66 40,54 62,58 60,72 40,76|5
+[calcaneus]
+1469|Tubérosité du calcanéus|P 50,50 50,35; I 48,85 48,68|11
+1470|Processus médial de la tubérosité du calcanéus|I 52,64|7
+1471|Processus latéral de la tubérosité du calcanéus|I 26,63|4
+1472|Tubercule du calcanéus|I 36,22|5
+1473|Sustentaculum tali|S 73,63; G 35,66|7
+1474|Sillon du tendon du long fléchisseur de l'hallux (calcanéus)|G 30,50 42,53 55,58|3
+1475|Sillon du calcanéus|S 42,75 50,76 57,72|3
+1478|Surface articulaire talaire moyenne|S 63,76|4
+1479|Surface articulaire talaire postérieure|F S 38,54 45,67 62,67 70,55 62,40 46,42|6
+1481|Trochlée fibulaire|D 69,60|4
+1482|Surface articulaire cuboïdienne|J os_cuboideum|4
+1483|Processus antérieur du calcanéus|S 32,90; D 83,80|7
+[os_naviculare]
+1485|Tubérosité de l'os naviculaire|A 82,25|6
+-|Surface articulaire pour le talus|J talus|3
+-|Surface articulaire pour l'os cunéiforme médial|J os_cuneiforme_mediale|3
+-|Surface articulaire pour l'os cunéiforme intermédiaire|J os_cuneiforme_intermedium|3
+-|Surface articulaire pour l'os cunéiforme latéral|J os_cuneiforme_laterale|3
+[os_cuboideum]
+-|Surface articulaire pour le calcanéus|J calcaneus|3
+-|Surface articulaire pour l'os cunéiforme latéral|J os_cuneiforme_laterale|3
+-|Surface articulaire pour le quatrième métatarsien|J os_metatarsi_4|3
+-|Surface articulaire pour le cinquième métatarsien|J os_metatarsi_5|3
+[os_cuneiforme_mediale]
+-|Surface articulaire pour l'os naviculaire|J os_naviculare|3
+-|Surface articulaire pour l'os cunéiforme intermédiaire|J os_cuneiforme_intermedium|3
+-|Surface articulaire pour le premier métatarsien|J os_metatarsi_1|3
+[os_cuneiforme_intermedium]
+-|Surface articulaire pour l'os naviculaire|J os_naviculare|3
+-|Surface articulaire pour l'os cunéiforme médial|J os_cuneiforme_mediale|3
+-|Surface articulaire pour l'os cunéiforme latéral|J os_cuneiforme_laterale|3
+-|Surface articulaire pour le deuxième métatarsien|J os_metatarsi_2|3
+[os_cuneiforme_laterale]
+-|Surface articulaire pour l'os naviculaire|J os_naviculare|3
+-|Surface articulaire pour l'os cunéiforme intermédiaire|J os_cuneiforme_intermedium|3
+-|Surface articulaire pour l'os cuboïde|J os_cuboideum|3
+-|Surface articulaire pour le troisième métatarsien|J os_metatarsi_3|3
+[os_metatarsi_1 os_metatarsi_2 os_metatarsi_3 os_metatarsi_4 os_metatarsi_5]
+1497|Base du métatarsien|C 78 100|4
+1498|Corps du métatarsien|C 24 78|4
+1499|Tête du métatarsien|C 0 24|4
+[os_metatarsi_1]
+1501|Tubérosité du premier métatarsien|I 43,92|5
+[os_metatarsi_5]
+1503|Tubérosité du cinquième métatarsien|S 40,8; I 42,92|5
+[phalanx_proximalis_pedis_1 phalanx_proximalis_pedis_2 phalanx_proximalis_pedis_3 phalanx_proximalis_pedis_4 phalanx_proximalis_pedis_5 phalanx_media_pedis_2 phalanx_media_pedis_3 phalanx_media_pedis_4 phalanx_media_pedis_5]
+1506|Base de la phalange|C 76 100|3
+1507|Corps de la phalange|C 24 76|3
+1508|Tête de la phalange|C 0 24|3
+[phalanx_distalis_pedis_1 phalanx_distalis_pedis_2 phalanx_distalis_pedis_3 phalanx_distalis_pedis_4 phalanx_distalis_pedis_5]
+1506|Base de la phalange|C 74 100|3
+1507|Corps de la phalange|C 28 74|3
+1513|Tubérosité de la phalange distale|C 0 28|3
+[phalanx_media_distalis_pedis_5]
+1506|Base de la phalange|C 76 100|3
+1513|Tubérosité de la phalange distale|C 0 24|3

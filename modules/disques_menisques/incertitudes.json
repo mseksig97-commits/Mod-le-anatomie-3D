@@ -1,0 +1,291 @@
+[
+ {
+  "id": "aucune_relecture",
+  "structures": [
+   "discus_intervertebralis_c2_c3",
+   "discus_intervertebralis_c3_c4",
+   "discus_intervertebralis_c4_c5",
+   "discus_intervertebralis_c5_c6",
+   "discus_intervertebralis_c6_c7",
+   "discus_intervertebralis_c7_t01",
+   "discus_intervertebralis_t01_t02",
+   "discus_intervertebralis_t02_t03",
+   "discus_intervertebralis_t03_t04",
+   "discus_intervertebralis_t04_t05",
+   "discus_intervertebralis_t05_t06",
+   "discus_intervertebralis_t06_t07",
+   "discus_intervertebralis_t07_t08",
+   "discus_intervertebralis_t08_t09",
+   "discus_intervertebralis_t09_t10",
+   "discus_intervertebralis_t10_t11",
+   "discus_intervertebralis_t11_t12",
+   "discus_intervertebralis_t12_l1",
+   "discus_intervertebralis_l1_l2",
+   "discus_intervertebralis_l2_l3",
+   "discus_intervertebralis_l3_l4",
+   "discus_intervertebralis_l4_l5",
+   "discus_intervertebralis_l5_s1",
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn",
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_temporomandibularis_sn",
+   "discus_articulationis_sternoclavicularis_sn",
+   "discus_articulationis_acromioclavicularis_sn",
+   "discus_articulationis_radioulnaris_distalis_sn",
+   "discus_interpubicus"
+  ],
+  "description": "Aucun anatomiste n’a relu cette pièce.",
+  "impact": "Contour ou épaisseur possiblement erronés.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "contour_disque",
+  "structures": [
+   "discus_intervertebralis_c2_c3",
+   "discus_intervertebralis_c3_c4",
+   "discus_intervertebralis_c4_c5",
+   "discus_intervertebralis_c5_c6",
+   "discus_intervertebralis_c6_c7",
+   "discus_intervertebralis_c7_t01",
+   "discus_intervertebralis_t01_t02",
+   "discus_intervertebralis_t02_t03",
+   "discus_intervertebralis_t03_t04",
+   "discus_intervertebralis_t04_t05",
+   "discus_intervertebralis_t05_t06",
+   "discus_intervertebralis_t06_t07",
+   "discus_intervertebralis_t07_t08",
+   "discus_intervertebralis_t08_t09",
+   "discus_intervertebralis_t09_t10",
+   "discus_intervertebralis_t10_t11",
+   "discus_intervertebralis_t11_t12",
+   "discus_intervertebralis_t12_l1",
+   "discus_intervertebralis_l1_l2",
+   "discus_intervertebralis_l2_l3",
+   "discus_intervertebralis_l3_l4",
+   "discus_intervertebralis_l4_l5",
+   "discus_intervertebralis_l5_s1"
+  ],
+  "description": "Le bord du disque ne se distingue pas des tissus voisins au scanner : le contour suit l’étendue commune des deux plateaux.",
+  "impact": "Une hernie ou un bombement réel de ce sujet ne serait pas représenté.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "disques_thoraciques_minces",
+  "structures": [
+   "discus_intervertebralis_t02_t03",
+   "discus_intervertebralis_t03_t04",
+   "discus_intervertebralis_t04_t05",
+   "discus_intervertebralis_t05_t06",
+   "discus_intervertebralis_t06_t07"
+  ],
+  "description": "Interligne presque fermé en avant, avec des ponts osseux antérieurs. Une épaisseur minimale de 0,3 mm est imposée.",
+  "impact": "En avant, le disque est presque nul et peut chevaucher l’os de quelques dixièmes de millimètre.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "contours_coupes",
+  "structures": [
+   "discus_intervertebralis_c2_c3",
+   "discus_intervertebralis_c3_c4",
+   "discus_intervertebralis_l5_s1"
+  ],
+  "description": "Contour coupé à la main : débord derrière l’uncus gauche en C2-C3 et C3-C4, cornes postérolatérales en L6-S1.",
+  "impact": "Bord postérolatéral approximatif.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "six_lombales_disques",
+  "structures": [
+   "discus_intervertebralis_l5_s1"
+  ],
+  "description": "Ce sujet a six vertèbres de type lombal.",
+  "impact": "Étages non comparables un à un aux études à cinq vertèbres lombales.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "menisques_contours",
+  "structures": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "description": "Contours tracés à la main par l’auteur du modèle seul ; les cornes et leurs attaches sont moins nettes que le corps.",
+  "impact": "Forme des cornes approximative ; une lésion méniscale n’a pas été recherchée.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "menisques_position",
+  "structures": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "description": "Ménisques relevés sur les cryosections, puis placés sur le tibia du scanner. La flexion du genou diffère d’environ 4° entre les deux images.",
+  "impact": "Contact avec le fémur non exact ; ne pas étudier la congruence sur ce modèle.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "menisques_references_divergentes",
+  "structures": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "description": "Les deux études retenues donnent des longueurs de bord externe très différentes : environ 110 mm pour l’une, 66 à 74 mm chez des femmes pour l’autre. Le ménisque médial du modèle est proche de la première, le latéral de la seconde.",
+  "impact": "La longueur ne suffit pas à dire si les cornes sont complètes.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "cornes_posterieures",
+  "structures": [
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn"
+  ],
+  "description": "Les cornes postérieures s’arrêtent au bord de l’aire intercondylaire ; leurs dernières fibres vers le tibia n’ont pas été suivies.",
+  "impact": "Attache tibiale postérieure à quelques millimètres près.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "disques_articulaires_non_vus",
+  "structures": [
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_temporomandibularis_sn",
+   "discus_articulationis_sternoclavicularis_sn",
+   "discus_articulationis_acromioclavicularis_sn",
+   "discus_articulationis_radioulnaris_distalis_sn",
+   "discus_interpubicus"
+  ],
+  "description": "Disque construit par calcul entre les os, d’après une description. Il n’a pas été cherché sur les images de cette femme.",
+  "impact": "Présence, forme et état réels du disque inconnus ; ne pas mesurer sur ces pièces.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "disques_epaisseur_choisie",
+  "structures": [
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_sternoclavicularis_sn",
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_sn",
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_radioulnaris_distalis_sn"
+  ],
+  "description": "Épaisseur choisie par le projet, sans mesure publiée lue.",
+  "impact": "Volume et épaisseur sans valeur anatomique.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "disque_machoire_bouche_ouverte",
+  "structures": [
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_temporomandibularis_sn"
+  ],
+  "description": "Le sujet a la bouche ouverte. Le disque est posé sur le condyle ; sa position réelle entre condyle et fosse n’est pas connue. À gauche, condyle et temporal se touchent presque en avant : le disque y est aminci et entre jusqu’à 1,3 mm dans l’os.",
+  "impact": "Position et épaisseur antérieures approximatives.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "disque_acromioclaviculaire_gauche",
+  "structures": [
+   "discus_articulationis_acromioclavicularis_sn"
+  ],
+  "description": "À gauche, l’acromion et la clavicule sont écartés d’environ 6 mm et décalés dans le modèle. Dimensions du disque choisies.",
+  "impact": "Le disque ne touche aucun des deux os.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "disque_interpubien_contour",
+  "structures": [
+   "discus_interpubicus"
+  ],
+  "description": "Contour et épaisseur déduits de l’espace entre les deux os ; cartilage et fente centrale non séparés.",
+  "impact": "Une saillie réelle du disque ne serait pas représentée.",
+  "bloquante": false,
+  "etat": "ouverte",
+  "resolution": null
+ },
+ {
+  "id": "squelette_symetrise",
+  "structures": [
+   "discus_intervertebralis_c2_c3",
+   "discus_intervertebralis_c3_c4",
+   "discus_intervertebralis_c4_c5",
+   "discus_intervertebralis_c5_c6",
+   "discus_intervertebralis_c6_c7",
+   "discus_intervertebralis_c7_t01",
+   "discus_intervertebralis_t01_t02",
+   "discus_intervertebralis_t02_t03",
+   "discus_intervertebralis_t03_t04",
+   "discus_intervertebralis_t04_t05",
+   "discus_intervertebralis_t05_t06",
+   "discus_intervertebralis_t06_t07",
+   "discus_intervertebralis_t07_t08",
+   "discus_intervertebralis_t08_t09",
+   "discus_intervertebralis_t09_t10",
+   "discus_intervertebralis_t10_t11",
+   "discus_intervertebralis_t11_t12",
+   "discus_intervertebralis_t12_l1",
+   "discus_intervertebralis_l1_l2",
+   "discus_intervertebralis_l2_l3",
+   "discus_intervertebralis_l3_l4",
+   "discus_intervertebralis_l4_l5",
+   "discus_intervertebralis_l5_s1",
+   "meniscus_medialis_dx",
+   "meniscus_medialis_sn",
+   "meniscus_lateralis_dx",
+   "meniscus_lateralis_sn",
+   "discus_articulationis_temporomandibularis_dx",
+   "discus_articulationis_sternoclavicularis_dx",
+   "discus_articulationis_acromioclavicularis_dx",
+   "discus_articulationis_radioulnaris_distalis_dx",
+   "discus_articulationis_temporomandibularis_sn",
+   "discus_articulationis_sternoclavicularis_sn",
+   "discus_articulationis_acromioclavicularis_sn",
+   "discus_articulationis_radioulnaris_distalis_sn",
+   "discus_interpubicus"
+  ],
+  "description": "Modèle symétrisé à la demande du commanditaire (31 décembre 2026). Os : moyenne de forme et de position entre le côté droit et le miroir du gauche, gauche égal au miroir du droit ; humérus, avant-bras et main repris du seul côté droit. Une des six vertèbres de type lombal du sujet, la troisième, est retirée et le bassin remonte de 36 mm. Membres supérieurs tournés en position anatomique (coudes étendus, avant-bras en supination, doigts allongés), pieds à plat, jambes écartées de 2,5 degrés. Les parties molles suivent par calcul ; les pièces fibreuses médianes gardent une asymétrie de 2 mm au plus.",
+  "impact": "Ce module ne décrit plus l’anatomie du sujet et ne doit pas servir à la mesurer. Les mesures et contrôles antérieurs à cette date portent sur le modèle d’avant.",
+  "bloquante": true,
+  "etat": "ouverte",
+  "resolution": null
+ }
+]

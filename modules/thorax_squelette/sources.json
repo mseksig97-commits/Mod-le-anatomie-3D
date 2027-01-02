@@ -238,5 +238,22 @@
     "licence": "Aucune licence libre relevée ; citation des valeurs seulement",
     "reutilisation": "a-verifier",
     "cohorte": null
+  },
+  {
+    "id": "wasserthal_2023",
+    "reference": "Wasserthal J, Breit HC, Meyer MT, et al. TotalSegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images. Radiol Artif Intell 2023;5(5):e230024.",
+    "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10546353/",
+    "doi": "10.1148/ryai.230024",
+    "pmid": "37795137",
+    "lecture": "texte-integral",
+    "fiabilite": "moyenne",
+    "structures_concernees": [
+      "méthode de segmentation"
+    ],
+    "donnees_exploitables": "Repérage et numérotation des os et du cartilage costal (outil, pas source de forme)",
+    "limites": "Travaille à 1,5 mm ; confusions possibles entre côtes ou vertèbres voisines ; têtes et cols des côtes non étiquetés dans notre cas",
+    "licence": "Apache-2.0 pour le code et la tâche total",
+    "reutilisation": "attribution",
+    "cohorte": null
   }
 ]

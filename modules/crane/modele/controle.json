@@ -1,0 +1,348 @@
+{
+ "pieces": {
+  "os_frontale": {
+   "triangles": 479314,
+   "aretes_non_variete": 0,
+   "volume_cm3": 84.19,
+   "part_comblee": 0.012,
+   "centre_lps_mm": [
+    -5.1,
+    -74.8,
+    -101.1
+   ]
+  },
+  "os_parietale_dx": {
+   "triangles": 356188,
+   "aretes_non_variete": 0,
+   "volume_cm3": 79.99,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -47.2,
+    9.2,
+    -81.3
+   ]
+  },
+  "os_parietale_sn": {
+   "triangles": 350540,
+   "aretes_non_variete": 0,
+   "volume_cm3": 79.17,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    33.2,
+    13.5,
+    -84.8
+   ]
+  },
+  "os_occipitale": {
+   "triangles": 500868,
+   "aretes_non_variete": 0,
+   "volume_cm3": 76.64,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -8.4,
+    29.8,
+    -160.4
+   ]
+  },
+  "os_sphenoideum": {
+   "triangles": 306686,
+   "aretes_non_variete": 0,
+   "volume_cm3": 28.32,
+   "part_comblee": 0.033,
+   "centre_lps_mm": [
+    -5.3,
+    -47.6,
+    -155.1
+   ]
+  },
+  "os_temporale_dx": {
+   "triangles": 275292,
+   "aretes_non_variete": 0,
+   "volume_cm3": 29.14,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -56.6,
+    -9.6,
+    -159.6
+   ]
+  },
+  "os_temporale_sn": {
+   "triangles": 251794,
+   "aretes_non_variete": 0,
+   "volume_cm3": 27.62,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    41.4,
+    -6.6,
+    -159.9
+   ]
+  },
+  "os_ethmoideum": {
+   "triangles": 56808,
+   "aretes_non_variete": 0,
+   "volume_cm3": 2.99,
+   "part_comblee": 0.237,
+   "centre_lps_mm": [
+    -3.0,
+    -75.6,
+    -150.9
+   ]
+  },
+  "maxilla_dx": {
+   "triangles": 145438,
+   "aretes_non_variete": 0,
+   "volume_cm3": 11.73,
+   "part_comblee": 0.316,
+   "centre_lps_mm": [
+    -23.1,
+    -79.7,
+    -178.0
+   ]
+  },
+  "maxilla_sn": {
+   "triangles": 128624,
+   "aretes_non_variete": 0,
+   "volume_cm3": 9.89,
+   "part_comblee": 0.382,
+   "centre_lps_mm": [
+    14.5,
+    -80.0,
+    -178.7
+   ]
+  },
+  "os_zygomaticum_dx": {
+   "triangles": 38164,
+   "aretes_non_variete": 0,
+   "volume_cm3": 4.44,
+   "part_comblee": 0.078,
+   "centre_lps_mm": [
+    -49.6,
+    -76.5,
+    -161.2
+   ]
+  },
+  "os_zygomaticum_sn": {
+   "triangles": 40856,
+   "aretes_non_variete": 0,
+   "volume_cm3": 4.52,
+   "part_comblee": 0.114,
+   "centre_lps_mm": [
+    40.6,
+    -71.4,
+    -163.8
+   ]
+  },
+  "os_palatinum_dx": {
+   "triangles": 15384,
+   "aretes_non_variete": 0,
+   "volume_cm3": 1.05,
+   "part_comblee": 0.02,
+   "centre_lps_mm": [
+    -17.5,
+    -57.4,
+    -178.9
+   ]
+  },
+  "os_palatinum_sn": {
+   "triangles": 18172,
+   "aretes_non_variete": 0,
+   "volume_cm3": 1.26,
+   "part_comblee": 0.198,
+   "centre_lps_mm": [
+    7.0,
+    -59.4,
+    -185.2
+   ]
+  },
+  "os_nasale_dx": {
+   "triangles": 8844,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.61,
+   "part_comblee": 0.022,
+   "centre_lps_mm": [
+    -6.5,
+    -102.3,
+    -150.0
+   ]
+  },
+  "os_nasale_sn": {
+   "triangles": 9520,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.7,
+   "part_comblee": 0.008,
+   "centre_lps_mm": [
+    0.8,
+    -102.1,
+    -151.3
+   ]
+  },
+  "os_lacrimale_dx": {
+   "triangles": 4432,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.2,
+   "part_comblee": 0.161,
+   "centre_lps_mm": [
+    -13.5,
+    -85.3,
+    -141.7
+   ]
+  },
+  "os_lacrimale_sn": {
+   "triangles": 5022,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.25,
+   "part_comblee": 0.255,
+   "centre_lps_mm": [
+    6.4,
+    -88.6,
+    -145.3
+   ]
+  },
+  "vomer": {
+   "triangles": 20304,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.91,
+   "part_comblee": 0.024,
+   "centre_lps_mm": [
+    -4.6,
+    -66.0,
+    -171.9
+   ]
+  },
+  "mandibula": {
+   "triangles": 264804,
+   "aretes_non_variete": 0,
+   "volume_cm3": 31.77,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -6.0,
+    -59.3,
+    -216.4
+   ]
+  },
+  "os_hyoideum": {
+   "triangles": 24000,
+   "aretes_non_variete": 0,
+   "volume_cm3": 1.99,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -8.9,
+    -44.5,
+    -244.5
+   ]
+  },
+  "dens_caninus_inferior_dx": {
+   "triangles": 5400,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.57,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -17.7,
+    -97.1,
+    -224.5
+   ]
+  },
+  "dens_incisivus_lateralis_inferior_dx": {
+   "triangles": 4428,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.38,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -11.9,
+    -99.6,
+    -223.5
+   ]
+  },
+  "dens_incisivus_medialis_inferior_dx": {
+   "triangles": 3756,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.3,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -7.0,
+    -100.0,
+    -223.8
+   ]
+  },
+  "dens_incisivus_medialis_inferior_sn": {
+   "triangles": 3760,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.3,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    -2.0,
+    -99.7,
+    -223.8
+   ]
+  },
+  "dens_incisivus_lateralis_inferior_sn": {
+   "triangles": 4172,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.35,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    2.7,
+    -98.8,
+    -223.9
+   ]
+  },
+  "dens_caninus_inferior_sn": {
+   "triangles": 5316,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.47,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    8.1,
+    -95.8,
+    -224.9
+   ]
+  },
+  "dens_premolaris_primus_inferior_sn": {
+   "triangles": 4956,
+   "aretes_non_variete": 0,
+   "volume_cm3": 0.5,
+   "part_comblee": 0.0,
+   "centre_lps_mm": [
+    12.8,
+    -91.1,
+    -224.5
+   ]
+  }
+ },
+ "mesures": {
+  "bregma": [
+   -2.700000047683716,
+   -39.29999923706055,
+   -47.599998474121094
+  ],
+  "nasion": [
+   -2.200000047683716,
+   -102.5,
+   -140.10000610351562
+  ],
+  "basion": [
+   -0.699999988079071,
+   -13.899999618530273,
+   -187.8000030517578
+  ],
+  "opisthion": [
+   -0.699999988079071,
+   17.299999237060547,
+   -187.39999389648438
+  ],
+  "glabelle": [
+   -6.099999904632568,
+   -105.69999694824219,
+   -122.0
+  ],
+  "longueur_max": 181.8,
+  "largeur_max_voute": 140.3,
+  "bizygomatique": 124.4,
+  "basion_bregma": 142.5,
+  "basion_nasion": 100.7,
+  "trou_occipital_longueur": 31.2,
+  "trou_occipital_largeur": 27.9,
+  "bicondylien": 120.0
+ },
+ "alertes": []
+}

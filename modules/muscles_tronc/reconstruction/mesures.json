@@ -1,0 +1,517 @@
+{
+ "diaphragma": {
+  "volume_cm3": 283.58,
+  "triangles": 110368,
+  "aretes_non_manifold": 0,
+  "ecart_max": 4.27,
+  "ecart_p95": 1.56
+ },
+ "musculus_obliquus_externus_abdominis_dx": {
+  "volume_cm3": 189.71,
+  "triangles": 47714,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.02,
+  "ecart_p95": 1.62
+ },
+ "musculus_obliquus_externus_abdominis_sn": {
+  "volume_cm3": 178.5,
+  "triangles": 171598,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.88,
+  "ecart_p95": 0.83
+ },
+ "musculus_longissimus_thoracis_sn": {
+  "volume_cm3": 272.87,
+  "triangles": 25334,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.4,
+  "ecart_p95": 1.64
+ },
+ "musculus_longissimus_thoracis_dx": {
+  "volume_cm3": 277.73,
+  "triangles": 24986,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.27,
+  "ecart_p95": 1.59
+ },
+ "musculus_obliquus_internus_abdominis_sn": {
+  "volume_cm3": 107.22,
+  "triangles": 107176,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.33,
+  "ecart_p95": 0.72
+ },
+ "musculus_rectus_abdominis_dx": {
+  "volume_cm3": 121.41,
+  "triangles": 22492,
+  "aretes_non_manifold": 0,
+  "ecart_max": 4.2,
+  "ecart_p95": 1.83
+ },
+ "musculus_obliquus_internus_abdominis_dx": {
+  "volume_cm3": 94.9,
+  "triangles": 105618,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.74,
+  "ecart_p95": 0.7
+ },
+ "musculi_transversospinales_dx": {
+  "volume_cm3": 195.5,
+  "triangles": 32140,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.55,
+  "ecart_p95": 1.45
+ },
+ "musculus_rectus_abdominis_sn": {
+  "volume_cm3": 115.25,
+  "triangles": 21646,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.16,
+  "ecart_p95": 1.81
+ },
+ "musculi_transversospinales_sn": {
+  "volume_cm3": 185.57,
+  "triangles": 36942,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.44,
+  "ecart_p95": 1.36
+ },
+ "musculus_transversus_abdominis_dx": {
+  "volume_cm3": 58.8,
+  "triangles": 79574,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.44,
+  "ecart_p95": 0.83
+ },
+ "musculus_transversus_abdominis_sn": {
+  "volume_cm3": 48.64,
+  "triangles": 17570,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.74,
+  "ecart_p95": 1.67
+ },
+ "musculus_iliocostalis_dx": {
+  "volume_cm3": 124.61,
+  "triangles": 16746,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.02,
+  "ecart_p95": 1.55
+ },
+ "musculus_iliocostalis_sn": {
+  "volume_cm3": 117.27,
+  "triangles": 14790,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.63,
+  "ecart_p95": 1.55
+ },
+ "centrum_tendineum_diaphragmatis": {
+  "volume_cm3": 28.16,
+  "triangles": 14088,
+  "aretes_non_manifold": 0,
+  "ecart_max": 3.0,
+  "ecart_p95": 1.62
+ },
+ "tendo_musculi_recti_abdominis_dx": {
+  "volume_cm3": 15.81,
+  "triangles": 15032,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.49,
+  "ecart_p95": 0.74
+ },
+ "tendo_musculi_recti_abdominis_sn": {
+  "volume_cm3": 12.78,
+  "triangles": 11954,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.06,
+  "ecart_p95": 0.74
+ },
+ "musculus_quadratus_lumborum_dx": {
+  "volume_cm3": 43.78,
+  "triangles": 7064,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.71,
+  "ecart_p95": 1.67
+ },
+ "intersectiones_tendineae_musculi_recti_abdominis_dx": {
+  "volume_cm3": 10.94,
+  "triangles": 6120,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.87,
+  "ecart_p95": 1.65
+ },
+ "musculus_quadratus_lumborum_sn": {
+  "volume_cm3": 41.29,
+  "triangles": 6096,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.79,
+  "ecart_p95": 1.61
+ },
+ "musculus_serratus_posterior_inferior_dx": {
+  "volume_cm3": 21.19,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.51,
+  "ecart_p95": 1.68
+ },
+ "musculus_levator_ani_dx": {
+  "volume_cm3": 11.76,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.22,
+  "ecart_p95": 1.48
+ },
+ "musculus_serratus_posterior_inferior_sn": {
+  "volume_cm3": 18.8,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.67,
+  "ecart_p95": 1.46
+ },
+ "musculus_levator_ani_sn": {
+  "volume_cm3": 11.04,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 2.16,
+  "ecart_p95": 1.45
+ },
+ "intersectiones_tendineae_musculi_recti_abdominis_sn": {
+  "volume_cm3": 8.41,
+  "triangles": 28250,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.21,
+  "ecart_p95": 0.6
+ },
+ "musculus_intercostalis_externus_08_sn": {
+  "volume_cm3": 7.8,
+  "triangles": 17156,
+  "aretes_non_manifold": 0
+ },
+ "musculus_spinalis_thoracis_sn": {
+  "volume_cm3": 8.58,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.19,
+  "ecart_p95": 0.88
+ },
+ "musculus_coccygeus_sn": {
+  "volume_cm3": 4.86,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.79,
+  "ecart_p95": 0.94
+ },
+ "musculus_spinalis_thoracis_dx": {
+  "volume_cm3": 7.49,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.43,
+  "ecart_p95": 0.87
+ },
+ "musculus_intercostalis_internus_06_sn": {
+  "volume_cm3": 6.81,
+  "triangles": 16012,
+  "aretes_non_manifold": 0
+ },
+ "musculus_coccygeus_dx": {
+  "volume_cm3": 4.53,
+  "triangles": 6000,
+  "aretes_non_manifold": 0,
+  "ecart_max": 1.45,
+  "ecart_p95": 0.91
+ },
+ "musculus_intercostalis_externus_06_sn": {
+  "volume_cm3": 6.2,
+  "triangles": 15544,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_03_dx": {
+  "volume_cm3": 4.02,
+  "triangles": 15360,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_03_sn": {
+  "volume_cm3": 5.05,
+  "triangles": 15116,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_08_dx": {
+  "volume_cm3": 7.81,
+  "triangles": 14892,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_08_sn": {
+  "volume_cm3": 7.97,
+  "triangles": 14876,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_09_dx": {
+  "volume_cm3": 8.79,
+  "triangles": 14612,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_09_dx": {
+  "volume_cm3": 8.92,
+  "triangles": 14148,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_09_sn": {
+  "volume_cm3": 7.81,
+  "triangles": 14144,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_03_dx": {
+  "volume_cm3": 4.67,
+  "triangles": 14132,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_08_dx": {
+  "volume_cm3": 8.31,
+  "triangles": 13996,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_04_sn": {
+  "volume_cm3": 6.4,
+  "triangles": 13892,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_04_dx": {
+  "volume_cm3": 4.86,
+  "triangles": 13748,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_05_sn": {
+  "volume_cm3": 4.89,
+  "triangles": 13600,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_04_sn": {
+  "volume_cm3": 6.05,
+  "triangles": 13388,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_07_sn": {
+  "volume_cm3": 7.69,
+  "triangles": 13100,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_07_dx": {
+  "volume_cm3": 6.72,
+  "triangles": 13020,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_03_sn": {
+  "volume_cm3": 5.18,
+  "triangles": 12984,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_09_sn": {
+  "volume_cm3": 7.66,
+  "triangles": 12956,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_05_sn": {
+  "volume_cm3": 5.4,
+  "triangles": 12668,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_10_dx": {
+  "volume_cm3": 9.01,
+  "triangles": 12540,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_10_sn": {
+  "volume_cm3": 8.38,
+  "triangles": 12096,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_02_sn": {
+  "volume_cm3": 4.24,
+  "triangles": 12032,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_04_dx": {
+  "volume_cm3": 4.32,
+  "triangles": 12020,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_07_sn": {
+  "volume_cm3": 7.38,
+  "triangles": 11336,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_02_dx": {
+  "volume_cm3": 4.68,
+  "triangles": 11196,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_07_dx": {
+  "volume_cm3": 6.81,
+  "triangles": 11168,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_02_dx": {
+  "volume_cm3": 3.61,
+  "triangles": 10436,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_02_sn": {
+  "volume_cm3": 4.7,
+  "triangles": 10240,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_06_dx": {
+  "volume_cm3": 5.44,
+  "triangles": 10196,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_05_dx": {
+  "volume_cm3": 4.58,
+  "triangles": 10084,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_10_dx": {
+  "volume_cm3": 7.92,
+  "triangles": 9964,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_10_sn": {
+  "volume_cm3": 7.02,
+  "triangles": 9196,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_06_dx": {
+  "volume_cm3": 5.53,
+  "triangles": 9012,
+  "aretes_non_manifold": 0
+ },
+ "lamina_anterior_vaginae_musculi_recti_abdominis_dx": {
+  "volume_cm3": 15.92,
+  "triangles": 16860,
+  "aretes_non_manifold": 0
+ },
+ "lamina_anterior_vaginae_musculi_recti_abdominis_sn": {
+  "volume_cm3": 16.69,
+  "triangles": 16860,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_05_dx": {
+  "volume_cm3": 4.33,
+  "triangles": 7344,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_01_sn": {
+  "volume_cm3": 1.56,
+  "triangles": 7120,
+  "aretes_non_manifold": 0
+ },
+ "fascia_transversalis_dx": {
+  "volume_cm3": 24.64,
+  "triangles": 14176,
+  "aretes_non_manifold": 0
+ },
+ "fascia_transversalis_sn": {
+  "volume_cm3": 22.03,
+  "triangles": 13680,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_01_sn": {
+  "volume_cm3": 1.73,
+  "triangles": 6112,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_11_dx": {
+  "volume_cm3": 3.63,
+  "triangles": 5120,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_01_dx": {
+  "volume_cm3": 2.17,
+  "triangles": 5012,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_externus_11_sn": {
+  "volume_cm3": 3.23,
+  "triangles": 4964,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_obliqui_externi_abdominis_dx": {
+  "volume_cm3": 8.16,
+  "triangles": 9676,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_obliqui_externi_abdominis_sn": {
+  "volume_cm3": 9.2,
+  "triangles": 9676,
+  "aretes_non_manifold": 0
+ },
+ "lamina_posterior_vaginae_musculi_recti_abdominis_dx": {
+  "volume_cm3": 9.54,
+  "triangles": 9516,
+  "aretes_non_manifold": 0
+ },
+ "lamina_posterior_vaginae_musculi_recti_abdominis_sn": {
+  "volume_cm3": 10.34,
+  "triangles": 9516,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_01_dx": {
+  "volume_cm3": 1.85,
+  "triangles": 4196,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_serrati_posterioris_inferioris_dx": {
+  "volume_cm3": 6.64,
+  "triangles": 8316,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_erectoris_spinae_dx": {
+  "volume_cm3": 5.28,
+  "triangles": 8156,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_erectoris_spinae_sn": {
+  "volume_cm3": 5.09,
+  "triangles": 8156,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_11_dx": {
+  "volume_cm3": 2.44,
+  "triangles": 3272,
+  "aretes_non_manifold": 0
+ },
+ "musculus_intercostalis_internus_11_sn": {
+  "volume_cm3": 2.0,
+  "triangles": 2940,
+  "aretes_non_manifold": 0
+ },
+ "linea_alba": {
+  "volume_cm3": 14.8,
+  "triangles": 5948,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_serrati_posterioris_inferioris_sn": {
+  "volume_cm3": 4.03,
+  "triangles": 5596,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_transversi_abdominis_dx": {
+  "volume_cm3": 5.44,
+  "triangles": 4644,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_obliqui_interni_abdominis_sn": {
+  "volume_cm3": 3.65,
+  "triangles": 4196,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_transversi_abdominis_sn": {
+  "volume_cm3": 4.34,
+  "triangles": 4196,
+  "aretes_non_manifold": 0
+ },
+ "aponeurosis_musculi_obliqui_interni_abdominis_dx": {
+  "volume_cm3": 4.85,
+  "triangles": 3804,
+  "aretes_non_manifold": 0
+ }
+}

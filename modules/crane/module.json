@@ -1,0 +1,25 @@
+{
+ "id": "crane",
+ "titre": "Crâne, mandibule, os hyoïde et dents",
+ "type_modele": "composite",
+ "individus": [
+  {
+   "id": "vh_femme",
+   "sexe": "femme",
+   "age": null,
+   "source": "nlm_vhp"
+  },
+  {
+   "id": "donneur_dentaire",
+   "sexe": null,
+   "age": null,
+   "source": "sts_tooth"
+  }
+ ],
+ "population_et_methode": null,
+ "recalage": "Tous les os et sept dents inférieures viennent de vh_femme. Les 21 autres dents viennent de donneur_dentaire (STS-3D-Tooth, scan Integrity_L_006). Échelle du donneur supposée : 0,3125 mm dans le plan et 0,25 mm en hauteur. Arcade inférieure du donneur superposée aux sept dents du sujet, puis inclinée de 14 degrés vers le bas en arrière pour suivre la crête ; arcade supérieure posée sur le maxillaire, bouche ouverte de 7 degrés. Chaque dent est déplacée sans déformation ; aucune mise à l'échelle au sujet.",
+ "usage_commercial": null,
+ "unite": "mm",
+ "repere": "LPS",
+ "fichier_glb": "modele/crane.glb"
+}

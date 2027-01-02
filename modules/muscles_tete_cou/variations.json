@@ -1,0 +1,108 @@
+[
+ {
+  "id": "platysma_absent",
+  "structures": [
+   "platysma_dx",
+   "platysma_sn"
+  ],
+  "description": "Platysma absent, croisé avec celui de l’autre côté devant le cou, ou attaché à la clavicule, au processus mastoïde ou à l’os occipital",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_pla"
+  ]
+ },
+ {
+  "id": "digastrique_variations",
+  "structures": [
+   "venter_anterior_musculi_digastrici_dx",
+   "venter_anterior_musculi_digastrici_sn",
+   "venter_posterior_musculi_digastrici_dx",
+   "venter_posterior_musculi_digastrici_sn"
+  ],
+  "description": "Ventre antérieur double ou absent ; ventre postérieur né en partie ou en entier du processus styloïde",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_hyo"
+  ]
+ },
+ {
+  "id": "omohyoidien_variations",
+  "structures": [
+   "venter_inferior_musculi_omohyoidei_dx",
+   "venter_inferior_musculi_omohyoidei_sn"
+  ],
+  "description": "Muscle double ou absent, né de la clavicule, ou privé de l’un de ses ventres",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_hyo"
+  ]
+ },
+ {
+  "id": "chef_claviculaire",
+  "structures": [
+   "musculus_sternocleidomastoideus_dx",
+   "musculus_sternocleidomastoideus_sn"
+  ],
+  "description": "Chef claviculaire de largeur variable, jusqu’à 7,5 cm, parfois divisé en plusieurs languettes",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_lat"
+  ]
+ },
+ {
+  "id": "scalene_posterieur",
+  "structures": [
+   "musculus_scalenus_medius_et_posterior_dx",
+   "musculus_scalenus_medius_et_posterior_sn"
+  ],
+  "description": "Scalène postérieur absent, étendu à la troisième côte ou confondu avec le scalène moyen",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_sc"
+  ]
+ },
+ {
+  "id": "zygomatique_absent",
+  "structures": [
+   "musculus_zygomaticus_major_dx",
+   "musculus_zygomaticus_major_sn"
+  ],
+  "description": "Muscle grand zygomatique absent ou double",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_bou"
+  ]
+ },
+ {
+  "id": "frontal_absent",
+  "structures": [
+   "venter_frontalis_musculi_occipitofrontalis_dx",
+   "venter_frontalis_musculi_occipitofrontalis_sn"
+  ],
+  "description": "Ventre frontal de taille très variable, parfois absent ou uni à la peau",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_sca"
+  ]
+ },
+ {
+  "id": "mylohyoidien_uni",
+  "structures": [
+   "musculus_mylohyoideus_dx",
+   "musculus_mylohyoideus_sn"
+  ],
+  "description": "Muscle mylo-hyoïdien uni au ventre antérieur du digastrique ou remplacé par lui",
+  "frequence": null,
+  "population": null,
+  "sources": [
+   "gray_1918_hyo"
+  ]
+ }
+]

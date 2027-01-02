@@ -1,0 +1,28 @@
+[
+ {
+  "id": "absence_long_palmaire",
+  "structures": [
+   "musculus_flexor_carpi_radialis_dx",
+   "musculus_flexor_carpi_radialis_sn"
+  ],
+  "description": "Absence du muscle long palmaire (TA2 2482)",
+  "frequence": "20,25 % au total",
+  "population": "Méta-analyse de 26 études, plusieurs pays ; 26,3 % chez les sujets dits caucasiens",
+  "sources": [
+   "yammine_2013"
+  ]
+ },
+ {
+  "id": "absence_long_palmaire_cours",
+  "structures": [
+   "musculus_flexor_carpi_radialis_dx",
+   "musculus_flexor_carpi_radialis_sn"
+  ],
+  "description": "Absence du muscle long palmaire, valeur du cours, plus basse que celle de la méta-analyse",
+  "frequence": "15 %",
+  "population": "Non précisée par le cours",
+  "sources": [
+   "cours_2017"
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "id": "muscles_membre_superieur",
+ "titre": "Muscles, tendons et fascias du membre supérieur : épaule, bras, avant-bras et main",
+ "type_modele": "reference",
+ "individus": [
+  {
+   "id": "vh_femme",
+   "sexe": "femme",
+   "age": null,
+   "source": "nlm_vhp"
+  }
+ ],
+ "population_et_methode": "Muscles relevés sur une femme (vh_femme), puis lissés et agrandis pour figurer un homme musclé sur ce même squelette. Facteurs de grossissement choisis. Méthode : modules/muscles_membre_superieur/reconstruction/unites/README.md. Coiffe des rotateurs, grand rond, coracobrachial, biceps et chef long du triceps : dessinés sur les os, sans relevé (reconstruction/loges/README.md). Coiffe des rotateurs, grand rond, coracobrachial, biceps, brachial et triceps : dessinés sur les os, sans relevé (reconstruction/loges/README.md).",
+ "recalage": null,
+ "usage_commercial": null,
+ "unite": "mm",
+ "repere": "LPS",
+ "fichier_glb": "modele/muscles_membre_superieur.glb"
+}

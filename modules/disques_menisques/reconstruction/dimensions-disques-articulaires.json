@@ -1,0 +1,137 @@
+{
+ "discus_articulationis_temporomandibularis_dx": {
+  "os": [
+   "mandibula",
+   "os_temporale_dx"
+  ],
+  "ep_centre": 0.96,
+  "ep_bord_85": 0.84,
+  "ep_min": 0.21,
+  "ep_max": 1.59,
+  "axe1": 17.4,
+  "axe2": 13.1,
+  "dans_os_max": 0.7,
+  "dans_os_pct": 2.3,
+  "volume": 240.0
+ },
+ "discus_articulationis_sternoclavicularis_dx": {
+  "os": [
+   "manubrium_sterni",
+   "clavicula_dx"
+  ],
+  "ep_centre": 1.41,
+  "ep_bord_85": 1.99,
+  "ep_min": 1.41,
+  "ep_max": 2.32,
+  "axe1": 24.5,
+  "axe2": 21.8,
+  "dans_os_max": 0.0,
+  "dans_os_pct": 0.0,
+  "volume": 718.0
+ },
+ "discus_articulationis_acromioclavicularis_dx": {
+  "os": [
+   "scapula_dx",
+   "clavicula_dx"
+  ],
+  "ep_centre": 1.11,
+  "ep_bord_85": 0.91,
+  "ep_min": 0.54,
+  "ep_max": 1.65,
+  "axe1": 10.2,
+  "axe2": 4.8,
+  "dans_os_max": 0.0,
+  "dans_os_pct": 0.0,
+  "volume": 42.0
+ },
+ "discus_articulationis_radioulnaris_distalis_dx": {
+  "os": [
+   "radius_dx",
+   "ulna_dx"
+  ],
+  "ep_centre": 0.94,
+  "ep_bord_85": 1.4,
+  "ep_min": 0.93,
+  "ep_max": 1.46,
+  "axe1": 11.9,
+  "axe2": 12.6,
+  "dans_os_max": 0.0,
+  "dans_os_pct": 0.0,
+  "volume": 131.0
+ },
+ "discus_articulationis_temporomandibularis_sn": {
+  "os": [
+   "mandibula",
+   "os_temporale_sn"
+  ],
+  "ep_centre": 0.95,
+  "ep_bord_85": 0.78,
+  "ep_min": 0.21,
+  "ep_max": 1.59,
+  "axe1": 20.0,
+  "axe2": 11.9,
+  "dans_os_max": 1.27,
+  "dans_os_pct": 3.7,
+  "volume": 188.0
+ },
+ "discus_articulationis_sternoclavicularis_sn": {
+  "os": [
+   "manubrium_sterni",
+   "clavicula_sn"
+  ],
+  "ep_centre": 1.41,
+  "ep_bord_85": 1.99,
+  "ep_min": 1.41,
+  "ep_max": 2.32,
+  "axe1": 17.1,
+  "axe2": 15.6,
+  "dans_os_max": 0.0,
+  "dans_os_pct": 0.0,
+  "volume": 375.0
+ },
+ "discus_articulationis_acromioclavicularis_sn": {
+  "os": [
+   "scapula_sn",
+   "clavicula_sn"
+  ],
+  "ep_centre": 1.11,
+  "ep_bord_85": 0.91,
+  "ep_min": 0.54,
+  "ep_max": 1.65,
+  "axe1": 9.6,
+  "axe2": 4.1,
+  "dans_os_max": 0.0,
+  "dans_os_pct": 0.0,
+  "volume": 33.0
+ },
+ "discus_articulationis_radioulnaris_distalis_sn": {
+  "os": [
+   "radius_sn",
+   "ulna_sn"
+  ],
+  "ep_centre": 0.98,
+  "ep_bord_85": 1.41,
+  "ep_min": 0.97,
+  "ep_max": 1.46,
+  "axe1": 10.5,
+  "axe2": 13.6,
+  "dans_os_max": 0.0,
+  "dans_os_pct": 0.0,
+  "volume": 132.0
+ },
+ "discus_interpubicus": {
+  "os": [
+   "os_coxae_dx",
+   "os_coxae_sn"
+  ],
+  "ep_centre": 3.57,
+  "ep_bord_85": 3.14,
+  "ep_min": 0.88,
+  "ep_max": 5.87,
+  "axe1": 32.1,
+  "axe2": 24.4,
+  "dans_os_max": 0.32,
+  "dans_os_pct": 2.2,
+  "volume": 1619.0
+ }
+}

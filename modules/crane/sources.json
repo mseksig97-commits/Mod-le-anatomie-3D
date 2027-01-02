@@ -1,0 +1,115 @@
+[
+ {
+  "id": "nlm_vhp",
+  "reference": "U.S. National Library of Medicine. The Visible Human Project.",
+  "acces": "https://www.nlm.nih.gov/research/visible/getting_data.html",
+  "doi": "10.5281/zenodo.12690049",
+  "pmid": null,
+  "lecture": "page",
+  "fiabilite": "elevee",
+  "structures_concernees": [
+   "corps entier"
+  ],
+  "donnees_exploitables": "Femme : scanner post mortem de la tête, coupes c_vf1001 à c_vf1209, pixel de 0,49 mm, pas de 1 mm ; suite du cou au pixel de 0,94 mm rééchantillonné",
+  "limites": "Un seul sujet ; coupes de 1 mm, trop épaisses pour les cornets, l’ethmoïde et les canaux fins ; bouche ouverte ; maxillaire édenté ; liquide dans les sinus maxillaires",
+  "licence": "Conditions de la NLM (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) : mention « Courtesy of the U.S. National Library of Medicine », aucune approbation de la NLM suggérée, et signaler si les données ne sont pas la version la plus récente",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "hoshioka_2025",
+  "reference": "Hoshioka Y, Torimitsu S, Makino Y, et al. Sex estimation from skull measurements of a contemporary Japanese population using three-dimensional computed tomography images. Int J Legal Med 2025;139(1):383-391.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11732883/",
+  "doi": "10.1007/s00414-024-03319-8",
+  "pmid": "39210043",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "crâne entier"
+  ],
+  "donnees_exploitables": "Tableau 2 : 21 mesures, moyennes et écarts types, 121 femmes",
+  "limites": "Population japonaise ; un erratum existe (10.1007/s00414-026-03732-1), non lu ; définitions exactes des points dans une annexe non lue",
+  "licence": "CC BY 4.0",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "uthman_2024",
+  "reference": "Uthman A, Marei H, Elsayed W, et al. Morphometric analysis of the skull base and palatal regions for gender identification using CBCT: a retrospective study. PeerJ 2024;12:e18127.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11430163/",
+  "doi": "10.7717/peerj.18127",
+  "pmid": "39346032",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "os_occipitale",
+   "base du crâne"
+  ],
+  "donnees_exploitables": "Tableau 2 : diamètre transversal du foramen magnum, 70 femmes",
+  "limites": "Patients d’un hôpital dentaire de Charjah ; enfants à partir de 11 ans inclus",
+  "licence": "À vérifier ; mesures citées seulement",
+  "reutilisation": "a-verifier",
+  "cohorte": null
+ },
+ {
+  "id": "sts_tooth",
+  "reference": "Wang Y, Ye F, Chen Y, et al. A multi-modal dental dataset for semi-supervised deep learning image segmentation. Sci Data 2025;12(1):117. Données : STS-Tooth, Zenodo, 10.5281/zenodo.10597292.",
+  "acces": "https://zenodo.org/records/10597292",
+  "doi": "10.1038/s41597-024-04306-9",
+  "pmid": "39833232",
+  "lecture": "texte-integral",
+  "fiabilite": "moyenne",
+  "structures_concernees": [
+   "dens_incisivus_medialis_superior_dx",
+   "dens_incisivus_lateralis_superior_dx",
+   "dens_caninus_superior_dx",
+   "dens_premolaris_primus_superior_dx",
+   "dens_premolaris_secundus_superior_dx",
+   "dens_molaris_primus_superior_dx",
+   "dens_molaris_secundus_superior_dx",
+   "dens_incisivus_medialis_superior_sn",
+   "dens_incisivus_lateralis_superior_sn",
+   "dens_caninus_superior_sn",
+   "dens_premolaris_primus_superior_sn",
+   "dens_premolaris_secundus_superior_sn",
+   "dens_molaris_primus_superior_sn",
+   "dens_molaris_secundus_superior_sn",
+   "dens_premolaris_secundus_inferior_sn",
+   "dens_molaris_primus_inferior_sn",
+   "dens_molaris_secundus_inferior_sn",
+   "dens_premolaris_primus_inferior_dx",
+   "dens_premolaris_secundus_inferior_dx",
+   "dens_molaris_primus_inferior_dx",
+   "dens_molaris_secundus_inferior_dx"
+  ],
+  "donnees_exploitables": "Scanner à faisceau conique Integrity_L_006 et son masque dentaire : 32 dents d'un même adulte",
+  "limites": "Taille des voxels effacée des fichiers et déduite de l'article ; coupes de 0,25 à 0,3 mm ; sexe, âge et origine du donneur inconnus ; masque en partie automatique ; côté droit ou gauche supposé d'après l'en-tête ; consentement décrit pour un usage académique non commercial, publication sous CC BY approuvée par le comité d'éthique",
+  "licence": "CC BY 4.0",
+  "reutilisation": "attribution",
+  "cohorte": null
+ },
+ {
+  "id": "soundarya_2021",
+  "reference": "Soundarya N, Jain VK, Shetty S, Akshatha BK. Sexual dimorphism using permanent maxillary and mandibular incisors, canines and molars: An odontometric analysis. J Oral Maxillofac Pathol 2021;25(1):183-188.",
+  "acces": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8272500/",
+  "doi": "10.4103/jomfp.jomfp_400_20",
+  "pmid": "34349433",
+  "lecture": "texte-integral",
+  "fiabilite": "faible",
+  "structures_concernees": [
+   "dens_incisivus_medialis_superior_dx",
+   "dens_caninus_superior_dx",
+   "dens_molaris_primus_superior_dx",
+   "dens_incisivus_medialis_superior_sn",
+   "dens_caninus_superior_sn",
+   "dens_molaris_primus_superior_sn",
+   "dens_molaris_primus_inferior_sn",
+   "dens_molaris_primus_inferior_dx"
+  ],
+  "donnees_exploitables": "Tableau 2 : largeurs mésiodistales, moyennes et écarts types des femmes",
+  "limites": "Population indienne ; écarts types élevés ; effectifs du tableau différents de ceux du résumé",
+  "licence": "CC BY-NC-SA 4.0 ; mesures citées seulement",
+  "reutilisation": "non-commercial",
+  "cohorte": null
+ }
+]
